@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§dDeepstone Drill §8× §e$(macro_arg_4634)($(macro_arg_4633))
+# prodige_skills::vault::click -> §6§l§dDeepstone Drill §8× §e$(macro_arg_4494)($(macro_arg_4493))
 execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if6/if/if
-scoreboard players set anon_cnoL-r-9_7101 __sandstone 1
+scoreboard players set anon_cnoL-r-9_6871 __sandstone 1

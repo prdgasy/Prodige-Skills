@@ -1,10 +1,3 @@
-scoreboard players add @p prodige_skills.player.pts 200
-scoreboard players add @p prodige_skills.reward.pending.16_cooked_beef 1
-scoreboard players add @p prodige_skills.reward.pending.common_crate_key 1
-scoreboard players set anon_cnoL-r-9_17690 __sandstone 0
-execute store result score anon_cnoL-r-9_17690 __sandstone run random value 0..4
-execute if score anon_cnoL-r-9_17690 __sandstone matches 0 run function prodige_skills:skill/excavating/level_up/if7/if
-execute if score anon_cnoL-r-9_17690 __sandstone matches 1 run function prodige_skills:skill/excavating/level_up/if7/if2
-execute if score anon_cnoL-r-9_17690 __sandstone matches 2 run function prodige_skills:skill/excavating/level_up/if7/if3
-execute if score anon_cnoL-r-9_17690 __sandstone matches 3 run function prodige_skills:skill/excavating/level_up/if7/if4
-execute if score anon_cnoL-r-9_17690 __sandstone matches 4 run function prodige_skills:skill/excavating/level_up/if7/if5
+scoreboard players add @p prodige_skills.Excavating.ability.tier 1
+scoreboard players set anon_cnoL-r-9_17440 __sandstone 25
+scoreboard players operation @p prodige_skills.Excavating.ability.buff += anon_cnoL-r-9_17440 __sandstone

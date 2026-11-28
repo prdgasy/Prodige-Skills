@@ -1,16 +1,16 @@
-scoreboard players operation anon_cnoL-r-9_6179 __sandstone = anon_cnoL-r-9_6114 __sandstone
-scoreboard players operation anon_cnoL-r-9_6179 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2185 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2186 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2187 set value 'charcoal'
+scoreboard players operation anon_cnoL-r-9_5949 __sandstone = anon_cnoL-r-9_5884 __sandstone
+scoreboard players operation anon_cnoL-r-9_5949 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2000 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2001 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2002 set value 'charcoal'
 execute if entity @p[tag=prodige_skills.title.owned.new_title_sapling] run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch12/case_1/if/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_sapling] run data modify storage __sandstone:variable anon_cnoL-r-9_2186 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2188 set value '§8You cannot buy this.'
-# prodige_skills::titles::fill -> §dNew Title: §aSapling$(macro_arg_2787)($(macro_arg_2786))
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2785 set from storage __sandstone:variable anon_cnoL-r-9_2187
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2786 int 1 run scoreboard players get anon_cnoL-r-9_6179 __sandstone
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2787 set from storage __sandstone:variable anon_cnoL-r-9_2186
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2788 set from storage __sandstone:variable anon_cnoL-r-9_2185
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2789 set from storage __sandstone:variable anon_cnoL-r-9_2188
+execute if entity @p[tag=prodige_skills.title.equipped.new_title_sapling] run data modify storage __sandstone:variable anon_cnoL-r-9_2001 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2003 set value '§8You cannot buy this.'
+# prodige_skills::titles::fill -> §dNew Title: §aSapling$(macro_arg_2647)($(macro_arg_2646))
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2645 set from storage __sandstone:variable anon_cnoL-r-9_2002
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2646 int 1 run scoreboard players get anon_cnoL-r-9_5949 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2647 set from storage __sandstone:variable anon_cnoL-r-9_2001
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2648 set from storage __sandstone:variable anon_cnoL-r-9_2000
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2649 set from storage __sandstone:variable anon_cnoL-r-9_2003
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro32 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_6115 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5885 __sandstone 1

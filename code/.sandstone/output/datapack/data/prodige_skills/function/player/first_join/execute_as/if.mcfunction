@@ -8,7 +8,6 @@ scoreboard players set @p prodige_skills.mining.goal 20
 scoreboard players set @p prodige_skills.Mining.ability.tier 0
 scoreboard players set anon_cnoL-r-9_44 __sandstone 0
 scoreboard players operation @p prodige_skills.Mining.ability.buff = anon_cnoL-r-9_44 __sandstone
-scoreboard players set @p prodige_skills.Mining.ability.price 500
 tag @p add prodige_skills.Mining.ability.toggle
 scoreboard players set @p prodige_skills.mining.achievement 0
 scoreboard players set @p prodige_skills.mining.achievement.stone_cutter_i 0
@@ -45,7 +44,6 @@ scoreboard players set @p prodige_skills.foraging.goal 10
 scoreboard players set @p prodige_skills.Foraging.ability.tier 0
 scoreboard players set anon_cnoL-r-9_47 __sandstone 0
 scoreboard players operation @p prodige_skills.Foraging.ability.buff = anon_cnoL-r-9_47 __sandstone
-scoreboard players set @p prodige_skills.Foraging.ability.price 500
 tag @p add prodige_skills.Foraging.ability.toggle
 scoreboard players set @p prodige_skills.foraging.achievement 0
 scoreboard players set @p prodige_skills.foraging.achievement.oak_cutter_i 0
@@ -82,7 +80,6 @@ scoreboard players set @p prodige_skills.farming.goal 15
 scoreboard players set @p prodige_skills.Farming.ability.tier 0
 scoreboard players set anon_cnoL-r-9_50 __sandstone 0
 scoreboard players operation @p prodige_skills.Farming.ability.buff = anon_cnoL-r-9_50 __sandstone
-scoreboard players set @p prodige_skills.Farming.ability.price 400
 tag @p add prodige_skills.Farming.ability.toggle
 scoreboard players set @p prodige_skills.farming.achievement 0
 scoreboard players set @p prodige_skills.farming.achievement.first_harvest 0
@@ -105,7 +102,6 @@ scoreboard players set @p prodige_skills.hunting.goal 20
 scoreboard players set @p prodige_skills.Hunting.ability.tier 0
 scoreboard players set anon_cnoL-r-9_53 __sandstone 0
 scoreboard players operation @p prodige_skills.Hunting.ability.buff = anon_cnoL-r-9_53 __sandstone
-scoreboard players set @p prodige_skills.Hunting.ability.price 600
 tag @p add prodige_skills.Hunting.ability.toggle
 scoreboard players set @p prodige_skills.hunting.achievement 0
 scoreboard players set @p prodige_skills.hunting.achievement.zombie_slayer 0
@@ -128,7 +124,6 @@ scoreboard players set @p prodige_skills.excavating.goal 15
 scoreboard players set @p prodige_skills.Excavating.ability.tier 0
 scoreboard players set anon_cnoL-r-9_56 __sandstone 0
 scoreboard players operation @p prodige_skills.Excavating.ability.buff = anon_cnoL-r-9_56 __sandstone
-scoreboard players set @p prodige_skills.Excavating.ability.price 500
 tag @p add prodige_skills.Excavating.ability.toggle
 scoreboard players set @p prodige_skills.excavating.achievement 0
 scoreboard players set @p prodige_skills.excavating.achievement.groundbreaker 0

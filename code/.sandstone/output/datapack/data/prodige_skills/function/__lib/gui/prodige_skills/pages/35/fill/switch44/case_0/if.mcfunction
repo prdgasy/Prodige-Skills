@@ -1,16 +1,16 @@
-scoreboard players operation anon_cnoL-r-9_6369 __sandstone = anon_cnoL-r-9_6114 __sandstone
-scoreboard players operation anon_cnoL-r-9_6369 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2565 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2566 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2567 set value 'charcoal'
+scoreboard players operation anon_cnoL-r-9_6139 __sandstone = anon_cnoL-r-9_5884 __sandstone
+scoreboard players operation anon_cnoL-r-9_6139 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2380 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2381 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2382 set value 'charcoal'
 execute if entity @p[tag=prodige_skills.title.owned.new_title_earthshaper] run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch44/case_0/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_earthshaper] run data modify storage __sandstone:variable anon_cnoL-r-9_2566 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2568 set value '§8You cannot buy this.'
-# prodige_skills::titles::fill -> §dNew Title: §dEarthshaper$(macro_arg_3262)($(macro_arg_3261))
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3260 set from storage __sandstone:variable anon_cnoL-r-9_2567
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3261 int 1 run scoreboard players get anon_cnoL-r-9_6369 __sandstone
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3262 set from storage __sandstone:variable anon_cnoL-r-9_2566
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3263 set from storage __sandstone:variable anon_cnoL-r-9_2565
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3264 set from storage __sandstone:variable anon_cnoL-r-9_2568
+execute if entity @p[tag=prodige_skills.title.equipped.new_title_earthshaper] run data modify storage __sandstone:variable anon_cnoL-r-9_2381 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2383 set value '§8You cannot buy this.'
+# prodige_skills::titles::fill -> §dNew Title: §dEarthshaper$(macro_arg_3122)($(macro_arg_3121))
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3120 set from storage __sandstone:variable anon_cnoL-r-9_2382
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3121 int 1 run scoreboard players get anon_cnoL-r-9_6139 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3122 set from storage __sandstone:variable anon_cnoL-r-9_2381
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3123 set from storage __sandstone:variable anon_cnoL-r-9_2380
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3124 set from storage __sandstone:variable anon_cnoL-r-9_2383
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro127 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_6115 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5885 __sandstone 1

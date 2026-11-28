@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §6Clay Delver$(macro_arg_3945)($(macro_arg_3944))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3944)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro121/execute_unless
+# prodige_skills::titles::click::macro -> §dNew Title: §6Clay Delver$(macro_arg_3805)($(macro_arg_3804))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3804)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro121/execute_unless

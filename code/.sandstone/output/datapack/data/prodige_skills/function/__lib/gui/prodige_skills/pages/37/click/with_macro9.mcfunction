@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Mine Diamond Ore §8• §e$(macro_arg_4149)§6/§e25($(macro_arg_4148))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4148)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro9/execute_unless
+# prodige_skills::tasks::click::macro -> §9Mine Diamond Ore §8• §e$(macro_arg_4009)§6/§e25($(macro_arg_4008))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4008)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro9/execute_unless

@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2211 set value 'jungle_log'
-data modify storage __sandstone:variable anon_cnoL-r-9_2209 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2210 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2026 set value 'jungle_log'
+data modify storage __sandstone:variable anon_cnoL-r-9_2024 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2025 set value ' §8• §a§lEQUIP'

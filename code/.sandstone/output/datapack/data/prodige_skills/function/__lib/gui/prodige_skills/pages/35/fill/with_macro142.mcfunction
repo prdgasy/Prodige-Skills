@@ -1,2 +1,2 @@
-# prodige_skills::titles::fill::macro -> $(macro_arg_3336)(25)
-$item replace entity @s container.25 with $(macro_arg_3335)[custom_name={text: "$(macro_arg_3336)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::titles::fill::macro -> $(macro_arg_3196)(25)
+$item replace entity @s container.25 with $(macro_arg_3195)[custom_name={text: "$(macro_arg_3196)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

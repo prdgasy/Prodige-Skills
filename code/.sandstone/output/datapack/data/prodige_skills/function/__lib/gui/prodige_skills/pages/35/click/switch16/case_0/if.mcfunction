@@ -1,11 +1,11 @@
-scoreboard players operation anon_cnoL-r-9_6487 __sandstone = anon_cnoL-r-9_6400 __sandstone
-scoreboard players operation anon_cnoL-r-9_6487 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2801 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2802 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2803 set value 'charcoal'
+scoreboard players operation anon_cnoL-r-9_6257 __sandstone = anon_cnoL-r-9_6170 __sandstone
+scoreboard players operation anon_cnoL-r-9_6257 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2616 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2617 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2618 set value 'charcoal'
 execute if entity @p[tag=prodige_skills.title.owned.new_title_verdant_sovereign] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch16/case_0/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_verdant_sovereign] run data modify storage __sandstone:variable anon_cnoL-r-9_2802 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2804 set value '§8You cannot buy this.'
-# prodige_skills::titles::click -> §dNew Title: §dVerdant Sovereign$(macro_arg_3555)($(macro_arg_3554))
+execute if entity @p[tag=prodige_skills.title.equipped.new_title_verdant_sovereign] run data modify storage __sandstone:variable anon_cnoL-r-9_2617 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2619 set value '§8You cannot buy this.'
+# prodige_skills::titles::click -> §dNew Title: §dVerdant Sovereign$(macro_arg_3415)($(macro_arg_3414))
 execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch16/case_0/if/if3
-scoreboard players add anon_cnoL-r-9_6401 __sandstone 1
+scoreboard players add anon_cnoL-r-9_6171 __sandstone 1

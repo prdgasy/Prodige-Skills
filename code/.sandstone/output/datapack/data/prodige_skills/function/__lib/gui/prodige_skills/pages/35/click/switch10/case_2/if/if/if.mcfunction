@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2739 set value 'raw_gold'
-data modify storage __sandstone:variable anon_cnoL-r-9_2737 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2738 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2554 set value 'raw_gold'
+data modify storage __sandstone:variable anon_cnoL-r-9_2552 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2553 set value ' §8• §a§lEQUIP'

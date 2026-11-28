@@ -1,2 +1,2 @@
-scoreboard players set anon_cnoL-r-9_12098 __sandstone 670
-scoreboard players operation @p prodige_skills.foraging.xp += anon_cnoL-r-9_12098 __sandstone
+scoreboard players set anon_cnoL-r-9_11718 __sandstone 470
+scoreboard players operation @p prodige_skills.foraging.xp += anon_cnoL-r-9_11718 __sandstone

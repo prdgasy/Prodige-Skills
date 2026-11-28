@@ -1,16 +1,16 @@
-scoreboard players operation anon_cnoL-r-9_6195 __sandstone = anon_cnoL-r-9_6114 __sandstone
-scoreboard players operation anon_cnoL-r-9_6195 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2217 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2218 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2219 set value 'charcoal'
+scoreboard players operation anon_cnoL-r-9_5965 __sandstone = anon_cnoL-r-9_5884 __sandstone
+scoreboard players operation anon_cnoL-r-9_5965 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2032 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2033 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2034 set value 'charcoal'
 execute if entity @p[tag=prodige_skills.title.owned.new_title_wildwood_elder] run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch15/case_0/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_wildwood_elder] run data modify storage __sandstone:variable anon_cnoL-r-9_2218 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2220 set value '§8You cannot buy this.'
-# prodige_skills::titles::fill -> §dNew Title: §2Wildwood Elder$(macro_arg_2827)($(macro_arg_2826))
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2825 set from storage __sandstone:variable anon_cnoL-r-9_2219
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2826 int 1 run scoreboard players get anon_cnoL-r-9_6195 __sandstone
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2827 set from storage __sandstone:variable anon_cnoL-r-9_2218
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2828 set from storage __sandstone:variable anon_cnoL-r-9_2217
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2829 set from storage __sandstone:variable anon_cnoL-r-9_2220
+execute if entity @p[tag=prodige_skills.title.equipped.new_title_wildwood_elder] run data modify storage __sandstone:variable anon_cnoL-r-9_2033 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2035 set value '§8You cannot buy this.'
+# prodige_skills::titles::fill -> §dNew Title: §2Wildwood Elder$(macro_arg_2687)($(macro_arg_2686))
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2685 set from storage __sandstone:variable anon_cnoL-r-9_2034
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2686 int 1 run scoreboard players get anon_cnoL-r-9_5965 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2687 set from storage __sandstone:variable anon_cnoL-r-9_2033
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2688 set from storage __sandstone:variable anon_cnoL-r-9_2032
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2689 set from storage __sandstone:variable anon_cnoL-r-9_2035
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro40 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_6115 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5885 __sandstone 1

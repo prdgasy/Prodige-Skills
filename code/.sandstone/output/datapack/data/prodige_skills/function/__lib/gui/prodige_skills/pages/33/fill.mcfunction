@@ -58,29 +58,29 @@ execute if score @s prodige_skills.menu.shop.items.index matches 0 run function 
 execute if score @s prodige_skills.menu.shop.items.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if2
 execute if score @s prodige_skills.menu.shop.items.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if3
 execute if score @s prodige_skills.menu.shop.items.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if4
-data modify storage __sandstone:variable anon_cnoL-r-9_2037 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_2038 set value '§ePrevious'
+data modify storage __sandstone:variable anon_cnoL-r-9_1852 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1853 set value '§ePrevious'
 execute if score @s prodige_skills.menu.shop.items.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if5
-# prodige_skills::items::fill -> $(macro_arg_2607)(25)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2606 set from storage __sandstone:variable anon_cnoL-r-9_2037
-data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2607 set from storage __sandstone:variable anon_cnoL-r-9_2038
+# prodige_skills::items::fill -> $(macro_arg_2467)(25)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2466 set from storage __sandstone:variable anon_cnoL-r-9_1852
+data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2467 set from storage __sandstone:variable anon_cnoL-r-9_1853
 function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.items
-data modify storage __sandstone:variable anon_cnoL-r-9_2039 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_2040 set value '§eNext'
+data modify storage __sandstone:variable anon_cnoL-r-9_1854 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1855 set value '§eNext'
 execute if score @s prodige_skills.menu.shop.items.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if6
-# prodige_skills::items::fill -> $(macro_arg_2609)(26)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2608 set from storage __sandstone:variable anon_cnoL-r-9_2039
-data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2609 set from storage __sandstone:variable anon_cnoL-r-9_2040
+# prodige_skills::items::fill -> $(macro_arg_2469)(26)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2468 set from storage __sandstone:variable anon_cnoL-r-9_1854
+data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2469 set from storage __sandstone:variable anon_cnoL-r-9_1855
 function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/with_macro2 with storage prodige_skills:prodigelib gui.prodige_skills.items
-data modify storage __sandstone:variable anon_cnoL-r-9_2041 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1856 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if7
-data modify storage __sandstone:variable anon_cnoL-r-9_2043 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1858 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if8
-# prodige_skills::items::fill -> §aShop §8• §e$(macro_arg_2610) Pts(19)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2610 int 1 run scoreboard players get @p prodige_skills.player.pts
-data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2611 set from storage __sandstone:variable anon_cnoL-r-9_2041
-data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2612 set from storage __sandstone:variable anon_cnoL-r-9_2043
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2613 int 1 run scoreboard players get @p prodige_skills.player.pts
+# prodige_skills::items::fill -> §aShop §8• §e$(macro_arg_2470) Pts(19)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2470 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2471 set from storage __sandstone:variable anon_cnoL-r-9_1856
+data modify storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2472 set from storage __sandstone:variable anon_cnoL-r-9_1858
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.items.macro_arg_2473 int 1 run scoreboard players get @p prodige_skills.player.pts
 function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.items
 # prodige_skills::items::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

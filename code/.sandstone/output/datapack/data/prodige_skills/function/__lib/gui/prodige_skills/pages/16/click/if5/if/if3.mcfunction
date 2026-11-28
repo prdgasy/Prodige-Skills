@@ -1,0 +1,2 @@
+execute if entity @p[tag=prodige_skills.Mining.ability.toggle] run return run tellraw @p [{text: "§e[Prodige Skill] \u00A78\u2022 §e\u00A7dOre Rush \u00A7eis now \u00A7aEnabled."}]
+tellraw @p [{text: "§e[Prodige Skill] \u00A78\u2022 §e\u00A7dOre Rush \u00A7eis now \u00A7cDisabled."}]

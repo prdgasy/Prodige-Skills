@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2659 set value 'iron_pickaxe'
-data modify storage __sandstone:variable anon_cnoL-r-9_2657 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2658 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2474 set value 'iron_pickaxe'
+data modify storage __sandstone:variable anon_cnoL-r-9_2472 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2473 set value ' §8• §a§lEQUIP'

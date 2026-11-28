@@ -24,7 +24,6 @@ scoreboard objectives add prodige_skills.mining.goal dummy
 scoreboard objectives add prodige_skills.mining.achievement dummy
 scoreboard objectives add prodige_skills.Mining.ability.tier dummy
 scoreboard objectives add prodige_skills.Mining.ability.buff dummy
-scoreboard objectives add prodige_skills.Mining.ability.price dummy
 scoreboard objectives add prodige_skills.mining.totalXp dummy
 scoreboard objectives add prodige_skills.mining.totalPts dummy
 scoreboard objectives add prodige_skills.foraging.level dummy
@@ -33,7 +32,6 @@ scoreboard objectives add prodige_skills.foraging.goal dummy
 scoreboard objectives add prodige_skills.foraging.achievement dummy
 scoreboard objectives add prodige_skills.Foraging.ability.tier dummy
 scoreboard objectives add prodige_skills.Foraging.ability.buff dummy
-scoreboard objectives add prodige_skills.Foraging.ability.price dummy
 scoreboard objectives add prodige_skills.foraging.totalXp dummy
 scoreboard objectives add prodige_skills.foraging.totalPts dummy
 scoreboard objectives add prodige_skills.farming.level dummy
@@ -42,7 +40,6 @@ scoreboard objectives add prodige_skills.farming.goal dummy
 scoreboard objectives add prodige_skills.farming.achievement dummy
 scoreboard objectives add prodige_skills.Farming.ability.tier dummy
 scoreboard objectives add prodige_skills.Farming.ability.buff dummy
-scoreboard objectives add prodige_skills.Farming.ability.price dummy
 scoreboard objectives add prodige_skills.farming.totalXp dummy
 scoreboard objectives add prodige_skills.farming.totalPts dummy
 scoreboard objectives add prodige_skills.hunting.level dummy
@@ -51,7 +48,6 @@ scoreboard objectives add prodige_skills.hunting.goal dummy
 scoreboard objectives add prodige_skills.hunting.achievement dummy
 scoreboard objectives add prodige_skills.Hunting.ability.tier dummy
 scoreboard objectives add prodige_skills.Hunting.ability.buff dummy
-scoreboard objectives add prodige_skills.Hunting.ability.price dummy
 scoreboard objectives add prodige_skills.hunting.totalXp dummy
 scoreboard objectives add prodige_skills.hunting.totalPts dummy
 scoreboard objectives add prodige_skills.excavating.level dummy
@@ -60,7 +56,6 @@ scoreboard objectives add prodige_skills.excavating.goal dummy
 scoreboard objectives add prodige_skills.excavating.achievement dummy
 scoreboard objectives add prodige_skills.Excavating.ability.tier dummy
 scoreboard objectives add prodige_skills.Excavating.ability.buff dummy
-scoreboard objectives add prodige_skills.Excavating.ability.price dummy
 scoreboard objectives add prodige_skills.excavating.totalXp dummy
 scoreboard objectives add prodige_skills.excavating.totalPts dummy
 scoreboard objectives add prodige_skills.reward.pending.novice_pickaxe dummy

@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_6459 __sandstone = anon_cnoL-r-9_6400 __sandstone
-scoreboard players operation anon_cnoL-r-9_6459 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2745 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2746 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2747 set value 'charcoal'
+scoreboard players operation anon_cnoL-r-9_6229 __sandstone = anon_cnoL-r-9_6170 __sandstone
+scoreboard players operation anon_cnoL-r-9_6229 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2560 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2561 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2562 set value 'charcoal'
 execute if entity @p[tag=prodige_skills.title.owned.new_title_diamond_crown] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch11/case_1/if/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_2746 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2748 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_2748 set value '§bClick to equip or unequip this title!'
-# prodige_skills::titles::click -> §dNew Title: §bDiamond Crown$(macro_arg_3485)($(macro_arg_3484))
+execute if entity @p[tag=prodige_skills.title.equipped.new_title_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_2561 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2563 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.new_title_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_2563 set value '§bClick to equip or unequip this title!'
+# prodige_skills::titles::click -> §dNew Title: §bDiamond Crown$(macro_arg_3345)($(macro_arg_3344))
 execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch11/case_1/if/if/if4
-scoreboard players add anon_cnoL-r-9_6401 __sandstone 1
+scoreboard players add anon_cnoL-r-9_6171 __sandstone 1

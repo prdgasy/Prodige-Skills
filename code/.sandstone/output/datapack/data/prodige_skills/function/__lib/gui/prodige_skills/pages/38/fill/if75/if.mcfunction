@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§b48 Bread §8× §e$(macro_arg_4387)($(macro_arg_4386))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4386 int 1 run scoreboard players get anon_cnoL-r-9_6947 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4387 int 1 run scoreboard players get @p prodige_skills.reward.pending.48_bread
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4388 int 1 run scoreboard players get @p prodige_skills.reward.pending.48_bread
+# prodige_skills::vault::fill -> §6§l§b48 Bread §8× §e$(macro_arg_4247)($(macro_arg_4246))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4246 int 1 run scoreboard players get anon_cnoL-r-9_6717 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4247 int 1 run scoreboard players get @p prodige_skills.reward.pending.48_bread
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4248 int 1 run scoreboard players get @p prodige_skills.reward.pending.48_bread
 function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro75 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6796 __sandstone 1
+scoreboard players set anon_cnoL-r-9_6566 __sandstone 1

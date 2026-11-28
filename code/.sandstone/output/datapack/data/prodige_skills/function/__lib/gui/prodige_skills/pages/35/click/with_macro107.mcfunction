@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §4The Unerring$(macro_arg_3875)($(macro_arg_3874))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3874)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro107/execute_unless
+# prodige_skills::titles::click::macro -> §dNew Title: §4The Unerring$(macro_arg_3735)($(macro_arg_3734))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3734)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro107/execute_unless

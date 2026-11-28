@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2603 set value 'map'
-data modify storage __sandstone:variable anon_cnoL-r-9_2601 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2602 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2418 set value 'map'
+data modify storage __sandstone:variable anon_cnoL-r-9_2416 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2417 set value ' §8• §a§lEQUIP'

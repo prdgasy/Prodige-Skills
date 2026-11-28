@@ -1,2 +1,2 @@
 function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if2/if
-scoreboard players add anon_cnoL-r-9_6741 __sandstone 2
+scoreboard players add anon_cnoL-r-9_6511 __sandstone 2

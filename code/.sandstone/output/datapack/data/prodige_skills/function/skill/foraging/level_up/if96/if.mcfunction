@@ -1,6 +1,6 @@
 execute if score @p prodige_skills.mining.level matches ..99 run function prodige_skills:skill/foraging/level_up/if96/if/if
-scoreboard players set anon_cnoL-r-9_14259 __sandstone 420
-scoreboard players operation @p prodige_skills.mining.totalXp += anon_cnoL-r-9_14259 __sandstone
-scoreboard players operation anon_cnoL-r-9_14260 __sandstone = @p prodige_skills.mining.goal
-scoreboard players operation anon_cnoL-r-9_14260 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.mining.level matches ..99 if score @p prodige_skills.mining.goal matches 1.. if score @p prodige_skills.mining.xp >= anon_cnoL-r-9_14260 __sandstone run function prodige_skills:skill/mining/level_up
+scoreboard players set anon_cnoL-r-9_13889 __sandstone 1000
+scoreboard players operation @p prodige_skills.mining.totalXp += anon_cnoL-r-9_13889 __sandstone
+scoreboard players operation anon_cnoL-r-9_13890 __sandstone = @p prodige_skills.mining.goal
+scoreboard players operation anon_cnoL-r-9_13890 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.mining.level matches ..99 if score @p prodige_skills.mining.goal matches 1.. if score @p prodige_skills.mining.xp >= anon_cnoL-r-9_13890 __sandstone run function prodige_skills:skill/mining/level_up

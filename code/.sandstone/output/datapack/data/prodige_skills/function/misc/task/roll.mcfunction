@@ -18,34 +18,34 @@ tag @p remove prodige_skills.misc.task.4.done
 scoreboard players reset @p prodige_skills.task.progress.mine_ancient_debris
 tag @p remove prodige_skills.misc.task.5.progress
 tag @p remove prodige_skills.misc.task.5.done
-execute store result score anon_cnoL-r-9_19243 __sandstone run random value 0..5
-execute store result storage __sandstone:variable anon_cnoL-r-9_3435.env_0 int 1 run scoreboard players get anon_cnoL-r-9_19243 __sandstone
-function prodige_skills:misc/task/roll/__with_macro with storage __sandstone:variable anon_cnoL-r-9_3435
-scoreboard players operation anon_cnoL-r-9_19244 __sandstone = anon_cnoL-r-9_19243 __sandstone
-execute store result score anon_cnoL-r-9_19245 __sandstone run random value 0..5
-execute if score anon_cnoL-r-9_19245 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if2
-execute if score anon_cnoL-r-9_19245 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if3
-execute if score anon_cnoL-r-9_19245 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if4
-execute if score anon_cnoL-r-9_19245 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if5
-execute if score anon_cnoL-r-9_19245 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if6
-execute if score anon_cnoL-r-9_19245 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if7
-execute store result storage __sandstone:variable anon_cnoL-r-9_3436.env_0 int 1 run scoreboard players get anon_cnoL-r-9_19245 __sandstone
-function prodige_skills:misc/task/roll/__with_macro2 with storage __sandstone:variable anon_cnoL-r-9_3436
-scoreboard players operation anon_cnoL-r-9_19246 __sandstone = anon_cnoL-r-9_19245 __sandstone
-execute store result score anon_cnoL-r-9_19247 __sandstone run random value 0..5
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if8
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19246 __sandstone run function prodige_skills:misc/task/roll/if9
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if10
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19246 __sandstone run function prodige_skills:misc/task/roll/if11
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if12
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19246 __sandstone run function prodige_skills:misc/task/roll/if13
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if14
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19246 __sandstone run function prodige_skills:misc/task/roll/if15
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if16
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19246 __sandstone run function prodige_skills:misc/task/roll/if17
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19244 __sandstone run function prodige_skills:misc/task/roll/if18
-execute if score anon_cnoL-r-9_19247 __sandstone = anon_cnoL-r-9_19246 __sandstone run function prodige_skills:misc/task/roll/if19
-execute store result storage __sandstone:variable anon_cnoL-r-9_3437.env_0 int 1 run scoreboard players get anon_cnoL-r-9_19247 __sandstone
-function prodige_skills:misc/task/roll/__with_macro3 with storage __sandstone:variable anon_cnoL-r-9_3437
-scoreboard players operation anon_cnoL-r-9_19248 __sandstone = anon_cnoL-r-9_19247 __sandstone
+execute store result score anon_cnoL-r-9_19063 __sandstone run random value 0..5
+execute store result storage __sandstone:variable anon_cnoL-r-9_3250.env_0 int 1 run scoreboard players get anon_cnoL-r-9_19063 __sandstone
+function prodige_skills:misc/task/roll/__with_macro with storage __sandstone:variable anon_cnoL-r-9_3250
+scoreboard players operation anon_cnoL-r-9_19064 __sandstone = anon_cnoL-r-9_19063 __sandstone
+execute store result score anon_cnoL-r-9_19065 __sandstone run random value 0..5
+execute if score anon_cnoL-r-9_19065 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if2
+execute if score anon_cnoL-r-9_19065 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if3
+execute if score anon_cnoL-r-9_19065 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if4
+execute if score anon_cnoL-r-9_19065 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if5
+execute if score anon_cnoL-r-9_19065 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if6
+execute if score anon_cnoL-r-9_19065 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if7
+execute store result storage __sandstone:variable anon_cnoL-r-9_3251.env_0 int 1 run scoreboard players get anon_cnoL-r-9_19065 __sandstone
+function prodige_skills:misc/task/roll/__with_macro2 with storage __sandstone:variable anon_cnoL-r-9_3251
+scoreboard players operation anon_cnoL-r-9_19066 __sandstone = anon_cnoL-r-9_19065 __sandstone
+execute store result score anon_cnoL-r-9_19067 __sandstone run random value 0..5
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if8
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19066 __sandstone run function prodige_skills:misc/task/roll/if9
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if10
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19066 __sandstone run function prodige_skills:misc/task/roll/if11
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if12
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19066 __sandstone run function prodige_skills:misc/task/roll/if13
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if14
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19066 __sandstone run function prodige_skills:misc/task/roll/if15
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if16
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19066 __sandstone run function prodige_skills:misc/task/roll/if17
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19064 __sandstone run function prodige_skills:misc/task/roll/if18
+execute if score anon_cnoL-r-9_19067 __sandstone = anon_cnoL-r-9_19066 __sandstone run function prodige_skills:misc/task/roll/if19
+execute store result storage __sandstone:variable anon_cnoL-r-9_3252.env_0 int 1 run scoreboard players get anon_cnoL-r-9_19067 __sandstone
+function prodige_skills:misc/task/roll/__with_macro3 with storage __sandstone:variable anon_cnoL-r-9_3252
+scoreboard players operation anon_cnoL-r-9_19068 __sandstone = anon_cnoL-r-9_19067 __sandstone
 scoreboard players set @p prodige_skills.task.timer 60

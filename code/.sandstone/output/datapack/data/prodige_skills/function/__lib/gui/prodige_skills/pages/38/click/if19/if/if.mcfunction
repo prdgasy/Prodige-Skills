@@ -1,4 +1,4 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4672 int 1 run scoreboard players get anon_cnoL-r-9_7140 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4673 int 1 run scoreboard players get @p prodige_skills.reward.pending.worldshaper_pickaxe
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4674 int 1 run scoreboard players get @p prodige_skills.reward.pending.worldshaper_pickaxe
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4532 int 1 run scoreboard players get anon_cnoL-r-9_6910 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4533 int 1 run scoreboard players get @p prodige_skills.reward.pending.worldshaper_pickaxe
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4534 int 1 run scoreboard players get @p prodige_skills.reward.pending.worldshaper_pickaxe
 return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro19 with storage prodige_skills:prodigelib gui.prodige_skills.vault
