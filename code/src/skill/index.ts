@@ -8,7 +8,7 @@ import { Achievement } from "@src/skill/achievement";
 import { Action } from '@src/skill/action';
 import { Title } from "@src/skill/title";
 import { Item } from "@src/types";
-import { _, Data, defaultNamespace, functionCmd, Label, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
+import { _, Data, defaultNamespace, functionCmd, Label, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, Variable } from "sandstone";
 import { Ability } from "./ability";
 import { Global } from "@src/global";
 import { Roman } from "@lib/roman";
@@ -17,7 +17,6 @@ import type { TitleOptions } from "./title";
 
 const ns = defaultNamespace.toString();
 const levelUpArgsStorage = `${ns}:level_up_args`;
-const rewardDisplayStorage = `${ns}:reward_display`;
 const skillBossbarStorage = `${ns}:skill_bossbar`;
 const textComponent = (text: string) => JSON.stringify({ text });
 
@@ -41,9 +40,12 @@ const levelUpNotificationRenderStart = MCFunction('skill/level_up/notification/s
 }, { onConflict: 'ignore' });
 
 const levelUpNotificationRenderProgress = MCFunction('skill/level_up/notification/progress', () => {
-  const maxProgressMessage = textComponent(
-    ' §f§lProgress:\n  §8• §aMaximum level reached!\n  §8• §7You have mastered this skill.\n'
-  );
+  const maxProgressMessage = [
+    textComponent(
+      ' §f§lProgress:\n  §8• §aMaximum level reached!\n  §8• §7You have mastered this skill.\n'
+    ),
+    textComponent(`\n${Global.encapsuler}`),
+  ].join(',');
   raw(`$execute if score @p $(skill).level matches 100 run tellraw @p [${maxProgressMessage}]`);
 
   const progressMessage = [
@@ -51,24 +53,9 @@ const levelUpNotificationRenderProgress = MCFunction('skill/level_up/notificatio
     textComponent('  §8• §7Next: §d$(skillName) $(nextRoman) §7($(nextLevel))\n'),
     textComponent('  §8• §7Progress: §e$(progress)%\n'),
     textComponent('  §8> $(bar) §e$(xp)§6/§e$(goal) Xp\n'),
+    textComponent(`\n${Global.encapsuler}`),
   ].join(',');
   raw(`$execute unless score @p $(skill).level matches 100 run tellraw @p [${progressMessage}]`);
-}, { onConflict: 'ignore' });
-
-const levelUpNotification = MCFunction('skill/level_up/notification', () => {
-  raw(`$data modify storage ${levelUpArgsStorage} args.roman set from storage ${rewardDisplayStorage} $(skill).$(level).roman`);
-  raw(`$data modify storage ${levelUpArgsStorage} args.previousRoman set from storage ${rewardDisplayStorage} $(skill).$(previousLevel).roman`);
-  raw(`data modify storage ${levelUpArgsStorage} args.nextRoman set value ""`);
-  raw(`$execute unless score @p $(skill).level matches 100 run data modify storage ${levelUpArgsStorage} args.nextRoman set from storage ${rewardDisplayStorage} $(skill).$(nextLevel).roman`);
-  raw(`$data modify storage ${levelUpArgsStorage} args.rewardNotice set from storage ${rewardDisplayStorage} $(skill).$(level).rewardNotice`);
-
-
-
-  functionCmd(
-    levelUpNotificationRenderStart,
-    'with',
-    Data('storage', levelUpArgsStorage, 'args'),
-  );
 }, { onConflict: 'ignore' });
 
 // ════════════════════════════════════════════════════════════════════
@@ -285,8 +272,8 @@ export class Skill {
     }, { onConflict: 'ignore' });
 
     const style = MCFunction(`skill/${this.id}/bossbar/style`, () => {
-      raw(`$bossbar set ${ref} max $(goal)`);
-      raw(`$bossbar set ${ref} value $(round)`);
+      raw(`$bossbar set ${ref} max $(barMax)`);
+      raw(`$bossbar set ${ref} value $(barValue)`);
       raw(`$bossbar set ${ref} color yellow`);
       raw(`$bossbar set ${ref} style progress`);
       raw(`$bossbar set ${ref} players @s`);
@@ -305,7 +292,14 @@ export class Skill {
       args.select('xp').set(this.xp.show());
       args.select('goal').set(this.goal);
       args.select('progress').set(this.xp['*'](100)['/'](this.goal).show());
-      args.select('round').set(this.xp.toScore());
+      // Float.objective() uses precision 1: the underlying score stores XP × 10.
+      // Keep the bossbar value and maximum in the same unit to preserve 0.1 XP.
+      args.select('barMax').set(this.goal['*'](10));
+      args.select('barValue').set(this.xp.score);
+      // A mastered skill should display a full bar rather than 0 / goal.
+      _.if(this.level['>='](100), () => {
+        args.select('barValue').set(this.goal['*'](10));
+      });
 
       functionCmd(create, 'with', args);
       _.if(this.level['=='](0), () => functionCmd(nameUnlock, 'with', args))
@@ -339,12 +333,43 @@ export class Skill {
         args.select('previousLevel').set(this.level['-'](1));
         args.select('nextLevel').set(this.level['+'](1));
 
+        // Never read Roman numerals from reward_display: most levels have no reward entry.
+        // Generate them directly so every level-up has all required macro arguments.
+        args.select('roman').set(Roman.get(this.level));
+        args.select('previousRoman').set(Roman.get(this.level['-'](1)));
+        args.select('nextRoman').set(Roman.get(this.level['+'](1)));
+
+        // Minecraft function macros fail when a referenced NBT field is missing.
+        // Always provide valid JSON components, even when there are no rewards/ability notice.
+        args.select('rewardNotice').set('{"text":""}');
+        args.select('abilityNotice').set('{"text":""}');
+
+        for (const [requiredLevel, rewards] of this.rewards) {
+          if (!rewards.length) continue;
+          _.if(this.level['=='](requiredLevel), () => {
+            args.select('rewardNotice').set(Reward.noticeComponents(rewards));
+          });
+        }
+
+        if (this.ability) {
+          for (let tier = 1; tier <= 10; tier++) {
+            _.if(this.level['=='](tier * 10), () => {
+              args.select('abilityNotice').set(JSON.stringify({
+                text: `\n ${this.ability!.levelUpNotice()}\n`,
+                italic: false,
+              }));
+            });
+          }
+        }
+
         const progress = this.xp['*'](100)['/'](this.goal);
         args.select('progress').set(progress.show());
         args.select('bar').set(new Bar(progress.toScore()).toData());
         args.select('xp').set(this.xp.show());
         args.select('goal').set(this.goal);
-        functionCmd(levelUpNotification, 'with', args);
+
+        // All fields required by the two macro functions now exist before either is called.
+        functionCmd(levelUpNotificationRenderStart, 'with', args);
 
         for (const unlockedTitle of this.titles) {
           if (unlockedTitle.obtain === 'level') {
@@ -354,24 +379,7 @@ export class Skill {
           }
         }
 
-        args.select('abilityNotice').set('');
-
-        if (this.ability) {
-          for (let tier = 1; tier <= 10; tier++) {
-            _.if(this.level['=='](tier * 10), () => {
-              args.select('abilityNotice').set(
-                `{"text":"\\n ${this.ability!.levelUpNotice()}\\n","italic":false}`
-              );
-            });
-          }
-        }
-
-        functionCmd(
-          levelUpNotificationRenderProgress,
-          'with',
-          args,
-        );
-        tellraw('@p', [Global.encapsuler]);
+        functionCmd(levelUpNotificationRenderProgress, 'with', args);
       });
     }, { onConflict: 'ignore' });
 
