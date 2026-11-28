@@ -35,6 +35,7 @@ const levelUpNotificationRenderStart = MCFunction('skill/level_up/notification/s
     textComponent(' §e§l$(skillUpper) LEVEL UP! §7$(previousRoman)➜§d§l$(roman) §7§o($(level))\n\n'),
     textComponent(' §f§lRewards: §8(See the Reward Vault)\n'),
     '$(rewardNotice)',
+    '$(abilityNotice)',
   ].join(',');
   raw(`$tellraw @p [${rewardsMessage}]`);
 }, { onConflict: 'ignore' });
@@ -60,6 +61,8 @@ const levelUpNotification = MCFunction('skill/level_up/notification', () => {
   raw(`data modify storage ${levelUpArgsStorage} args.nextRoman set value ""`);
   raw(`$execute unless score @p $(skill).level matches 100 run data modify storage ${levelUpArgsStorage} args.nextRoman set from storage ${rewardDisplayStorage} $(skill).$(nextLevel).roman`);
   raw(`$data modify storage ${levelUpArgsStorage} args.rewardNotice set from storage ${rewardDisplayStorage} $(skill).$(level).rewardNotice`);
+
+
 
   functionCmd(
     levelUpNotificationRenderStart,
@@ -121,8 +124,7 @@ export type SkillOptions = {
   achievements?: Achievement[],
   titles?: TitleOptions[],
   rewards?: Map<number, Reward[]>,
-  ability?: { name: string, description: string, basePrice: number, trigger: () => void },
-  customItems?: Tool[],
+  ability?: { name: string, description: string, trigger: () => void },
   onEvents?: Action[],
 }
 
@@ -167,8 +169,10 @@ export class Skill {
     this.titles = (opt.titles ?? []).map(title => new Title(this, title));
 
     this.rewards = opt.rewards ?? new Map<number, Reward[]>();
-    this.ability = opt.ability ? new Ability(this, opt.ability.name, opt.ability.description, opt.ability.basePrice, opt.ability.trigger) : undefined;
-    this.customItems = opt.customItems ?? [];
+    this.ability = opt.ability
+      ? new Ability(this, opt.ability.name, opt.ability.description, opt.ability.trigger)
+      : undefined;
+    this.customItems = [];
     this.onEvents = opt.onEvents ?? [];
 
     this.totalXp = Float.objective(`${this.id}.totalXp`)('@p');
@@ -214,6 +218,14 @@ export class Skill {
 
       this.level['++'];
       _.if(this.level['=='](100), () => this.xp.set(0));
+
+      if (this.ability) {
+        for (let tier = 1; tier <= 10; tier++) {
+          _.if(this.level['=='](tier * 10), () => {
+            this.ability!.levelUp();
+          });
+        }
+      }
 
       for (let i = 0; i <= 100; i++) {
         const rewards = this.rewards.get(i);
@@ -338,6 +350,18 @@ export class Skill {
           if (unlockedTitle.obtain === 'level') {
             _.if(this.level['=='](unlockedTitle.requires), () => {
               Player.send(`Title unlocked! ${unlockedTitle.name}\\n`, '§a');
+            });
+          }
+        }
+
+        args.select('abilityNotice').set('');
+
+        if (this.ability) {
+          for (let tier = 1; tier <= 10; tier++) {
+            _.if(this.level['=='](tier * 10), () => {
+              args.select('abilityNotice').set(
+                `{"text":"\\n ${this.ability!.levelUpNotice()}\\n","italic":false}`
+              );
             });
           }
         }

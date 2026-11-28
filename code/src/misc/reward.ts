@@ -105,7 +105,7 @@ export class Reward {
 
   public static ability(ability: Ability, tier: number): Reward {
     return new Reward(
-      `§dUpgrade available: §c§l${ability.name} §8[§c§l${Roman.get(tier)}§8] • ${(tier - 1) * 2.5}%»§c${tier * 2.5}%`
+      `§4§l${ability.name} §8[§4§l${Roman.get(tier)}§8] • ${(tier - 1) * 2.5}%»§4${tier * 2.5}%`
     );
   }
 
