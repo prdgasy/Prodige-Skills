@@ -1,2 +1,2 @@
-scoreboard players set anon_cnoL-r-9_15321 __sandstone 3630
+scoreboard players set anon_cnoL-r-9_15321 __sandstone 4880
 scoreboard players operation @p prodige_skills.excavating.xp += anon_cnoL-r-9_15321 __sandstone

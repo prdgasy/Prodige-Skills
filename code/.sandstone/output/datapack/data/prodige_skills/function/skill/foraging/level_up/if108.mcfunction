@@ -1,5 +1,5 @@
 scoreboard players add @p prodige_skills.player.pts 1300
-scoreboard players add @p prodige_skills.reward.pending.32_obsidian 1
+scoreboard players add @p prodige_skills.reward.pending.32_coal 1
 scoreboard players add @p prodige_skills.reward.pending.rare_crate_key 1
 scoreboard players set anon_cnoL-r-9_14079 __sandstone 0
 execute store result score anon_cnoL-r-9_14079 __sandstone run random value 0..4

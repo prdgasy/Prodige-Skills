@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.256_redstone 1
-scoreboard players add @p prodige_skills.reward.pending.32_emerald_block 1
-scoreboard players add @p prodige_skills.player.pts 1000
-scoreboard players add @p prodige_skills.reward.pending.4_golden_apple 1
+scoreboard players add @p prodige_skills.reward.pending.128_coal 1
+scoreboard players add @p prodige_skills.reward.pending.192_lapis_lazuli 1
+scoreboard players add @p prodige_skills.player.pts 800
+scoreboard players add @p prodige_skills.reward.pending.16_gold_ingot 1
 scoreboard players add @p prodige_skills.reward.pending.x3_xp_booster 1
 scoreboard players set anon_cnoL-r-9_7256 __sandstone 0
 execute store result score anon_cnoL-r-9_7256 __sandstone run random value 0..4

@@ -1,5 +1,5 @@
-scoreboard players add @p prodige_skills.player.pts 12000
-scoreboard players add @p prodige_skills.reward.pending.32_iron_ingot 1
+scoreboard players add @p prodige_skills.player.pts 6000
+scoreboard players add @p prodige_skills.reward.pending.32_netherite_scrap 1
 scoreboard players add @p prodige_skills.reward.pending.legendary_crate_key 1
 scoreboard players set anon_cnoL-r-9_17017 __sandstone 0
 execute store result score anon_cnoL-r-9_17017 __sandstone run random value 0..4

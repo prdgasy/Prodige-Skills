@@ -1,5 +1,5 @@
-scoreboard players add @p prodige_skills.player.pts 1700
-scoreboard players add @p prodige_skills.reward.pending.32_coal 1
+scoreboard players add @p prodige_skills.player.pts 800
+scoreboard players add @p prodige_skills.reward.pending.32_cooked_beef 1
 scoreboard players add @p prodige_skills.reward.pending.x3_xp_booster 1
 scoreboard players set anon_cnoL-r-9_11010 __sandstone 0
 execute store result score anon_cnoL-r-9_11010 __sandstone run random value 0..4

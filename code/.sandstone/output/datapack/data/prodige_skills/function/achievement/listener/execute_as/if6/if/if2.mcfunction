@@ -1,5 +1,5 @@
 execute if score @p prodige_skills.foraging.level matches ..99 run function prodige_skills:achievement/listener/execute_as/if6/if/if2/if
-scoreboard players set anon_cnoL-r-9_7261 __sandstone 1600
+scoreboard players set anon_cnoL-r-9_7261 __sandstone 1150
 scoreboard players operation @p prodige_skills.foraging.totalXp += anon_cnoL-r-9_7261 __sandstone
 scoreboard players operation anon_cnoL-r-9_7262 __sandstone = @p prodige_skills.foraging.goal
 scoreboard players operation anon_cnoL-r-9_7262 __sandstone *= 10 __sandstone

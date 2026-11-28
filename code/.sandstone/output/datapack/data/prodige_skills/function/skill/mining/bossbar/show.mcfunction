@@ -45,15 +45,17 @@ data modify storage __sandstone:variable anon_cnoL-r-9_3255.env_2 set from stora
 function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3255
 data modify storage prodige_skills:prodigelib Float.var_1517.out set from storage prodige_skills:prodigelib Float.temp
 data modify storage prodige_skills:skill_bossbar args.progress set from storage prodige_skills:prodigelib Float.var_1517.out
-scoreboard players operation anon_cnoL-r-9_19080 __sandstone = @p prodige_skills.mining.xp
-scoreboard players operation anon_cnoL-r-9_19080 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:skill_bossbar args.round int 1 run scoreboard players get anon_cnoL-r-9_19080 __sandstone
+scoreboard players operation anon_cnoL-r-9_19080 __sandstone = @p prodige_skills.mining.goal
+scoreboard players operation anon_cnoL-r-9_19080 __sandstone *= 10 __sandstone
+execute store result storage prodige_skills:skill_bossbar args.barMax int 1 run scoreboard players get anon_cnoL-r-9_19080 __sandstone
+execute store result storage prodige_skills:skill_bossbar args.barValue int 1 run scoreboard players get @p prodige_skills.mining.xp
+execute if score @p prodige_skills.mining.level matches 100.. run function prodige_skills:skill/mining/bossbar/show/if3
 function prodige_skills:skill/mining/bossbar/create with storage prodige_skills:skill_bossbar args
-function prodige_skills:skill/mining/bossbar/show/if3
+function prodige_skills:skill/mining/bossbar/show/if4
 function prodige_skills:skill/mining/bossbar/style with storage prodige_skills:skill_bossbar args
 data modify storage prodige_skills:skill_bossbar entry.skill set value 'mining'
 execute store result storage prodige_skills:skill_bossbar entry.barId int 1 run scoreboard players get anon_cnoL-r-9_19069 __sandstone
-scoreboard players operation anon_cnoL-r-9_19081 __sandstone = #tick prodige_skills.bossbar.tick
-scoreboard players add anon_cnoL-r-9_19081 __sandstone 100
-execute store result storage prodige_skills:skill_bossbar entry.expire int 1 run scoreboard players get anon_cnoL-r-9_19081 __sandstone
+scoreboard players operation anon_cnoL-r-9_19082 __sandstone = #tick prodige_skills.bossbar.tick
+scoreboard players add anon_cnoL-r-9_19082 __sandstone 100
+execute store result storage prodige_skills:skill_bossbar entry.expire int 1 run scoreboard players get anon_cnoL-r-9_19082 __sandstone
 data modify storage prodige_skills:skill_bossbar queue append from storage prodige_skills:skill_bossbar entry

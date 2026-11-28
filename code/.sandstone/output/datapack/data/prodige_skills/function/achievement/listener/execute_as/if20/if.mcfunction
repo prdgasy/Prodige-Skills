@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.8_enchanted_golden_apple 1
-scoreboard players add @p prodige_skills.reward.pending.64_gold_block 1
+scoreboard players add @p prodige_skills.reward.pending.32_netherite_scrap 1
+scoreboard players add @p prodige_skills.reward.pending.64_gold_ingot 1
 scoreboard players add @p prodige_skills.player.pts 12000
-scoreboard players add @p prodige_skills.reward.pending.16_diamond_block 1
+scoreboard players add @p prodige_skills.reward.pending.64_gold_ingot 1
 scoreboard players add @p prodige_skills.reward.pending.legendary_crate_key 1
 scoreboard players set anon_cnoL-r-9_7480 __sandstone 0
 execute store result score anon_cnoL-r-9_7480 __sandstone run random value 0..4

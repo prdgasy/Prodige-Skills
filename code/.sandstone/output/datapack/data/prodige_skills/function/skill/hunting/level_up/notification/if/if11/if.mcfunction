@@ -1,2 +1,0 @@
-execute if score anon_cnoL-r-9_19326 __sandstone matches ..-1 run return run function prodige_skills:skill/hunting/level_up/notification/if/if11/if/0_if/return_run
-data modify storage prodige_skills:prodigelib Float.sign set value ''

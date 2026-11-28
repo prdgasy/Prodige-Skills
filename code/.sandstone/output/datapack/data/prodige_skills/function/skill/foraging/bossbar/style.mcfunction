@@ -1,5 +1,5 @@
-$bossbar set prodige_skills:foraging_$(barId) max $(goal)
-$bossbar set prodige_skills:foraging_$(barId) value $(round)
+$bossbar set prodige_skills:foraging_$(barId) max $(barMax)
+$bossbar set prodige_skills:foraging_$(barId) value $(barValue)
 $bossbar set prodige_skills:foraging_$(barId) color yellow
 $bossbar set prodige_skills:foraging_$(barId) style progress
 $bossbar set prodige_skills:foraging_$(barId) players @s

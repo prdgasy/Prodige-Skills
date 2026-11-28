@@ -1,5 +1,5 @@
 execute if score @p prodige_skills.farming.level matches ..99 run function prodige_skills:skill/hunting/level_up/if50/if3/if
-scoreboard players set anon_cnoL-r-9_16417 __sandstone 420
+scoreboard players set anon_cnoL-r-9_16417 __sandstone 410
 scoreboard players operation @p prodige_skills.farming.totalXp += anon_cnoL-r-9_16417 __sandstone
 scoreboard players operation anon_cnoL-r-9_16418 __sandstone = @p prodige_skills.farming.goal
 scoreboard players operation anon_cnoL-r-9_16418 __sandstone *= 10 __sandstone
