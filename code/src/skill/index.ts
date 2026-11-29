@@ -8,7 +8,7 @@ import { Achievement } from "@src/skill/achievement";
 import { Action } from '@src/skill/action';
 import { Title } from "@src/skill/title";
 import { Item } from "@src/types";
-import { _, Data, defaultNamespace, functionCmd, Label, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, Variable } from "sandstone";
+import { _, Data, defaultNamespace, functionCmd, Label, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
 import { Ability } from "./ability";
 import { Global } from "@src/global";
 import { Roman } from "@lib/roman";
@@ -43,19 +43,18 @@ const levelUpNotificationRenderProgress = MCFunction('skill/level_up/notificatio
   const maxProgressMessage = [
     textComponent(
       ' §f§lProgress:\n  §8• §aMaximum level reached!\n  §8• §7You have mastered this skill.\n'
-    ),
-    textComponent(`\n${Global.encapsuler}`),
+    )
   ].join(',');
-  raw(`$execute if score @p $(skill).level matches 100 run tellraw @p [${maxProgressMessage}]`);
+  raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${maxProgressMessage}]`);
 
   const progressMessage = [
     textComponent(' §f§lProgress:\n'),
     textComponent('  §8• §7Next: §d$(skillName) $(nextRoman) §7($(nextLevel))\n'),
     textComponent('  §8• §7Progress: §e$(progress)%\n'),
     textComponent('  §8> $(bar) §e$(xp)§6/§e$(goal) Xp\n'),
-    textComponent(`\n${Global.encapsuler}`),
   ].join(',');
-  raw(`$execute unless score @p $(skill).level matches 100 run tellraw @p [${progressMessage}]`);
+  raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${progressMessage}]`);
+  tellraw('@p', `\n${Global.encapsuler}`);
 }, { onConflict: 'ignore' });
 
 // ════════════════════════════════════════════════════════════════════
@@ -231,96 +230,7 @@ export class Skill {
     return fn();
   }
 
-  // ── Bossbar ────────────────────────────────────────────────────────
-
-  /** Valeurs propres à l'évènement : XP/points boostés + tags de booster actifs. */
-  private setEventArgs(xpGain: Float, ptsGain: Score) {
-    const args = Data('storage', skillBossbarStorage, 'args');
-    args.select('added').set(xpGain.show());
-    args.select('points').set(ptsGain);
-
-    for (const type of BOOSTER_TYPE) {
-      args.select(`boost${type}`).set('');
-      _.if(Booster.getTimer(type)['>'](0), () => {
-        args.select('mult').set(Booster.getMultiplier(type));
-        functionCmd(boostTagFns[type], 'with', args);
-      });
-    }
-  }
-
-  /** Fonction d'affichage, définie une seule fois par skill (ne capture aucune variable d'évènement). */
-  private getShowFn() {
-    if (this.showFn) return this.showFn;
-
-    const ref = `${ns}:${this.id}_$(barId)`;
-    const boosts = '$(boostXp) §8• §e+$(points) Pts$(boostPts)';
-
-    const create = MCFunction(`skill/${this.id}/bossbar/create`, () => {
-      raw(`$bossbar add ${ref} "§d${this.name}"`);
-    }, { onConflict: 'ignore' });
-
-    const nameDefault = MCFunction(`skill/${this.id}/bossbar/name_default`, () => {
-      raw(`$bossbar set ${ref} name "§d${this.name} $(roman) §8| §e$(xp)§6/§e$(goal) Xp §8• §7$(progress)% §8| §3+$(added) Xp${boosts}"`);
-    }, { onConflict: 'ignore' });
-
-    const nameMax = MCFunction(`skill/${this.id}/bossbar/name_max`, () => {
-      raw(`$bossbar set ${ref} name "§d${this.name} $(roman) §8| §aMAX LEVEL §8| §3+$(added) Xp${boosts}"`);
-    }, { onConflict: 'ignore' });
-
-    const nameUnlock = MCFunction(`skill/${this.id}/bossbar/name_unlock`, () => {
-      raw(`$bossbar set ${ref} name "§aUnlocking ${this.name}..."`);
-    }, { onConflict: 'ignore' });
-
-    const style = MCFunction(`skill/${this.id}/bossbar/style`, () => {
-      raw(`$bossbar set ${ref} max $(barMax)`);
-      raw(`$bossbar set ${ref} value $(barValue)`);
-      raw(`$bossbar set ${ref} color yellow`);
-      raw(`$bossbar set ${ref} style progress`);
-      raw(`$bossbar set ${ref} players @s`);
-      raw(`$bossbar set ${ref} visible true`);
-    }, { onConflict: 'ignore' });
-
-    this.showFn = MCFunction(`skill/${this.id}/bossbar/show`, () => {
-      const args = Data('storage', skillBossbarStorage, 'args');
-      const entry = Data('storage', skillBossbarStorage, 'entry');
-
-      bossbarCounter['++'];
-      const barId = Variable(bossbarCounter);
-
-      args.select('barId').set(barId);
-      args.select('roman').set(Roman.get(this.level));
-      args.select('xp').set(this.xp.show());
-      args.select('goal').set(this.goal);
-      args.select('progress').set(this.xp['*'](100)['/'](this.goal).show());
-      // Float.objective() uses precision 1: the underlying score stores XP × 10.
-      // Keep the bossbar value and maximum in the same unit to preserve 0.1 XP.
-      args.select('barMax').set(this.goal['*'](10));
-      args.select('barValue').set(this.xp.score);
-      // A mastered skill should display a full bar rather than 0 / goal.
-      _.if(this.level['>='](100), () => {
-        args.select('barValue').set(this.goal['*'](10));
-      });
-
-      functionCmd(create, 'with', args);
-      _.if(this.level['=='](0), () => functionCmd(nameUnlock, 'with', args))
-        .else(() => {
-          _.if(this.level['>='](100), () => functionCmd(nameMax, 'with', args))
-            .else(() => functionCmd(nameDefault, 'with', args));
-        });
-      functionCmd(style, 'with', args);
-
-      // Planifie la suppression de CETTE barre (purgée par skill/bossbar/tick)
-      entry.select('skill').set(this.id);
-      entry.select('barId').set(barId);
-      entry.select('expire').set(bossbarTick['+'](BAR_LIFETIME));
-      bossbarQueue.append(entry);
-    }, { onConflict: 'ignore' });
-
-    return this.showFn;
-  }
-
   // ── Notification de level up ───────────────────────────────────────
-
   private levelUpNotif() {
     const fn = MCFunction(`skill/${this.id}/level_up/notification`, () => {
       _.if(Skill.levelUpNotifState, () => {
@@ -385,6 +295,99 @@ export class Skill {
 
     return fn();
   }
+
+  // ── Bossbar ────────────────────────────────────────────────────────
+
+  /** Valeurs propres à l'évènement : XP/points boostés + tags de booster actifs. */
+  private setEventArgs(xpGain: Float, ptsGain: Score) {
+    const args = Data('storage', skillBossbarStorage, 'args');
+    args.select('added').set(xpGain.show());
+    args.select('points').set(ptsGain);
+
+    for (const type of BOOSTER_TYPE) {
+      args.select(`boost${type}`).set('');
+      _.if(Booster.getTimer(type)['>'](0), () => {
+        args.select('mult').set(Booster.getMultiplier(type));
+        functionCmd(boostTagFns[type], 'with', args);
+      });
+    }
+  }
+
+  /** Fonction d'affichage, définie une seule fois par skill (ne capture aucune variable d'évènement). */
+  private getShowFn() {
+    if (this.showFn) return this.showFn;
+
+    const ref = `${ns}:${this.id}_$(barId)`;
+    const boosts = '$(boostXp) §8• §e+$(points) Pts$(boostPts)';
+
+    const create = MCFunction(`skill/${this.id}/bossbar/create`, () => {
+      raw(`$bossbar add ${ref} "§d${this.name}"`);
+    }, { onConflict: 'ignore' });
+
+    const nameDefault = MCFunction(`skill/${this.id}/bossbar/name_default`, () => {
+      raw(`$bossbar set ${ref} name "§d${this.name} $(roman) §8| §e$(xp)§6/§e$(goal) Xp §8• §7$(progress)% §8| §3+$(added) Xp${boosts}"`);
+    }, { onConflict: 'ignore' });
+
+    const nameMax = MCFunction(`skill/${this.id}/bossbar/name_max`, () => {
+      raw(`$bossbar set ${ref} name "§d${this.name} $(roman) §8| §aMAX LEVEL §8| §3+$(added) Xp${boosts}"`);
+    }, { onConflict: 'ignore' });
+
+    const nameUnlock = MCFunction(`skill/${this.id}/bossbar/name_unlock`, () => {
+      raw(`$bossbar set ${ref} name "§dUnlocking ${this.name}..."`);
+    }, { onConflict: 'ignore' });
+
+    const style = MCFunction(`skill/${this.id}/bossbar/style`, () => {
+      raw(`$bossbar set ${ref} max $(barMax)`);
+      raw(`$bossbar set ${ref} value $(barValue)`);
+      raw(`$bossbar set ${ref} color yellow`);
+      raw(`$bossbar set ${ref} style progress`);
+      raw(`$bossbar set ${ref} players @s`);
+      raw(`$bossbar set ${ref} visible true`);
+    }, { onConflict: 'ignore' });
+
+    this.showFn = MCFunction(`skill/${this.id}/bossbar/show`, () => {
+      const lastShown = Objective.create('bossbar.last')(`#${this.id}`);
+      _.if(lastShown['!='](bossbarTick), () => {
+        lastShown.set(bossbarTick);
+        const args = Data('storage', skillBossbarStorage, 'args');
+        const entry = Data('storage', skillBossbarStorage, 'entry');
+
+        bossbarCounter['++'];
+        const barId = Variable(bossbarCounter);
+
+        args.select('barId').set(barId);
+        args.select('roman').set(Roman.get(this.level));
+        args.select('xp').set(this.xp.show());
+        args.select('goal').set(this.goal);
+        args.select('progress').set(this.xp['*'](100)['/'](this.goal).show());
+        // Float.objective() uses precision 1: the underlying score stores XP × 10.
+        // Keep the bossbar value and maximum in the same unit to preserve 0.1 XP.
+        args.select('barMax').set(this.goal['*'](10));
+        args.select('barValue').set(this.xp.score);
+        // A mastered skill should display a full bar rather than 0 / goal.
+        _.if(this.level['>='](100), () => {
+          args.select('barValue').set(this.goal['*'](10));
+        });
+
+        functionCmd(create, 'with', args);
+        _.if(this.level['=='](0), () => functionCmd(nameUnlock, 'with', args))
+          .else(() => {
+            _.if(this.level['>='](100), () => functionCmd(nameMax, 'with', args))
+              .else(() => functionCmd(nameDefault, 'with', args));
+          });
+        functionCmd(style, 'with', args);
+
+        // Planifie la suppression de CETTE barre (purgée par skill/bossbar/tick)
+        entry.select('skill').set(this.id);
+        entry.select('barId').set(barId);
+        entry.select('expire').set(bossbarTick['+'](BAR_LIFETIME));
+        bossbarQueue.append(entry);
+      });
+    });
+
+    return this.showFn;
+  }
+
 
   // ── Init ───────────────────────────────────────────────────────────
 
