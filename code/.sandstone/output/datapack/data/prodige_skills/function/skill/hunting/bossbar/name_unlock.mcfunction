@@ -1,1 +1,1 @@
-$bossbar set prodige_skills:hunting_$(barId) name "§aUnlocking Hunting..."
+$bossbar set prodige_skills:hunting_$(barId) name "§dUnlocking Hunting..."

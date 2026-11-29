@@ -1,6 +1,2 @@
-execute if score @p prodige_skills.mining.level matches ..99 run function prodige_skills:achievement/listener/execute_as/if50/if/if/if
-scoreboard players set anon_cnoL-r-9_7962 __sandstone 770
-scoreboard players operation @p prodige_skills.mining.totalXp += anon_cnoL-r-9_7962 __sandstone
-scoreboard players operation anon_cnoL-r-9_7963 __sandstone = @p prodige_skills.mining.goal
-scoreboard players operation anon_cnoL-r-9_7963 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.mining.level matches ..99 if score @p prodige_skills.mining.goal matches 1.. if score @p prodige_skills.mining.xp >= anon_cnoL-r-9_7963 __sandstone run function prodige_skills:skill/mining/level_up
+execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound entity.player.levelup master @p ~ ~ ~ 1 2
+tellraw @s [{text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*\n\n"}, {text: " §d§lACHIEVEMENT COMPLETE! §7(Farming)\n\n"}, {text: " §a§lGolden Fields §e1000§6/§e1000\n"}, {text: " §7Harvest 1 000 mature wheat"}, {text: " §7crops."}, {text: "\n\n"}, {text: " §a§lRewards:\n"}, {text: "  §8• §b192 Lapis Lazuli\n"}, {text: "  §8• §b64 Golden Carrots\n"}, {text: "  §8• §e400 Pts\n"}, {text: "  §8• §b2 Diamond Block\n"}, {text: "  §8• §6x2 Pts Booster\n"}, {text: "\n §8All rewards are waiting in your Reward Vault.\n"}, {text: "\n §b§lUP NEXT\n"}, {text: " §2§lWheat Planter §e0§6/§e250\n"}, {text: " §7Plant wheat seeds 250 times."}, {text: "\n"}, {text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*"}]

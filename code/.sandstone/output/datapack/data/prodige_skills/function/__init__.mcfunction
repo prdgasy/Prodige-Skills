@@ -1177,6 +1177,7 @@ scoreboard objectives add __sandstone.asyncTimer.prodige_skills.__lib.crate.myth
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.__lib.crate.mythic.run.__sleep30 dummy
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.__lib.crate.mythic.run.__sleep31 dummy
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.__lib.crate.mythic.run.__sleep32 dummy
+scoreboard objectives add prodige_skills.bossbar.last dummy
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_stone.show.__sleep dummy
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_dirt.show.__sleep dummy
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_sand.show.__sleep dummy

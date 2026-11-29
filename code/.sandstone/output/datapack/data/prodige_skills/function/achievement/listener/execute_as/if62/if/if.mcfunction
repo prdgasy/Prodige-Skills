@@ -1,6 +1,2 @@
-execute if score @p prodige_skills.mining.level matches ..99 run function prodige_skills:achievement/listener/execute_as/if62/if/if/if
-scoreboard players set anon_cnoL-r-9_8154 __sandstone 940
-scoreboard players operation @p prodige_skills.mining.totalXp += anon_cnoL-r-9_8154 __sandstone
-scoreboard players operation anon_cnoL-r-9_8155 __sandstone = @p prodige_skills.mining.goal
-scoreboard players operation anon_cnoL-r-9_8155 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.mining.level matches ..99 if score @p prodige_skills.mining.goal matches 1.. if score @p prodige_skills.mining.xp >= anon_cnoL-r-9_8155 __sandstone run function prodige_skills:skill/mining/level_up
+execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound entity.player.levelup master @p ~ ~ ~ 1 2
+tellraw @s [{text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*\n\n"}, {text: " §d§lACHIEVEMENT COMPLETE! §7(Hunting)\n\n"}, {text: " §a§lEnder Tracker §e50§6/§e50\n"}, {text: " §7Defeat 50 endermen."}, {text: "\n\n"}, {text: " §a§lRewards:\n"}, {text: "  §8• §b256 Redstone\n"}, {text: "  §8• §b64 Gold Ingot\n"}, {text: "  §8• §e300 Pts\n"}, {text: "  §8• §b4 Netherite Scrap\n"}, {text: "  §8• §a§lCommon Crate Key\n"}, {text: "\n §8All rewards are waiting in your Reward Vault.\n"}, {text: "\n §b§lUP NEXT\n"}, {text: " §2§lBlaze Breaker §e0§6/§e50\n"}, {text: " §7Defeat 50 blazes."}, {text: "\n"}, {text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*"}]

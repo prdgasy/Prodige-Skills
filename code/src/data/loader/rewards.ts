@@ -116,7 +116,6 @@ export function setDefaultRewards(resources: ResourceRewardData): void {
       Booster.get('Pts', 2, 15),
       Crate.get('§a§lCommon').key,
     ]),
-    Reward.randomXp(40, 100, skills),
   ];
 
   Reward.rare = () => [
@@ -127,7 +126,6 @@ export function setDefaultRewards(resources: ResourceRewardData): void {
       Booster.get('Pts', 3, 30),
       Crate.get('§9§lRare').key,
     ]),
-    Reward.randomXp(100, 250, skills),
   ];
 
   Reward.epic = () => [
@@ -138,7 +136,6 @@ export function setDefaultRewards(resources: ResourceRewardData): void {
       Booster.get('Pts', 4, 60),
       Crate.get('§5§lEpic').key,
     ]),
-    Reward.randomXp(250, 500, skills),
   ];
 
   Reward.legendary = () => [
@@ -149,7 +146,6 @@ export function setDefaultRewards(resources: ResourceRewardData): void {
       Booster.get('Pts', 4, 120),
       Crate.get('§6§lLegendary').key,
     ]),
-    Reward.randomXp(1000, 2000, skills),
   ];
 }
 

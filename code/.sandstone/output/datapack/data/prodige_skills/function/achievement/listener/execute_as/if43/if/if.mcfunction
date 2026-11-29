@@ -1,6 +1,2 @@
-execute if score @p prodige_skills.mining.level matches ..99 run function prodige_skills:achievement/listener/execute_as/if43/if/if/if
-scoreboard players set anon_cnoL-r-9_7850 __sandstone 770
-scoreboard players operation @p prodige_skills.mining.totalXp += anon_cnoL-r-9_7850 __sandstone
-scoreboard players operation anon_cnoL-r-9_7851 __sandstone = @p prodige_skills.mining.goal
-scoreboard players operation anon_cnoL-r-9_7851 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.mining.level matches ..99 if score @p prodige_skills.mining.goal matches 1.. if score @p prodige_skills.mining.xp >= anon_cnoL-r-9_7851 __sandstone run function prodige_skills:skill/mining/level_up
+execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound entity.player.levelup master @p ~ ~ ~ 1 2
+tellraw @s [{text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*\n\n"}, {text: " §d§lACHIEVEMENT COMPLETE! §7(Foraging)\n\n"}, {text: " §a§lPale Forest Forager §e100§6/§e100\n"}, {text: " §7Harvest 100 pale oak logs."}, {text: "\n\n"}, {text: " §a§lRewards:\n"}, {text: "  §8• §b64 Golden Carrots\n"}, {text: "  §8• §b64 Emerald\n"}, {text: "  §8• §e100 Pts\n"}, {text: "  §8• §b3 Diamond\n"}, {text: "  §8• §a§lCommon Crate Key\n"}, {text: "\n §8All rewards are waiting in your Reward Vault.\n"}, {text: "\n §b§lUP NEXT\n"}, {text: " §2§lPale Forest Keeper §e0§6/§e1000\n"}, {text: " §7Gather 1 000 pale oak"}, {text: " §7logs."}, {text: "\n"}, {text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*"}]
