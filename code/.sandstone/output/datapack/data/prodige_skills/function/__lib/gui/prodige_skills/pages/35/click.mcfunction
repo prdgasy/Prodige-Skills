@@ -1,7 +1,7 @@
 scoreboard players set anon_cnoL-r-9_37 __sandstone 0
 function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch
-scoreboard players set anon_cnoL-r-9_6170 __sandstone 0
 scoreboard players set anon_cnoL-r-9_6171 __sandstone 0
+scoreboard players set anon_cnoL-r-9_6172 __sandstone 0
 function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch2
 function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch3
 function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch4

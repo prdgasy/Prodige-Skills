@@ -1,4 +1,4 @@
-scoreboard players operation anon_cnoL-r-9_5928 __sandstone = anon_cnoL-r-9_5884 __sandstone
-scoreboard players operation anon_cnoL-r-9_5928 __sandstone /= 18 __sandstone
-execute if score @s prodige_skills.menu.shop.titles.index = anon_cnoL-r-9_5928 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch9/case_0/if
-scoreboard players add anon_cnoL-r-9_5884 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_5929 __sandstone = anon_cnoL-r-9_5885 __sandstone
+scoreboard players operation anon_cnoL-r-9_5929 __sandstone /= 18 __sandstone
+execute if score @s prodige_skills.menu.shop.titles.index = anon_cnoL-r-9_5929 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch9/case_0/if
+scoreboard players add anon_cnoL-r-9_5885 __sandstone 1

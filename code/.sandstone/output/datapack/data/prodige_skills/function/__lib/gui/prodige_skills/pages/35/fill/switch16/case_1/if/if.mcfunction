@@ -1,5 +1,5 @@
-scoreboard players operation anon_cnoL-r-9_5973 __sandstone = anon_cnoL-r-9_5884 __sandstone
-scoreboard players operation anon_cnoL-r-9_5973 __sandstone %= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_5974 __sandstone = anon_cnoL-r-9_5885 __sandstone
+scoreboard players operation anon_cnoL-r-9_5974 __sandstone %= 18 __sandstone
 data modify storage __sandstone:variable anon_cnoL-r-9_2048 set value '§cNOT OWNED'
 data modify storage __sandstone:variable anon_cnoL-r-9_2049 set value ''
 data modify storage __sandstone:variable anon_cnoL-r-9_2050 set value 'charcoal'
@@ -8,9 +8,9 @@ execute if entity @p[tag=prodige_skills.title.equipped.new_title_verdant_soverei
 data modify storage __sandstone:variable anon_cnoL-r-9_2051 set value '§8You cannot buy this.'
 # prodige_skills::titles::fill -> §dNew Title: §dVerdant Sovereign$(macro_arg_2707)($(macro_arg_2706))
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2705 set from storage __sandstone:variable anon_cnoL-r-9_2050
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2706 int 1 run scoreboard players get anon_cnoL-r-9_5973 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2706 int 1 run scoreboard players get anon_cnoL-r-9_5974 __sandstone
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2707 set from storage __sandstone:variable anon_cnoL-r-9_2049
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2708 set from storage __sandstone:variable anon_cnoL-r-9_2048
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2709 set from storage __sandstone:variable anon_cnoL-r-9_2051
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro44 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_5885 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5886 __sandstone 1

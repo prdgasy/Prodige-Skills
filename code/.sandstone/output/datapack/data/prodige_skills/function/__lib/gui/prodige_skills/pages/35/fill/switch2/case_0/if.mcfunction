@@ -1,5 +1,5 @@
-scoreboard players operation anon_cnoL-r-9_5887 __sandstone = anon_cnoL-r-9_5884 __sandstone
-scoreboard players operation anon_cnoL-r-9_5887 __sandstone %= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_5888 __sandstone = anon_cnoL-r-9_5885 __sandstone
+scoreboard players operation anon_cnoL-r-9_5888 __sandstone %= 18 __sandstone
 data modify storage __sandstone:variable anon_cnoL-r-9_1876 set value '§cNOT OWNED'
 data modify storage __sandstone:variable anon_cnoL-r-9_1877 set value ''
 data modify storage __sandstone:variable anon_cnoL-r-9_1878 set value 'charcoal'
@@ -8,9 +8,9 @@ execute if entity @p[tag=prodige_skills.title.equipped.new_title_stone_seeker] r
 data modify storage __sandstone:variable anon_cnoL-r-9_1879 set value '§8You cannot buy this.'
 # prodige_skills::titles::fill -> §dNew Title: §6Stone Seeker$(macro_arg_2492)($(macro_arg_2491))
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2490 set from storage __sandstone:variable anon_cnoL-r-9_1878
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2491 int 1 run scoreboard players get anon_cnoL-r-9_5887 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2491 int 1 run scoreboard players get anon_cnoL-r-9_5888 __sandstone
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2492 set from storage __sandstone:variable anon_cnoL-r-9_1877
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2493 set from storage __sandstone:variable anon_cnoL-r-9_1876
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2494 set from storage __sandstone:variable anon_cnoL-r-9_1879
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_5885 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5886 __sandstone 1

@@ -1,5 +1,5 @@
-scoreboard players operation anon_cnoL-r-9_5901 __sandstone = anon_cnoL-r-9_5884 __sandstone
-scoreboard players operation anon_cnoL-r-9_5901 __sandstone %= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_5902 __sandstone = anon_cnoL-r-9_5885 __sandstone
+scoreboard players operation anon_cnoL-r-9_5902 __sandstone %= 18 __sandstone
 data modify storage __sandstone:variable anon_cnoL-r-9_1904 set value '§cNOT OWNED'
 data modify storage __sandstone:variable anon_cnoL-r-9_1905 set value ''
 data modify storage __sandstone:variable anon_cnoL-r-9_1906 set value 'charcoal'
@@ -8,9 +8,9 @@ execute if entity @p[tag=prodige_skills.title.equipped.new_title_cavern_pathfind
 data modify storage __sandstone:variable anon_cnoL-r-9_1907 set value '§8You cannot buy this.'
 # prodige_skills::titles::fill -> §dNew Title: §eCavern Pathfinder$(macro_arg_2527)($(macro_arg_2526))
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2525 set from storage __sandstone:variable anon_cnoL-r-9_1906
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2526 int 1 run scoreboard players get anon_cnoL-r-9_5901 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2526 int 1 run scoreboard players get anon_cnoL-r-9_5902 __sandstone
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2527 set from storage __sandstone:variable anon_cnoL-r-9_1905
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2528 set from storage __sandstone:variable anon_cnoL-r-9_1904
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2529 set from storage __sandstone:variable anon_cnoL-r-9_1907
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro8 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_5885 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5886 __sandstone 1

@@ -1,5 +1,5 @@
-scoreboard players operation anon_cnoL-r-9_6073 __sandstone = anon_cnoL-r-9_5884 __sandstone
-scoreboard players operation anon_cnoL-r-9_6073 __sandstone %= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_6074 __sandstone = anon_cnoL-r-9_5885 __sandstone
+scoreboard players operation anon_cnoL-r-9_6074 __sandstone %= 18 __sandstone
 data modify storage __sandstone:variable anon_cnoL-r-9_2248 set value '§cNOT OWNED'
 data modify storage __sandstone:variable anon_cnoL-r-9_2249 set value ''
 data modify storage __sandstone:variable anon_cnoL-r-9_2250 set value 'charcoal'
@@ -8,9 +8,9 @@ execute if entity @p[tag=prodige_skills.title.equipped.new_title_beast_hunter] r
 data modify storage __sandstone:variable anon_cnoL-r-9_2251 set value '§8You cannot buy this.'
 # prodige_skills::titles::fill -> §dNew Title: §6Beast Hunter$(macro_arg_2957)($(macro_arg_2956))
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2955 set from storage __sandstone:variable anon_cnoL-r-9_2250
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2956 int 1 run scoreboard players get anon_cnoL-r-9_6073 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2956 int 1 run scoreboard players get anon_cnoL-r-9_6074 __sandstone
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2957 set from storage __sandstone:variable anon_cnoL-r-9_2249
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2958 set from storage __sandstone:variable anon_cnoL-r-9_2248
 data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2959 set from storage __sandstone:variable anon_cnoL-r-9_2251
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro94 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_5885 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5886 __sandstone 1

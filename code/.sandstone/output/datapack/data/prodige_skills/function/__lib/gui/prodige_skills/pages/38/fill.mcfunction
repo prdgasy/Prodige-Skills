@@ -16,8 +16,8 @@ item replace entity @s container.24 with magenta_stained_glass_pane[lore=[],cust
 item replace entity @s container.25 with magenta_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::vault::fill -> (26)
 item replace entity @s container.26 with magenta_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
-scoreboard players set anon_cnoL-r-9_6566 __sandstone 0
 scoreboard players set anon_cnoL-r-9_6567 __sandstone 0
+scoreboard players set anon_cnoL-r-9_6568 __sandstone 0
 execute if score @p prodige_skills.reward.pending.novice_pickaxe matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if
 execute if score @p prodige_skills.reward.pending.expert_sword matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if2
 execute if score @p prodige_skills.reward.pending.field_shovel matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if3
@@ -168,8 +168,8 @@ execute if score @p prodige_skills.reward.pending.x3_pts_booster matches 1.. run
 execute if score @p prodige_skills.reward.pending.x3_xp_booster matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if148
 execute if score @p prodige_skills.reward.pending.x4_xp_booster matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if149
 execute if score @p prodige_skills.reward.pending.x4_pts_booster matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if150
-scoreboard players set anon_cnoL-r-9_6868 __sandstone 0
-execute if score anon_cnoL-r-9_6567 __sandstone matches 19.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if151
+scoreboard players set anon_cnoL-r-9_6869 __sandstone 0
+execute if score anon_cnoL-r-9_6568 __sandstone matches 19.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if151
 data modify storage __sandstone:variable anon_cnoL-r-9_3064 set value 'spectral_arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_3065 set value '§ePrevious'
 execute if score @s prodige_skills.menu.rewards.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if152
@@ -179,11 +179,11 @@ data modify storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg
 function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro151 with storage prodige_skills:prodigelib gui.prodige_skills.vault
 data modify storage __sandstone:variable anon_cnoL-r-9_3066 set value 'spectral_arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_3067 set value '§eNext'
-execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_6868 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if153
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_6869 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if153
 # prodige_skills::vault::fill -> $(macro_arg_4477)(26)
 data modify storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4476 set from storage __sandstone:variable anon_cnoL-r-9_3066
 data modify storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4477 set from storage __sandstone:variable anon_cnoL-r-9_3067
 function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro152 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-execute if score anon_cnoL-r-9_6566 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if154
+execute if score anon_cnoL-r-9_6567 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if154
 # prodige_skills::vault::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

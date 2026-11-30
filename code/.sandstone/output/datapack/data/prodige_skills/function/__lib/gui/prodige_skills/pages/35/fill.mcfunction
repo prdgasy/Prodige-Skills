@@ -55,8 +55,8 @@ item replace entity @s container.26 with magenta_stained_glass_pane[lore=[],cust
 # prodige_skills::titles::fill -> §aTitles(20)
 item replace entity @s container.20 with name_tag[custom_name={text: "§aTitles", italic: false, color: "white"},lore=[{text: "§a§l┃ Make Your Mark", italic: false, color: "white"},{text: "§a┃ §7Unlock titles through skill milestones", italic: false, color: "white"},{text: "§a┃ §7or purchase them here.", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch
-scoreboard players set anon_cnoL-r-9_5884 __sandstone 0
 scoreboard players set anon_cnoL-r-9_5885 __sandstone 0
+scoreboard players set anon_cnoL-r-9_5886 __sandstone 0
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch2
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch3
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch4

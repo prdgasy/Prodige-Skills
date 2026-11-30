@@ -1,6 +1,6 @@
 scoreboard players set anon_cnoL-r-9_40 __sandstone 0
-scoreboard players set anon_cnoL-r-9_6871 __sandstone 0
 scoreboard players set anon_cnoL-r-9_6872 __sandstone 0
+scoreboard players set anon_cnoL-r-9_6873 __sandstone 0
 execute if score @p prodige_skills.reward.pending.novice_pickaxe matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if
 execute if score @p prodige_skills.reward.pending.expert_sword matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if2
 execute if score @p prodige_skills.reward.pending.field_shovel matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if3
@@ -151,8 +151,8 @@ execute if score @p prodige_skills.reward.pending.x3_pts_booster matches 1.. run
 execute if score @p prodige_skills.reward.pending.x3_xp_booster matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if148
 execute if score @p prodige_skills.reward.pending.x4_xp_booster matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if149
 execute if score @p prodige_skills.reward.pending.x4_pts_booster matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if150
-scoreboard players set anon_cnoL-r-9_7173 __sandstone 0
-execute if score anon_cnoL-r-9_6872 __sandstone matches 19.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if151
+scoreboard players set anon_cnoL-r-9_7174 __sandstone 0
+execute if score anon_cnoL-r-9_6873 __sandstone matches 19.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if151
 data modify storage __sandstone:variable anon_cnoL-r-9_3068 set value 'spectral_arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_3069 set value '§ePrevious'
 execute if score @s prodige_skills.menu.rewards.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if152
@@ -160,9 +160,9 @@ execute if score @s prodige_skills.menu.rewards.index matches 0 run function pro
 execute if score anon_cnoL-r-9_40 __sandstone matches 0 unless data entity @s Items[{Slot:25b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if153/if
 data modify storage __sandstone:variable anon_cnoL-r-9_3070 set value 'spectral_arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_3071 set value '§eNext'
-execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7173 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if154
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7174 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if154
 # prodige_skills::vault::click -> $(macro_arg_4931)(26)
 execute if score anon_cnoL-r-9_40 __sandstone matches 0 unless data entity @s Items[{Slot:26b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if155/if
-execute if score anon_cnoL-r-9_6871 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if156
+execute if score anon_cnoL-r-9_6872 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if156
 # prodige_skills::vault::click -> §cBack(18)
 execute if score anon_cnoL-r-9_40 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if157/if

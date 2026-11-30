@@ -1,5 +1,5 @@
-scoreboard players operation anon_cnoL-r-9_6231 __sandstone = anon_cnoL-r-9_6170 __sandstone
-scoreboard players operation anon_cnoL-r-9_6231 __sandstone %= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_6232 __sandstone = anon_cnoL-r-9_6171 __sandstone
+scoreboard players operation anon_cnoL-r-9_6232 __sandstone %= 18 __sandstone
 data modify storage __sandstone:variable anon_cnoL-r-9_2564 set value '§cNOT OWNED'
 data modify storage __sandstone:variable anon_cnoL-r-9_2565 set value ''
 data modify storage __sandstone:variable anon_cnoL-r-9_2566 set value 'charcoal'
@@ -9,4 +9,4 @@ data modify storage __sandstone:variable anon_cnoL-r-9_2567 set value '§eClick 
 execute if entity @p[tag=prodige_skills.title.owned.new_title_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_2567 set value '§bClick to equip or unequip this title!'
 # prodige_skills::titles::click -> §dNew Title: §bDiamond Crown$(macro_arg_3350)($(macro_arg_3349))
 execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch11/case_2/if/if/if4
-scoreboard players add anon_cnoL-r-9_6171 __sandstone 1
+scoreboard players add anon_cnoL-r-9_6172 __sandstone 1

@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.16_golden_apple 1
-scoreboard players add @p prodige_skills.reward.pending.128_cooked_porkchop 1
-scoreboard players add @p prodige_skills.player.pts 9000
-scoreboard players add @p prodige_skills.reward.pending.256_redstone 1
+scoreboard players add @p prodige_skills.reward.pending.64_gold_ingot 1
+scoreboard players add @p prodige_skills.reward.pending.96_bread 1
+scoreboard players add @p prodige_skills.player.pts 7500
+scoreboard players add @p prodige_skills.reward.pending.128_cooked_beef 1
 scoreboard players add @p prodige_skills.reward.pending.legendary_crate_key 1
 scoreboard players add @p prodige_skills.foraging.achievement 1
 scoreboard players reset @p prodige_skills.foraging.achievement.bamboo_gatherer
