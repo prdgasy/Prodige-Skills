@@ -1,5 +1,5 @@
 execute if score @p prodige_skills.excavating.level matches ..99 run function prodige_skills:__lib/crate/rare/run/if63/if5/if
-scoreboard players set anon_cnoL-r-9_5831 __sandstone 1770
+scoreboard players set anon_cnoL-r-9_5831 __sandstone 1560
 scoreboard players operation @p prodige_skills.excavating.totalXp += anon_cnoL-r-9_5831 __sandstone
 scoreboard players operation anon_cnoL-r-9_5832 __sandstone = @p prodige_skills.excavating.goal
 scoreboard players operation anon_cnoL-r-9_5832 __sandstone *= 10 __sandstone
