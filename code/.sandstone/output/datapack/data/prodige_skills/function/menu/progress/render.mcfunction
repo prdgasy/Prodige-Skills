@@ -1,4 +1,4 @@
-scoreboard players operation anon_cnoL-r-9_136 __sandstone = @p prodige_skills.$(skill).level
+$scoreboard players operation anon_cnoL-r-9_136 __sandstone = @p prodige_skills.$(skill).level
 scoreboard players add anon_cnoL-r-9_136 __sandstone 1
 $scoreboard players set #pg_level prodige_skills.pg_render_level $(level)
 $execute if data storage prodige_skills:reward_display $(skill).$(level).roman run data modify storage prodige_skills:progress_args args.roman set from storage prodige_skills:reward_display $(skill).$(level).roman

@@ -1,5 +1,5 @@
 import { Gui, Page, Button } from "@prodigelib/gui";
-import { _, Data, functionCmd, MCFunction, Objective, raw, Variable } from "sandstone";
+import { _, Data, functionCmd, MCFunction, Objective, raw, scoreboard, Variable } from "sandstone";
 import { Skill } from "@src/skill";
 import { Bar } from "@lib/bar";
 import { Navigation } from "./navigation";
@@ -22,7 +22,9 @@ export class Progress {
     const levelObjective = String(Progress.renderLevel.objective);
 
     const renderLevel = MCFunction('menu/progress/render', () => {
-      const levelScore = Variable(Objective.get('prodige_skills.$(skill).level')('@p'))['+='](1);
+      const levelScore = Variable();
+      raw(`$scoreboard players operation ${levelScore} = @p prodige_skills.$(skill).level`);
+      levelScore['+='](1);
 
       raw(`$scoreboard players set #pg_level ${levelObjective} $(level)`);
       raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman run data modify storage ${argsStorage} args.roman set from storage ${rewardStorage} $(skill).$(level).roman`);
