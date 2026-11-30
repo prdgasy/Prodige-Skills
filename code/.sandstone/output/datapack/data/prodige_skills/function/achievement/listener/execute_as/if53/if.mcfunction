@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.96_blaze_rod 1
-scoreboard players add @p prodige_skills.reward.pending.96_bread 1
-scoreboard players add @p prodige_skills.player.pts 3000
-scoreboard players add @p prodige_skills.reward.pending.4_enchanted_golden_apple 1
+scoreboard players add @p prodige_skills.reward.pending.32_emerald_block 1
+scoreboard players add @p prodige_skills.reward.pending.64_golden_carrots 1
+scoreboard players add @p prodige_skills.player.pts 5000
+scoreboard players add @p prodige_skills.reward.pending.32_gold_block 1
 scoreboard players add @p prodige_skills.reward.pending.x4_pts_booster 1
 scoreboard players add @p prodige_skills.farming.achievement 1
 scoreboard players reset @p prodige_skills.farming.achievement.potato_patch

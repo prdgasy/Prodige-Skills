@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.64_gold_block 1
-scoreboard players add @p prodige_skills.reward.pending.128_coal 1
+scoreboard players add @p prodige_skills.reward.pending.256_redstone 1
+scoreboard players add @p prodige_skills.reward.pending.192_lapis_lazuli 1
 scoreboard players add @p prodige_skills.player.pts 200
-scoreboard players add @p prodige_skills.reward.pending.12_bread 1
+scoreboard players add @p prodige_skills.reward.pending.8_oak_logs 1
 scoreboard players add @p prodige_skills.reward.pending.common_crate_key 1
 scoreboard players add @p prodige_skills.foraging.achievement 1
 scoreboard players reset @p prodige_skills.foraging.achievement.oak_cutter_ii

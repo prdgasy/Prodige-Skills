@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.64_golden_carrots 1
-scoreboard players add @p prodige_skills.reward.pending.96_blaze_rod 1
-scoreboard players add @p prodige_skills.player.pts 1000
-scoreboard players add @p prodige_skills.reward.pending.8_netherite_scrap 1
+scoreboard players add @p prodige_skills.reward.pending.24_diamond 1
+scoreboard players add @p prodige_skills.reward.pending.128_obsidian 1
+scoreboard players add @p prodige_skills.player.pts 800
+scoreboard players add @p prodige_skills.reward.pending.16_gold_ingot 1
 scoreboard players add @p prodige_skills.reward.pending.x3_pts_booster 1
 scoreboard players add @p prodige_skills.farming.achievement 1
 scoreboard players reset @p prodige_skills.farming.achievement.beetroot_bounty

@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.128_cooked_porkchop 1
-scoreboard players add @p prodige_skills.reward.pending.64_emerald 1
-scoreboard players add @p prodige_skills.player.pts 1700
-scoreboard players add @p prodige_skills.reward.pending.48_lapis_lazuli 1
+scoreboard players add @p prodige_skills.reward.pending.128_coal 1
+scoreboard players add @p prodige_skills.reward.pending.192_lapis_lazuli 1
+scoreboard players add @p prodige_skills.player.pts 1000
+scoreboard players add @p prodige_skills.reward.pending.4_diamond_block 1
 scoreboard players add @p prodige_skills.reward.pending.x3_xp_booster 1
 scoreboard players add @p prodige_skills.excavating.achievement 1
 scoreboard players reset @p prodige_skills.excavating.achievement.snow_shoveler

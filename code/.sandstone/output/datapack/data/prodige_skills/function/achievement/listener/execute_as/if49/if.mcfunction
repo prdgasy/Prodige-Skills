@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.8_enchanted_golden_apple 1
-scoreboard players add @p prodige_skills.reward.pending.128_obsidian 1
-scoreboard players add @p prodige_skills.player.pts 200
-scoreboard players add @p prodige_skills.reward.pending.16_obsidian 1
+scoreboard players add @p prodige_skills.reward.pending.64_emerald 1
+scoreboard players add @p prodige_skills.reward.pending.24_diamond 1
+scoreboard players add @p prodige_skills.player.pts 500
+scoreboard players add @p prodige_skills.reward.pending.4_emerald_block 1
 scoreboard players add @p prodige_skills.reward.pending.common_crate_key 1
 scoreboard players add @p prodige_skills.farming.achievement 1
 scoreboard players reset @p prodige_skills.farming.achievement.golden_fields
