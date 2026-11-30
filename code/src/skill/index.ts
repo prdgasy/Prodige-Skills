@@ -26,7 +26,7 @@ const textComponent = (text: string) => JSON.stringify({ text });
 
 const levelUpNotificationRenderStart = MCFunction('skill/level_up/notification/start', () => {
   raw(`title @s title {"text":"§eSKILL LEVEL UP!","bold":true}`);
-  raw(`$title @s subtitle {"text":"$(skillName) §7$(previousRoman)➜§d§l$(roman)"}`);
+  raw(`$title @s subtitle {"text":"§d$(skillName) §7$(previousRoman)➜§d§l$(roman)"}`);
   _.if(Player.sound, () => playsound('entity.player.levelup', 'master', '@p', '~ ~ ~', 1, 0));
 
   const rewardsMessage = [
@@ -284,7 +284,7 @@ export class Skill {
         for (const unlockedTitle of this.titles) {
           if (unlockedTitle.obtain === 'level') {
             _.if(this.level['=='](unlockedTitle.requires), () => {
-              Player.send(`Title unlocked! ${unlockedTitle.name}\\n`, '§a');
+              Player.send(`Title unlocked! ${unlockedTitle.asRewardName}\\n`, '§a');
             });
           }
         }

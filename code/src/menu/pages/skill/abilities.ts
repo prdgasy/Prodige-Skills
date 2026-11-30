@@ -30,6 +30,20 @@ export class Abilities {
   }
 
 
+  private static perk(a: Ability) {
+    const tier = Roman.get(a.tier);
+
+    // (tier - 1) * 2.5  et  tier * 2.5  -> calcul en dixièmes (x25 puis /10 et %10)
+    const prev = a.tier['-'](1)['*'](25);
+    const cur = a.tier['*'](25);
+
+    const prevWhole = prev['/'](10);
+    const prevDec = prev['%'](10);
+    const curWhole = cur['/'](10);
+    const curDec = cur['%'](10);
+
+    return $`§4§l${a.name} §8[§4§l${tier}§8] • ${prevWhole}.${prevDec}%»§4${curWhole}.${curDec}%`;
+  }
   private static unlocked(p: Page, s: Skill, a: Ability) {
     const status = DataVariable('§a§lENABLED');
     const icon = DataVariable('amethyst_cluster');
@@ -49,17 +63,16 @@ export class Abilities {
 
     p.emit(new Button(
       $(icon), 13,
-      $`§d§l${a.name} §8[§d§l${tier}§8] §8• ${status}`,
+      $`§4§l${a.name} §8[§4§l${tier}§8] §8• ${status}`,
       [
         '§d§l┃ ABILITY',
         ...Text.wrap(a.description, '§d┃ §7'),
         '',
         '§f§lCurrent Perk:',
-        $` §8• §d${a.buff.show()}%`,
+        $` §8• ${this.perk(a)}`,
         '',
         '§f§lProgression:',
-        $` §8• §7Current Tier: §d${tier}`,
-        $` §8• ${nextTier}`,
+        $` §8• §7Next tier: ${nextTier}`,
         '',
         '§eClick to toggle!'
       ],

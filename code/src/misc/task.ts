@@ -103,7 +103,7 @@ export class Task {
       ` §f§lTask:\n`,
       `  §8• §9${this.name}§7: §e${this.goal}§6/§e${this.goal}\n\n`,
       ' §f§lRewards Collected: §7(See the Reward Vault)\n',
-      ...this.rewards.map(r => `  §8• ${r.name}\n`),
+      ...this.rewards.map(r => `  §8• ${r.asRewardName}\n`),
       '\n',
       ' §8Keep going and take on your next challenge!\n',
       Global.encapsuler

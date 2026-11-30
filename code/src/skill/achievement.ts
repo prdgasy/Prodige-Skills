@@ -76,16 +76,16 @@ export class Achievement {
       Player.playSound('levelup', 2);
       smartTellraw([
         `${Global.encapsuler}\n\n`,
-        ` §d§lACHIEVEMENT COMPLETE! §7(${skill.name})\n\n`,
-        ` §a§l${achievement.name} §e${achievement.goal}§6/§e${achievement.goal}\n`,
+        ` §e§lACHIEVEMENT COMPLETE! §7(${skill.name})\n\n`,
+        ` §a${achievement.name} §e${achievement.goal}§6/§e${achievement.goal}\n`,
         ...Text.wrap(achievement.description, ' §7'),
         '\n\n',
         ' §a§lRewards:\n',
-        ...achievement.rewards.map(reward => `  §8• ${reward.name}\n`),
+        ...achievement.rewards.map(reward => `  §8• ${reward.asRewardName}\n`),
         '\n §8All rewards are waiting in your Reward Vault.\n',
         ...(next ? [
           '\n §b§lUP NEXT\n',
-          ` §2§l${next.name} §e0§6/§e${next.goal}\n`,
+          ` §e${next.name} §e0§6/§e${next.goal}\n`,
           ...Text.wrap(next.description, ' §7'), '\n'
         ] : [
           '\n §6§lALL MILESTONES COMPLETE!\n',

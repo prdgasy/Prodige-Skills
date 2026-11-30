@@ -134,7 +134,7 @@ export class Titles {
     p.emit(new Button(
       $(icon),
       $(slot),
-      $`${title.name}${equipped}`,
+      $`${title.rawName}${equipped}`,
       [
         $`§8• ${isOwned}`,
         '',

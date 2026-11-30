@@ -95,7 +95,7 @@ export class Tasks {
         $` §8> ${bar} §e${task.executed}§6/§e${task.goal}`,
         '',
         '§f§lRewards:',
-        ...task.rewards.map(r => ` §8• ${r.name}`),
+        ...task.rewards.map(r => ` §8• ${r.asRewardName}`),
         '',
         '§e• IN PROGRESS',
       ], () => {
@@ -117,7 +117,7 @@ export class Tasks {
         '§7Your reward is ready to claim.',
         '',
         '§f§lRewards:',
-        ...task.rewards.map(r => ` §8• ${r.name}`),
+        ...task.rewards.map(r => ` §8• ${r.asRewardName}`),
         '',
         '§eClick to collect!'
       ], () => Player.throw('This Task is already complete!'), 1, ['!attribute_modifiers', 'enchantment_glint_override=true']

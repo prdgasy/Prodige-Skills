@@ -87,7 +87,7 @@ export class CrateAnimation {
             page.placeItem(new Button(
               reward.icon ?? ('barrier' as Item),
               9 + column,
-              reward.name,
+              reward.asRewardName,
               [`§eChance: §7${values.chance}%`],
               undefined,
               1,
@@ -136,7 +136,7 @@ export class CrateAnimation {
     const award = () => {
       entries.forEach(([reward], index) => {
         _.if(winner['=='](index), () => {
-          Player.send(`You won: §r${reward.name}§e!`, '§e');
+          Player.send(`You won: §r${reward.asRewardName}§e!`, '§e');
           reward.give();
         });
       });

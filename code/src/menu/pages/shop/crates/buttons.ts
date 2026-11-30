@@ -22,7 +22,7 @@ export class CrateButtons {
 
   public static crate(crate: Crate, slot: number, onClick: () => void) {
     const lines = [...crate.rewards].map(
-      ([reward, values]) => `§e┃ §8• §7${reward.name} §8• §e${values.chance}%`,
+      ([reward, values]) => `§e┃ §8• §7${reward.asRewardName} §8• §e${values.chance}%`,
     );
     const rewards = lines.length > 8
       ? [...lines.slice(0, 8), `§e┃ §8• §7... and ${lines.length - 8} more`]
@@ -50,7 +50,7 @@ export class CrateButtons {
     return new Button(
       reward.icon!,
       slot,
-      reward.name,
+      reward.asRewardName,
       [`§eReward chance: §7${chance}%`],
     );
   }

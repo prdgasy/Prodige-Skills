@@ -27,13 +27,13 @@ export class Title extends Reward {
   constructor(skill: Skill, opt: TitleOptions) {
     const obtain = opt.level !== undefined ? 'level' : 'price';
     const requires = opt.level ?? opt.price;
-    const name = `§dNew Title: ${opt.name}`;
-    const owned = Label(`title.owned.${Global.toResource(name)}` as NonEmptyString)('@p');
+    const owned = Label(`title.owned.${Global.toResource(opt.name)}` as NonEmptyString)('@p');
 
-    super(name, () => Title.unlock(obtain, owned, opt.price), {
+    super(`§aTitle: ${opt.name}`, opt.name, () => Title.unlock(obtain, owned, opt.price), {
       icon: opt.icon, category: 'unique', description: opt.description, price: opt.price
     });
 
+    this.rawName = opt.name;
     this.skill = skill;
     this.obtain = obtain;
     this.requires = requires;
@@ -65,12 +65,12 @@ export class Title extends Reward {
           _.if(this.equipped, () => {
             team.leave('@p');
             this.equipped.remove();
-            Player.send(`The title ${this.name} §eis no longer displayed.`);
+            Player.send(`The title ${this.asRewardName} §eis no longer displayed.`);
           }).else(() => {
             for (const title of Title.allTitles) title.equipped.remove();
             team.join(this.team, '@p');
             this.equipped.add();
-            Player.send(`You are now displaying ${this.name}§e.`);
+            Player.send(`You are now displaying ${this.asRewardName}§e.`);
           })
         })
     });
@@ -82,7 +82,7 @@ export class Title extends Reward {
     MCFunction('title/setup_teams', () => {
       for (const title of Title.allTitles) {
         team.add(title.team);
-        team.modify(title.team, 'prefix', `§8[${title.name}§8] > §r`);
+        team.modify(title.team, 'prefix', `§8[${title.asRewardName}§8] > §r`);
       }
     }, { runOnLoad: true });
   }

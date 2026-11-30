@@ -142,7 +142,6 @@ export const skillDefs = {
     ability: {
       name: 'Ore Rush',
       description: 'Chance to gain Haste I for 8 seconds while mining.',
-      basePrice: 500,
       trigger: () => effect.give('@s', 'minecraft:haste', 8, 0, true)
     }
   },
@@ -164,7 +163,6 @@ export const skillDefs = {
     ability: {
       name: 'Forest Stride',
       description: 'Chance to gain Speed I for 8 seconds while gathering.',
-      basePrice: 500,
       trigger: () => effect.give('@s', 'minecraft:speed', 8, 0, true)
     }
   },
@@ -185,7 +183,6 @@ export const skillDefs = {
     ability: {
       name: 'Bountiful Harvest',
       description: 'Chance to restore hunger with Saturation when harvesting.',
-      basePrice: 400,
       trigger: () => effect.give('@s', 'minecraft:saturation', 1, 0, true)
     }
   },
@@ -206,7 +203,6 @@ export const skillDefs = {
     ability: {
       name: "Hunter's Focus",
       description: 'Chance to gain Strength I for 6 seconds after a hunt.',
-      basePrice: 600,
       trigger: () => effect.give('@s', 'minecraft:strength', 6, 0, true)
     }
   },
@@ -227,7 +223,6 @@ export const skillDefs = {
     ability: {
       name: 'Deep Digger',
       description: 'Chance to gain Haste II for 8 seconds while excavating.',
-      basePrice: 500,
       trigger: () => effect.give('@s', 'minecraft:haste', 8, 1, true)
     }
   }

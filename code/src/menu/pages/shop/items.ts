@@ -83,7 +83,7 @@ export class Items {
     return new Button(
       tool.icon!,
       slot,
-      `§a§l${tool.name} §8• §e${tool.price} Pts`,
+      `§a§l${tool.rawName} §8• §e${tool.price} Pts`,
       [
         "§9Prodige Skills",
         "",

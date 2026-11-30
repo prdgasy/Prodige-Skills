@@ -1,21 +1,20 @@
 name,item,count,weight
-Cooked Beef,cooked_beef,16,1.5
-Oak Logs,oak_log,8,1.4
-Bread,bread,12,1.3
-Coal,coal,16,1.2
+Cooked Beef,cooked_beef,8,1.5
+Bread,bread,8,1.3
+Cooked Porkchop,cooked_porkchop,8,1.1
+Golden Carrots,golden_carrot,4,1.0
+Oak Logs,oak_log,8,1.2
+Coal,coal,8,1.2
+Arrows,arrow,8,1.0
 Iron Ingot,iron_ingot,4,1.0
-Golden Carrots,golden_carrot,8,1.0
-Cooked Porkchop,cooked_porkchop,16,1.1
-Gold Ingot,gold_ingot,8,0.8
-Redstone,redstone,32,0.9
-Lapis Lazuli,lapis_lazuli,24,0.8
-Diamond,diamond,3,0.5
-Emerald,emerald,8,0.5
-Golden Apple,golden_apple,2,0.4
-Blaze Rod,blaze_rod,12,0.6
-Obsidian,obsidian,16,0.6
+Redstone,redstone,8,0.9
+Lapis Lazuli,lapis_lazuli,8,0.8
+Experience Bottles,experience_bottle,8,0.8
+Gold Ingot,gold_ingot,4,0.6
+Obsidian,obsidian,4,0.6
+Emerald,emerald,4,0.5
+Diamond,diamond,2,0.5
+Ender Pearl,ender_pearl,1,0.4
+Golden Apple,golden_apple,1,0.4
+Netherite Scrap,netherite_scrap,1,0.2
 Enchanted Golden Apple,enchanted_golden_apple,1,0.1
-Netherite Scrap,netherite_scrap,4,0.2
-Diamond Block,diamond_block,2,0.3
-Emerald Block,emerald_block,4,0.3
-Gold Block,gold_block,8,0.4

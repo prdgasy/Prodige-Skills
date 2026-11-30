@@ -42,6 +42,7 @@ function createResourceReward(name: string, item: Item, count: number): Reward {
 
   return new Reward(
     `§b${displayName}`,
+    undefined,
     () => give('@p', item, count),
     {
       icon: item,
@@ -177,26 +178,22 @@ export function setCrateRewards(tools: ToolData, resources: ResourceRewardData):
       tools: tools.crateTools[normalizedName] ?? [],
     });
 
-    const maxTierIndex = RESOURCE_TIERS.indexOf(maxTier);
-    for (const [index, tier] of RESOURCE_TIERS.entries()) {
-      if (index > maxTierIndex) break;
-
-      for (const reward of resources.byTier[tier]) {
-        const weight = resources.weights.get(reward);
-        if (weight === undefined) {
-          throw new Error(`Missing weight for resource reward "${reward.name}".`);
-        }
-        if (raw.has(reward)) {
-          throw new Error(`Crate "${normalizedName}" already contains resource reward "${reward.name}".`);
-        }
-        raw.set(reward, weight);
+    // Uniquement le tier du coffre : une seule version de chaque ressource.
+    for (const reward of resources.byTier[maxTier]) {
+      const weight = resources.weights.get(reward);
+      if (weight === undefined) {
+        throw new Error(`Missing weight for resource reward "${reward.asRewardName}".`);
       }
+      if (raw.has(reward)) {
+        throw new Error(`Crate "${normalizedName}" already contains resource reward "${reward.asRewardName}".`);
+      }
+      raw.set(reward, weight);
     }
 
     // Refuse une table de probabilités vide ou contenant un poids invalide.
     for (const [reward, weight] of raw) {
       if (!Number.isFinite(weight) || weight <= 0) {
-        throw new Error(`Crate "${normalizedName}" has an invalid weight for "${reward.name}".`);
+        throw new Error(`Crate "${normalizedName}" has an invalid weight for "${reward.asRewardName}".`);
       }
     }
 
@@ -216,7 +213,7 @@ function chooseWeightedResource(tier: ResourceTier, resources: ResourceRewardDat
   const totalWeight = pool.reduce((total, reward) => {
     const weight = resources.weights.get(reward);
     if (weight === undefined || !Number.isFinite(weight) || weight <= 0) {
-      throw new Error(`Invalid weight for resource reward "${reward.name}".`);
+      throw new Error(`Invalid weight for resource reward "${reward.asRewardName}".`);
     }
     return total + weight;
   }, 0);
@@ -277,7 +274,7 @@ export function setSkillRewards(tools: ToolData, resources: ResourceRewardData):
       if (title.obtain !== 'level') continue;
       const rewards = skill.rewards.get(title.requires);
       if (!rewards) {
-        throw new Error(`Title "${title.name}" references an invalid level on skill "${skill.name}".`);
+        throw new Error(`Title "${title.asRewardName}" references an invalid level on skill "${skill.name}".`);
       }
       rewards.push(title);
     }
