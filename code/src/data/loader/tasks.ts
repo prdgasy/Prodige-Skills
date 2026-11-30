@@ -32,7 +32,7 @@ function chooseWeightedResources(
       const weight = resources.weights.get(reward);
 
       if (weight === undefined || !Number.isFinite(weight) || weight <= 0) {
-        throw new Error(`Invalid weight for resource "${reward.name}".`);
+        throw new Error(`Invalid weight for resource "${reward.asRewardName}".`);
       }
 
       return total + weight;

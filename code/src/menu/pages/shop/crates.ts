@@ -97,7 +97,7 @@ export class Crates {
               p.emit(new Button(
                 reward.icon ?? ('barrier' as Item),
                 i % 18,
-                reward.name,
+                reward.asRewardName,
                 [`§eReward chance: §7${values.chance}%`],
               ));
             });
@@ -158,7 +158,7 @@ export class Crates {
             page.placeItem(new Button(
               reward.icon ?? ('barrier' as Item),
               9 + j,
-              reward.name,
+              reward.asRewardName,
               [`§eChance: §7${values.chance}%`],
               undefined,
               1,
@@ -226,7 +226,7 @@ export class Crates {
   private static award(entries: [Crate['rewards'] extends Map<infer R, any> ? R : never, any][], winner: typeof Crates.winner) {
     entries.forEach(([reward], k) => {
       _.if(winner['=='](k), () => {
-        Player.send(`You won: ${reward.name}§e!`, '§e');
+        Player.send(`You won: ${reward.asRewardName}§e!`, '§e');
         reward.give();
       });
     });
@@ -234,7 +234,7 @@ export class Crates {
 
   // ───────────────────────── Buttons ─────────────────────────
   private static crateButton(g: Gui, crate: Crate, slot: number) {
-    const lines = [...crate.rewards].map(([r, v]) => `§e┃ §8• §7${r.name} §8• §e${v.chance}%`);
+    const lines = [...crate.rewards].map(([r, v]) => `§e┃ §8• §7${r.asRewardName} §8• §e${v.chance}%`);
     const rewards = lines.length > 8
       ? [...lines.slice(0, 8), `§e┃ §8• §7... and ${lines.length - 8} more`]
       : lines;

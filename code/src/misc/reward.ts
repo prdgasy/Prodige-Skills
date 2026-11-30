@@ -13,7 +13,8 @@ export class Reward {
   public static toVaultReg = new Map<string, Reward>();
   public static uniqueReg = new Map<string, Reward>();
 
-  public name: string;
+  public asRewardName: string;
+  public rawName?: string;
   public description?: string;
   public id: string;
   public give: () => void;
@@ -29,13 +30,15 @@ export class Reward {
 
   constructor(
     name: string,
+    rawName?: string,
     give: () => void = () => { },
     opt: { icon?: Item; category?: 'vault' | 'unique', price?: number, description?: string } = {}
 
   ) {
-    this.name = name;
+    this.asRewardName = name;
+    this.rawName = rawName;
     this.description = opt.description;
-    this.id = Global.toResource(this.name);
+    this.id = Global.toResource(this.asRewardName);
     this.give = give;
     this.icon = opt.icon;
     this.category = opt.category;
@@ -47,7 +50,7 @@ export class Reward {
 
   private registerVaultReward() {
     this.pending = Objective.create(`reward.pending.${this.id}`)('@p');
-    if (!this.icon) throw new Error(`A vault reward must have an Icon: ${this.name}`);
+    if (!this.icon) throw new Error(`A vault reward must have an Icon: ${this.asRewardName}`);
     Reward.toVaultReg.set(this.id, this);
   }
 
@@ -68,7 +71,7 @@ export class Reward {
 
   /** Assemble multiple rewards into a string[] */
   public static join(rewards: Reward[]): string[] {
-    return rewards.map(r => ` §8• ${r.name}`);
+    return rewards.map(r => ` §8• ${r.asRewardName}`);
   }
 
   public static vaultOrGive(reward: Reward) {
@@ -110,13 +113,13 @@ export class Reward {
   }
 
   public static point(p: number): Reward {
-    return new Reward(`§e${p} Pts`, () => Player.pts.add(p), { icon: 'gold_ingot' });
+    return new Reward(`§e${p} Pts`, undefined, () => Player.pts.add(p), { icon: 'gold_ingot' });
   }
 
   public static randomXp(min: number, max: number, skills: Skill[]): Reward {
     const amount = Math.floor(Math.random() * (max - min + 1)) + min;
 
-    return new Reward(`§3${amount} Xp in a random Skill`, () => {
+    return new Reward(`§3${amount} Xp in a random Skill`, undefined, () => {
       const skillIndex = Variable(0);
       execute.store.result(skillIndex).run.random.value([0, skills.length - 1]);
       skills.forEach((skill, index) => {
@@ -126,13 +129,13 @@ export class Reward {
   }
 
   public buy() {
-    if (!this.price) throw new Error(`Missing the parameter *price* when using the buy function on ${this.name}`);
+    if (!this.price) throw new Error(`Missing the parameter *price* when using the buy function on ${this.asRewardName}`);
 
     const purchase = () => {
       Player.pts['-='](this.price!);
       this.give();
       Player.playSound('entity.arrow.hit_player', 2);
-      Player.send(`You bought §8[${this.name}§8] §afor §e${this.price} Pts§a!`, '§a');
+      Player.send(`You bought §8[${this.asRewardName}§8] §afor §e${this.price} Pts§a!`, '§a');
     };
 
     execute.as('@p').at('@s').run(() => {
@@ -145,7 +148,7 @@ export class Reward {
           purchase();
         }
       }).else(() => {
-        Player.throw(`You don't have enough points to buy §8[${this.name}§8]!`);
+        Player.throw(`You don't have enough points to buy §8[${this.asRewardName}§8]!`);
       });
     });
   }

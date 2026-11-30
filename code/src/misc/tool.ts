@@ -42,10 +42,11 @@ export class Tool extends Reward {
   public onBreak?: () => void;
   public onHold?: () => void;
 
+
   public stats: StatType;
 
   constructor(opt: ToolOptions) {
-    super(opt.name, Tool.getFromOpt(opt), {
+    super('§9Tool: ' + opt.name, opt.name, Tool.getFromOpt(opt), {
       // the story doubles as the vault description
       description: opt.description,
       icon: opt.icon, price: opt.price, category: 'vault'
@@ -101,7 +102,7 @@ export class Tool extends Reward {
   }
 
   public static get(name: string): Tool {
-    const tool = Tool.list.find(tool => tool.name === name);
+    const tool = Tool.list.find(tool => tool.asRewardName === name);
 
     if (!tool) {
       throw new Error(`Tool "${name}" does not exist.`);

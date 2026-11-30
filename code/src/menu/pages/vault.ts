@@ -24,10 +24,12 @@ export class Vault {
     p.add(() => {
       const hasRewardOnPage = Variable(0);
       const rewardCount = this.displayAll(p, rewards, hasRewardOnPage);
+      const itemCount = Variable(rewardCount);
       const maxPage = Variable(0);
       _.if(rewardCount['>'](REWARDS_PER_PAGE), () => {
         maxPage.set(rewardCount['-'](1)['/'](REWARDS_PER_PAGE));
       });
+      _.if(itemCount['>'](99), () => itemCount.set(99));
       Menu.sliders(p, this.index, maxPage);
 
       _.if(_.not(hasRewardOnPage), () => {
@@ -37,7 +39,7 @@ export class Vault {
           '',
           '§6§l┃ No Rewards to Claim',
           ...Text.wrap('Rewards from achievements, crates and skill levels will appear here.', '§6┃ §7'),
-        ], () => Player.send('Your Reward Vault is empty.', '§7')));
+        ], () => Player.send('Your Reward Vault is empty.', '§7'), $(itemCount), ['!max_damage', 'max_stack_size=99', '!attribute_modifiers']));
       })
     });
 
@@ -65,12 +67,12 @@ export class Vault {
   }
 
   private static display(reward: Reward, slot: Score) {
-    if (reward.category !== 'vault') throw new Error(`A reward without the vault category should not be displayed inside the vault: ${reward.name}`)
+    if (reward.category !== 'vault') throw new Error(`A reward without the vault category should not be displayed inside the vault: ${reward.asRewardName}`)
 
     return new Button(
       reward.icon!,
       $(slot),
-      $`§6§l${reward.name} §8× §e${reward.pending}`,
+      $`§6§l${reward.asRewardName} §8× §e${reward.pending}`,
       [
         '',
         `§6§l┃ Reward:`,

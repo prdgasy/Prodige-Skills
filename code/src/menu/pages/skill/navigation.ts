@@ -26,23 +26,6 @@ export class Navigation {
   public static storage = Global.storage.select('navigation');
 
   public static generateTabs(g: Gui, p: Page, skill: Skill) {
-    const progress = skill.xp['*'](100)['/'](skill.goal);
-    const progressTitle = DataVariable('§f§lProgress:');
-    const progressTarget = DataVariable('');
-    const progressText = DataVariable('');
-    const progressBar = DataVariable('');
-    _.if(skill.level['>='](100), () => {
-      progressTitle.set('§f§lProgress:');
-      progressTarget.set(' §8• §aMaximum level reached.');
-    }).else(() => {
-      const next = Roman.get(skill.level['+'](1));
-      const bar = new Bar(progress.toScore()).toData();
-      _.with([next, progress.show(), bar, skill.xp.show(), skill.goal], () => {
-        S.data.modify(progressTarget).set.value(S` §8• §7Target: §d${skill.name} ${next}`);
-        S.data.modify(progressText).set.value(S` §8• §7Progress: §e${progress.show()}%`);
-        S.data.modify(progressBar).set.value(S` §8> ${bar} §e${skill.xp.show()}§6/§e${skill.goal}`);
-      });
-    });
     const tabs: Tab[] = [
       {
         name: '§aProgress',
@@ -50,11 +33,7 @@ export class Navigation {
           '§a§l┃ Skill Progression',
           ...Text.wrap(skill.description, '§a┃ §7'),
           '',
-          $`${progressTitle}`,
           $` §8• §7Current level: §e${skill.name} ${Roman.get(skill.level)}`,
-          $`${progressTarget}`,
-          $`${progressText}`,
-          $`${progressBar}`,
           '',
           '§eClick to view!'
         ],
