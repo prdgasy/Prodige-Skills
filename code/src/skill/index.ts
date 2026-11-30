@@ -54,7 +54,7 @@ const levelUpNotificationRenderProgress = MCFunction('skill/level_up/notificatio
     textComponent('  §8> $(bar) §e$(xp)§6/§e$(goal) Xp\n'),
   ].join(',');
   raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${progressMessage}]`);
-  tellraw('@p', `\n${Global.encapsuler}`);
+  tellraw('@p', `${Global.encapsuler}`);
 }, { onConflict: 'ignore' });
 
 // ════════════════════════════════════════════════════════════════════
