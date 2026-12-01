@@ -23,7 +23,7 @@ export class Main {
   }
 
   public static init(g: Gui, p: Page) {
-    p.add(() => Mask.mainLayered(p));
+    Mask.mainLayered(p);
 
     p.add(() => {
       this.tasks(g, p);

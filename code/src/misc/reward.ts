@@ -4,7 +4,7 @@ import { Player } from "@src/player";
 import type { Skill } from "@src/skill";
 import type { Ability } from "@src/skill/ability";
 import type { Item } from "@src/types";
-import { Data, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, Score, Variable } from "sandstone";
+import { Data, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, Score } from "sandstone";
 
 export type RewardKind = 'booster' | 'key' | 'resource' | 'other';
 
@@ -117,18 +117,6 @@ export class Reward {
 
   public static point(p: number): Reward {
     return new Reward(`§e${p} Pts`, undefined, () => Player.pts.add(p), { icon: 'gold_nugget' });
-  }
-
-  public static randomXp(min: number, max: number, skills: Skill[]): Reward {
-    const amount = Math.floor(Math.random() * (max - min + 1)) + min;
-
-    return new Reward(`§3${amount} Xp in a random Skill`, undefined, () => {
-      const skillIndex = Variable(0);
-      execute.store.result(skillIndex).run.random.value([0, skills.length - 1]);
-      skills.forEach((skill, index) => {
-        _.if(skillIndex['=='](index), () => skill.grantRewardXp(amount));
-      });
-    }, { icon: 'experience_bottle' });;
   }
 
   public buy() {

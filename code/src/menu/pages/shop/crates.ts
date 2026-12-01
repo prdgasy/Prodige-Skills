@@ -5,7 +5,7 @@ import { Crate } from "@src/misc/crate";
 import { Menu } from "@src/menu";
 import { Player } from "@src/player";
 import { Item } from "@src/types";
-import { _, execute, MCFunction, Objective, playsound, rel, tellraw, Variable } from "sandstone";
+import { _, execute, MCFunction, Objective, playsound, rel, Selector, tellraw, Variable } from "sandstone";
 import { Shop } from ".";
 import { Mask } from "../../mask";
 import { Global } from "@src/global";
@@ -35,7 +35,7 @@ type CrateRewardEntry = [Reward, { weight: number; chance: number }];
 export class Crates {
   private static rewardPageIndex = Objective.create('menu.shop.crates.index')('@s');
   private static winner = Objective.create('menu.shop.crates.winner')('@s');
-  private static center = Objective.create('menu.shop.crates.center')('@s');
+  private static center = Objective.create('menu.shop.crates.center')('@p');
   private static opening = Objective.create('menu.shop.crates.opening')('@s');
   private static registered = false;
 
@@ -75,10 +75,8 @@ export class Crates {
       20,
       "§5Crates",
       [
-        '§5§l┃ Rewards & Surprises',
-        ...Text.wrap('Buy a matching key to open a crate and win points, skill XP, boosters, or resources.', '§5┃ §7'),
-        '',
-        '§eClick to browse the crates!',
+        '§5§l┃ Rewards',
+        ...Text.wrap('Buy a matching key to open a crate and win points, boosters, keys, or resources.', '§5┃ §7'),
       ],
     );
   }
@@ -149,9 +147,13 @@ export class Crates {
      * Replace the selector/tag below with the actual GUI container selector
      * used by your @prodigelib/gui implementation if different.
      */
-    const renderInGui = (fn: () => void) => {
-      fn();
-    };
+    const renderInGui = (fn: () => void) => execute.as(Selector('@e', {
+      type: 'chest_minecart',
+      tag: [g.tag],
+      distance: [0, 1],
+      sort: 'nearest',
+      limit: 1,
+    })).at('@s').run(fn);
 
     const glass = (f: number, solid?: string) => {
       for (let c = 0; c < 9; c++) {
@@ -168,7 +170,7 @@ export class Crates {
             const [reward, values] = entries[(((k + j - 4) % n) + n) % n];
 
             page.placeItem(new Button(
-              reward.icon ?? ('barrier' as Item),
+              reward.icon!,
               9 + j,
               reward.asRewardName,
               [
@@ -224,7 +226,7 @@ export class Crates {
       Crates.award(entries, winner);
 
       wait(50);
-      g.switch(Crates.pageName(crate, 'rewards'));
+      renderInGui(() => g.switch(Crates.pageName(crate, 'rewards')));
 
       center.reset();
       winner.reset();
@@ -232,6 +234,8 @@ export class Crates {
     }, { asyncContext: true, onConflict: 'ignore' });
 
     return () => {
+      const startOpening = Variable(0);
+
       execute.as('@p').at('@s').run(() => {
         _.if(Crates.opening['>'](0), () => {
           Player.send('You are already opening a crate.', '§c');
@@ -246,12 +250,16 @@ export class Crates {
             center.add(K);
             _.if(center['>='](n), () => center['-='](n));
 
-            g.switch(Crates.pageName(crate, 'open'));
-            run();
+            startOpening.set(1);
           }).else(() => {
             Player.throw(`You need a §8[${crate.name} Crate Key§8] §cto open this crate.`);
           });
         });
+      });
+
+      _.if(startOpening, () => {
+        g.switch(Crates.pageName(crate, 'open'));
+        execute.as('@p').at('@s').run(() => run());
       });
     };
   }
@@ -346,7 +354,7 @@ export class Crates {
         '',
         '§eClick to open!',
       ],
-      play,
+      play, 1, ['enchantment_glint_override=true', '!bundle_contents']
     );
   }
 }

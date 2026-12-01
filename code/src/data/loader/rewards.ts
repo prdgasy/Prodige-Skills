@@ -42,7 +42,7 @@ function createResourceReward(name: string, item: Item, count: number): Reward {
   const displayName = `${count} ${name}`;
 
   return new Reward(
-    `§b${displayName}`,
+    `§f${displayName}`,
     undefined,
     () => give('@p', item, count),
     {
@@ -136,7 +136,6 @@ export function setCrateRewards(resources: ResourceRewardData): void {
   const keys = Object.fromEntries(
     Object.entries(Crate.crates).map(([name, crate]) => [name, crate.key])
   ) as Record<string, Reward>;
-  const skills = Object.values(Skill.skills);
   for (const [name, definition] of Object.entries(crateDefs)) {
     const normalizedName = plain(name);
     const maxTier = CRATE_RESOURCE_TIER[normalizedName];
@@ -144,10 +143,7 @@ export function setCrateRewards(resources: ResourceRewardData): void {
       throw new Error(`No resource tier configured for crate "${normalizedName}".`);
     }
 
-    const raw = definition.rewards({
-      keys,
-      randomSkillXp: (min, max) => Reward.randomXp(min, max, skills),
-    });
+    const raw = definition.rewards({ keys });
 
     // Uniquement le tier du coffre : une seule version de chaque ressource.
     for (const reward of resources.byTier[maxTier]) {
