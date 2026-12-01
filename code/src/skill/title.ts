@@ -29,7 +29,7 @@ export class Title extends Reward {
     const requires = opt.level ?? opt.price;
     const owned = Label(`title.owned.${Global.toResource(opt.name)}` as NonEmptyString)('@p');
 
-    super(`§aTitle: ${opt.name}`, opt.name, () => Title.unlock(obtain, owned, opt.price), {
+    super(`§aTitle §8- ${opt.name}`, opt.name, () => Title.unlock(obtain, owned, opt.price), {
       icon: opt.icon, category: 'unique', description: opt.description, price: opt.price
     });
 

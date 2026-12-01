@@ -22,15 +22,15 @@ export class Titles {
   }
 
   public static init(g: Gui, p: Page) {
-    Shop.mask(p);
+    Mask.mainLayered(p);
     p.add(this.title());
     const titles = Object.values(Skill.skills).flatMap(skill => skill.titles);
 
     p.add(() => {
       _.switch(this.filter, _
-        .case(0, this.setFilter(p, FILTER_ICONS[0]))
-        .case(1, this.setFilter(p, FILTER_ICONS[1]))
-        .case(2, this.setFilter(p, FILTER_ICONS[2]))
+        .case(0, this.setFilter(p, 0))
+        .case(1, this.setFilter(p, 1))
+        .case(2, this.setFilter(p, 2))
       );
 
       const matchCount = Variable(0);
@@ -86,39 +86,42 @@ export class Titles {
     );
   }
 
-  private static setFilter(p: Page, icon: string) {
+  private static setFilter(p: Page, selectedIndex: number) {
     return () => {
-      const s: string[] = [];
+      const filterLore = FILTER_NAMES.map((name, index) => {
+        const color = DataVariable('§7');
+        _.if(this.filter['=='](index), () => color.set('§b'));
+        return $`§d┃ ${color}${name}`;
+      });
 
-      for (let i = 0; i < 3; i++) {
-        const color = FILTER_ICONS[i] === icon ? '§a' : '§7';
-        s.push(color + FILTER_NAMES[i]);
-      }
-
-      this.filterBtn(p, s.join(' §8• '), icon);
-    }
-  }
-
-  private static filterBtn(p: Page, name: string, icon: string) {
-    return p.emit(new Button(icon as Item, 22, name, [],
-      () => {
-        this.filter['++']['%='](3);
-        this.index.set(0);
-        Player.playSound('block.lever.click');
-      }
-    ));
+      p.emit(new Button(
+        FILTER_ICONS[selectedIndex],
+        22,
+        `§eFilter: §f${FILTER_NAMES[selectedIndex]}`,
+        [
+          '§d§l┃ Title Categories',
+          ...filterLore,
+          '',
+          '§eClick to change filter!',
+        ],
+        () => {
+          this.filter['++']['%='](3);
+          this.index.set(0);
+          Player.playSound('block.lever.click');
+        },
+        1,
+        ['!attribute_modifiers'],
+      ));
+    };
   }
 
   private static renderTitle(p: Page, title: Title, slot: Score) {
-    const isOwned = DataVariable('§cNOT OWNED');
-    const equipped = DataVariable('');
-    const icon = DataVariable("charcoal" as Item);
+    const ownership = DataVariable('§c§lLOCKED');
+    const displayStatus = DataVariable('§7NOT DISPLAYED');
     _.if(title.owned, () => {
-      icon.set(title.icon);
-      isOwned.set('§a§lOWNED');
-      equipped.set(' §8• §a§lEQUIP');
+      ownership.set('§a§lOWNED');
     });
-    _.if(title.equipped, () => equipped.set(' §8• §b§lUNEQUIP'));
+    _.if(title.equipped, () => displayStatus.set('§b§lCURRENTLY DISPLAYED'));
 
     let action: DataPointClass;
     let requirement: string;
@@ -128,15 +131,17 @@ export class Titles {
     } else {
       requirement = `Price: §6${title.price} Pts`;
       action = DataVariable('§eClick to buy!');
-      _.if(title.owned, () => action.set('§bClick to equip or unequip this title!'));
     }
+    _.if(title.owned, () => action.set('§bClick to equip this title.'));
+    _.if(title.equipped, () => action.set('§bClick to stop displaying this title.'));
 
     p.emit(new Button(
-      $(icon),
+      title.icon!,
       $(slot),
-      $`${title.rawName}${equipped}`,
+      title.rawName,
       [
-        $`§8• ${isOwned}`,
+        $`§8• Ownership: ${ownership}`,
+        $`§8• Display: ${displayStatus}`,
         '',
         '§d§l┃ Title',
         ...Text.wrap(title.description!, '§d┃ §7'),

@@ -6,7 +6,7 @@ import type { Ability } from "@src/skill/ability";
 import type { Item } from "@src/types";
 import { Data, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, Score, Variable } from "sandstone";
 
-export type RewardKind = 'tool' | 'booster' | 'key' | 'resource' | 'other';
+export type RewardKind = 'booster' | 'key' | 'resource' | 'other';
 
 
 
@@ -116,7 +116,7 @@ export class Reward {
   }
 
   public static point(p: number): Reward {
-    return new Reward(`§e${p} Pts`, undefined, () => Player.pts.add(p), { icon: 'gold_ingot' });
+    return new Reward(`§e${p} Pts`, undefined, () => Player.pts.add(p), { icon: 'gold_nugget' });
   }
 
   public static randomXp(min: number, max: number, skills: Skill[]): Reward {

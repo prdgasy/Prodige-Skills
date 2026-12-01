@@ -4,7 +4,6 @@ import { Menu } from "@src/menu";
 import { Main } from "@src/menu/main";
 import { Reward } from "@src/misc/reward";
 import type { RewardKind } from "@src/misc/reward";
-import { Tool } from "@src/misc/tool";
 import { _, DataVariable, Objective, Score, Variable } from "sandstone";
 import { Mask } from "../mask";
 import { Player } from "@src/player";
@@ -13,7 +12,6 @@ import { Item } from "@src/types";
 const REWARDS_PER_PAGE = 18;
 const FILTERS: { name: string; icon: Item; kind?: RewardKind }[] = [
   { name: 'All rewards', icon: 'ender_chest' },
-  { name: 'Tools', icon: 'diamond_pickaxe', kind: 'tool' },
   { name: 'Boosters', icon: 'experience_bottle', kind: 'booster' },
   { name: 'Crate keys', icon: 'tripwire_hook', kind: 'key' },
   { name: 'Resources', icon: 'iron_ingot', kind: 'resource' },
@@ -31,7 +29,7 @@ export class Vault {
   public static init(g: Gui, p: Page) {
     const rewards = [...Reward.toVaultReg.values()];
 
-    p.add(() => Mask.bottom(p, "magenta_stained_glass_pane"));
+    p.add(() => Mask.mainLayered(p));
 
     p.add(() => {
       const hasRewardOnPage = Variable(0);
@@ -97,13 +95,19 @@ export class Vault {
       });
     });
 
+    const filterLore = FILTERS.map((filter, index) => {
+      const color = DataVariable('§7');
+      _.if(this.filter['=='](index), () => color.set('§b'));
+      return $`§6┃ ${color}${filter.name}`;
+    });
+
     for (const reward of rewards) {
       _.if(reward.pending!['>'](0), () => pending['+='](reward.pending!));
     }
 
     p.emit(new Button(
       'ender_chest',
-      20,
+      19,
       $`§6Reward Vault §8• §e${pending}`,
       [
         '§6§l┃ Unclaimed Rewards',
@@ -119,7 +123,7 @@ export class Vault {
       $`§eFilter: §f${filterName}`,
       [
         '§6§l┃ Reward Categories',
-        ...FILTERS.map(filter => `§6┃ §7${filter.name}`),
+        ...filterLore,
         '',
         '§eClick to change filter!',
       ],
@@ -174,29 +178,19 @@ export class Vault {
   private static display(reward: Reward, slot: Score) {
     if (reward.category !== 'vault') throw new Error(`A reward without the vault category should not be displayed inside the vault: ${reward.asRewardName}`)
 
-    const tool = reward instanceof Tool ? reward : undefined;
-
     return new Button(
       reward.icon!,
       $(slot),
-      $`${tool ? tool.getDisplayName() : '§6§l' + reward.asRewardName} §8× §e${reward.pending}`,
-      tool
-        ? [
-          ...tool.getDisplayLore(),
-          '',
-          $`§6┃ §7Available: §e${reward.pending}`,
-          '',
-          '§aClick to claim one!',
-        ]
-        : [
-          '',
-          `§6§l┃ Reward:`,
-          ...Text.wrap('This reward is waiting safely in your vault.', '§6┃ §7'),
-          '',
-          $`§6┃ §7Available: §e${reward.pending}`,
-          '',
-          '§aClick to claim one!',
-        ],
+      $`§6§l${reward.asRewardName} §8× §e${reward.pending}`,
+      [
+        '',
+        `§6§l┃ Reward:`,
+        ...Text.wrap('This reward is waiting safely in your vault.', '§6┃ §7'),
+        '',
+        $`§6┃ §7Available: §e${reward.pending}`,
+        '',
+        '§aClick to claim one!',
+      ],
       () => reward.claim()
     );
   }

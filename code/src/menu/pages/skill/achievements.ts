@@ -9,6 +9,7 @@ import { Text } from "@lib/text";
 import { Player } from "@src/player";
 import { Objective, Score } from "sandstone";
 import { Menu } from "@src/menu";
+import { Mask } from "../../mask";
 
 export class Achievements {
   public static index = Objective.create('menu.achievements.index')('@s');
@@ -18,7 +19,7 @@ export class Achievements {
   }
 
   public static init(g: Gui, p: Page, skill: Skill) {
-    Navigation.addBottomMask(p);
+    Mask.mainLayered(p);
     p.add(() => this.render(p, skill, this.index));
     p.add(() => Navigation.render(g, p, skill));
     p.add(() => Menu.sliders(p, this.index, Math.max(0, Math.ceil(skill.achievements.length / 18) - 1)));

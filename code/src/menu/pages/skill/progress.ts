@@ -4,6 +4,7 @@ import { Skill } from "@src/skill";
 import { Bar } from "@lib/bar";
 import { Navigation } from "./navigation";
 import { Menu } from "@src/menu";
+import { Mask } from "../../mask";
 
 export class Progress {
   public static index = Objective.create('progress_page_index')('@s');
@@ -14,7 +15,7 @@ export class Progress {
   }
 
   public static init(g: Gui, p: Page, skill: Skill) {
-    Navigation.addBottomMask(p);
+    Mask.mainLayered(p);
 
     const argsStorage = `${Gui.ns}:progress_args`;
     const rewardStorage = `${Gui.ns}:reward_display`;

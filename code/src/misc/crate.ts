@@ -97,7 +97,7 @@ export class Crate {
         _.if(Crate.usedKey['>'](0), () => {
           for (const crate of Object.values(Crate.crates)) {
             execute.if.items.entity('@s', 'weapon.mainhand', crate.keyPredicate).run(() => {
-              Player.send(`Use this ${crate.name} Crate Key §ein the menu!`, '§e');
+              Player.send(`Use this Key in the menu!`, '§e');
               Player.playSound('tick', 2);
             });
           }

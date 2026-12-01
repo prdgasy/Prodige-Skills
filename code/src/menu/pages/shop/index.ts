@@ -1,6 +1,5 @@
 import { Button, Gui, Page, GuiMacro as $ } from "@prodigelib/gui";
 import { Text } from "@lib/text";
-import { Items } from "./items";
 import { Boosters } from "./boosters";
 import { Crates } from "./crates";
 import { Titles } from "./titles";
@@ -20,10 +19,9 @@ export class Shop {
   }
 
   public static init(g: Gui, p: Page) {
-    Shop.mask(p);
+    Mask.mainLayered(p);
     p.add(
       this.header(),
-      this.items(g),
       this.boosters(g),
       this.crates(g),
       this.titles(g)
@@ -40,34 +38,15 @@ export class Shop {
       "§a§lWelcome to the Shop",
       [
         "§a§l┃ Welcome to the Shop",
-        ...Text.wrap("Spend skill points on useful gear, temporary XP or point boosts, crate keys with weighted rewards, and collectible titles.", "§a┃ §7"),
+        ...Text.wrap("Spend skill points on temporary XP or point boosts, crate keys, useful resources, and collectible titles.", "§a┃ §7"),
         "",
         "§a§l┃ Shop Categories",
-        "§a┃ §8• §9Tools & Gear",
         "§a┃ §8• §bBoosters",
         "§a┃ §8• §5Crates",
         "§a┃ §8• §dTitles",
         "",
         "§8Click a category below to explore its offers!"
       ]
-    );
-  }
-
-  private static items(g: Gui) {
-    return new Button(
-      "diamond_pickaxe",
-      10,
-      "§9Tools & Gear",
-      [
-        '§9§l┃ Equipment',
-        ...Text.wrap('Browse tools and gear to support your journey.', '§9┃ §7'),
-        '',
-        '§eClick to view tools & gears!'
-      ],
-      () => {
-        Items.index.set(0);
-        g.switch(Items.getName())
-      }, 1, ['!attribute_modifiers']
     );
   }
 
@@ -93,7 +72,7 @@ export class Shop {
       "§5Crates",
       [
         '§5§l┃ Rewards & Surprises',
-        ...Text.wrap('Buy matching keys for several rolls of points, skill XP, boosters, and gear.', '§5┃ §7'),
+        ...Text.wrap('Buy matching keys for several rolls of points, skill XP, boosters, and resources.', '§5┃ §7'),
         '',
         '§eClick to browse the crates!'
       ],

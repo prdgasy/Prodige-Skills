@@ -1,4 +1,4 @@
-import type { SkillName } from '@src/data/definitions';
+import type { SkillName } from '@src/data/skills';
 import { Achievement } from '@src/skill/achievement';
 import { Action } from '@src/skill/action';
 import { Skill } from '@src/skill';
