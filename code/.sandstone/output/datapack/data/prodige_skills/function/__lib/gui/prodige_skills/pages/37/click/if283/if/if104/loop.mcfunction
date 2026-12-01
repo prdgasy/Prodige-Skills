@@ -1,0 +1,3 @@
+execute store result score @p prodige_skills.player.inventory.slots if slots entity @p inventory.*
+function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if283/if/if104/loop/if
+execute if score @p prodige_skills.reward.pending.16_gold_ingot matches 1.. unless score @p prodige_skills.player.inventory.slots matches 36.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if283/if/if104/loop

@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §b8 Golden Carrots(10)
-item replace entity @s container.10 with golden_carrot[custom_name={text: "§b8 Golden Carrots", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.09%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_rare_rewards::fill -> §f16 Oak Logs(10)
+item replace entity @s container.10 with oak_log[custom_name={text: "§f16 Oak Logs", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.66%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

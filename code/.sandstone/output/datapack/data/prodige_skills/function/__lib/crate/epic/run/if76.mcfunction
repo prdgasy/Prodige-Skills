@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §b16 Iron Ingot§e!"
-give @p iron_ingot 16
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §f32 Redstone§e!"
+give @p redstone 32

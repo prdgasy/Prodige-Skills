@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §b64 Cooked Beef§e!"
-give @p cooked_beef 64
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §f64 Bread§e!"
+give @p bread 64

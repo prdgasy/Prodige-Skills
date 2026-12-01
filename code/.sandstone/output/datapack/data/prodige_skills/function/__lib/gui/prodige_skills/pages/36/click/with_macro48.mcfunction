@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Defeat Zombies §8• §e10§6/§e10 §8• §a§lCOMPLETE($(macro_arg_4515))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4515)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro48/execute_unless
+# prodige_skills::tasks::click::macro -> §9Defeat Zombies §8• §e10§6/§e10 §8• §a§lCOMPLETE($(macro_arg_4495))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4495)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro48/execute_unless

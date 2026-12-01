@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §b32 Gold Ingot(17)
-item replace entity @s container.17 with gold_ingot[custom_name={text: "§b32 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.66%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §f32 Obsidian(17)
+item replace entity @s container.17 with obsidian[custom_name={text: "§f32 Obsidian", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.84%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

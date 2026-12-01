@@ -1,3 +1,3 @@
 scoreboard players add @p prodige_skills.Farming.ability.tier 1
-scoreboard players set anon_cnoL-r-9_7608 __sandstone 25
-scoreboard players operation @p prodige_skills.Farming.ability.buff += anon_cnoL-r-9_7608 __sandstone
+scoreboard players set anon_cnoL-r-9_7543 __sandstone 25
+scoreboard players operation @p prodige_skills.Farming.ability.buff += anon_cnoL-r-9_7543 __sandstone

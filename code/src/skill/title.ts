@@ -65,12 +65,12 @@ export class Title extends Reward {
           _.if(this.equipped, () => {
             team.leave('@p');
             this.equipped.remove();
-            Player.send(`The title ${this.asRewardName} §eis no longer displayed.`);
+            Player.send(`The title ${this.rawName} §eis no longer displayed.`);
           }).else(() => {
             for (const title of Title.allTitles) title.equipped.remove();
             team.join(this.team, '@p');
             this.equipped.add();
-            Player.send(`You are now displaying ${this.asRewardName}§e.`);
+            Player.send(`You are now displaying ${this.rawName}§e.`);
           })
         })
     });
@@ -82,7 +82,7 @@ export class Title extends Reward {
     MCFunction('title/setup_teams', () => {
       for (const title of Title.allTitles) {
         team.add(title.team);
-        team.modify(title.team, 'prefix', `§8[${title.asRewardName}§8] > §r`);
+        team.modify(title.team, 'prefix', `§8[${title.rawName}§8] > §r`);
       }
     }, { runOnLoad: true });
   }

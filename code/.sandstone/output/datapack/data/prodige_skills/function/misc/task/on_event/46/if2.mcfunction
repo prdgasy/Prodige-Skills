@@ -1,8 +1,8 @@
 scoreboard players add @p prodige_skills.player.pts 1000
-scoreboard players add @p prodige_skills.reward.pending.32_obsidian 1
-scoreboard players add @p prodige_skills.reward.pending.64_redstone 1
 scoreboard players add @p prodige_skills.reward.pending.64_oak_logs 1
+scoreboard players add @p prodige_skills.reward.pending.8_ender_pearl 1
+scoreboard players add @p prodige_skills.reward.pending.64_lapis_lazuli 1
 tag @p add prodige_skills.misc.task.46.done
 tag @p remove prodige_skills.misc.task.46.progress
 execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound entity.player.levelup master @p ~ ~ ~ 1 2
-tellraw @p [{text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*\n"}, {text: " §e§lTASK COMPLETE!\n\n"}, {text: " §f§lTask:\n"}, {text: "  §8• §9Brush Suspicious Blocks§7: §e32§6/§e32\n\n"}, {text: " §f§lRewards Earned:\n"}, {text: "  §8• §e1000 Pts\n"}, {text: "  §8• §b32 Obsidian\n"}, {text: "  §8• §b64 Redstone\n"}, {text: "  §8• §b64 Oak Logs\n"}, {text: "\n"}, {text: " §8Items sent to your vault can be claimed there.\n"}, {text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*"}]
+tellraw @p [{text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*\n"}, {text: " §e§lTASK COMPLETE!\n\n"}, {text: " §f§lTask:\n"}, {text: "  §8• §9Brush Suspicious Blocks§7: §e32§6/§e32\n\n"}, {text: " §f§lRewards Earned:\n"}, {text: "  §8• §e1000 Pts\n"}, {text: "  §8• §f64 Oak Logs\n"}, {text: "  §8• §f8 Ender Pearl\n"}, {text: "  §8• §f64 Lapis Lazuli\n"}, {text: "\n"}, {text: " §8Items sent to your vault can be claimed there.\n"}, {text: "§7*--*--*--*--*--* §6§lProdige Skills §7*--*--*--*--*--*"}]

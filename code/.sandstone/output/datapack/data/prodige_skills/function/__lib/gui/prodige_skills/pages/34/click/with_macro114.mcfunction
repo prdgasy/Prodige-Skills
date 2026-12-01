@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> Farming §aAdept($(macro_arg_3632))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3632)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro114/execute_unless
+# prodige_skills::titles::click::macro -> Farming §aAdept($(macro_arg_3612))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3612)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro114/execute_unless

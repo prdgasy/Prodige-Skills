@@ -1,2 +1,3 @@
-# prodige_skills::crate_common_rewards::fill -> §b1 Enchanted Golden Apple(6)
-item replace entity @s container.6 with enchanted_golden_apple[custom_name={text: "§b1 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.1%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+execute store result storage __sandstone:variable anon_cnoL-r-9_1351.env_0 int 1 run scoreboard players get @p prodige_skills.misc.booster.Xp.multiplier
+execute store result storage __sandstone:variable anon_cnoL-r-9_1351.env_1 int 1 run scoreboard players get @p prodige_skills.misc.booster.Xp.timer
+function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/__with_macro with storage __sandstone:variable anon_cnoL-r-9_1351

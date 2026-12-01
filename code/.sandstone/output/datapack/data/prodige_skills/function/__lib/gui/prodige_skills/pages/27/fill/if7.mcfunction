@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §6Legendary Crate Key(6)
-item replace entity @s container.6 with tripwire_hook[custom_name={text: "§6Legendary Crate Key", italic: false, color: "white"},lore=[{text: "§eReward chance: §73.26%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §f32 Cooked Beef(6)
+item replace entity @s container.6 with cooked_beef[custom_name={text: "§f32 Cooked Beef", italic: false, color: "white"},lore=[{text: "§eReward chance: §72.08%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§b8 Iron Ingot §8× §e$(macro_arg_5433)($(macro_arg_5432))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5432)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro70/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§f8 Iron Ingot §8× §e$(macro_arg_5412)($(macro_arg_5411))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5411)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro70/execute_unless

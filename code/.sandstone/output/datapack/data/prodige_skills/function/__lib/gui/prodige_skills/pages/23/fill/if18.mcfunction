@@ -1,2 +1,2 @@
-# prodige_skills::crate_common_rewards::fill -> §b4 Gold Ingot(17)
-item replace entity @s container.17 with gold_ingot[custom_name={text: "§b4 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.59%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_rewards::fill -> §f4 Obsidian(17)
+item replace entity @s container.17 with obsidian[custom_name={text: "§f4 Obsidian", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.79%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

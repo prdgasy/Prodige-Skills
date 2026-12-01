@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§b64 Cooked Beef §8× §e$(macro_arg_5274)($(macro_arg_5273))
+# prodige_skills::vault::click -> §6§l§f64 Cooked Beef §8× §e$(macro_arg_5253)($(macro_arg_5252))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if17/if/if/if
-scoreboard players set anon_cnoL-r-9_7215 __sandstone 1
+scoreboard players set anon_cnoL-r-9_7150 __sandstone 1

@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §b64 Experience Bottles(16)
-item replace entity @s container.16 with experience_bottle[custom_name={text: "§b64 Experience Bottles", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.89%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §f32 Gold Ingot(16)
+item replace entity @s container.16 with gold_ingot[custom_name={text: "§f32 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.86%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

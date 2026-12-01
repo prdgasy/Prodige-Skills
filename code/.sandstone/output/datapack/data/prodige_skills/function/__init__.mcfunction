@@ -1296,7 +1296,6 @@ scoreboard players set -1 __sandstone -1
 scoreboard players set 15 __sandstone 15
 scoreboard players set 100 __sandstone 100
 scoreboard players set 18 __sandstone 18
-scoreboard players set 25 __sandstone 25
 scoreboard players set 3 __sandstone 3
-scoreboard players set 5 __sandstone 5
+scoreboard players set 4 __sandstone 4
 scoreboard players set 13 __sandstone 13

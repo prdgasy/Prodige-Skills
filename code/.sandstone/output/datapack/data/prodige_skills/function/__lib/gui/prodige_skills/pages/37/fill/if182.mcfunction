@@ -34,5 +34,21 @@ item replace entity @s container.15 with red_stained_glass_pane[lore=[],custom_d
 item replace entity @s container.16 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::vault::fill -> (17)
 item replace entity @s container.17 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (18)
+item replace entity @s container.18 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (19)
+item replace entity @s container.19 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (20)
+item replace entity @s container.20 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (21)
+item replace entity @s container.21 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (22)
+item replace entity @s container.22 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (23)
+item replace entity @s container.23 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (24)
+item replace entity @s container.24 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (25)
+item replace entity @s container.25 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::vault::fill -> §cYour Vault Is Empty(13)
 item replace entity @s container.13 with barrier[custom_name={text: "§cYour Vault Is Empty", italic: false, color: "white"},lore=[{text: "", italic: false, color: "white"},{text: "§6§l┃ No matching rewards", italic: false, color: "white"},{text: "§6┃ §7Try another filter or earn", italic: false, color: "white"},{text: "§6┃ §7rewards through skills, tasks, and", italic: false, color: "white"},{text: "§6┃ §7crates.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

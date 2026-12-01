@@ -1,2 +1,2 @@
 # prodige_skills::crate_common_rewards::fill -> §e100 Pts(0)
-item replace entity @s container.0 with gold_nugget[custom_name={text: "§e100 Pts", italic: false, color: "white"},lore=[{text: "§eReward chance: §724.73%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.0 with gold_nugget[custom_name={text: "§e100 Pts", italic: false, color: "white"},lore=[{text: "§eReward chance: §732.85%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.32_golden_carrots 1
-scoreboard players add @p prodige_skills.reward.pending.64_redstone 1
-scoreboard players add @p prodige_skills.player.pts 200
-scoreboard players add @p prodige_skills.reward.pending.4_iron_ingot 1
+scoreboard players add @p prodige_skills.reward.pending.8_enchanted_golden_apple 1
+scoreboard players add @p prodige_skills.reward.pending.16_diamond 1
+scoreboard players add @p prodige_skills.player.pts 400
+scoreboard players add @p prodige_skills.reward.pending.1_netherite_scrap 1
 scoreboard players add @p prodige_skills.reward.pending.x2_xp_booster_15m 1
 scoreboard players add @p prodige_skills.foraging.achievement 1
 scoreboard players reset @p prodige_skills.foraging.achievement.master_forester_i

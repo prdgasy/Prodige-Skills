@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §b64 Coal(11)
-item replace entity @s container.11 with coal[custom_name={text: "§b64 Coal", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.32%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §f64 Arrows(11)
+item replace entity @s container.11 with arrow[custom_name={text: "§f64 Arrows", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.41%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

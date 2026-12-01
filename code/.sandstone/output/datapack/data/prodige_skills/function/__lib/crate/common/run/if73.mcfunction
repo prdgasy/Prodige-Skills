@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §b8 Coal§e!"
-give @p coal 8
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §f8 Arrows§e!"
+give @p arrow 8

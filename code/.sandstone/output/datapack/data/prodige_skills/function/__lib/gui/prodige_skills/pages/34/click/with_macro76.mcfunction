@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> Foraging §bVeteran($(macro_arg_3480))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3480)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro76/execute_unless
+# prodige_skills::titles::click::macro -> Foraging §bVeteran($(macro_arg_3460))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3460)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro76/execute_unless

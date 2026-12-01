@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §b8 Netherite Scrap(5)
-item replace entity @s container.5 with netherite_scrap[custom_name={text: "§b8 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.22%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §f8 Enchanted Golden Apple(5)
+item replace entity @s container.5 with enchanted_golden_apple[custom_name={text: "§f8 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.14%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

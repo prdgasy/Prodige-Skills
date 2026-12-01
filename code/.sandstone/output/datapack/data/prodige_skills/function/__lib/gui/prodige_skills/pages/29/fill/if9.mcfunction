@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §b64 Cooked Porkchop(8)
-item replace entity @s container.8 with cooked_porkchop[custom_name={text: "§b64 Cooked Porkchop", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.21%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §f32 Golden Carrots(8)
+item replace entity @s container.8 with golden_carrot[custom_name={text: "§f32 Golden Carrots", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.41%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

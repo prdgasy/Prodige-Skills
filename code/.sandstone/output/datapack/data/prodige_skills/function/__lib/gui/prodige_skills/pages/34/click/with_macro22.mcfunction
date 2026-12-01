@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §8Cave Cartographer($(macro_arg_3264))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3264)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro22/execute_unless
+# prodige_skills::titles::click::macro -> §8Cave Cartographer($(macro_arg_3244))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3244)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro22/execute_unless

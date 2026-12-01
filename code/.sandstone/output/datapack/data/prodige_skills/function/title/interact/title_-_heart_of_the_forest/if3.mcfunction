@@ -68,4 +68,4 @@ tag @p remove prodige_skills.title.equipped.title_-_excavating_champion
 tag @p remove prodige_skills.title.equipped.title_-_excavating_master
 team join titel_title_-_heart_of_the_forest @p
 tag @p add prodige_skills.title.equipped.title_-_heart_of_the_forest
-tellraw @p "§e[Prodige Skill] §8• §eYou are now displaying §aTitle §8- §aHeart of the Forest§e."
+tellraw @p "§e[Prodige Skill] §8• §eYou are now displaying §aHeart of the Forest§e."

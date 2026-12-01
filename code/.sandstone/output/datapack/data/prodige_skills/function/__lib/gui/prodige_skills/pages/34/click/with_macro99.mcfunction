@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dEternal Harvest($(macro_arg_3572))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3572)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro99/execute_unless
+# prodige_skills::titles::click::macro -> §dEternal Harvest($(macro_arg_3552))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3552)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro99/execute_unless

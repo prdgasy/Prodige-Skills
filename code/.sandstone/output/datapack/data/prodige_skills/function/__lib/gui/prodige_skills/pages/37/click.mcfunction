@@ -1,6 +1,6 @@
 scoreboard players set anon_cnoL-r-9_39 __sandstone 0
-scoreboard players set anon_cnoL-r-9_7215 __sandstone 0
-scoreboard players set anon_cnoL-r-9_7216 __sandstone 0
+scoreboard players set anon_cnoL-r-9_7150 __sandstone 0
+scoreboard players set anon_cnoL-r-9_7151 __sandstone 0
 execute if score @s prodige_skills.menu.rewards.filter matches 0 if score @p prodige_skills.reward.pending.common_crate_key matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if/if
 execute if score @s prodige_skills.menu.rewards.filter matches 2 if score @p prodige_skills.reward.pending.common_crate_key matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if2/if
 execute if score @s prodige_skills.menu.rewards.filter matches 0 if score @p prodige_skills.reward.pending.rare_crate_key matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if3/if
@@ -179,129 +179,126 @@ execute if score @s prodige_skills.menu.rewards.filter matches 0 if score @p pro
 execute if score @s prodige_skills.menu.rewards.filter matches 1 if score @p prodige_skills.reward.pending.x4_xp_booster_120m matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if176/if
 execute if score @s prodige_skills.menu.rewards.filter matches 0 if score @p prodige_skills.reward.pending.x4_pts_booster_120m matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if177/if
 execute if score @s prodige_skills.menu.rewards.filter matches 1 if score @p prodige_skills.reward.pending.x4_pts_booster_120m matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if178/if
-scoreboard players set anon_cnoL-r-9_7573 __sandstone 0
-execute if score anon_cnoL-r-9_7216 __sandstone matches 19.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if179
-data modify storage __sandstone:variable anon_cnoL-r-9_2875 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_2876 set value '§ePrevious'
+scoreboard players set anon_cnoL-r-9_7508 __sandstone 0
+execute if score anon_cnoL-r-9_7151 __sandstone matches 19.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if179
+data modify storage __sandstone:variable anon_cnoL-r-9_2904 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_2905 set value '§ePrevious'
 execute if score @s prodige_skills.menu.rewards.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if180
-# prodige_skills::vault::click -> $(macro_arg_5760)(25)
+# prodige_skills::vault::click -> $(macro_arg_5739)(25)
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:25b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if181/if
-data modify storage __sandstone:variable anon_cnoL-r-9_2877 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_2878 set value '§eNext'
-execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7573 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if182
-# prodige_skills::vault::click -> $(macro_arg_5762)(26)
+data modify storage __sandstone:variable anon_cnoL-r-9_2906 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_2907 set value '§eNext'
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7508 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if182
+# prodige_skills::vault::click -> $(macro_arg_5741)(26)
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:26b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if183/if
-execute if score anon_cnoL-r-9_7215 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if184
-data modify storage __sandstone:variable anon_cnoL-r-9_2879 set value 'All rewards'
-data modify storage __sandstone:variable anon_cnoL-r-9_2880 set value 'ender_chest'
-scoreboard players set anon_cnoL-r-9_7576 __sandstone 0
+execute if score anon_cnoL-r-9_7150 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if184
+data modify storage __sandstone:variable anon_cnoL-r-9_2908 set value 'All rewards'
+data modify storage __sandstone:variable anon_cnoL-r-9_2909 set value 'ender_chest'
+scoreboard players set anon_cnoL-r-9_7511 __sandstone 0
 execute if score @s prodige_skills.menu.rewards.filter matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if185
 execute if score @s prodige_skills.menu.rewards.filter matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if186
 execute if score @s prodige_skills.menu.rewards.filter matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if187
 execute if score @s prodige_skills.menu.rewards.filter matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if188
-execute if score @s prodige_skills.menu.rewards.filter matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if189
-data modify storage __sandstone:variable anon_cnoL-r-9_2881 set value '§7'
-execute if score @s prodige_skills.menu.rewards.filter matches 0 run data modify storage __sandstone:variable anon_cnoL-r-9_2881 set value '§b'
-data modify storage __sandstone:variable anon_cnoL-r-9_2882 set value '§7'
-execute if score @s prodige_skills.menu.rewards.filter matches 1 run data modify storage __sandstone:variable anon_cnoL-r-9_2882 set value '§b'
-data modify storage __sandstone:variable anon_cnoL-r-9_2883 set value '§7'
-execute if score @s prodige_skills.menu.rewards.filter matches 2 run data modify storage __sandstone:variable anon_cnoL-r-9_2883 set value '§b'
-data modify storage __sandstone:variable anon_cnoL-r-9_2884 set value '§7'
-execute if score @s prodige_skills.menu.rewards.filter matches 3 run data modify storage __sandstone:variable anon_cnoL-r-9_2884 set value '§b'
-data modify storage __sandstone:variable anon_cnoL-r-9_2885 set value '§7'
-execute if score @s prodige_skills.menu.rewards.filter matches 4 run data modify storage __sandstone:variable anon_cnoL-r-9_2885 set value '§b'
-execute if score @p prodige_skills.reward.pending.common_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.common_crate_key
-execute if score @p prodige_skills.reward.pending.rare_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.rare_crate_key
-execute if score @p prodige_skills.reward.pending.epic_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.epic_crate_key
-execute if score @p prodige_skills.reward.pending.legendary_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.legendary_crate_key
-execute if score @p prodige_skills.reward.pending.mythic_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.mythic_crate_key
-execute if score @p prodige_skills.reward.pending.8_cooked_beef matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_cooked_beef
-execute if score @p prodige_skills.reward.pending.16_cooked_beef matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_cooked_beef
-execute if score @p prodige_skills.reward.pending.32_cooked_beef matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_cooked_beef
-execute if score @p prodige_skills.reward.pending.64_cooked_beef matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_cooked_beef
-execute if score @p prodige_skills.reward.pending.8_bread matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_bread
-execute if score @p prodige_skills.reward.pending.16_bread matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_bread
-execute if score @p prodige_skills.reward.pending.32_bread matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_bread
-execute if score @p prodige_skills.reward.pending.64_bread matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_bread
-execute if score @p prodige_skills.reward.pending.8_cooked_porkchop matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_cooked_porkchop
-execute if score @p prodige_skills.reward.pending.16_cooked_porkchop matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_cooked_porkchop
-execute if score @p prodige_skills.reward.pending.32_cooked_porkchop matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_cooked_porkchop
-execute if score @p prodige_skills.reward.pending.64_cooked_porkchop matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_cooked_porkchop
-execute if score @p prodige_skills.reward.pending.4_golden_carrots matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_golden_carrots
-execute if score @p prodige_skills.reward.pending.8_golden_carrots matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_golden_carrots
-execute if score @p prodige_skills.reward.pending.16_golden_carrots matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_golden_carrots
-execute if score @p prodige_skills.reward.pending.32_golden_carrots matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_golden_carrots
-execute if score @p prodige_skills.reward.pending.8_oak_logs matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_oak_logs
-execute if score @p prodige_skills.reward.pending.16_oak_logs matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_oak_logs
-execute if score @p prodige_skills.reward.pending.32_oak_logs matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_oak_logs
-execute if score @p prodige_skills.reward.pending.64_oak_logs matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_oak_logs
-execute if score @p prodige_skills.reward.pending.8_coal matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_coal
-execute if score @p prodige_skills.reward.pending.16_coal matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_coal
-execute if score @p prodige_skills.reward.pending.32_coal matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_coal
-execute if score @p prodige_skills.reward.pending.64_coal matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_coal
-execute if score @p prodige_skills.reward.pending.8_arrows matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_arrows
-execute if score @p prodige_skills.reward.pending.16_arrows matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_arrows
-execute if score @p prodige_skills.reward.pending.32_arrows matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_arrows
-execute if score @p prodige_skills.reward.pending.64_arrows matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_arrows
-execute if score @p prodige_skills.reward.pending.4_iron_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_iron_ingot
-execute if score @p prodige_skills.reward.pending.8_iron_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_iron_ingot
-execute if score @p prodige_skills.reward.pending.16_iron_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_iron_ingot
-execute if score @p prodige_skills.reward.pending.32_iron_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_iron_ingot
-execute if score @p prodige_skills.reward.pending.8_redstone matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_redstone
-execute if score @p prodige_skills.reward.pending.16_redstone matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_redstone
-execute if score @p prodige_skills.reward.pending.32_redstone matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_redstone
-execute if score @p prodige_skills.reward.pending.64_redstone matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_redstone
-execute if score @p prodige_skills.reward.pending.8_lapis_lazuli matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_lapis_lazuli
-execute if score @p prodige_skills.reward.pending.16_lapis_lazuli matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_lapis_lazuli
-execute if score @p prodige_skills.reward.pending.32_lapis_lazuli matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_lapis_lazuli
-execute if score @p prodige_skills.reward.pending.64_lapis_lazuli matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_lapis_lazuli
-execute if score @p prodige_skills.reward.pending.8_experience_bottles matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_experience_bottles
-execute if score @p prodige_skills.reward.pending.16_experience_bottles matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_experience_bottles
-execute if score @p prodige_skills.reward.pending.32_experience_bottles matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_experience_bottles
-execute if score @p prodige_skills.reward.pending.64_experience_bottles matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.64_experience_bottles
-execute if score @p prodige_skills.reward.pending.4_gold_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_gold_ingot
-execute if score @p prodige_skills.reward.pending.8_gold_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_gold_ingot
-execute if score @p prodige_skills.reward.pending.16_gold_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_gold_ingot
-execute if score @p prodige_skills.reward.pending.32_gold_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_gold_ingot
-execute if score @p prodige_skills.reward.pending.4_obsidian matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_obsidian
-execute if score @p prodige_skills.reward.pending.8_obsidian matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_obsidian
-execute if score @p prodige_skills.reward.pending.16_obsidian matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_obsidian
-execute if score @p prodige_skills.reward.pending.32_obsidian matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_obsidian
-execute if score @p prodige_skills.reward.pending.4_emerald matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_emerald
-execute if score @p prodige_skills.reward.pending.8_emerald matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_emerald
-execute if score @p prodige_skills.reward.pending.16_emerald matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_emerald
-execute if score @p prodige_skills.reward.pending.32_emerald matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.32_emerald
-execute if score @p prodige_skills.reward.pending.2_diamond matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.2_diamond
-execute if score @p prodige_skills.reward.pending.4_diamond matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_diamond
-execute if score @p prodige_skills.reward.pending.8_diamond matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_diamond
-execute if score @p prodige_skills.reward.pending.16_diamond matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.16_diamond
-execute if score @p prodige_skills.reward.pending.1_ender_pearl matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.1_ender_pearl
-execute if score @p prodige_skills.reward.pending.2_ender_pearl matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.2_ender_pearl
-execute if score @p prodige_skills.reward.pending.4_ender_pearl matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_ender_pearl
-execute if score @p prodige_skills.reward.pending.8_ender_pearl matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_ender_pearl
-execute if score @p prodige_skills.reward.pending.1_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.1_golden_apple
-execute if score @p prodige_skills.reward.pending.2_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.2_golden_apple
-execute if score @p prodige_skills.reward.pending.4_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_golden_apple
-execute if score @p prodige_skills.reward.pending.8_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_golden_apple
-execute if score @p prodige_skills.reward.pending.1_netherite_scrap matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.1_netherite_scrap
-execute if score @p prodige_skills.reward.pending.2_netherite_scrap matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.2_netherite_scrap
-execute if score @p prodige_skills.reward.pending.4_netherite_scrap matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_netherite_scrap
-execute if score @p prodige_skills.reward.pending.8_netherite_scrap matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_netherite_scrap
-execute if score @p prodige_skills.reward.pending.1_enchanted_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.1_enchanted_golden_apple
-execute if score @p prodige_skills.reward.pending.2_enchanted_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.2_enchanted_golden_apple
-execute if score @p prodige_skills.reward.pending.4_enchanted_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.4_enchanted_golden_apple
-execute if score @p prodige_skills.reward.pending.8_enchanted_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.8_enchanted_golden_apple
-execute if score @p prodige_skills.reward.pending.x2_xp_booster_15m matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.x2_xp_booster_15m
-execute if score @p prodige_skills.reward.pending.x2_pts_booster_15m matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.x2_pts_booster_15m
-execute if score @p prodige_skills.reward.pending.x3_pts_booster_30m matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.x3_pts_booster_30m
-execute if score @p prodige_skills.reward.pending.x3_xp_booster_30m matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.x3_xp_booster_30m
-execute if score @p prodige_skills.reward.pending.x4_xp_booster_60m matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.x4_xp_booster_60m
-execute if score @p prodige_skills.reward.pending.x4_pts_booster_60m matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.x4_pts_booster_60m
-execute if score @p prodige_skills.reward.pending.x4_xp_booster_120m matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.x4_xp_booster_120m
-execute if score @p prodige_skills.reward.pending.x4_pts_booster_120m matches 1.. run scoreboard players operation anon_cnoL-r-9_7576 __sandstone += @p prodige_skills.reward.pending.x4_pts_booster_120m
-# prodige_skills::vault::click -> §eFilter: §f$(macro_arg_5771)(22)
-execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:22b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if284/if
-# prodige_skills::vault::click -> §a§lClaim Available(23)
-execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:23b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if285/if
+data modify storage __sandstone:variable anon_cnoL-r-9_2910 set value '§7'
+execute if score @s prodige_skills.menu.rewards.filter matches 0 run data modify storage __sandstone:variable anon_cnoL-r-9_2910 set value '§b'
+data modify storage __sandstone:variable anon_cnoL-r-9_2911 set value '§7'
+execute if score @s prodige_skills.menu.rewards.filter matches 1 run data modify storage __sandstone:variable anon_cnoL-r-9_2911 set value '§b'
+data modify storage __sandstone:variable anon_cnoL-r-9_2912 set value '§7'
+execute if score @s prodige_skills.menu.rewards.filter matches 2 run data modify storage __sandstone:variable anon_cnoL-r-9_2912 set value '§b'
+data modify storage __sandstone:variable anon_cnoL-r-9_2913 set value '§7'
+execute if score @s prodige_skills.menu.rewards.filter matches 3 run data modify storage __sandstone:variable anon_cnoL-r-9_2913 set value '§b'
+execute if score @p prodige_skills.reward.pending.common_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.common_crate_key
+execute if score @p prodige_skills.reward.pending.rare_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.rare_crate_key
+execute if score @p prodige_skills.reward.pending.epic_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.epic_crate_key
+execute if score @p prodige_skills.reward.pending.legendary_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.legendary_crate_key
+execute if score @p prodige_skills.reward.pending.mythic_crate_key matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.mythic_crate_key
+execute if score @p prodige_skills.reward.pending.8_cooked_beef matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_cooked_beef
+execute if score @p prodige_skills.reward.pending.16_cooked_beef matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_cooked_beef
+execute if score @p prodige_skills.reward.pending.32_cooked_beef matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_cooked_beef
+execute if score @p prodige_skills.reward.pending.64_cooked_beef matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_cooked_beef
+execute if score @p prodige_skills.reward.pending.8_bread matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_bread
+execute if score @p prodige_skills.reward.pending.16_bread matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_bread
+execute if score @p prodige_skills.reward.pending.32_bread matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_bread
+execute if score @p prodige_skills.reward.pending.64_bread matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_bread
+execute if score @p prodige_skills.reward.pending.8_cooked_porkchop matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_cooked_porkchop
+execute if score @p prodige_skills.reward.pending.16_cooked_porkchop matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_cooked_porkchop
+execute if score @p prodige_skills.reward.pending.32_cooked_porkchop matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_cooked_porkchop
+execute if score @p prodige_skills.reward.pending.64_cooked_porkchop matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_cooked_porkchop
+execute if score @p prodige_skills.reward.pending.4_golden_carrots matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_golden_carrots
+execute if score @p prodige_skills.reward.pending.8_golden_carrots matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_golden_carrots
+execute if score @p prodige_skills.reward.pending.16_golden_carrots matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_golden_carrots
+execute if score @p prodige_skills.reward.pending.32_golden_carrots matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_golden_carrots
+execute if score @p prodige_skills.reward.pending.8_oak_logs matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_oak_logs
+execute if score @p prodige_skills.reward.pending.16_oak_logs matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_oak_logs
+execute if score @p prodige_skills.reward.pending.32_oak_logs matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_oak_logs
+execute if score @p prodige_skills.reward.pending.64_oak_logs matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_oak_logs
+execute if score @p prodige_skills.reward.pending.8_coal matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_coal
+execute if score @p prodige_skills.reward.pending.16_coal matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_coal
+execute if score @p prodige_skills.reward.pending.32_coal matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_coal
+execute if score @p prodige_skills.reward.pending.64_coal matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_coal
+execute if score @p prodige_skills.reward.pending.8_arrows matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_arrows
+execute if score @p prodige_skills.reward.pending.16_arrows matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_arrows
+execute if score @p prodige_skills.reward.pending.32_arrows matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_arrows
+execute if score @p prodige_skills.reward.pending.64_arrows matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_arrows
+execute if score @p prodige_skills.reward.pending.4_iron_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_iron_ingot
+execute if score @p prodige_skills.reward.pending.8_iron_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_iron_ingot
+execute if score @p prodige_skills.reward.pending.16_iron_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_iron_ingot
+execute if score @p prodige_skills.reward.pending.32_iron_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_iron_ingot
+execute if score @p prodige_skills.reward.pending.8_redstone matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_redstone
+execute if score @p prodige_skills.reward.pending.16_redstone matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_redstone
+execute if score @p prodige_skills.reward.pending.32_redstone matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_redstone
+execute if score @p prodige_skills.reward.pending.64_redstone matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_redstone
+execute if score @p prodige_skills.reward.pending.8_lapis_lazuli matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_lapis_lazuli
+execute if score @p prodige_skills.reward.pending.16_lapis_lazuli matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_lapis_lazuli
+execute if score @p prodige_skills.reward.pending.32_lapis_lazuli matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_lapis_lazuli
+execute if score @p prodige_skills.reward.pending.64_lapis_lazuli matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_lapis_lazuli
+execute if score @p prodige_skills.reward.pending.8_experience_bottles matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_experience_bottles
+execute if score @p prodige_skills.reward.pending.16_experience_bottles matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_experience_bottles
+execute if score @p prodige_skills.reward.pending.32_experience_bottles matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_experience_bottles
+execute if score @p prodige_skills.reward.pending.64_experience_bottles matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.64_experience_bottles
+execute if score @p prodige_skills.reward.pending.4_gold_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_gold_ingot
+execute if score @p prodige_skills.reward.pending.8_gold_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_gold_ingot
+execute if score @p prodige_skills.reward.pending.16_gold_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_gold_ingot
+execute if score @p prodige_skills.reward.pending.32_gold_ingot matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_gold_ingot
+execute if score @p prodige_skills.reward.pending.4_obsidian matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_obsidian
+execute if score @p prodige_skills.reward.pending.8_obsidian matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_obsidian
+execute if score @p prodige_skills.reward.pending.16_obsidian matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_obsidian
+execute if score @p prodige_skills.reward.pending.32_obsidian matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_obsidian
+execute if score @p prodige_skills.reward.pending.4_emerald matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_emerald
+execute if score @p prodige_skills.reward.pending.8_emerald matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_emerald
+execute if score @p prodige_skills.reward.pending.16_emerald matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_emerald
+execute if score @p prodige_skills.reward.pending.32_emerald matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.32_emerald
+execute if score @p prodige_skills.reward.pending.2_diamond matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.2_diamond
+execute if score @p prodige_skills.reward.pending.4_diamond matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_diamond
+execute if score @p prodige_skills.reward.pending.8_diamond matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_diamond
+execute if score @p prodige_skills.reward.pending.16_diamond matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.16_diamond
+execute if score @p prodige_skills.reward.pending.1_ender_pearl matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.1_ender_pearl
+execute if score @p prodige_skills.reward.pending.2_ender_pearl matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.2_ender_pearl
+execute if score @p prodige_skills.reward.pending.4_ender_pearl matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_ender_pearl
+execute if score @p prodige_skills.reward.pending.8_ender_pearl matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_ender_pearl
+execute if score @p prodige_skills.reward.pending.1_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.1_golden_apple
+execute if score @p prodige_skills.reward.pending.2_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.2_golden_apple
+execute if score @p prodige_skills.reward.pending.4_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_golden_apple
+execute if score @p prodige_skills.reward.pending.8_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_golden_apple
+execute if score @p prodige_skills.reward.pending.1_netherite_scrap matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.1_netherite_scrap
+execute if score @p prodige_skills.reward.pending.2_netherite_scrap matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.2_netherite_scrap
+execute if score @p prodige_skills.reward.pending.4_netherite_scrap matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_netherite_scrap
+execute if score @p prodige_skills.reward.pending.8_netherite_scrap matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_netherite_scrap
+execute if score @p prodige_skills.reward.pending.1_enchanted_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.1_enchanted_golden_apple
+execute if score @p prodige_skills.reward.pending.2_enchanted_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.2_enchanted_golden_apple
+execute if score @p prodige_skills.reward.pending.4_enchanted_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.4_enchanted_golden_apple
+execute if score @p prodige_skills.reward.pending.8_enchanted_golden_apple matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.8_enchanted_golden_apple
+execute if score @p prodige_skills.reward.pending.x2_xp_booster_15m matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.x2_xp_booster_15m
+execute if score @p prodige_skills.reward.pending.x2_pts_booster_15m matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.x2_pts_booster_15m
+execute if score @p prodige_skills.reward.pending.x3_pts_booster_30m matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.x3_pts_booster_30m
+execute if score @p prodige_skills.reward.pending.x3_xp_booster_30m matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.x3_xp_booster_30m
+execute if score @p prodige_skills.reward.pending.x4_xp_booster_60m matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.x4_xp_booster_60m
+execute if score @p prodige_skills.reward.pending.x4_pts_booster_60m matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.x4_pts_booster_60m
+execute if score @p prodige_skills.reward.pending.x4_xp_booster_120m matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.x4_xp_booster_120m
+execute if score @p prodige_skills.reward.pending.x4_pts_booster_120m matches 1.. run scoreboard players operation anon_cnoL-r-9_7511 __sandstone += @p prodige_skills.reward.pending.x4_pts_booster_120m
+# prodige_skills::vault::click -> §eFilter: §f$(macro_arg_5749)(22)
+execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:22b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if282/if
+# prodige_skills::vault::click -> §aClaim Available(23)
+execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:23b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if283/if
 # prodige_skills::vault::click -> §cBack(18)
-execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if286/if
+execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if284/if

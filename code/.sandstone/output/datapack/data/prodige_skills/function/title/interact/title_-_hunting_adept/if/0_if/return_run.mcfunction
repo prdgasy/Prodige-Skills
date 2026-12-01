@@ -1,3 +1,3 @@
 team leave @p
 tag @p remove prodige_skills.title.equipped.title_-_hunting_adept
-tellraw @p "§e[Prodige Skill] §8• §eThe title §aTitle §8- Hunting §aAdept §eis no longer displayed."
+tellraw @p "§e[Prodige Skill] §8• §eThe title Hunting §aAdept §eis no longer displayed."

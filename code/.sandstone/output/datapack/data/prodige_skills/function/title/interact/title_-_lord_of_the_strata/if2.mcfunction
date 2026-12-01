@@ -68,4 +68,4 @@ tag @p remove prodige_skills.title.equipped.title_-_excavating_champion
 tag @p remove prodige_skills.title.equipped.title_-_excavating_master
 team join titel_title_-_lord_of_the_strata @p
 tag @p add prodige_skills.title.equipped.title_-_lord_of_the_strata
-tellraw @p "§e[Prodige Skill] §8• §eYou are now displaying §aTitle §8- §6Lord of the Strata§e."
+tellraw @p "§e[Prodige Skill] §8• §eYou are now displaying §6Lord of the Strata§e."

@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §bx4 Xp Booster §8(60m)(2)
-item replace entity @s container.2 with experience_bottle[custom_name={text: "§bx4 Xp Booster §8(60m)", italic: false, color: "white"},lore=[{text: "§eReward chance: §710.98%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §6x4 Pts Booster §8(60m)(2)
+item replace entity @s container.2 with gold_ingot[custom_name={text: "§6x4 Pts Booster §8(60m)", italic: false, color: "white"},lore=[{text: "§eReward chance: §714.06%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

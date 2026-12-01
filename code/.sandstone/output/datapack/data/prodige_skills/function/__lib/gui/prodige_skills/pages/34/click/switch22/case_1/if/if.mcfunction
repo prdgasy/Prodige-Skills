@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_5708 __sandstone = anon_cnoL-r-9_5583 __sandstone
-scoreboard players operation anon_cnoL-r-9_5708 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2228 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2229 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.heart_of_the_forest] run data modify storage __sandstone:variable anon_cnoL-r-9_2228 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_heart_of_the_forest] run data modify storage __sandstone:variable anon_cnoL-r-9_2229 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2230 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.heart_of_the_forest] run data modify storage __sandstone:variable anon_cnoL-r-9_2230 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_heart_of_the_forest] run data modify storage __sandstone:variable anon_cnoL-r-9_2230 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §aHeart of the Forest($(macro_arg_3424))
+scoreboard players operation anon_cnoL-r-9_5643 __sandstone = anon_cnoL-r-9_5518 __sandstone
+scoreboard players operation anon_cnoL-r-9_5643 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2258 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2259 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.heart_of_the_forest] run data modify storage __sandstone:variable anon_cnoL-r-9_2258 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_heart_of_the_forest] run data modify storage __sandstone:variable anon_cnoL-r-9_2259 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2260 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.heart_of_the_forest] run data modify storage __sandstone:variable anon_cnoL-r-9_2260 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_heart_of_the_forest] run data modify storage __sandstone:variable anon_cnoL-r-9_2260 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §aHeart of the Forest($(macro_arg_3404))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch22/case_1/if/if/if5
-scoreboard players add anon_cnoL-r-9_5584 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5519 __sandstone 1

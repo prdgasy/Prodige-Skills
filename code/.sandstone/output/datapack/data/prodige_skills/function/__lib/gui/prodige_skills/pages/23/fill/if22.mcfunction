@@ -1,2 +1,2 @@
-# prodige_skills::crate_common_rewards::fill -> §b1 Ender Pearl(3)
-item replace entity @s container.3 with ender_pearl[custom_name={text: "§b1 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.4%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_rewards::fill -> §f1 Golden Apple(3)
+item replace entity @s container.3 with golden_apple[custom_name={text: "§f1 Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.53%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §b32 Redstone(15)
-item replace entity @s container.15 with redstone[custom_name={text: "§b32 Redstone", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.98%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §f32 Lapis Lazuli(15)
+item replace entity @s container.15 with lapis_lazuli[custom_name={text: "§f32 Lapis Lazuli", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.11%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

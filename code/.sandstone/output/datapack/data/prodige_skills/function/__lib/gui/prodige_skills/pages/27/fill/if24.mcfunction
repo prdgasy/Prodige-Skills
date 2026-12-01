@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §b4 Golden Apple(5)
-item replace entity @s container.5 with golden_apple[custom_name={text: "§b4 Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.43%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §f4 Netherite Scrap(5)
+item replace entity @s container.5 with netherite_scrap[custom_name={text: "§f4 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.28%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

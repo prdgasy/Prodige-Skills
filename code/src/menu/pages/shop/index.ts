@@ -21,7 +21,6 @@ export class Shop {
   public static init(g: Gui, p: Page) {
     Mask.mainLayered(p);
     p.add(
-      this.header(),
       this.boosters(g),
       this.crates(g),
       this.titles(g)
@@ -31,29 +30,12 @@ export class Shop {
     return p;
   }
 
-  private static header() {
-    return new Button(
-      "nether_star",
-      4,
-      "§a§lWelcome to the Shop",
-      [
-        "§a§l┃ Welcome to the Shop",
-        ...Text.wrap("Spend skill points on temporary XP or point boosts, crate keys, useful resources, and collectible titles.", "§a┃ §7"),
-        "",
-        "§a§l┃ Shop Categories",
-        "§a┃ §8• §bBoosters",
-        "§a┃ §8• §5Crates",
-        "§a┃ §8• §dTitles",
-        "",
-        "§8Click a category below to explore its offers!"
-      ]
-    );
-  }
+
 
   private static boosters(g: Gui) {
     return new Button(
       "experience_bottle",
-      12,
+      11,
       "§bBoosters",
       [
         '§b§l┃ Accelerate Progress',
@@ -68,11 +50,11 @@ export class Shop {
   private static crates(g: Gui) {
     return new Button(
       "ender_chest",
-      14,
+      13,
       "§5Crates",
       [
         '§5§l┃ Rewards & Surprises',
-        ...Text.wrap('Buy matching keys for several rolls of points, skill XP, boosters, and resources.', '§5┃ §7'),
+        ...Text.wrap('Open crates for points, boosters, keys, and resources.', '§5┃ §7'),
         '',
         '§eClick to browse the crates!'
       ],
@@ -83,7 +65,7 @@ export class Shop {
   private static titles(g: Gui) {
     return new Button(
       "name_tag",
-      16,
+      15,
       "§aTitles",
       [
         '§a§l┃ Make Your Mark',

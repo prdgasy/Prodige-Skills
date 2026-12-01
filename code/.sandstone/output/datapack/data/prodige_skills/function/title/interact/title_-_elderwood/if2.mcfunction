@@ -68,4 +68,4 @@ tag @p remove prodige_skills.title.equipped.title_-_excavating_champion
 tag @p remove prodige_skills.title.equipped.title_-_excavating_master
 team join titel_title_-_elderwood @p
 tag @p add prodige_skills.title.equipped.title_-_elderwood
-tellraw @p "§e[Prodige Skill] §8• §eYou are now displaying §aTitle §8- §dElderwood§e."
+tellraw @p "§e[Prodige Skill] §8• §eYou are now displaying §dElderwood§e."

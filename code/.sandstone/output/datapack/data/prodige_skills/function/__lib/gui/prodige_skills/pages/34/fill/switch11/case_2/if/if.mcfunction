@@ -1,16 +1,16 @@
-scoreboard players operation anon_cnoL-r-9_5238 __sandstone = anon_cnoL-r-9_5177 __sandstone
-scoreboard players operation anon_cnoL-r-9_5238 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_1512 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_1513 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_1512 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_1513 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_1514 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_1514 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_1514 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::fill -> §bDiamond Crown($(macro_arg_2475))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2475 int 1 run scoreboard players get anon_cnoL-r-9_5238 __sandstone
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2476 set from storage __sandstone:variable anon_cnoL-r-9_1512
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2477 set from storage __sandstone:variable anon_cnoL-r-9_1513
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2478 set from storage __sandstone:variable anon_cnoL-r-9_1514
+scoreboard players operation anon_cnoL-r-9_5173 __sandstone = anon_cnoL-r-9_5112 __sandstone
+scoreboard players operation anon_cnoL-r-9_5173 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_1542 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1543 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_1542 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_1543 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1544 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_1544 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_diamond_crown] run data modify storage __sandstone:variable anon_cnoL-r-9_1544 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::fill -> §bDiamond Crown($(macro_arg_2455))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2455 int 1 run scoreboard players get anon_cnoL-r-9_5173 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2456 set from storage __sandstone:variable anon_cnoL-r-9_1542
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2457 set from storage __sandstone:variable anon_cnoL-r-9_1543
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_2458 set from storage __sandstone:variable anon_cnoL-r-9_1544
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/with_macro33 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_5178 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5113 __sandstone 1

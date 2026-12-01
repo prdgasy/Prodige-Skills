@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §b8 Diamond(3)
-item replace entity @s container.3 with diamond[custom_name={text: "§b8 Diamond", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.54%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §f4 Ender Pearl(3)
+item replace entity @s container.3 with ender_pearl[custom_name={text: "§f4 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.55%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

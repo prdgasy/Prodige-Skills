@@ -14,8 +14,7 @@ export class Abilities {
   }
 
   public static init(g: Gui, p: Page, s: Skill) {
-    p.add(() => Mask.layered(p, "black_stained_glass_pane", "gray_stained_glass_pane"));
-
+    Mask.mainLayered(p);
     p.add(() => {
       const a = s.ability;
       if (a) {
@@ -31,19 +30,9 @@ export class Abilities {
 
 
   private static perk(a: Ability) {
-    const tier = Roman.get(a.tier);
-
-    // (tier - 1) * 2.5  et  tier * 2.5  -> calcul en dixièmes (x25 puis /10 et %10)
-    const prev = a.tier['-'](1)['*'](25);
-    const cur = a.tier['*'](25);
-
-    const prevWhole = prev['/'](10);
-    const prevDec = prev['%'](10);
-    const curWhole = cur['/'](10);
-    const curDec = cur['%'](10);
-
-    return $`§4§l${a.name} §8[§4§l${tier}§8] • ${prevWhole}.${prevDec}%»§4${curWhole}.${curDec}%`;
+    return $`§4§l${a.name} §8[${Roman.get(a.tier)}»§4§l${Roman.get(a.tier['+'](1))}§8] • ${a.buff.show()}%»§4§l${a.buff['+'](2.5).show()}%`;
   }
+
   private static unlocked(p: Page, s: Skill, a: Ability) {
     const status = DataVariable('§a§lENABLED');
     const icon = DataVariable('amethyst_cluster');
@@ -65,14 +54,11 @@ export class Abilities {
       $(icon), 13,
       $`§4§l${a.name} §8[§4§l${tier}§8] §8• ${status}`,
       [
-        '§d§l┃ ABILITY',
-        ...Text.wrap(a.description, '§d┃ §7'),
+        '§4§l┃ Description',
+        ...Text.wrap(a.description, '§4┃ §7'),
         '',
-        '§f§lCurrent Perk:',
+        '§f§lNext Tier:',
         $` §8• ${this.perk(a)}`,
-        '',
-        '§f§lProgression:',
-        $` §8• §7Next tier: ${nextTier}`,
         '',
         '§eClick to toggle!'
       ],

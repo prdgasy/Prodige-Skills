@@ -76,36 +76,35 @@ execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function
 execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if22
 execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if23
 execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if24
-execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if25
-data modify storage __sandstone:variable anon_cnoL-r-9_1384 set value '§7No Xp Booster active'
-execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if26
-data modify storage __sandstone:variable anon_cnoL-r-9_1386 set value '§7No Pts Booster active'
-execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if27
-# prodige_skills::crate_mythic_rewards::fill -> §aShop §8• §e$(macro_arg_2318) Pts(19)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2318 int 1 run scoreboard players get @p prodige_skills.player.pts
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2319 set from storage __sandstone:variable anon_cnoL-r-9_1384
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2320 set from storage __sandstone:variable anon_cnoL-r-9_1386
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2321 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage __sandstone:variable anon_cnoL-r-9_1414 set value '§7No Xp Booster active'
+execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if25
+data modify storage __sandstone:variable anon_cnoL-r-9_1416 set value '§7No Pts Booster active'
+execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if26
+# prodige_skills::crate_mythic_rewards::fill -> §aShop §8• §e$(macro_arg_2298) Pts(19)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2298 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2299 set from storage __sandstone:variable anon_cnoL-r-9_1414
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2300 set from storage __sandstone:variable anon_cnoL-r-9_1416
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2301 int 1 run scoreboard players get @p prodige_skills.player.pts
 function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards
 # prodige_skills::crate_mythic_rewards::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_rewards::fill -> §5Crates(20)
-item replace entity @s container.20 with ender_chest[custom_name={text: "§5Crates", italic: false, color: "white"},lore=[{text: "§5§l┃ Rewards & Surprises", italic: false, color: "white"},{text: "§5┃ §7Buy a matching key to", italic: false, color: "white"},{text: "§5┃ §7open a crate and win", italic: false, color: "white"},{text: "§5┃ §7points, skill XP, boosters, or", italic: false, color: "white"},{text: "§5┃ §7resources.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to browse the crates!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.20 with ender_chest[custom_name={text: "§5Crates", italic: false, color: "white"},lore=[{text: "§5§l┃ Rewards", italic: false, color: "white"},{text: "§5┃ §7Buy a matching key to", italic: false, color: "white"},{text: "§5┃ §7open a crate and win", italic: false, color: "white"},{text: "§5┃ §7points, boosters, keys, or resources.", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_rewards::fill -> §cMythic Crate Key §8• §e10000 Pts(23)
 item replace entity @s container.23 with tripwire_hook[custom_name={text: "§cMythic Crate Key §8• §e10000 Pts", italic: false, color: "white"},lore=[{text: "§e§l┃ Matching Crate Key", italic: false, color: "white"},{text: "§e┃ §7This key opens: §l§cMythic Crate§7.", italic: false, color: "white"},{text: "§e┃ §7Price: §e10000 Pts", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to buy!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_rewards::fill -> §cMythic Crate §8• §e§lOPEN!(22)
-item replace entity @s container.22 with dragon_egg[custom_name={text: "§cMythic Crate §8• §e§lOPEN!", italic: false, color: "white"},lore=[{text: "§7Uses one matching crate key.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to open!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1388 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1389 set value '§ePrevious'
-execute if score @s prodige_skills.menu.shop.crates.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if28
-# prodige_skills::crate_mythic_rewards::fill -> $(macro_arg_2323)(25)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2322 set from storage __sandstone:variable anon_cnoL-r-9_1388
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2323 set from storage __sandstone:variable anon_cnoL-r-9_1389
+item replace entity @s container.22 with dragon_egg[custom_name={text: "§cMythic Crate §8• §e§lOPEN!", italic: false, color: "white"},lore=[{text: "§7Uses one matching crate key.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to open!", italic: false, color: "white"}],enchantment_glint_override=true,!bundle_contents,custom_data={prodige_skills: 1b}] 1
+data modify storage __sandstone:variable anon_cnoL-r-9_1418 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1419 set value '§ePrevious'
+execute if score @s prodige_skills.menu.shop.crates.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if27
+# prodige_skills::crate_mythic_rewards::fill -> $(macro_arg_2303)(25)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2302 set from storage __sandstone:variable anon_cnoL-r-9_1418
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2303 set from storage __sandstone:variable anon_cnoL-r-9_1419
 function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/with_macro2 with storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards
-data modify storage __sandstone:variable anon_cnoL-r-9_1390 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1391 set value '§eNext'
-execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if29
-# prodige_skills::crate_mythic_rewards::fill -> $(macro_arg_2325)(26)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2324 set from storage __sandstone:variable anon_cnoL-r-9_1390
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2325 set from storage __sandstone:variable anon_cnoL-r-9_1391
+data modify storage __sandstone:variable anon_cnoL-r-9_1420 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1421 set value '§eNext'
+execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if28
+# prodige_skills::crate_mythic_rewards::fill -> $(macro_arg_2305)(26)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2304 set from storage __sandstone:variable anon_cnoL-r-9_1420
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2305 set from storage __sandstone:variable anon_cnoL-r-9_1421
 function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards

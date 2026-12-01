@@ -91,7 +91,7 @@ export class Titles {
       const filterLore = FILTER_NAMES.map((name, index) => {
         const color = DataVariable('§7');
         _.if(this.filter['=='](index), () => color.set('§b'));
-        return $`§d┃ ${color}${name}`;
+        return $`§6┃ ${color}${name}`;
       });
 
       p.emit(new Button(
@@ -99,7 +99,7 @@ export class Titles {
         22,
         `§eFilter: §f${FILTER_NAMES[selectedIndex]}`,
         [
-          '§d§l┃ Title Categories',
+          '§6§l┃ Title Categories',
           ...filterLore,
           '',
           '§eClick to change filter!',

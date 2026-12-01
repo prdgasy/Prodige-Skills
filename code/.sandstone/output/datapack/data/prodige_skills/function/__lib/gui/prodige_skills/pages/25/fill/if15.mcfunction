@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §b8 Iron Ingot(14)
-item replace entity @s container.14 with iron_ingot[custom_name={text: "§b8 Iron Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.09%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_rare_rewards::fill -> §f16 Redstone(14)
+item replace entity @s container.14 with redstone[custom_name={text: "§f16 Redstone", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.25%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

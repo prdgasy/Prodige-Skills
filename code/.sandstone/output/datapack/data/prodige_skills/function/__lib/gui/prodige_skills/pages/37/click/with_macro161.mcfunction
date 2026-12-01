@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§b8 Enchanted Golden Apple §8× §e$(macro_arg_5706)($(macro_arg_5705))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5705)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro161/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§f8 Enchanted Golden Apple §8× §e$(macro_arg_5685)($(macro_arg_5684))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5684)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro161/execute_unless

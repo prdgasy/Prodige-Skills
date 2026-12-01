@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §b64 Oak Logs(10)
-item replace entity @s container.10 with oak_log[custom_name={text: "§b64 Oak Logs", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.33%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §f64 Coal(10)
+item replace entity @s container.10 with coal[custom_name={text: "§f64 Coal", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.71%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

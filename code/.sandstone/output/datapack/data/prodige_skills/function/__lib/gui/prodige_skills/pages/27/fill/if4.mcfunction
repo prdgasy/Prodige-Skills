@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §6x3 Pts Booster §8(30m)(3)
-item replace entity @s container.3 with gold_ingot[custom_name={text: "§6x3 Pts Booster §8(30m)", italic: false, color: "white"},lore=[{text: "§eReward chance: §710.86%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §9Rare Crate Key(3)
+item replace entity @s container.3 with tripwire_hook[custom_name={text: "§9Rare Crate Key", italic: false, color: "white"},lore=[{text: "§eReward chance: §711.1%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

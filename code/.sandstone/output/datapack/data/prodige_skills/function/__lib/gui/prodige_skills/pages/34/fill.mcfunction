@@ -55,8 +55,8 @@ item replace entity @s container.26 with black_stained_glass_pane[lore=[],custom
 # prodige_skills::titles::fill -> §aTitles(20)
 item replace entity @s container.20 with name_tag[custom_name={text: "§aTitles", italic: false, color: "white"},lore=[{text: "§a§l┃ Make Your Mark", italic: false, color: "white"},{text: "§a┃ §7Unlock titles through skill milestones", italic: false, color: "white"},{text: "§a┃ §7or purchase them here.", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch
-scoreboard players set anon_cnoL-r-9_5177 __sandstone 0
-scoreboard players set anon_cnoL-r-9_5178 __sandstone 0
+scoreboard players set anon_cnoL-r-9_5112 __sandstone 0
+scoreboard players set anon_cnoL-r-9_5113 __sandstone 0
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch2
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch3
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch4
@@ -125,15 +125,15 @@ function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch66
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch67
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch68
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/if
-data modify storage __sandstone:variable anon_cnoL-r-9_2032 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_2062 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/if5
-data modify storage __sandstone:variable anon_cnoL-r-9_2034 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_2064 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/if6
-# prodige_skills::titles::fill -> §aShop §8• §e$(macro_arg_3167) Pts(19)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3167 int 1 run scoreboard players get @p prodige_skills.player.pts
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3168 set from storage __sandstone:variable anon_cnoL-r-9_2032
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3169 set from storage __sandstone:variable anon_cnoL-r-9_2034
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3170 int 1 run scoreboard players get @p prodige_skills.player.pts
+# prodige_skills::titles::fill -> §aShop §8• §e$(macro_arg_3147) Pts(19)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3147 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3148 set from storage __sandstone:variable anon_cnoL-r-9_2062
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3149 set from storage __sandstone:variable anon_cnoL-r-9_2064
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3150 int 1 run scoreboard players get @p prodige_skills.player.pts
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/with_macro207 with storage prodige_skills:prodigelib gui.prodige_skills.titles
 # prodige_skills::titles::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

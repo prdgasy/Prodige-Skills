@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_7604 __sandstone = @p prodige_skills.farming.goal
-scoreboard players operation anon_cnoL-r-9_7604 __sandstone *= 10 __sandstone
-scoreboard players operation @p prodige_skills.farming.xp -= anon_cnoL-r-9_7604 __sandstone
+scoreboard players operation anon_cnoL-r-9_7539 __sandstone = @p prodige_skills.farming.goal
+scoreboard players operation anon_cnoL-r-9_7539 __sandstone *= 10 __sandstone
+scoreboard players operation @p prodige_skills.farming.xp -= anon_cnoL-r-9_7539 __sandstone
 scoreboard players operation @p prodige_skills.farming.goal *= 13 __sandstone
 scoreboard players operation @p prodige_skills.farming.goal /= 10 __sandstone
 execute if score @p prodige_skills.farming.goal matches 5001.. run scoreboard players set @p prodige_skills.farming.goal 5000
@@ -131,6 +131,6 @@ execute if score @p prodige_skills.farming.level matches 50 run tag @p add prodi
 execute if score @p prodige_skills.farming.level matches 75 run tag @p add prodige_skills.title.owned.farming_champion
 execute if score @p prodige_skills.farming.level matches 100 run tag @p add prodige_skills.title.owned.farming_master
 function prodige_skills:skill/farming/level_up/notification
-scoreboard players operation anon_cnoL-r-9_7616 __sandstone = @p prodige_skills.farming.goal
-scoreboard players operation anon_cnoL-r-9_7616 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.farming.level matches ..99 if score @p prodige_skills.farming.goal matches 1.. if score @p prodige_skills.farming.xp >= anon_cnoL-r-9_7616 __sandstone run function prodige_skills:skill/farming/level_up
+scoreboard players operation anon_cnoL-r-9_7551 __sandstone = @p prodige_skills.farming.goal
+scoreboard players operation anon_cnoL-r-9_7551 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.farming.level matches ..99 if score @p prodige_skills.farming.goal matches 1.. if score @p prodige_skills.farming.xp >= anon_cnoL-r-9_7551 __sandstone run function prodige_skills:skill/farming/level_up

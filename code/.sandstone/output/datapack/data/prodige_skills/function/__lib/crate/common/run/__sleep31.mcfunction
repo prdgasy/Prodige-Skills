@@ -1,40 +1,5 @@
 tag @s remove __sandstone.asyncTimer.prodige_skills.__lib.crate.common.run.__sleep31
-# prodige_skills::crate_common_open::fill ->  (0)
-item replace entity @s container.0 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (18)
-item replace entity @s container.18 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (1)
-item replace entity @s container.1 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (19)
-item replace entity @s container.19 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (2)
-item replace entity @s container.2 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (20)
-item replace entity @s container.20 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (3)
-item replace entity @s container.3 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (21)
-item replace entity @s container.21 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (4)
-item replace entity @s container.4 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (22)
-item replace entity @s container.22 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (5)
-item replace entity @s container.5 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (23)
-item replace entity @s container.23 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (6)
-item replace entity @s container.6 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (24)
-item replace entity @s container.24 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (7)
-item replace entity @s container.7 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (25)
-item replace entity @s container.25 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (8)
-item replace entity @s container.8 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill ->  (26)
-item replace entity @s container.26 with lime_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
+execute as @e[type=chest_minecart, tag=prodige_skills.__lib.gui.prodige_skills, distance=0..1, sort=nearest, limit=1] at @s run function prodige_skills:__lib/crate/common/run/execute_as31
 execute if entity @p[tag=prodige_skills.player.sound] run playsound entity.player.levelup master @p ~ ~ ~ 1 1
 execute if score @s prodige_skills.menu.shop.crates.winner matches 0 run function prodige_skills:__lib/crate/common/run/if62
 execute if score @s prodige_skills.menu.shop.crates.winner matches 1 run function prodige_skills:__lib/crate/common/run/if63
@@ -60,7 +25,6 @@ execute if score @s prodige_skills.menu.shop.crates.winner matches 20 run functi
 execute if score @s prodige_skills.menu.shop.crates.winner matches 21 run function prodige_skills:__lib/crate/common/run/if83
 execute if score @s prodige_skills.menu.shop.crates.winner matches 22 run function prodige_skills:__lib/crate/common/run/if84
 execute if score @s prodige_skills.menu.shop.crates.winner matches 23 run function prodige_skills:__lib/crate/common/run/if85
-execute if score @s prodige_skills.menu.shop.crates.winner matches 24 run function prodige_skills:__lib/crate/common/run/if86
 execute store result score @s __sandstone.asyncTimer.prodige_skills.__lib.crate.common.run.__sleep32 run time query gametime
 scoreboard players add @s __sandstone.asyncTimer.prodige_skills.__lib.crate.common.run.__sleep32 50
 tag @s add __sandstone.asyncTimer.prodige_skills.__lib.crate.common.run.__sleep32

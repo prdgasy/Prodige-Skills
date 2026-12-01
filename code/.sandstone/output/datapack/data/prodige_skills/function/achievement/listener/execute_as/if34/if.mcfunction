@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.16_diamond 1
-scoreboard players add @p prodige_skills.reward.pending.64_arrows 1
-scoreboard players add @p prodige_skills.player.pts 9000
-scoreboard players add @p prodige_skills.reward.pending.32_obsidian 1
+scoreboard players add @p prodige_skills.reward.pending.8_enchanted_golden_apple 1
+scoreboard players add @p prodige_skills.reward.pending.8_ender_pearl 1
+scoreboard players add @p prodige_skills.player.pts 6000
+scoreboard players add @p prodige_skills.reward.pending.64_oak_logs 1
 scoreboard players add @p prodige_skills.reward.pending.x4_pts_booster_120m 1
 scoreboard players add @p prodige_skills.foraging.achievement 1
 scoreboard players reset @p prodige_skills.foraging.achievement.swamp_forester_i

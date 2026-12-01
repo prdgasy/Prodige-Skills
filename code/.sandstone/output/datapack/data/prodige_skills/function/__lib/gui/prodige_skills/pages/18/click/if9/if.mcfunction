@@ -1,3 +1,2 @@
-scoreboard players set @s prodige_skills.menu.achievements.index 0
-function prodige_skills:__lib/gui/prodige_skills/switch/achievementsfarming
+function prodige_skills:__lib/gui/prodige_skills/switch/abilitiesfarming
 scoreboard players set anon_cnoL-r-9_20 __sandstone 1

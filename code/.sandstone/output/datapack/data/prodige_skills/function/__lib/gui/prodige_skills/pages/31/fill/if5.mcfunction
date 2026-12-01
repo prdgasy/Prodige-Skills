@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §6Legendary Crate Key(4)
-item replace entity @s container.4 with tripwire_hook[custom_name={text: "§6Legendary Crate Key", italic: false, color: "white"},lore=[{text: "§eReward chance: §711.1%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §cMythic Crate Key(4)
+item replace entity @s container.4 with tripwire_hook[custom_name={text: "§cMythic Crate Key", italic: false, color: "white"},lore=[{text: "§eReward chance: §77.13%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

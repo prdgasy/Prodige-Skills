@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §6x3 Pts Booster §8(30m)§e!"
-give @p warped_fungus_on_a_stick[minecraft:custom_name='§6x3 Pts Booster §8(30m)',minecraft:lore=['§9Prodige Skills','','§73x Pts multiplier','§7Duration: 30 minutes','','§eClick to activate!'],minecraft:item_model='gold_ingot',minecraft:custom_data={prodige_skills:{booster:'pts_3_30'}}]
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §9Rare Crate Key§e!"
+give @p carrot_on_a_stick[minecraft:item_model='minecraft:tripwire_hook',minecraft:custom_name='§9Rare Crate Key',minecraft:lore=['§9Prodige Skills','§7A well-stocked cache with more','§7points, stronger boosters, and keys.'],minecraft:custom_data={prodige_skills:{crate_key:'rare'}},minecraft:max_stack_size=64d,!max_damage,enchantment_glint_override=true]

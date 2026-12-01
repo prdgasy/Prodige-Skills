@@ -1,8 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §3437 Xp in a random Skill§e!"
-scoreboard players set anon_cnoL-r-9_5141 __sandstone 0
-execute store result score anon_cnoL-r-9_5141 __sandstone run random value 0..4
-execute if score anon_cnoL-r-9_5141 __sandstone matches 0 run function prodige_skills:__lib/crate/legendary/run/if63/if
-execute if score anon_cnoL-r-9_5141 __sandstone matches 1 run function prodige_skills:__lib/crate/legendary/run/if63/if2
-execute if score anon_cnoL-r-9_5141 __sandstone matches 2 run function prodige_skills:__lib/crate/legendary/run/if63/if3
-execute if score anon_cnoL-r-9_5141 __sandstone matches 3 run function prodige_skills:__lib/crate/legendary/run/if63/if4
-execute if score anon_cnoL-r-9_5141 __sandstone matches 4 run function prodige_skills:__lib/crate/legendary/run/if63/if5
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §bx4 Xp Booster §8(60m)§e!"
+give @p warped_fungus_on_a_stick[minecraft:custom_name='§bx4 Xp Booster §8(60m)',minecraft:lore=['§9Prodige Skills','','§74x Xp multiplier','§7Duration: 60 minutes','','§eClick to activate!'],minecraft:item_model='experience_bottle',minecraft:custom_data={prodige_skills:{booster:'xp_4_60'}}]

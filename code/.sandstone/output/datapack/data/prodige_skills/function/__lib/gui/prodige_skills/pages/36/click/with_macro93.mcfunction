@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Brush Suspicious Blocks §8• §e$(macro_arg_4672)§6/§e32($(macro_arg_4671))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4671)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro93/execute_unless
+# prodige_skills::tasks::click::macro -> §9Brush Suspicious Blocks §8• §e$(macro_arg_4652)§6/§e32($(macro_arg_4651))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4651)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro93/execute_unless

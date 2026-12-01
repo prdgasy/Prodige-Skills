@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.8_ender_pearl 1
-scoreboard players add @p prodige_skills.reward.pending.64_arrows 1
-scoreboard players add @p prodige_skills.player.pts 500
-scoreboard players add @p prodige_skills.reward.pending.2_diamond 1
+scoreboard players add @p prodige_skills.reward.pending.8_netherite_scrap 1
+scoreboard players add @p prodige_skills.reward.pending.64_bread 1
+scoreboard players add @p prodige_skills.player.pts 100
+scoreboard players add @p prodige_skills.reward.pending.8_bread 1
 scoreboard players add @p prodige_skills.reward.pending.x2_xp_booster_15m 1
 scoreboard players add @p prodige_skills.hunting.achievement 1
 scoreboard players reset @p prodige_skills.hunting.achievement.blaze_breaker

@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§b8 Lapis Lazuli §8× §e$(macro_arg_5472)($(macro_arg_5471))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5471)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro83/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§f8 Lapis Lazuli §8× §e$(macro_arg_5451)($(macro_arg_5450))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5450)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro83/execute_unless

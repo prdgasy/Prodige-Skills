@@ -4,6 +4,7 @@ import { Player } from "@src/player";
 import { _, clear, execute, give, ItemPredicate, MCFunction, Objective, Variable } from "sandstone";
 import { Reward } from "./reward";
 import type { CrateName } from "@src/data/definitions";
+import { Text } from "@lib/text";
 
 export type CrateOption = {
   name: string;
@@ -41,7 +42,7 @@ export class Crate {
       'minecraft:custom_name': `${this.name} Crate Key`,
       'minecraft:lore': [
         '§9Prodige Skills',
-        this.description
+        ...Text.wrap(this.description, '§7'),
       ],
       'minecraft:custom_data': keyData,
       'minecraft:max_stack_size': 64,

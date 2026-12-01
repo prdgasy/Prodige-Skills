@@ -1,3 +1,57 @@
+# prodige_skills::main::fill -> (0)
+item replace entity @s container.0 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (1)
+item replace entity @s container.1 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (2)
+item replace entity @s container.2 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (3)
+item replace entity @s container.3 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (4)
+item replace entity @s container.4 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (5)
+item replace entity @s container.5 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (6)
+item replace entity @s container.6 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (7)
+item replace entity @s container.7 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (8)
+item replace entity @s container.8 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (9)
+item replace entity @s container.9 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (10)
+item replace entity @s container.10 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (11)
+item replace entity @s container.11 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (12)
+item replace entity @s container.12 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (13)
+item replace entity @s container.13 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (14)
+item replace entity @s container.14 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (15)
+item replace entity @s container.15 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (16)
+item replace entity @s container.16 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (17)
+item replace entity @s container.17 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (18)
+item replace entity @s container.18 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (19)
+item replace entity @s container.19 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (20)
+item replace entity @s container.20 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (21)
+item replace entity @s container.21 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (22)
+item replace entity @s container.22 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (23)
+item replace entity @s container.23 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (24)
+item replace entity @s container.24 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (25)
+item replace entity @s container.25 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::main::fill -> (26)
+item replace entity @s container.26 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
 scoreboard players set anon_cnoL-r-9_94 __sandstone 0
 execute if entity @p[tag=prodige_skills.misc.task.0.done] run scoreboard players add anon_cnoL-r-9_94 __sandstone 1
 execute if entity @p[tag=prodige_skills.misc.task.1.done] run scoreboard players add anon_cnoL-r-9_94 __sandstone 1

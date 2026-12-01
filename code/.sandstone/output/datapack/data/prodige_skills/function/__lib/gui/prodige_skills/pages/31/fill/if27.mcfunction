@@ -1,3 +1,2 @@
-execute store result storage __sandstone:variable anon_cnoL-r-9_1387.env_0 int 1 run scoreboard players get @p prodige_skills.misc.booster.Pts.multiplier
-execute store result storage __sandstone:variable anon_cnoL-r-9_1387.env_1 int 1 run scoreboard players get @p prodige_skills.misc.booster.Pts.timer
-function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/__with_macro2 with storage __sandstone:variable anon_cnoL-r-9_1387
+data modify storage __sandstone:variable anon_cnoL-r-9_1418 set value 'arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1419 set value '§7Previous'

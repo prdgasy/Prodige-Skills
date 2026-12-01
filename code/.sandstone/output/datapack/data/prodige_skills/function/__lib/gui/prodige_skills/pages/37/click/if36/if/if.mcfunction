@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§b4 Golden Carrots §8× §e$(macro_arg_5331)($(macro_arg_5330))
+# prodige_skills::vault::click -> §6§l§f4 Golden Carrots §8× §e$(macro_arg_5310)($(macro_arg_5309))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if36/if/if/if
-scoreboard players set anon_cnoL-r-9_7215 __sandstone 1
+scoreboard players set anon_cnoL-r-9_7150 __sandstone 1

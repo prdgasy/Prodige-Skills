@@ -1,6 +1,6 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4559 int 1 run scoreboard players get anon_cnoL-r-9_6426 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4560 int 1 run scoreboard players get @p prodige_skills.task.progress.dig_clay
-data modify storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4561 set from storage prodige_skills:prodigelib Float.var_966.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4562 set from storage prodige_skills:prodigelib bar.out_243
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4563 int 1 run scoreboard players get @p prodige_skills.task.progress.dig_clay
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4539 int 1 run scoreboard players get anon_cnoL-r-9_6361 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4540 int 1 run scoreboard players get @p prodige_skills.task.progress.dig_clay
+data modify storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4541 set from storage prodige_skills:prodigelib Float.var_976.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4542 set from storage prodige_skills:prodigelib bar.out_243
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4543 int 1 run scoreboard players get @p prodige_skills.task.progress.dig_clay
 return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro61 with storage prodige_skills:prodigelib gui.prodige_skills.tasks

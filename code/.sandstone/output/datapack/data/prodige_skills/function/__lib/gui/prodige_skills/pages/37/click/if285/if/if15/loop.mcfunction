@@ -1,3 +1,0 @@
-execute store result score @p prodige_skills.player.inventory.slots if slots entity @p inventory.*
-function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if285/if/if15/loop/if
-execute if score @p prodige_skills.reward.pending.32_cooked_beef matches 1.. unless score @p prodige_skills.player.inventory.slots matches 36.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if285/if/if15/loop

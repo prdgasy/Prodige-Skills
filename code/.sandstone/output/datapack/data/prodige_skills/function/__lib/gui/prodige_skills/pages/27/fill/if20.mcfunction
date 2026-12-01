@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §b16 Obsidian(1)
-item replace entity @s container.1 with obsidian[custom_name={text: "§b16 Obsidian", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.65%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §f16 Emerald(1)
+item replace entity @s container.1 with emerald[custom_name={text: "§f16 Emerald", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.69%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

@@ -15,7 +15,6 @@ const FILTERS: { name: string; icon: Item; kind?: RewardKind }[] = [
   { name: 'Boosters', icon: 'experience_bottle', kind: 'booster' },
   { name: 'Crate keys', icon: 'tripwire_hook', kind: 'key' },
   { name: 'Resources', icon: 'iron_ingot', kind: 'resource' },
-  { name: 'Other', icon: 'chest', kind: 'other' },
 ];
 
 export class Vault {
@@ -29,7 +28,7 @@ export class Vault {
   public static init(g: Gui, p: Page) {
     const rewards = [...Reward.toVaultReg.values()];
 
-    p.add(() => Mask.mainLayered(p));
+    Mask.mainLayered(p);
 
     p.add(() => {
       const hasRewardOnPage = Variable(0);
@@ -41,7 +40,8 @@ export class Vault {
       Menu.sliders(p, this.index, maxPage);
 
       _.if(_.not(hasRewardOnPage), () => {
-        for (let slot = 0; slot < 18; slot++) {
+
+        for (let slot = 0; slot < 26; slot++) {
           p.emit(new Button('red_stained_glass_pane', slot, ''));
         }
 
@@ -139,7 +139,7 @@ export class Vault {
     p.emit(new Button(
       'hopper',
       23,
-      '§a§lClaim Available',
+      '§aClaim Available',
       [
         '§a§l┃ Claim Filtered Rewards',
         ...Text.wrap('Claims rewards until your inventory is full. Remaining rewards stay in your vault.', '§a┃ §7'),
