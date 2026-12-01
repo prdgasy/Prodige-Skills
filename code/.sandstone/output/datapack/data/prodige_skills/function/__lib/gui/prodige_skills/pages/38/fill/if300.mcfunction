@@ -1,0 +1,38 @@
+# prodige_skills::vault::fill -> (0)
+item replace entity @s container.0 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (1)
+item replace entity @s container.1 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (2)
+item replace entity @s container.2 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (3)
+item replace entity @s container.3 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (4)
+item replace entity @s container.4 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (5)
+item replace entity @s container.5 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (6)
+item replace entity @s container.6 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (7)
+item replace entity @s container.7 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (8)
+item replace entity @s container.8 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (9)
+item replace entity @s container.9 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (10)
+item replace entity @s container.10 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (11)
+item replace entity @s container.11 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (12)
+item replace entity @s container.12 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (13)
+item replace entity @s container.13 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (14)
+item replace entity @s container.14 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (15)
+item replace entity @s container.15 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (16)
+item replace entity @s container.16 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> (17)
+item replace entity @s container.17 with red_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill -> §cYour Vault Is Empty(13)
+item replace entity @s container.13 with barrier[custom_name={text: "§cYour Vault Is Empty", italic: false, color: "white"},lore=[{text: "", italic: false, color: "white"},{text: "§6§l┃ No matching rewards", italic: false, color: "white"},{text: "§6┃ §7Try another filter or earn", italic: false, color: "white"},{text: "§6┃ §7rewards through skills, tasks, and", italic: false, color: "white"},{text: "§6┃ §7crates.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

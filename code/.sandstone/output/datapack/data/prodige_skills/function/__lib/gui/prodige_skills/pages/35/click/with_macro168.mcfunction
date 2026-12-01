@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §eSand Strider$(macro_arg_4216)($(macro_arg_4215))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4215)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro168/execute_unless

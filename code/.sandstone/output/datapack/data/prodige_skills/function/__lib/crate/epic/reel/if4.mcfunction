@@ -1,18 +1,18 @@
-# prodige_skills::crate_epic_open::fill -> §b32 Gold Block(9)
-item replace entity @s container.9 with gold_block[custom_name={text: "§b32 Gold Block", italic: false, color: "white"},lore=[{text: "§eChance: §70.2%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_open::fill -> §b4 Enchanted Golden Apple(9)
+item replace entity @s container.9 with enchanted_golden_apple[custom_name={text: "§b4 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eChance: §70.06%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_epic_open::fill -> §e500 Pts(10)
-item replace entity @s container.10 with gold_ingot[custom_name={text: "§e500 Pts", italic: false, color: "white"},lore=[{text: "§eChance: §79.8%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_epic_open::fill -> §3385 Xp in a random Skill(11)
-item replace entity @s container.11 with experience_bottle[custom_name={text: "§3385 Xp in a random Skill", italic: false, color: "white"},lore=[{text: "§eChance: §79.8%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_epic_open::fill -> §bx3 Xp Booster(12)
-item replace entity @s container.12 with experience_bottle[custom_name={text: "§bx3 Xp Booster", italic: false, color: "white"},lore=[{text: "§eChance: §74.9%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_epic_open::fill -> §6x3 Pts Booster(13)
-item replace entity @s container.13 with gold_ingot[custom_name={text: "§6x3 Pts Booster", italic: false, color: "white"},lore=[{text: "§eChance: §74.9%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.10 with gold_ingot[custom_name={text: "§e500 Pts", italic: false, color: "white"},lore=[{text: "§eChance: §711.42%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_open::fill -> §3468 Xp in a random Skill(11)
+item replace entity @s container.11 with experience_bottle[custom_name={text: "§3468 Xp in a random Skill", italic: false, color: "white"},lore=[{text: "§eChance: §711.42%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_open::fill -> §bx3 Xp Booster §8(30m)(12)
+item replace entity @s container.12 with experience_bottle[custom_name={text: "§bx3 Xp Booster §8(30m)", italic: false, color: "white"},lore=[{text: "§eChance: §75.71%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_open::fill -> §6x3 Pts Booster §8(30m)(13)
+item replace entity @s container.13 with gold_ingot[custom_name={text: "§6x3 Pts Booster §8(30m)", italic: false, color: "white"},lore=[{text: "§eChance: §75.71%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_epic_open::fill -> §9§lRare Crate Key(14)
-item replace entity @s container.14 with tripwire_hook[custom_name={text: "§9§lRare Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §73.9%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.14 with tripwire_hook[custom_name={text: "§9§lRare Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §74.57%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_epic_open::fill -> §5§lEpic Crate Key(15)
-item replace entity @s container.15 with tripwire_hook[custom_name={text: "§5§lEpic Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §72.9%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_epic_open::fill -> §dDeepstone Drill(16)
-item replace entity @s container.16 with netherite_pickaxe[custom_name={text: "§dDeepstone Drill", italic: false, color: "white"},lore=[{text: "§eChance: §75.9%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_epic_open::fill -> §bExpert Sword(17)
-item replace entity @s container.17 with diamond_sword[custom_name={text: "§bExpert Sword", italic: false, color: "white"},lore=[{text: "§eChance: §73.9%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.15 with tripwire_hook[custom_name={text: "§5§lEpic Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §73.43%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_open::fill -> §a§l§dDeepstone Drill(16)
+item replace entity @s container.16 with netherite_pickaxe[custom_name={text: "§a§l§dDeepstone Drill", italic: false, color: "white"},lore=[{text: "§9Prodige Skills", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§7Reinforced to bore through the", italic: false, color: "white"},{text: "§7deepest rock. Tough and quick", italic: false, color: "white"},{text: "§7but light on damage.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§d§l┃ Stats", italic: false, color: "white"},{text: "§d┃ §8• §fDamage: §e★★★§f☆☆", italic: false, color: "white"},{text: "§d┃ §8• §fDurability: §e★★★★§f☆", italic: false, color: "white"},{text: "§d┃ §8• §fAttack Speed: §e★★★★§f☆", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§d§lEPIC", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eChance: §76.85%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_open::fill -> §a§l§bExpert Sword(17)
+item replace entity @s container.17 with diamond_sword[custom_name={text: "§a§l§bExpert Sword", italic: false, color: "white"},lore=[{text: "§9Prodige Skills", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§7Honed by a veteran smith.", italic: false, color: "white"},{text: "§7Hits hard and stays quick", italic: false, color: "white"},{text: "§7through long fights.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§d§l┃ Stats", italic: false, color: "white"},{text: "§d┃ §8• §fDamage: §e★★★★§f☆", italic: false, color: "white"},{text: "§d┃ §8• §fDurability: §e★★★★§f☆", italic: false, color: "white"},{text: "§d┃ §8• §fAttack Speed: §e★★★★§f☆", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§d§lEPIC", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eChance: §74.57%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §6Desert Cartographer$(macro_arg_3890)($(macro_arg_3889))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3889)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro138/execute_unless
+# prodige_skills::titles::click::macro -> §4Legend of the Hunt$(macro_arg_4066)($(macro_arg_4065))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4065)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro138/execute_unless

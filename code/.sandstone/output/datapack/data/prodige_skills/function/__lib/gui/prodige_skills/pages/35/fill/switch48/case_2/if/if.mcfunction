@@ -1,17 +1,17 @@
-scoreboard players operation anon_cnoL-r-9_6168 __sandstone = anon_cnoL-r-9_5885 __sandstone
-scoreboard players operation anon_cnoL-r-9_6168 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2436 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2437 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2438 set value 'charcoal'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_dune_sovereign] run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch48/case_2/if/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_dune_sovereign] run data modify storage __sandstone:variable anon_cnoL-r-9_2437 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2439 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_dune_sovereign] run data modify storage __sandstone:variable anon_cnoL-r-9_2439 set value '§bClick to equip or unequip this title!'
-# prodige_skills::titles::fill -> §dNew Title: §eDune Sovereign$(macro_arg_3192)($(macro_arg_3191))
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3190 set from storage __sandstone:variable anon_cnoL-r-9_2438
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3191 int 1 run scoreboard players get anon_cnoL-r-9_6168 __sandstone
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3192 set from storage __sandstone:variable anon_cnoL-r-9_2437
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3193 set from storage __sandstone:variable anon_cnoL-r-9_2436
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3194 set from storage __sandstone:variable anon_cnoL-r-9_2439
+scoreboard players operation anon_cnoL-r-9_5439 __sandstone = anon_cnoL-r-9_5156 __sandstone
+scoreboard players operation anon_cnoL-r-9_5439 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_1992 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1993 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_1994 set value 'charcoal'
+execute if entity @p[tag=prodige_skills.title.owned.keeper_of_the_wild] run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch48/case_2/if/if/if
+execute if entity @p[tag=prodige_skills.title.equipped.title_keeper_of_the_wild] run data modify storage __sandstone:variable anon_cnoL-r-9_1993 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_1995 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.keeper_of_the_wild] run data modify storage __sandstone:variable anon_cnoL-r-9_1995 set value '§bClick to equip or unequip this title!'
+# prodige_skills::titles::fill -> §2Keeper of the Wild$(macro_arg_3068)($(macro_arg_3067))
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3066 set from storage __sandstone:variable anon_cnoL-r-9_1994
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3067 int 1 run scoreboard players get anon_cnoL-r-9_5439 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3068 set from storage __sandstone:variable anon_cnoL-r-9_1993
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3069 set from storage __sandstone:variable anon_cnoL-r-9_1992
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3070 set from storage __sandstone:variable anon_cnoL-r-9_1995
 function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro141 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_5886 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5157 __sandstone 1

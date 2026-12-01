@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Clear Snow Blocks §8• §e$(macro_arg_4967)§6/§e40($(macro_arg_4966))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4966)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro63/execute_unless

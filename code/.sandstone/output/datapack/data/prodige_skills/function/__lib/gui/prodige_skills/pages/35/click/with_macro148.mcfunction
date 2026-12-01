@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §6Dragon Tracker$(macro_arg_4116)($(macro_arg_4115))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4115)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro148/execute_unless

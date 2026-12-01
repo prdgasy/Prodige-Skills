@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4556 int 1 run scoreboard players get anon_cnoL-r-9_6927 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4557 int 1 run scoreboard players get @p prodige_skills.reward.pending.elderwood_hatchet
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4558 int 1 run scoreboard players get @p prodige_skills.reward.pending.elderwood_hatchet
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro27 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§dDiamond Seeker §8× §e$(macro_arg_6053)($(macro_arg_6052))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if27/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Strip Oak Logs §8• §e$(macro_arg_4848)§6/§e24($(macro_arg_4847))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4847)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro29/execute_unless

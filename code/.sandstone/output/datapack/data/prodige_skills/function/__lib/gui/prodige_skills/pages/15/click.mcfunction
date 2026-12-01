@@ -9,57 +9,41 @@ execute if score @s prodige_skills.menu.achievements.index matches 0 run functio
 execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if8
 execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if9
 execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if10
-scoreboard players operation anon_cnoL-r-9_5497 __sandstone = @p prodige_skills.excavating.xp
-scoreboard players set anon_cnoL-r-9_5498 __sandstone 1000
-scoreboard players operation anon_cnoL-r-9_5497 __sandstone *= anon_cnoL-r-9_5498 __sandstone
-scoreboard players operation anon_cnoL-r-9_5497 __sandstone /= 10 __sandstone
-scoreboard players operation var_947 prodige_skills.prodigelib.float = anon_cnoL-r-9_5497 __sandstone
-scoreboard players operation anon_cnoL-r-9_5499 __sandstone = @p prodige_skills.excavating.goal
-scoreboard players operation anon_cnoL-r-9_5499 __sandstone *= 10 __sandstone
-scoreboard players operation anon_cnoL-r-9_5500 __sandstone = var_947 prodige_skills.prodigelib.float
-scoreboard players operation anon_cnoL-r-9_5500 __sandstone *= 10 __sandstone
-scoreboard players operation anon_cnoL-r-9_5500 __sandstone /= anon_cnoL-r-9_5499 __sandstone
-scoreboard players operation var_948 prodige_skills.prodigelib.float = anon_cnoL-r-9_5500 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_1559 set value '§f§lProgress:'
-data modify storage __sandstone:variable anon_cnoL-r-9_1560 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_1561 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_1562 set value ''
+execute store result storage __sandstone:variable anon_cnoL-r-9_1236.param_0 int 1 run scoreboard players get @p prodige_skills.excavating.level
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1236
+data modify storage prodige_skills:prodigelib RomanNumbers.out_29 set from storage prodige_skills:prodigelib RomanNumbers.temp
+scoreboard players operation anon_cnoL-r-9_4943 __sandstone = @p prodige_skills.excavating.totalXp
 function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if11
-execute store result storage __sandstone:variable anon_cnoL-r-9_1570.param_0 int 1 run scoreboard players get @p prodige_skills.excavating.level
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1570
-data modify storage prodige_skills:prodigelib RomanNumbers.out_59 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_5517 __sandstone = @p prodige_skills.excavating.totalXp
-function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if16
-scoreboard players operation anon_cnoL-r-9_5518 __sandstone = anon_cnoL-r-9_5517 __sandstone
-scoreboard players operation anon_cnoL-r-9_5518 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_5518 __sandstone
-scoreboard players operation anon_cnoL-r-9_5519 __sandstone = anon_cnoL-r-9_5517 __sandstone
-scoreboard players operation anon_cnoL-r-9_5519 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_5519 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_1571.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_1571.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_1571.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1571
+scoreboard players operation anon_cnoL-r-9_4944 __sandstone = anon_cnoL-r-9_4943 __sandstone
+scoreboard players operation anon_cnoL-r-9_4944 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_4944 __sandstone
+scoreboard players operation anon_cnoL-r-9_4945 __sandstone = anon_cnoL-r-9_4943 __sandstone
+scoreboard players operation anon_cnoL-r-9_4945 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_4945 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_1237.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_1237.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_1237.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1237
 data modify storage prodige_skills:prodigelib Float.excavating.totalXp.out set from storage prodige_skills:prodigelib Float.temp
 # prodige_skills::achievementsexcavating::click -> §aProgress(21)
-execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:21b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if17/if
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:21b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if12/if
 # prodige_skills::achievementsexcavating::click -> §bAbility(22)
-execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:22b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if18/if
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:22b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if13/if
 # prodige_skills::achievementsexcavating::click -> §6Actions(23)
-execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:23b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if19/if
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:23b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if14/if
 # prodige_skills::achievementsexcavating::click -> §dAchievements(24)
-execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:24b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if20/if
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:24b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if15/if
 # prodige_skills::achievementsexcavating::click -> §cBack(18)
-execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if21/if
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if16/if
 # prodige_skills::achievementsexcavating::click -> §dExcavating(20)
 execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:20b}] run scoreboard players set anon_cnoL-r-9_17 __sandstone 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1572 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1573 set value '§ePrevious'
-execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if23
-# prodige_skills::achievementsexcavating::click -> $(macro_arg_2237)(25)
-execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:25b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if24/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1574 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1575 set value '§eNext'
-execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if25
-# prodige_skills::achievementsexcavating::click -> $(macro_arg_2239)(26)
-execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:26b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if26/if
+data modify storage __sandstone:variable anon_cnoL-r-9_1238 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1239 set value '§ePrevious'
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if18
+# prodige_skills::achievementsexcavating::click -> $(macro_arg_2123)(25)
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:25b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if19/if
+data modify storage __sandstone:variable anon_cnoL-r-9_1240 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1241 set value '§eNext'
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if20
+# prodige_skills::achievementsexcavating::click -> $(macro_arg_2125)(26)
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:26b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if21/if

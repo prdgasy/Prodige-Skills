@@ -1,4 +1,4 @@
-scoreboard players add @p prodige_skills.player.pts 3000
-scoreboard players add @p prodige_skills.reward.pending.64_coal 1
-scoreboard players add @p prodige_skills.reward.pending.x4_xp_booster 1
-scoreboard players add @p prodige_skills.reward.pending.bark_stripper 1
+scoreboard players add @p prodige_skills.player.pts 4000
+scoreboard players add @p prodige_skills.reward.pending.32_coal 1
+scoreboard players add @p prodige_skills.reward.pending.x4_xp_booster_60m 1
+scoreboard players add @p prodige_skills.reward.pending.tool_bark_stripper 1

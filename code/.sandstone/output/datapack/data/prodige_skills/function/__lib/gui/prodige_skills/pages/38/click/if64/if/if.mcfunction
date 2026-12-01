@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4667 int 1 run scoreboard players get anon_cnoL-r-9_7001 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4668 int 1 run scoreboard players get @p prodige_skills.reward.pending.mythic_crate_key
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4669 int 1 run scoreboard players get @p prodige_skills.reward.pending.mythic_crate_key
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro64 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§9Cropkeeper Hoe §8× §e$(macro_arg_6164)($(macro_arg_6163))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if64/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

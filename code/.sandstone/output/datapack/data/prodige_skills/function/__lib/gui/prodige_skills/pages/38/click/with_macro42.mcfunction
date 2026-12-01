@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§9Beasttracker Blade §8× §e$(macro_arg_4602)($(macro_arg_4601))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4601)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro42/execute_unless
+# prodige_skills::vault::click::macro -> §a§l§aBark Stripper §8× §e$(macro_arg_6098)($(macro_arg_6097))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6097)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro42/execute_unless

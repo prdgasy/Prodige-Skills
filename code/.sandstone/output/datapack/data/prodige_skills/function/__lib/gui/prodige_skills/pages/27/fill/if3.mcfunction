@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §bx3 Xp Booster(2)
-item replace entity @s container.2 with experience_bottle[custom_name={text: "§bx3 Xp Booster", italic: false, color: "white"},lore=[{text: "§eReward chance: §74.9%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §bx3 Xp Booster §8(30m)(2)
+item replace entity @s container.2 with experience_bottle[custom_name={text: "§bx3 Xp Booster §8(30m)", italic: false, color: "white"},lore=[{text: "§eReward chance: §75.71%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

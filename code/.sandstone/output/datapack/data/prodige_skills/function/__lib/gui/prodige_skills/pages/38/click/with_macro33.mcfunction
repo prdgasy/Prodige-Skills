@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§9Harvest Warden §8× §e$(macro_arg_4575)($(macro_arg_4574))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4574)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro33/execute_unless
+# prodige_skills::vault::click::macro -> §a§l§6Ancient Vein Pick §8× §e$(macro_arg_6071)($(macro_arg_6070))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6070)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro33/execute_unless

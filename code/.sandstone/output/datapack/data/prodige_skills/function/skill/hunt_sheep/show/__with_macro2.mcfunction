@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.hunt_sheep.$(env_0)

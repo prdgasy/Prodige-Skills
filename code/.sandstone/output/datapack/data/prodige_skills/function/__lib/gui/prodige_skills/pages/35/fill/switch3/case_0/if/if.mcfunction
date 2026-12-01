@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_1890 set value 'deepslate'
-data modify storage __sandstone:variable anon_cnoL-r-9_1888 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_1889 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_1446 set value 'deepslate'
+data modify storage __sandstone:variable anon_cnoL-r-9_1444 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1445 set value ' §8• §a§lEQUIP'

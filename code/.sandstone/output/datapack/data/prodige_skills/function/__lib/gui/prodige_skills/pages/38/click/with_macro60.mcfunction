@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§a§lCommon Crate Key §8× §e$(macro_arg_4656)($(macro_arg_4655))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4655)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro60/execute_unless
+# prodige_skills::vault::click::macro -> §a§l§aFirst Harvest Hoe §8× §e$(macro_arg_6152)($(macro_arg_6151))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6151)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro60/execute_unless

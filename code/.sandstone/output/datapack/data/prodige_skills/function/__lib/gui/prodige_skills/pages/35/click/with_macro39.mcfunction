@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §6Canopy Keeper$(macro_arg_3395)($(macro_arg_3394))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3394)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro39/execute_unless
+# prodige_skills::titles::click::macro -> Mining §dChampion$(macro_arg_3571)($(macro_arg_3570))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3570)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro39/execute_unless

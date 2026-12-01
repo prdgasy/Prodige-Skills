@@ -1,17 +1,17 @@
-execute store result storage __sandstone:variable anon_cnoL-r-9_3401.param_0 int 1 run scoreboard players get @p prodige_skills.Excavating.ability.tier
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_3401
-data modify storage prodige_skills:prodigelib RomanNumbers.out_154 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_10058 __sandstone = @p prodige_skills.Excavating.ability.buff
+execute store result storage __sandstone:variable anon_cnoL-r-9_3725.param_0 int 1 run scoreboard players get @p prodige_skills.Excavating.ability.tier
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_3725
+data modify storage prodige_skills:prodigelib RomanNumbers.out_124 set from storage prodige_skills:prodigelib RomanNumbers.temp
+scoreboard players operation anon_cnoL-r-9_11191 __sandstone = @p prodige_skills.Excavating.ability.buff
 function prodige_skills:skill/excavating/level_up/notification/if/if106/if
-scoreboard players operation anon_cnoL-r-9_10059 __sandstone = anon_cnoL-r-9_10058 __sandstone
-scoreboard players operation anon_cnoL-r-9_10059 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_10059 __sandstone
-scoreboard players operation anon_cnoL-r-9_10060 __sandstone = anon_cnoL-r-9_10058 __sandstone
-scoreboard players operation anon_cnoL-r-9_10060 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_10060 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_3402.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_3402.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_3402.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3402
+scoreboard players operation anon_cnoL-r-9_11192 __sandstone = anon_cnoL-r-9_11191 __sandstone
+scoreboard players operation anon_cnoL-r-9_11192 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_11192 __sandstone
+scoreboard players operation anon_cnoL-r-9_11193 __sandstone = anon_cnoL-r-9_11191 __sandstone
+scoreboard players operation anon_cnoL-r-9_11193 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_11193 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_3726.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_3726.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_3726.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3726
 data modify storage prodige_skills:prodigelib Float.Excavating.ability.buff.out set from storage prodige_skills:prodigelib Float.temp
 data modify storage prodige_skills:level_up_args args.abilityNotice set value '{"text":"\\n §d§lABILITY UNLOCKED! §fDeep Digger §8[§7[object Object]§8] §8• §e[object Object]%\\n","italic":false}'

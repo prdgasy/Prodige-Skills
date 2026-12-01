@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Harvest Carrots Weekly §8• §e256§6/§e256 §8• §a§lCOMPLETE($(macro_arg_5027))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5027)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro80/execute_unless

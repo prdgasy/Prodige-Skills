@@ -1,0 +1,3 @@
+execute if entity @p[tag=prodige_skills.misc.task.31.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if32/if/if/0_if/return_run
+# prodige_skills::tasks::click -> §9Clear Snow Blocks §8• §e40§6/§e40 §8• §a§lCOMPLETE($(macro_arg_4971))
+execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if32/if/if/if

@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §cMaster Miner$(macro_arg_3285)($(macro_arg_3284))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3284)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro17/execute_unless
+# prodige_skills::titles::click::macro -> §cMaster Miner$(macro_arg_3461)($(macro_arg_3460))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3460)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro17/execute_unless

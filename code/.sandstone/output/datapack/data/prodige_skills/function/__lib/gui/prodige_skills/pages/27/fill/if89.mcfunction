@@ -1,2 +1,0 @@
-# prodige_skills::crate_epic_rewards::fill -> §b32 Gold Block(16)
-item replace entity @s container.16 with gold_block[custom_name={text: "§b32 Gold Block", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.2%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

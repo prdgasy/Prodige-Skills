@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2710 set value 'carrot'
-data modify storage __sandstone:variable anon_cnoL-r-9_2708 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2709 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2506 set value 'spruce_log'
+data modify storage __sandstone:variable anon_cnoL-r-9_2504 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2505 set value ' §8• §a§lEQUIP'

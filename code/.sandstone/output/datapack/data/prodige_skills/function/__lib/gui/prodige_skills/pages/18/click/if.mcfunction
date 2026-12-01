@@ -1,28 +1,32 @@
 execute if score @p prodige_skills.Farming.ability.tier matches 0 run return run function prodige_skills:__lib/gui/prodige_skills/pages/18/click/if/0_if/return_run
-data modify storage __sandstone:variable anon_cnoL-r-9_1666 set value '§a§lENABLED'
-data modify storage __sandstone:variable anon_cnoL-r-9_1667 set value 'amethyst_cluster'
+data modify storage __sandstone:variable anon_cnoL-r-9_1277 set value '§a§lENABLED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1278 set value 'amethyst_cluster'
 execute unless entity @p[tag=prodige_skills.Farming.ability.toggle] run function prodige_skills:__lib/gui/prodige_skills/pages/18/click/if/if
-execute store result storage __sandstone:variable anon_cnoL-r-9_1668.param_0 int 1 run scoreboard players get @p prodige_skills.Farming.ability.tier
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1668
-data modify storage prodige_skills:prodigelib RomanNumbers.out_75 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_5660 __sandstone = @p prodige_skills.Farming.ability.tier
-scoreboard players add anon_cnoL-r-9_5660 __sandstone 1
-scoreboard players operation anon_cnoL-r-9_5661 __sandstone = anon_cnoL-r-9_5660 __sandstone
-scoreboard players operation anon_cnoL-r-9_5661 __sandstone *= 10 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_1669 set value '§dMAX TIER REACHED'
-execute if score @p prodige_skills.Farming.ability.tier matches ..9 run data modify storage __sandstone:variable anon_cnoL-r-9_1669 set value '§7Next upgrade: Level anon_cnoL-r-9_5661 __sandstone'
-scoreboard players operation anon_cnoL-r-9_5662 __sandstone = @p prodige_skills.Farming.ability.buff
-function prodige_skills:__lib/gui/prodige_skills/pages/18/click/if/if3
-scoreboard players operation anon_cnoL-r-9_5663 __sandstone = anon_cnoL-r-9_5662 __sandstone
-scoreboard players operation anon_cnoL-r-9_5663 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_5663 __sandstone
-scoreboard players operation anon_cnoL-r-9_5664 __sandstone = anon_cnoL-r-9_5662 __sandstone
-scoreboard players operation anon_cnoL-r-9_5664 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_5664 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_1670.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_1670.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_1670.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1670
-data modify storage prodige_skills:prodigelib Float.Farming.ability.buff.out set from storage prodige_skills:prodigelib Float.temp
-# prodige_skills::abilitiesfarming::click -> §d§lBountiful Harvest §8[§d§l$(macro_arg_2306)§8] §8• $(macro_arg_2307)(13)
-execute if score anon_cnoL-r-9_20 __sandstone matches 0 unless data entity @s Items[{Slot:13b}] run function prodige_skills:__lib/gui/prodige_skills/pages/18/click/if/if4/if
+execute store result storage __sandstone:variable anon_cnoL-r-9_1279.param_0 int 1 run scoreboard players get @p prodige_skills.Farming.ability.tier
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1279
+data modify storage prodige_skills:prodigelib RomanNumbers.out_45 set from storage prodige_skills:prodigelib RomanNumbers.temp
+scoreboard players operation anon_cnoL-r-9_5006 __sandstone = @p prodige_skills.Farming.ability.tier
+scoreboard players add anon_cnoL-r-9_5006 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_5007 __sandstone = anon_cnoL-r-9_5006 __sandstone
+scoreboard players operation anon_cnoL-r-9_5007 __sandstone *= 10 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_1280 set value '§dMAX TIER REACHED'
+execute if score @p prodige_skills.Farming.ability.tier matches ..9 run data modify storage __sandstone:variable anon_cnoL-r-9_1280 set value '§7Next upgrade: Level anon_cnoL-r-9_5007 __sandstone'
+execute store result storage __sandstone:variable anon_cnoL-r-9_1281.param_0 int 1 run scoreboard players get @p prodige_skills.Farming.ability.tier
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1281
+data modify storage prodige_skills:prodigelib RomanNumbers.out_46 set from storage prodige_skills:prodigelib RomanNumbers.temp
+scoreboard players operation anon_cnoL-r-9_5008 __sandstone = @p prodige_skills.Farming.ability.tier
+scoreboard players remove anon_cnoL-r-9_5008 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_5009 __sandstone = anon_cnoL-r-9_5008 __sandstone
+scoreboard players operation anon_cnoL-r-9_5009 __sandstone *= 25 __sandstone
+scoreboard players operation anon_cnoL-r-9_5010 __sandstone = @p prodige_skills.Farming.ability.tier
+scoreboard players operation anon_cnoL-r-9_5010 __sandstone *= 25 __sandstone
+scoreboard players operation anon_cnoL-r-9_5011 __sandstone = anon_cnoL-r-9_5009 __sandstone
+scoreboard players operation anon_cnoL-r-9_5011 __sandstone /= 10 __sandstone
+scoreboard players operation anon_cnoL-r-9_5012 __sandstone = anon_cnoL-r-9_5009 __sandstone
+scoreboard players operation anon_cnoL-r-9_5012 __sandstone %= 10 __sandstone
+scoreboard players operation anon_cnoL-r-9_5013 __sandstone = anon_cnoL-r-9_5010 __sandstone
+scoreboard players operation anon_cnoL-r-9_5013 __sandstone /= 10 __sandstone
+scoreboard players operation anon_cnoL-r-9_5014 __sandstone = anon_cnoL-r-9_5010 __sandstone
+scoreboard players operation anon_cnoL-r-9_5014 __sandstone %= 10 __sandstone
+# prodige_skills::abilitiesfarming::click -> §4§lBountiful Harvest §8[§4§l$(macro_arg_2187)§8] §8• $(macro_arg_2188)(13)
+execute if score anon_cnoL-r-9_20 __sandstone matches 0 unless data entity @s Items[{Slot:13b}] run function prodige_skills:__lib/gui/prodige_skills/pages/18/click/if/if3/if

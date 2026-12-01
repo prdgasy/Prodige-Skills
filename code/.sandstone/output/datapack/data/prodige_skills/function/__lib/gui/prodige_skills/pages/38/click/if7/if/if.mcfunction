@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4496 int 1 run scoreboard players get anon_cnoL-r-9_6887 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4497 int 1 run scoreboard players get @p prodige_skills.reward.pending.warden_edge
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4498 int 1 run scoreboard players get @p prodige_skills.reward.pending.warden_edge
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro7 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§9Verdant Hatchet §8× §e$(macro_arg_5993)($(macro_arg_5992))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if7/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

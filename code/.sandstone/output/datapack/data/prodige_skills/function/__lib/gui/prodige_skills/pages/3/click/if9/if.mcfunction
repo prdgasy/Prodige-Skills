@@ -1,3 +1,2 @@
-scoreboard players set @s prodige_skills.menu.actions.index 0
-function prodige_skills:__lib/gui/prodige_skills/switch/actionsfarming
+execute unless score @s prodige_skills.progress_page_index matches 0 run scoreboard players remove @s prodige_skills.progress_page_index 1
 scoreboard players set anon_cnoL-r-9_5 __sandstone 1

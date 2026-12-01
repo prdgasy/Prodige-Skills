@@ -1,2 +1,0 @@
-# prodige_skills::crate_mythic_rewards::fill -> §b32 Netherite Scrap(15)
-item replace entity @s container.15 with netherite_scrap[custom_name={text: "§b32 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.1%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

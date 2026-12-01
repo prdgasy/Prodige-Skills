@@ -1,4 +1,4 @@
 scoreboard players add @p prodige_skills.player.pts 5000
-scoreboard players add @p prodige_skills.reward.pending.64_coal 1
-scoreboard players add @p prodige_skills.reward.pending.x4_pts_booster 1
-scoreboard players add @p prodige_skills.reward.pending.harvest_warden 1
+scoreboard players add @p prodige_skills.reward.pending.16_emerald 1
+scoreboard players add @p prodige_skills.reward.pending.epic_crate_key 1
+scoreboard players add @p prodige_skills.reward.pending.tool_harvest_warden 1

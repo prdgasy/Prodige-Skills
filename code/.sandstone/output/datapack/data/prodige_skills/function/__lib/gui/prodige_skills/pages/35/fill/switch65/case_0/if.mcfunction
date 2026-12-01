@@ -1,0 +1,16 @@
+scoreboard players operation anon_cnoL-r-9_5537 __sandstone = anon_cnoL-r-9_5156 __sandstone
+scoreboard players operation anon_cnoL-r-9_5537 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2188 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2189 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2190 set value 'charcoal'
+execute if entity @p[tag=prodige_skills.title.owned.excavating_adept] run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch65/case_0/if/if
+execute if entity @p[tag=prodige_skills.title.equipped.title_excavating_adept] run data modify storage __sandstone:variable anon_cnoL-r-9_2189 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2191 set value '§8You cannot buy this.'
+# prodige_skills::titles::fill -> Excavating §aAdept$(macro_arg_3313)($(macro_arg_3312))
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3311 set from storage __sandstone:variable anon_cnoL-r-9_2190
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3312 int 1 run scoreboard players get anon_cnoL-r-9_5537 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3313 set from storage __sandstone:variable anon_cnoL-r-9_2189
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3314 set from storage __sandstone:variable anon_cnoL-r-9_2188
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3315 set from storage __sandstone:variable anon_cnoL-r-9_2191
+function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/with_macro190 with storage prodige_skills:prodigelib gui.prodige_skills.titles
+scoreboard players add anon_cnoL-r-9_5157 __sandstone 1

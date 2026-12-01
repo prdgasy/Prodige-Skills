@@ -1,2 +1,0 @@
-execute unless score @s prodige_skills.menu.achievements.index matches 0 run scoreboard players add @s prodige_skills.menu.achievements.index 1
-scoreboard players set anon_cnoL-r-9_16 __sandstone 1

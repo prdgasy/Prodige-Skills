@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §aTaiga Worker II(3)
+# prodige_skills::achievementsforaging::click -> §aTaiga Worker II §8• §a@p prodige_skills.foraging.achievement.taiga_worker_ii§2/§a1000(3)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:3b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if4/if4/0_if/return_run/if/if

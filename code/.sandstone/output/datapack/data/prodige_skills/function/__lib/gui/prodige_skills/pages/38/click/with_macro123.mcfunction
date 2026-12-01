@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§b64 Obsidian §8× §e$(macro_arg_4845)($(macro_arg_4844))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4844)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro123/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§5§lEpic Crate Key §8× §e$(macro_arg_6341)($(macro_arg_6340))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6340)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro123/execute_unless

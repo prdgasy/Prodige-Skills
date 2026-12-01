@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_9684 __sandstone = @p prodige_skills.foraging.goal
-scoreboard players operation anon_cnoL-r-9_9684 __sandstone *= 10 __sandstone
-scoreboard players operation @p prodige_skills.foraging.xp -= anon_cnoL-r-9_9684 __sandstone
+scoreboard players operation anon_cnoL-r-9_10536 __sandstone = @p prodige_skills.foraging.goal
+scoreboard players operation anon_cnoL-r-9_10536 __sandstone *= 10 __sandstone
+scoreboard players operation @p prodige_skills.foraging.xp -= anon_cnoL-r-9_10536 __sandstone
 scoreboard players operation @p prodige_skills.foraging.goal *= 13 __sandstone
 scoreboard players operation @p prodige_skills.foraging.goal /= 10 __sandstone
 execute if score @p prodige_skills.foraging.goal matches 5001.. run scoreboard players set @p prodige_skills.foraging.goal 5000
@@ -117,17 +117,21 @@ execute if score @p prodige_skills.foraging.level matches 97 run function prodig
 execute if score @p prodige_skills.foraging.level matches 98 run function prodige_skills:skill/foraging/level_up/if111
 execute if score @p prodige_skills.foraging.level matches 99 run function prodige_skills:skill/foraging/level_up/if112
 execute if score @p prodige_skills.foraging.level matches 100 run function prodige_skills:skill/foraging/level_up/if113
-execute if score @p prodige_skills.foraging.level matches 10 run tag @p add prodige_skills.title.owned.new_title_sapling
-execute if score @p prodige_skills.foraging.level matches 30 run tag @p add prodige_skills.title.owned.new_title_forest_guardian
-execute if score @p prodige_skills.foraging.level matches 50 run tag @p add prodige_skills.title.owned.new_title_canopy_keeper
-execute if score @p prodige_skills.foraging.level matches 70 run tag @p add prodige_skills.title.owned.new_title_wildwood_elder
-execute if score @p prodige_skills.foraging.level matches 90 run tag @p add prodige_skills.title.owned.new_title_verdant_sovereign
-execute if score @p prodige_skills.foraging.level matches 25000 run tag @p add prodige_skills.title.owned.new_title_verdant_legend
-execute if score @p prodige_skills.foraging.level matches 50000 run tag @p add prodige_skills.title.owned.new_title_heart_of_the_forest
-execute if score @p prodige_skills.foraging.level matches 40 run tag @p add prodige_skills.title.owned.new_title_timber_baron
-execute if score @p prodige_skills.foraging.level matches 30000 run tag @p add prodige_skills.title.owned.new_title_bloomkeeper
-execute if score @p prodige_skills.foraging.level matches 70000 run tag @p add prodige_skills.title.owned.new_title_elderwood
+execute if score @p prodige_skills.foraging.level matches 10 run tag @p add prodige_skills.title.owned.sapling
+execute if score @p prodige_skills.foraging.level matches 30 run tag @p add prodige_skills.title.owned.forest_guardian
+execute if score @p prodige_skills.foraging.level matches 50 run tag @p add prodige_skills.title.owned.canopy_keeper
+execute if score @p prodige_skills.foraging.level matches 70 run tag @p add prodige_skills.title.owned.wildwood_elder
+execute if score @p prodige_skills.foraging.level matches 90 run tag @p add prodige_skills.title.owned.verdant_sovereign
+execute if score @p prodige_skills.foraging.level matches 25000 run tag @p add prodige_skills.title.owned.verdant_legend
+execute if score @p prodige_skills.foraging.level matches 50000 run tag @p add prodige_skills.title.owned.heart_of_the_forest
+execute if score @p prodige_skills.foraging.level matches 40 run tag @p add prodige_skills.title.owned.timber_baron
+execute if score @p prodige_skills.foraging.level matches 30000 run tag @p add prodige_skills.title.owned.bloomkeeper
+execute if score @p prodige_skills.foraging.level matches 70000 run tag @p add prodige_skills.title.owned.elderwood
+execute if score @p prodige_skills.foraging.level matches 25 run tag @p add prodige_skills.title.owned.foraging_adept
+execute if score @p prodige_skills.foraging.level matches 50 run tag @p add prodige_skills.title.owned.foraging_veteran
+execute if score @p prodige_skills.foraging.level matches 75 run tag @p add prodige_skills.title.owned.foraging_champion
+execute if score @p prodige_skills.foraging.level matches 100 run tag @p add prodige_skills.title.owned.foraging_master
 function prodige_skills:skill/foraging/level_up/notification
-scoreboard players operation anon_cnoL-r-9_9696 __sandstone = @p prodige_skills.foraging.goal
-scoreboard players operation anon_cnoL-r-9_9696 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.foraging.level matches ..99 if score @p prodige_skills.foraging.goal matches 1.. if score @p prodige_skills.foraging.xp >= anon_cnoL-r-9_9696 __sandstone run function prodige_skills:skill/foraging/level_up
+scoreboard players operation anon_cnoL-r-9_10548 __sandstone = @p prodige_skills.foraging.goal
+scoreboard players operation anon_cnoL-r-9_10548 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.foraging.level matches ..99 if score @p prodige_skills.foraging.goal matches 1.. if score @p prodige_skills.foraging.xp >= anon_cnoL-r-9_10548 __sandstone run function prodige_skills:skill/foraging/level_up

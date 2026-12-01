@@ -1,2 +1,2 @@
-function prodige_skills:title/interact/new_title_dune_walker
+function prodige_skills:title/interact/title_beast_hunter
 scoreboard players set anon_cnoL-r-9_37 __sandstone 1

@@ -1,2 +1,2 @@
-# prodige_skills::crate_common_rewards::fill -> §b32 Redstone(7)
-item replace entity @s container.7 with redstone[custom_name={text: "§b32 Redstone", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.6%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_rewards::fill -> §b8 Redstone(7)
+item replace entity @s container.7 with redstone[custom_name={text: "§b8 Redstone", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.58%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

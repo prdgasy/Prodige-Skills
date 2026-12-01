@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §eNether Wood I(12)
+# prodige_skills::achievementsforaging::click -> §eNether Wood I §8• §e@p prodige_skills.foraging.achievement.nether_wood_i§6/§e50(12)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:12b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if13/if4/1_elseif/return_run/if/if

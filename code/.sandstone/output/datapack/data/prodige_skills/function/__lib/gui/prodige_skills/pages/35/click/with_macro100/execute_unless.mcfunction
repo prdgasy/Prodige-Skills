@@ -1,2 +1,2 @@
-function prodige_skills:title/interact/new_title_legend_of_the_hunt
+function prodige_skills:title/interact/title_green_thumb
 scoreboard players set anon_cnoL-r-9_37 __sandstone 1

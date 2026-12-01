@@ -1,0 +1,3 @@
+execute if entity @p[tag=prodige_skills.misc.task.46.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if47/if/if/0_if/return_run
+# prodige_skills::tasks::click -> §9Brush Suspicious Blocks §8• §e32§6/§e32 §8• §a§lCOMPLETE($(macro_arg_5076))
+execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if47/if/if/if

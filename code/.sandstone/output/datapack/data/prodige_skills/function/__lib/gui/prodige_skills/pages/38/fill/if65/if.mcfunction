@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§b16 Cooked Beef §8× §e$(macro_arg_4217)($(macro_arg_4216))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4216 int 1 run scoreboard players get anon_cnoL-r-9_6698 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4217 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_cooked_beef
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4218 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_cooked_beef
-function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro65 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6567 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_6962 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_6962 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_6963 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_6963 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_6962 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if65/if/if
+scoreboard players add anon_cnoL-r-9_6833 __sandstone 1

@@ -6,6 +6,7 @@ import type { Ability } from "@src/skill/ability";
 import type { Item } from "@src/types";
 import { Data, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, Score, Variable } from "sandstone";
 
+export type RewardKind = 'tool' | 'booster' | 'key' | 'resource' | 'other';
 
 
 
@@ -20,6 +21,7 @@ export class Reward {
   public give: () => void;
   public icon?: Item;
   public category?: 'vault' | 'unique';
+  public kind: RewardKind;
   public price?: number;
   public pending?: Score;
 
@@ -32,7 +34,7 @@ export class Reward {
     name: string,
     rawName?: string,
     give: () => void = () => { },
-    opt: { icon?: Item; category?: 'vault' | 'unique', price?: number, description?: string } = {}
+    opt: { icon?: Item; category?: 'vault' | 'unique', kind?: RewardKind, price?: number, description?: string } = {}
 
   ) {
     this.asRewardName = name;
@@ -42,6 +44,7 @@ export class Reward {
     this.give = give;
     this.icon = opt.icon;
     this.category = opt.category;
+    this.kind = opt.kind ?? 'other';
     if (this.category === 'vault') this.registerVaultReward();
     else if (this.category === 'unique') this.registerUniqueReward();
 
@@ -129,7 +132,7 @@ export class Reward {
   }
 
   public buy() {
-    if (!this.price) throw new Error(`Missing the parameter *price* when using the buy function on ${this.asRewardName}`);
+    if (this.price === undefined) throw new Error(`Missing the parameter *price* when using the buy function on ${this.asRewardName}`);
 
     const purchase = () => {
       Player.pts['-='](this.price!);

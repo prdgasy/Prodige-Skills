@@ -1,2 +1,2 @@
-function prodige_skills:title/interact/new_title_lord_of_the_strata
+function prodige_skills:title/interact/title_apex_predator
 scoreboard players set anon_cnoL-r-9_37 __sandstone 1

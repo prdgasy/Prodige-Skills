@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4691 int 1 run scoreboard players get anon_cnoL-r-9_7017 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4692 int 1 run scoreboard players get @p prodige_skills.reward.pending.64_oak_logs
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4693 int 1 run scoreboard players get @p prodige_skills.reward.pending.64_oak_logs
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro72 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§dOrchard Keeper §8× §e$(macro_arg_6188)($(macro_arg_6187))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if72/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

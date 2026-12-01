@@ -1,5 +1,5 @@
-# prodige_skills::achievementsmining::fill -> §eNether Gold Rush(4)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1728 set from storage prodige_skills:prodigelib Float.var_795.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1729 set from storage prodige_skills:prodigelib bar.out_52
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1730 int 1 run scoreboard players get @p prodige_skills.mining.achievement.nether_gold_rush
+# prodige_skills::achievementsmining::fill -> §eNether Gold Rush §8• §e@p prodige_skills.mining.achievement.nether_gold_rush§6/§e250(4)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1654 set from storage prodige_skills:prodigelib Float.var_755.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1655 set from storage prodige_skills:prodigelib bar.out_32
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1656 int 1 run scoreboard players get @p prodige_skills.mining.achievement.nether_gold_rush
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro23 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4793 int 1 run scoreboard players get anon_cnoL-r-9_7085 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4794 int 1 run scoreboard players get @p prodige_skills.reward.pending.6_diamond
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4795 int 1 run scoreboard players get @p prodige_skills.reward.pending.6_diamond
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro106 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§9Gravel Prospector §8× §e$(macro_arg_6290)($(macro_arg_6289))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if106/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

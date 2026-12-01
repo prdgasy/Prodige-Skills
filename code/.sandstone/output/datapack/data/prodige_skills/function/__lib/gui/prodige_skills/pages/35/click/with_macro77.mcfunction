@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §aGreen Thumb$(macro_arg_3585)($(macro_arg_3584))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3584)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro77/execute_unless
+# prodige_skills::titles::click::macro -> Foraging §bVeteran$(macro_arg_3761)($(macro_arg_3760))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3760)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro77/execute_unless

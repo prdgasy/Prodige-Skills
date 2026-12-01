@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §aStone Cutter I(0)
+# prodige_skills::achievementsmining::click -> §aStone Cutter I §8• §a@p prodige_skills.mining.achievement.stone_cutter_i§2/§a100(0)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:0b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if/if4/0_if/return_run/if/if

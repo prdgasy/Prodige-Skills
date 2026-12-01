@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§dRuin Prospector §8× §e$(macro_arg_4190)($(macro_arg_4189))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4189 int 1 run scoreboard players get anon_cnoL-r-9_6680 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4190 int 1 run scoreboard players get @p prodige_skills.reward.pending.ruin_prospector
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4191 int 1 run scoreboard players get @p prodige_skills.reward.pending.ruin_prospector
-function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro56 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6567 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_6944 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_6944 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_6945 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_6945 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_6944 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if56/if/if
+scoreboard players add anon_cnoL-r-9_6833 __sandstone 1

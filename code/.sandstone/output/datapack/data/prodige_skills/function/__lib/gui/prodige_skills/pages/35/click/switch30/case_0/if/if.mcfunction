@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2786 set value 'apple'
-data modify storage __sandstone:variable anon_cnoL-r-9_2784 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2785 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2582 set value 'wheat'
+data modify storage __sandstone:variable anon_cnoL-r-9_2580 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2581 set value ' §8• §a§lEQUIP'

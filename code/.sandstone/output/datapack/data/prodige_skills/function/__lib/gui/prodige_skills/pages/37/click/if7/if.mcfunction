@@ -1,3 +1,3 @@
-execute if entity @p[tag=prodige_skills.misc.task.5.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if7/if/0_if/return_run
-# prodige_skills::tasks::click -> §9Mine Ancient Debris §8• §e5§6/§e5 §8• §a§lCLAIM!($(macro_arg_4020))
-execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if/if6/if2
+function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if7/if/if
+scoreboard players add anon_cnoL-r-9_6405 __sandstone 2
+scoreboard players add anon_cnoL-r-9_6407 __sandstone 1

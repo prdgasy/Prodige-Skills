@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4712 int 1 run scoreboard players get anon_cnoL-r-9_7031 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4713 int 1 run scoreboard players get @p prodige_skills.reward.pending.64_coal
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4714 int 1 run scoreboard players get @p prodige_skills.reward.pending.64_coal
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro79 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§aTrailwatch Bow §8× §e$(macro_arg_6209)($(macro_arg_6208))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if79/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

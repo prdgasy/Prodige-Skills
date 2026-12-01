@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §b8 Golden Carrots(16)
-item replace entity @s container.16 with golden_carrot[custom_name={text: "§b8 Golden Carrots", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.5%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §b32 Coal(16)
+item replace entity @s container.16 with coal[custom_name={text: "§b32 Coal", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.69%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

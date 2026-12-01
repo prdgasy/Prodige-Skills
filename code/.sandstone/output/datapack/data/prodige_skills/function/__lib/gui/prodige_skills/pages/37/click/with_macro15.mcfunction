@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Mine Iron Ore §8• §e$(macro_arg_4799)§6/§e12($(macro_arg_4798))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4798)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro15/execute_unless

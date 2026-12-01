@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§6World Harvester §8× §e$(macro_arg_4590)($(macro_arg_4589))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4589)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro38/execute_unless
+# prodige_skills::vault::click::macro -> §a§l§6Worldshaper Pickaxe §8× §e$(macro_arg_6086)($(macro_arg_6085))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6085)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro38/execute_unless

@@ -1,0 +1,3 @@
+execute if entity @p[tag=prodige_skills.misc.task.36.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if37/if/if/0_if/return_run
+# prodige_skills::tasks::click -> §9Gather Spruce Logs §8• §e256§6/§e256 §8• §a§lCOMPLETE($(macro_arg_5006))
+execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if37/if/if/if

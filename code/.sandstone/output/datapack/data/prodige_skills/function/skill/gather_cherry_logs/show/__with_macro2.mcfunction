@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.gather_cherry_logs.$(env_0)

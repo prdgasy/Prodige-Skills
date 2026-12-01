@@ -154,6 +154,486 @@ tag @p remove prodige_skills.misc.task.4.done
 scoreboard players reset @p prodige_skills.task.progress.mine_ancient_debris
 tag @p remove prodige_skills.misc.task.5.progress
 tag @p remove prodige_skills.misc.task.5.done
+scoreboard players reset @p prodige_skills.task.progress.mine_coal_ore
+tag @p remove prodige_skills.misc.task.6.progress
+tag @p remove prodige_skills.misc.task.6.done
+scoreboard players reset @p prodige_skills.task.progress.mine_iron_ore
+tag @p remove prodige_skills.misc.task.7.progress
+tag @p remove prodige_skills.misc.task.7.done
+scoreboard players reset @p prodige_skills.task.progress.mine_copper_ore
+tag @p remove prodige_skills.misc.task.8.progress
+tag @p remove prodige_skills.misc.task.8.done
+scoreboard players reset @p prodige_skills.task.progress.mine_redstone_ore
+tag @p remove prodige_skills.misc.task.9.progress
+tag @p remove prodige_skills.misc.task.9.done
+scoreboard players reset @p prodige_skills.task.progress.mine_lapis_lazuli
+tag @p remove prodige_skills.misc.task.10.progress
+tag @p remove prodige_skills.misc.task.10.done
+scoreboard players reset @p prodige_skills.task.progress.chop_oak_logs
+tag @p remove prodige_skills.misc.task.11.progress
+tag @p remove prodige_skills.misc.task.11.done
+scoreboard players reset @p prodige_skills.task.progress.chop_spruce_logs
+tag @p remove prodige_skills.misc.task.12.progress
+tag @p remove prodige_skills.misc.task.12.done
+scoreboard players reset @p prodige_skills.task.progress.chop_birch_logs
+tag @p remove prodige_skills.misc.task.13.progress
+tag @p remove prodige_skills.misc.task.13.done
+scoreboard players reset @p prodige_skills.task.progress.strip_oak_logs
+tag @p remove prodige_skills.misc.task.14.progress
+tag @p remove prodige_skills.misc.task.14.done
+scoreboard players reset @p prodige_skills.task.progress.chop_jungle_logs
+tag @p remove prodige_skills.misc.task.15.progress
+tag @p remove prodige_skills.misc.task.15.done
+scoreboard players reset @p prodige_skills.task.progress.chop_mangrove_logs
+tag @p remove prodige_skills.misc.task.16.progress
+tag @p remove prodige_skills.misc.task.16.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_wheat
+tag @p remove prodige_skills.misc.task.17.progress
+tag @p remove prodige_skills.misc.task.17.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_carrots
+tag @p remove prodige_skills.misc.task.18.progress
+tag @p remove prodige_skills.misc.task.18.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_potatoes
+tag @p remove prodige_skills.misc.task.19.progress
+tag @p remove prodige_skills.misc.task.19.done
+scoreboard players reset @p prodige_skills.task.progress.plant_wheat_seeds
+tag @p remove prodige_skills.misc.task.20.progress
+tag @p remove prodige_skills.misc.task.20.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_sugar_cane
+tag @p remove prodige_skills.misc.task.21.progress
+tag @p remove prodige_skills.misc.task.21.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_pumpkins
+tag @p remove prodige_skills.misc.task.22.progress
+tag @p remove prodige_skills.misc.task.22.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_zombies
+tag @p remove prodige_skills.misc.task.23.progress
+tag @p remove prodige_skills.misc.task.23.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_skeletons
+tag @p remove prodige_skills.misc.task.24.progress
+tag @p remove prodige_skills.misc.task.24.done
+scoreboard players reset @p prodige_skills.task.progress.hunt_cows
+tag @p remove prodige_skills.misc.task.25.progress
+tag @p remove prodige_skills.misc.task.25.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_spiders
+tag @p remove prodige_skills.misc.task.26.progress
+tag @p remove prodige_skills.misc.task.26.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_creepers
+tag @p remove prodige_skills.misc.task.27.progress
+tag @p remove prodige_skills.misc.task.27.done
+scoreboard players reset @p prodige_skills.task.progress.hunt_sheep
+tag @p remove prodige_skills.misc.task.28.progress
+tag @p remove prodige_skills.misc.task.28.done
+scoreboard players reset @p prodige_skills.task.progress.dig_gravel
+tag @p remove prodige_skills.misc.task.29.progress
+tag @p remove prodige_skills.misc.task.29.done
+scoreboard players reset @p prodige_skills.task.progress.dig_clay
+tag @p remove prodige_skills.misc.task.30.progress
+tag @p remove prodige_skills.misc.task.30.done
+scoreboard players reset @p prodige_skills.task.progress.clear_snow_blocks
+tag @p remove prodige_skills.misc.task.31.progress
+tag @p remove prodige_skills.misc.task.31.done
+scoreboard players reset @p prodige_skills.task.progress.dig_terracotta
+tag @p remove prodige_skills.misc.task.32.progress
+tag @p remove prodige_skills.misc.task.32.done
+scoreboard players reset @p prodige_skills.task.progress.mine_obsidian
+tag @p remove prodige_skills.misc.task.33.progress
+tag @p remove prodige_skills.misc.task.33.done
+scoreboard players reset @p prodige_skills.task.progress.mine_emerald_ore
+tag @p remove prodige_skills.misc.task.34.progress
+tag @p remove prodige_skills.misc.task.34.done
+scoreboard players reset @p prodige_skills.task.progress.gather_oak_logs
+tag @p remove prodige_skills.misc.task.35.progress
+tag @p remove prodige_skills.misc.task.35.done
+scoreboard players reset @p prodige_skills.task.progress.gather_spruce_logs
+tag @p remove prodige_skills.misc.task.36.progress
+tag @p remove prodige_skills.misc.task.36.done
+scoreboard players reset @p prodige_skills.task.progress.gather_cherry_logs
+tag @p remove prodige_skills.misc.task.37.progress
+tag @p remove prodige_skills.misc.task.37.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_wheat_weekly
+tag @p remove prodige_skills.misc.task.38.progress
+tag @p remove prodige_skills.misc.task.38.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_carrots_weekly
+tag @p remove prodige_skills.misc.task.39.progress
+tag @p remove prodige_skills.misc.task.39.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_pumpkins_weekly
+tag @p remove prodige_skills.misc.task.40.progress
+tag @p remove prodige_skills.misc.task.40.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_zombies_weekly
+tag @p remove prodige_skills.misc.task.41.progress
+tag @p remove prodige_skills.misc.task.41.done
+scoreboard players reset @p prodige_skills.task.progress.hunt_endermen
+tag @p remove prodige_skills.misc.task.42.progress
+tag @p remove prodige_skills.misc.task.42.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_the_wither
+tag @p remove prodige_skills.misc.task.43.progress
+tag @p remove prodige_skills.misc.task.43.done
+scoreboard players reset @p prodige_skills.task.progress.excavate_sand_weekly
+tag @p remove prodige_skills.misc.task.44.progress
+tag @p remove prodige_skills.misc.task.44.done
+scoreboard players reset @p prodige_skills.task.progress.excavate_clay_weekly
+tag @p remove prodige_skills.misc.task.45.progress
+tag @p remove prodige_skills.misc.task.45.done
+scoreboard players reset @p prodige_skills.task.progress.brush_suspicious_blocks
+tag @p remove prodige_skills.misc.task.46.progress
+tag @p remove prodige_skills.misc.task.46.done
+scoreboard players set @p prodige_skills.task.daily.timer 1440
+scoreboard players set @p prodige_skills.task.weekly.timer 10080
+scoreboard players reset @p prodige_skills.task.progress.mine_stone
+tag @p remove prodige_skills.misc.task.0.progress
+tag @p remove prodige_skills.misc.task.0.done
+scoreboard players reset @p prodige_skills.task.progress.mine_dirt
+tag @p remove prodige_skills.misc.task.1.progress
+tag @p remove prodige_skills.misc.task.1.done
+scoreboard players reset @p prodige_skills.task.progress.mine_sand
+tag @p remove prodige_skills.misc.task.2.progress
+tag @p remove prodige_skills.misc.task.2.done
+scoreboard players reset @p prodige_skills.task.progress.mine_bricks
+tag @p remove prodige_skills.misc.task.3.progress
+tag @p remove prodige_skills.misc.task.3.done
+scoreboard players reset @p prodige_skills.task.progress.mine_coal_ore
+tag @p remove prodige_skills.misc.task.6.progress
+tag @p remove prodige_skills.misc.task.6.done
+scoreboard players reset @p prodige_skills.task.progress.mine_iron_ore
+tag @p remove prodige_skills.misc.task.7.progress
+tag @p remove prodige_skills.misc.task.7.done
+scoreboard players reset @p prodige_skills.task.progress.mine_copper_ore
+tag @p remove prodige_skills.misc.task.8.progress
+tag @p remove prodige_skills.misc.task.8.done
+scoreboard players reset @p prodige_skills.task.progress.mine_redstone_ore
+tag @p remove prodige_skills.misc.task.9.progress
+tag @p remove prodige_skills.misc.task.9.done
+scoreboard players reset @p prodige_skills.task.progress.mine_lapis_lazuli
+tag @p remove prodige_skills.misc.task.10.progress
+tag @p remove prodige_skills.misc.task.10.done
+scoreboard players reset @p prodige_skills.task.progress.chop_oak_logs
+tag @p remove prodige_skills.misc.task.11.progress
+tag @p remove prodige_skills.misc.task.11.done
+scoreboard players reset @p prodige_skills.task.progress.chop_spruce_logs
+tag @p remove prodige_skills.misc.task.12.progress
+tag @p remove prodige_skills.misc.task.12.done
+scoreboard players reset @p prodige_skills.task.progress.chop_birch_logs
+tag @p remove prodige_skills.misc.task.13.progress
+tag @p remove prodige_skills.misc.task.13.done
+scoreboard players reset @p prodige_skills.task.progress.strip_oak_logs
+tag @p remove prodige_skills.misc.task.14.progress
+tag @p remove prodige_skills.misc.task.14.done
+scoreboard players reset @p prodige_skills.task.progress.chop_jungle_logs
+tag @p remove prodige_skills.misc.task.15.progress
+tag @p remove prodige_skills.misc.task.15.done
+scoreboard players reset @p prodige_skills.task.progress.chop_mangrove_logs
+tag @p remove prodige_skills.misc.task.16.progress
+tag @p remove prodige_skills.misc.task.16.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_wheat
+tag @p remove prodige_skills.misc.task.17.progress
+tag @p remove prodige_skills.misc.task.17.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_carrots
+tag @p remove prodige_skills.misc.task.18.progress
+tag @p remove prodige_skills.misc.task.18.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_potatoes
+tag @p remove prodige_skills.misc.task.19.progress
+tag @p remove prodige_skills.misc.task.19.done
+scoreboard players reset @p prodige_skills.task.progress.plant_wheat_seeds
+tag @p remove prodige_skills.misc.task.20.progress
+tag @p remove prodige_skills.misc.task.20.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_sugar_cane
+tag @p remove prodige_skills.misc.task.21.progress
+tag @p remove prodige_skills.misc.task.21.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_pumpkins
+tag @p remove prodige_skills.misc.task.22.progress
+tag @p remove prodige_skills.misc.task.22.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_zombies
+tag @p remove prodige_skills.misc.task.23.progress
+tag @p remove prodige_skills.misc.task.23.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_skeletons
+tag @p remove prodige_skills.misc.task.24.progress
+tag @p remove prodige_skills.misc.task.24.done
+scoreboard players reset @p prodige_skills.task.progress.hunt_cows
+tag @p remove prodige_skills.misc.task.25.progress
+tag @p remove prodige_skills.misc.task.25.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_spiders
+tag @p remove prodige_skills.misc.task.26.progress
+tag @p remove prodige_skills.misc.task.26.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_creepers
+tag @p remove prodige_skills.misc.task.27.progress
+tag @p remove prodige_skills.misc.task.27.done
+scoreboard players reset @p prodige_skills.task.progress.hunt_sheep
+tag @p remove prodige_skills.misc.task.28.progress
+tag @p remove prodige_skills.misc.task.28.done
+scoreboard players reset @p prodige_skills.task.progress.dig_gravel
+tag @p remove prodige_skills.misc.task.29.progress
+tag @p remove prodige_skills.misc.task.29.done
+scoreboard players reset @p prodige_skills.task.progress.dig_clay
+tag @p remove prodige_skills.misc.task.30.progress
+tag @p remove prodige_skills.misc.task.30.done
+scoreboard players reset @p prodige_skills.task.progress.clear_snow_blocks
+tag @p remove prodige_skills.misc.task.31.progress
+tag @p remove prodige_skills.misc.task.31.done
+scoreboard players reset @p prodige_skills.task.progress.dig_terracotta
+tag @p remove prodige_skills.misc.task.32.progress
+tag @p remove prodige_skills.misc.task.32.done
+scoreboard players set anon_cnoL-r-9_57 __sandstone 0
+execute store result score anon_cnoL-r-9_57 __sandstone run random value 0..30
+execute if score anon_cnoL-r-9_57 __sandstone matches 0 run tag @p add prodige_skills.misc.task.0.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 1 run tag @p add prodige_skills.misc.task.1.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 2 run tag @p add prodige_skills.misc.task.2.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 3 run tag @p add prodige_skills.misc.task.3.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 4 run tag @p add prodige_skills.misc.task.6.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 5 run tag @p add prodige_skills.misc.task.7.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 6 run tag @p add prodige_skills.misc.task.8.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 7 run tag @p add prodige_skills.misc.task.9.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 8 run tag @p add prodige_skills.misc.task.10.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 9 run tag @p add prodige_skills.misc.task.11.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 10 run tag @p add prodige_skills.misc.task.12.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 11 run tag @p add prodige_skills.misc.task.13.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 12 run tag @p add prodige_skills.misc.task.14.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 13 run tag @p add prodige_skills.misc.task.15.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 14 run tag @p add prodige_skills.misc.task.16.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 15 run tag @p add prodige_skills.misc.task.17.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 16 run tag @p add prodige_skills.misc.task.18.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 17 run tag @p add prodige_skills.misc.task.19.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 18 run tag @p add prodige_skills.misc.task.20.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 19 run tag @p add prodige_skills.misc.task.21.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 20 run tag @p add prodige_skills.misc.task.22.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 21 run tag @p add prodige_skills.misc.task.23.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 22 run tag @p add prodige_skills.misc.task.24.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 23 run tag @p add prodige_skills.misc.task.25.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 24 run tag @p add prodige_skills.misc.task.26.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 25 run tag @p add prodige_skills.misc.task.27.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 26 run tag @p add prodige_skills.misc.task.28.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 27 run tag @p add prodige_skills.misc.task.29.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 28 run tag @p add prodige_skills.misc.task.30.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 29 run tag @p add prodige_skills.misc.task.31.progress
+execute if score anon_cnoL-r-9_57 __sandstone matches 30 run tag @p add prodige_skills.misc.task.32.progress
+scoreboard players operation anon_cnoL-r-9_58 __sandstone = anon_cnoL-r-9_57 __sandstone
+scoreboard players set anon_cnoL-r-9_59 __sandstone 0
+execute store result score anon_cnoL-r-9_59 __sandstone run random value 0..30
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if32
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if33
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if34
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if35
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if36
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if37
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if38
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if39
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if40
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if41
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if42
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if43
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if44
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if45
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if46
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if47
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if48
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if49
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if50
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if51
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if52
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if53
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if54
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if55
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if56
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if57
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if58
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if59
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if60
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if61
+execute if score anon_cnoL-r-9_59 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if62
+execute if score anon_cnoL-r-9_59 __sandstone matches 0 run tag @p add prodige_skills.misc.task.0.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 1 run tag @p add prodige_skills.misc.task.1.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 2 run tag @p add prodige_skills.misc.task.2.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 3 run tag @p add prodige_skills.misc.task.3.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 4 run tag @p add prodige_skills.misc.task.6.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 5 run tag @p add prodige_skills.misc.task.7.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 6 run tag @p add prodige_skills.misc.task.8.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 7 run tag @p add prodige_skills.misc.task.9.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 8 run tag @p add prodige_skills.misc.task.10.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 9 run tag @p add prodige_skills.misc.task.11.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 10 run tag @p add prodige_skills.misc.task.12.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 11 run tag @p add prodige_skills.misc.task.13.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 12 run tag @p add prodige_skills.misc.task.14.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 13 run tag @p add prodige_skills.misc.task.15.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 14 run tag @p add prodige_skills.misc.task.16.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 15 run tag @p add prodige_skills.misc.task.17.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 16 run tag @p add prodige_skills.misc.task.18.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 17 run tag @p add prodige_skills.misc.task.19.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 18 run tag @p add prodige_skills.misc.task.20.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 19 run tag @p add prodige_skills.misc.task.21.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 20 run tag @p add prodige_skills.misc.task.22.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 21 run tag @p add prodige_skills.misc.task.23.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 22 run tag @p add prodige_skills.misc.task.24.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 23 run tag @p add prodige_skills.misc.task.25.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 24 run tag @p add prodige_skills.misc.task.26.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 25 run tag @p add prodige_skills.misc.task.27.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 26 run tag @p add prodige_skills.misc.task.28.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 27 run tag @p add prodige_skills.misc.task.29.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 28 run tag @p add prodige_skills.misc.task.30.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 29 run tag @p add prodige_skills.misc.task.31.progress
+execute if score anon_cnoL-r-9_59 __sandstone matches 30 run tag @p add prodige_skills.misc.task.32.progress
+scoreboard players operation anon_cnoL-r-9_60 __sandstone = anon_cnoL-r-9_59 __sandstone
+scoreboard players set anon_cnoL-r-9_61 __sandstone 0
+execute store result score anon_cnoL-r-9_61 __sandstone run random value 0..30
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if94
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if95
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if96
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if97
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if98
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if99
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if100
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if101
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if102
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if103
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if104
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if105
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if106
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if107
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if108
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if109
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if110
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if111
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if112
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if113
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if114
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if115
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if116
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if117
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if118
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if119
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if120
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if121
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if122
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if123
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if124
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if125
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if126
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if127
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if128
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if129
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if130
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if131
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if132
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if133
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if134
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if135
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if136
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if137
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if138
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if139
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if140
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if141
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if142
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if143
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if144
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if145
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if146
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if147
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if148
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if149
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if150
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if151
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if152
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if153
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_58 __sandstone run function prodige_skills:player/first_join/execute_as/if/if154
+execute if score anon_cnoL-r-9_61 __sandstone = anon_cnoL-r-9_60 __sandstone run function prodige_skills:player/first_join/execute_as/if/if155
+execute if score anon_cnoL-r-9_61 __sandstone matches 0 run tag @p add prodige_skills.misc.task.0.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 1 run tag @p add prodige_skills.misc.task.1.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 2 run tag @p add prodige_skills.misc.task.2.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 3 run tag @p add prodige_skills.misc.task.3.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 4 run tag @p add prodige_skills.misc.task.6.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 5 run tag @p add prodige_skills.misc.task.7.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 6 run tag @p add prodige_skills.misc.task.8.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 7 run tag @p add prodige_skills.misc.task.9.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 8 run tag @p add prodige_skills.misc.task.10.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 9 run tag @p add prodige_skills.misc.task.11.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 10 run tag @p add prodige_skills.misc.task.12.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 11 run tag @p add prodige_skills.misc.task.13.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 12 run tag @p add prodige_skills.misc.task.14.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 13 run tag @p add prodige_skills.misc.task.15.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 14 run tag @p add prodige_skills.misc.task.16.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 15 run tag @p add prodige_skills.misc.task.17.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 16 run tag @p add prodige_skills.misc.task.18.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 17 run tag @p add prodige_skills.misc.task.19.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 18 run tag @p add prodige_skills.misc.task.20.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 19 run tag @p add prodige_skills.misc.task.21.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 20 run tag @p add prodige_skills.misc.task.22.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 21 run tag @p add prodige_skills.misc.task.23.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 22 run tag @p add prodige_skills.misc.task.24.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 23 run tag @p add prodige_skills.misc.task.25.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 24 run tag @p add prodige_skills.misc.task.26.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 25 run tag @p add prodige_skills.misc.task.27.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 26 run tag @p add prodige_skills.misc.task.28.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 27 run tag @p add prodige_skills.misc.task.29.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 28 run tag @p add prodige_skills.misc.task.30.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 29 run tag @p add prodige_skills.misc.task.31.progress
+execute if score anon_cnoL-r-9_61 __sandstone matches 30 run tag @p add prodige_skills.misc.task.32.progress
+scoreboard players operation anon_cnoL-r-9_62 __sandstone = anon_cnoL-r-9_61 __sandstone
+scoreboard players reset @p prodige_skills.task.progress.mine_diamond_ore
+tag @p remove prodige_skills.misc.task.4.progress
+tag @p remove prodige_skills.misc.task.4.done
+scoreboard players reset @p prodige_skills.task.progress.mine_ancient_debris
+tag @p remove prodige_skills.misc.task.5.progress
+tag @p remove prodige_skills.misc.task.5.done
+scoreboard players reset @p prodige_skills.task.progress.mine_obsidian
+tag @p remove prodige_skills.misc.task.33.progress
+tag @p remove prodige_skills.misc.task.33.done
+scoreboard players reset @p prodige_skills.task.progress.mine_emerald_ore
+tag @p remove prodige_skills.misc.task.34.progress
+tag @p remove prodige_skills.misc.task.34.done
+scoreboard players reset @p prodige_skills.task.progress.gather_oak_logs
+tag @p remove prodige_skills.misc.task.35.progress
+tag @p remove prodige_skills.misc.task.35.done
+scoreboard players reset @p prodige_skills.task.progress.gather_spruce_logs
+tag @p remove prodige_skills.misc.task.36.progress
+tag @p remove prodige_skills.misc.task.36.done
+scoreboard players reset @p prodige_skills.task.progress.gather_cherry_logs
+tag @p remove prodige_skills.misc.task.37.progress
+tag @p remove prodige_skills.misc.task.37.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_wheat_weekly
+tag @p remove prodige_skills.misc.task.38.progress
+tag @p remove prodige_skills.misc.task.38.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_carrots_weekly
+tag @p remove prodige_skills.misc.task.39.progress
+tag @p remove prodige_skills.misc.task.39.done
+scoreboard players reset @p prodige_skills.task.progress.harvest_pumpkins_weekly
+tag @p remove prodige_skills.misc.task.40.progress
+tag @p remove prodige_skills.misc.task.40.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_zombies_weekly
+tag @p remove prodige_skills.misc.task.41.progress
+tag @p remove prodige_skills.misc.task.41.done
+scoreboard players reset @p prodige_skills.task.progress.hunt_endermen
+tag @p remove prodige_skills.misc.task.42.progress
+tag @p remove prodige_skills.misc.task.42.done
+scoreboard players reset @p prodige_skills.task.progress.defeat_the_wither
+tag @p remove prodige_skills.misc.task.43.progress
+tag @p remove prodige_skills.misc.task.43.done
+scoreboard players reset @p prodige_skills.task.progress.excavate_sand_weekly
+tag @p remove prodige_skills.misc.task.44.progress
+tag @p remove prodige_skills.misc.task.44.done
+scoreboard players reset @p prodige_skills.task.progress.excavate_clay_weekly
+tag @p remove prodige_skills.misc.task.45.progress
+tag @p remove prodige_skills.misc.task.45.done
+scoreboard players reset @p prodige_skills.task.progress.brush_suspicious_blocks
+tag @p remove prodige_skills.misc.task.46.progress
+tag @p remove prodige_skills.misc.task.46.done
+scoreboard players set anon_cnoL-r-9_63 __sandstone 0
+execute store result score anon_cnoL-r-9_63 __sandstone run random value 0..15
+execute if score anon_cnoL-r-9_63 __sandstone matches 0 run tag @p add prodige_skills.misc.task.4.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 1 run tag @p add prodige_skills.misc.task.5.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 2 run tag @p add prodige_skills.misc.task.33.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 3 run tag @p add prodige_skills.misc.task.34.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 4 run tag @p add prodige_skills.misc.task.35.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 5 run tag @p add prodige_skills.misc.task.36.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 6 run tag @p add prodige_skills.misc.task.37.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 7 run tag @p add prodige_skills.misc.task.38.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 8 run tag @p add prodige_skills.misc.task.39.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 9 run tag @p add prodige_skills.misc.task.40.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 10 run tag @p add prodige_skills.misc.task.41.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 11 run tag @p add prodige_skills.misc.task.42.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 12 run tag @p add prodige_skills.misc.task.43.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 13 run tag @p add prodige_skills.misc.task.44.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 14 run tag @p add prodige_skills.misc.task.45.progress
+execute if score anon_cnoL-r-9_63 __sandstone matches 15 run tag @p add prodige_skills.misc.task.46.progress
+scoreboard players operation anon_cnoL-r-9_64 __sandstone = anon_cnoL-r-9_63 __sandstone
 tag @p add prodige_skills.level_up_notif
 scoreboard players set @p prodige_skills.misc.booster.Xp.multiplier 1
 scoreboard players set @p prodige_skills.misc.booster.Xp.timer 0

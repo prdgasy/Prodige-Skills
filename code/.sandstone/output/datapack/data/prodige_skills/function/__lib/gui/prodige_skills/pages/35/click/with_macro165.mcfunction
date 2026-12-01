@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §7Dirt Digger$(macro_arg_4201)($(macro_arg_4200))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4200)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro165/execute_unless

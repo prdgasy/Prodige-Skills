@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.clear_snow_blocks.$(env_0)

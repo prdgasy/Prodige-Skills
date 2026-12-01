@@ -1,2 +1,2 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_1862 set value 'arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1863 set value '§7Next'
+data modify storage __sandstone:variable anon_cnoL-r-9_1418 set value 'arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1419 set value '§7Next'

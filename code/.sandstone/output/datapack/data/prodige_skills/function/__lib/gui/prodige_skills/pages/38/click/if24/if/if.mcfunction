@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4547 int 1 run scoreboard players get anon_cnoL-r-9_6921 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4548 int 1 run scoreboard players get @p prodige_skills.reward.pending.heartwood_chopper
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4549 int 1 run scoreboard players get @p prodige_skills.reward.pending.heartwood_chopper
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro24 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§9Deepslate Prospector §8× §e$(macro_arg_6044)($(macro_arg_6043))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if24/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

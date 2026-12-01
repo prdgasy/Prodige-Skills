@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Plant Wheat Seeds §8• §e$(macro_arg_4890)§6/§e32($(macro_arg_4889))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4889)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro41/execute_unless

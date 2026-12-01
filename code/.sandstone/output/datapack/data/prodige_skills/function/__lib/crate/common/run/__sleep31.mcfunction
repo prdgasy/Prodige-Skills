@@ -72,7 +72,6 @@ execute if score @s prodige_skills.menu.shop.crates.winner matches 32 run functi
 execute if score @s prodige_skills.menu.shop.crates.winner matches 33 run function prodige_skills:__lib/crate/common/run/if95
 execute if score @s prodige_skills.menu.shop.crates.winner matches 34 run function prodige_skills:__lib/crate/common/run/if96
 execute if score @s prodige_skills.menu.shop.crates.winner matches 35 run function prodige_skills:__lib/crate/common/run/if97
-execute if score @s prodige_skills.menu.shop.crates.winner matches 36 run function prodige_skills:__lib/crate/common/run/if98
 execute store result score @s __sandstone.asyncTimer.prodige_skills.__lib.crate.common.run.__sleep32 run time query gametime
 scoreboard players add @s __sandstone.asyncTimer.prodige_skills.__lib.crate.common.run.__sleep32 50
 tag @s add __sandstone.asyncTimer.prodige_skills.__lib.crate.common.run.__sleep32

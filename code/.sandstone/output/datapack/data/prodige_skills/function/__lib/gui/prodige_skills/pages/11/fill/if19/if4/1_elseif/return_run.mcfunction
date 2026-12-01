@@ -1,5 +1,5 @@
-# prodige_skills::achievementsmining::fill -> §eDeep Copper(0)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1716 set from storage prodige_skills:prodigelib Float.var_791.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1717 set from storage prodige_skills:prodigelib bar.out_48
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1718 int 1 run scoreboard players get @p prodige_skills.mining.achievement.deep_copper
+# prodige_skills::achievementsmining::fill -> §eDeep Copper §8• §e@p prodige_skills.mining.achievement.deep_copper§6/§e100(0)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1642 set from storage prodige_skills:prodigelib Float.var_751.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1643 set from storage prodige_skills:prodigelib bar.out_28
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1644 int 1 run scoreboard players get @p prodige_skills.mining.achievement.deep_copper
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro19 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

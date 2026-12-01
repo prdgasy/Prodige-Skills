@@ -1,3 +1,2 @@
-scoreboard players set @s prodige_skills.menu.actions.index 0
-function prodige_skills:__lib/gui/prodige_skills/switch/actionsforaging
+execute unless score @s prodige_skills.menu.achievements.index matches 0 run scoreboard players remove @s prodige_skills.menu.achievements.index 1
 scoreboard players set anon_cnoL-r-9_14 __sandstone 1

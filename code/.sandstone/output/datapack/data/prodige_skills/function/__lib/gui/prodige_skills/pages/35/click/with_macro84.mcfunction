@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §eGrain Baron$(macro_arg_3620)($(macro_arg_3619))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3619)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro84/execute_unless
+# prodige_skills::titles::click::macro -> Foraging §6Master$(macro_arg_3796)($(macro_arg_3795))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3795)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro84/execute_unless

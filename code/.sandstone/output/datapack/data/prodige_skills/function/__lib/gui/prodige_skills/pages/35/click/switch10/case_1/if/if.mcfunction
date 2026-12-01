@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_6224 __sandstone = anon_cnoL-r-9_6171 __sandstone
-scoreboard players operation anon_cnoL-r-9_6224 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2548 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2549 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2550 set value 'charcoal'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_ore_oracle] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch10/case_1/if/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_ore_oracle] run data modify storage __sandstone:variable anon_cnoL-r-9_2549 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2551 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_ore_oracle] run data modify storage __sandstone:variable anon_cnoL-r-9_2551 set value '§bClick to equip or unequip this title!'
-# prodige_skills::titles::click -> §dNew Title: §6Ore Oracle$(macro_arg_3330)($(macro_arg_3329))
+scoreboard players operation anon_cnoL-r-9_5615 __sandstone = anon_cnoL-r-9_5562 __sandstone
+scoreboard players operation anon_cnoL-r-9_5615 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2344 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2345 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2346 set value 'charcoal'
+execute if entity @p[tag=prodige_skills.title.owned.ore_oracle] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch10/case_1/if/if/if
+execute if entity @p[tag=prodige_skills.title.equipped.title_ore_oracle] run data modify storage __sandstone:variable anon_cnoL-r-9_2345 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2347 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.ore_oracle] run data modify storage __sandstone:variable anon_cnoL-r-9_2347 set value '§bClick to equip or unequip this title!'
+# prodige_skills::titles::click -> §6Ore Oracle$(macro_arg_3506)($(macro_arg_3505))
 execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch10/case_1/if/if/if4
-scoreboard players add anon_cnoL-r-9_6172 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5563 __sandstone 1

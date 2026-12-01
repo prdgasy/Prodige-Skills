@@ -34,4 +34,3 @@ execute if score @s prodige_skills.menu.shop.crates.center matches 32 run functi
 execute if score @s prodige_skills.menu.shop.crates.center matches 33 run function prodige_skills:__lib/crate/common/reel/if34
 execute if score @s prodige_skills.menu.shop.crates.center matches 34 run function prodige_skills:__lib/crate/common/reel/if35
 execute if score @s prodige_skills.menu.shop.crates.center matches 35 run function prodige_skills:__lib/crate/common/reel/if36
-execute if score @s prodige_skills.menu.shop.crates.center matches 36 run function prodige_skills:__lib/crate/common/reel/if37

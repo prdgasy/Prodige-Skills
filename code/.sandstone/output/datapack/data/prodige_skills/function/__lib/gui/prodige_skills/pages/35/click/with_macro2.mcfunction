@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §6Stone Seeker$(macro_arg_3210)($(macro_arg_3209))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3209)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro2/execute_unless
+# prodige_skills::titles::click::macro -> §6Stone Seeker$(macro_arg_3386)($(macro_arg_3385))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3385)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro2/execute_unless

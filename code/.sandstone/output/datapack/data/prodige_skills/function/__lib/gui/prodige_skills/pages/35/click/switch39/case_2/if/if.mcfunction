@@ -1,12 +1,11 @@
-scoreboard players operation anon_cnoL-r-9_6400 __sandstone = anon_cnoL-r-9_6171 __sandstone
-scoreboard players operation anon_cnoL-r-9_6400 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2900 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2901 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2902 set value 'charcoal'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_dragon_tracker] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch39/case_2/if/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_dragon_tracker] run data modify storage __sandstone:variable anon_cnoL-r-9_2901 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2903 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_dragon_tracker] run data modify storage __sandstone:variable anon_cnoL-r-9_2903 set value '§bClick to equip or unequip this title!'
-# prodige_skills::titles::click -> §dNew Title: §6Dragon Tracker$(macro_arg_3770)($(macro_arg_3769))
-execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch39/case_2/if/if/if4
-scoreboard players add anon_cnoL-r-9_6172 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_5791 __sandstone = anon_cnoL-r-9_5562 __sandstone
+scoreboard players operation anon_cnoL-r-9_5791 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2696 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2697 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2698 set value 'charcoal'
+execute if entity @p[tag=prodige_skills.title.owned.farming_adept] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch39/case_2/if/if/if
+execute if entity @p[tag=prodige_skills.title.equipped.title_farming_adept] run data modify storage __sandstone:variable anon_cnoL-r-9_2697 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2699 set value '§8You cannot buy this.'
+# prodige_skills::titles::click -> Farming §aAdept$(macro_arg_3946)($(macro_arg_3945))
+execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch39/case_2/if/if/if3
+scoreboard players add anon_cnoL-r-9_5563 __sandstone 1

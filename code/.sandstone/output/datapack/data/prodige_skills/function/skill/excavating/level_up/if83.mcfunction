@@ -1,5 +1,5 @@
-scoreboard players add @p prodige_skills.player.pts 5000
-scoreboard players add @p prodige_skills.reward.pending.12_diamond 1
-scoreboard players add @p prodige_skills.reward.pending.epic_crate_key 1
-scoreboard players add @p prodige_skills.reward.pending.ruin_prospector 1
-tag @p add prodige_skills.title.owned.new_title_deep_digger
+scoreboard players add @p prodige_skills.player.pts 4000
+scoreboard players add @p prodige_skills.reward.pending.4_ender_pearl 1
+scoreboard players add @p prodige_skills.reward.pending.x4_xp_booster_60m 1
+scoreboard players add @p prodige_skills.reward.pending.tool_ruin_prospector 1
+tag @p add prodige_skills.title.owned.deep_digger

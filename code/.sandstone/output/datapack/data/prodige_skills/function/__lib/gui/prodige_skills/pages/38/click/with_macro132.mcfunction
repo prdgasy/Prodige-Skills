@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§b32 Netherite Scrap §8× §e$(macro_arg_4872)($(macro_arg_4871))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4871)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro132/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b16 Cooked Beef §8× §e$(macro_arg_6368)($(macro_arg_6367))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6367)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro132/execute_unless

@@ -1,2 +1,2 @@
-# prodige_skills::achievementsfarming::click -> §eCarrot Crop(3)
+# prodige_skills::achievementsfarming::click -> §eCarrot Crop §8• §e@p prodige_skills.farming.achievement.carrot_crop§6/§e500(3)
 execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:3b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if4/if4/1_elseif/return_run/if/if

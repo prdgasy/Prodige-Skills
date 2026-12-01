@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Dig Gravel §8• §e$(macro_arg_4953)§6/§e32($(macro_arg_4952))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4952)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro59/execute_unless

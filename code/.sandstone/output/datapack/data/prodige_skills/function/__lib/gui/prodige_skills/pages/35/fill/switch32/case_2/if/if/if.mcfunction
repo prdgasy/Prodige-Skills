@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2246 set value 'rabbit_hide'
-data modify storage __sandstone:variable anon_cnoL-r-9_2244 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2245 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_1802 set value 'hay_block'
+data modify storage __sandstone:variable anon_cnoL-r-9_1800 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1801 set value ' §8• §a§lEQUIP'

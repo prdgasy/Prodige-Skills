@@ -9,6 +9,12 @@ const PRICES: Record<number, number> = {
   4: 2000
 };
 
+const DEFAULT_DURATIONS: Record<number, number> = {
+  2: 15,
+  3: 30,
+  4: 60,
+};
+
 export type BoosterType = 'Xp' | 'Pts';
 export const BOOSTER_TYPE: BoosterType[] = ['Xp', 'Pts'];
 
@@ -24,15 +30,15 @@ export class Booster extends Reward {
   private predicate: ReturnType<typeof ItemPredicate>;
 
   constructor(type: BoosterType, multiplier: number, duration: number) {
-    const name = `§${type === 'Xp' ? 'b' : '6'}x${multiplier} ${type} Booster`;
+    const name = `§${type === 'Xp' ? 'b' : '6'}x${multiplier} ${type} Booster §8(${duration}m)`;
     const description = `${multiplier}x ${type} Booster · ${duration} minutes`;
     const icon: Item = type === 'Xp' ? 'experience_bottle' : 'gold_ingot';
 
-    super(name, () => Booster.giveBooster(name, type, icon, duration, multiplier), {
-      icon, category: 'vault', price: PRICES[multiplier], description
+    super(name, undefined, () => Booster.giveBooster(name, type, icon, duration, multiplier), {
+      icon, category: 'vault', kind: 'booster', price: PRICES[multiplier], description
     });
 
-    const customData = { prodige_skills: { booster: `${type.toLowerCase()}_${multiplier}` } };
+    const customData = { prodige_skills: { booster: `${type.toLowerCase()}_${multiplier}_${duration}` } };
     this.predicate = ItemPredicate('warped_fungus_on_a_stick').match('minecraft:custom_data', customData);
     this.multiplier = multiplier;
     this.type = type;
@@ -41,17 +47,18 @@ export class Booster extends Reward {
     Booster.boosters.push(this);
   }
 
-  public static get(type: BoosterType, multiplier: number, duration: number = 15) {
-    const key = `${type}_${multiplier}`;
+  public static get(type: BoosterType, multiplier: number, duration?: number) {
+    const actualDuration = duration ?? DEFAULT_DURATIONS[multiplier] ?? 15;
+    const key = `${type}_${multiplier}_${actualDuration}`;
     const cached = this.cache.get(key);
     if (cached) return cached;
-    const booster = new Booster(type, multiplier, duration)
+    const booster = new Booster(type, multiplier, actualDuration)
     this.cache.set(key, booster);
     return booster;
   }
 
   private static giveBooster(name: string, type: BoosterType, icon: Item, duration: number, multiplier: number) {
-    const customData = { prodige_skills: { booster: `${type.toLowerCase()}_${multiplier}` } };
+    const customData = { prodige_skills: { booster: `${type.toLowerCase()}_${multiplier}_${duration}` } };
     return give('@p', 'warped_fungus_on_a_stick', {
       'minecraft:custom_name': name,
       'minecraft:lore': [

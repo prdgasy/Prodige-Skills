@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§b16 Emerald §8× §e$(macro_arg_4352)($(macro_arg_4351))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4351 int 1 run scoreboard players get anon_cnoL-r-9_6788 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4352 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_emerald
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4353 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_emerald
-function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro110 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6567 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_7052 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_7052 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_7053 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_7053 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7052 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if110/if/if
+scoreboard players add anon_cnoL-r-9_6833 __sandstone 1

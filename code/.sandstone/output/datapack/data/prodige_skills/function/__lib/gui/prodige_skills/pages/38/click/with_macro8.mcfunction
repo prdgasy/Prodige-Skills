@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§6Astral Cleaver §8× §e$(macro_arg_4500)($(macro_arg_4499))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4499)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro8/execute_unless
+# prodige_skills::vault::click::macro -> §a§l§9Verdant Hatchet §8× §e$(macro_arg_5996)($(macro_arg_5995))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5995)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro8/execute_unless

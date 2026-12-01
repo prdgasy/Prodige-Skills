@@ -1,2 +1,2 @@
-# prodige_skills::achievementshunting::click -> §eWither Vanquisher(6)
+# prodige_skills::achievementshunting::click -> §eWither Vanquisher §8• §e@p prodige_skills.hunting.achievement.wither_vanquisher§6/§e1(6)
 execute if score anon_cnoL-r-9_16 __sandstone matches 0 unless data entity @s Items[{Slot:6b}] run function prodige_skills:__lib/gui/prodige_skills/pages/14/click/if7/if4/1_elseif/return_run/if/if

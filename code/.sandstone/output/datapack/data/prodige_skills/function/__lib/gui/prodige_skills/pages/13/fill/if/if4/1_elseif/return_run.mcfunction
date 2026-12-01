@@ -1,5 +1,5 @@
-# prodige_skills::achievementsfarming::fill -> §eFirst Harvest(0)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1994 set from storage prodige_skills:prodigelib Float.var_877.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1995 set from storage prodige_skills:prodigelib bar.out_130
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1996 int 1 run scoreboard players get @p prodige_skills.farming.achievement.first_harvest
+# prodige_skills::achievementsfarming::fill -> §eFirst Harvest §8• §e@p prodige_skills.farming.achievement.first_harvest§6/§e100(0)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1904 set from storage prodige_skills:prodigelib Float.var_829.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1905 set from storage prodige_skills:prodigelib bar.out_106
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1906 int 1 run scoreboard players get @p prodige_skills.farming.achievement.first_harvest
 return run function prodige_skills:__lib/gui/prodige_skills/pages/13/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming

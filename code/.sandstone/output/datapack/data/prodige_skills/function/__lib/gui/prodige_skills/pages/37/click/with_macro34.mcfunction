@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Chop Mangrove Logs §8• §e24§6/§e24 §8• §a§lCOMPLETE($(macro_arg_4866))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4866)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro34/execute_unless

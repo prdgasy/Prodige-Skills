@@ -1,5 +1,5 @@
-# prodige_skills::achievementshunting::fill -> §eMonument Conqueror(9)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2103 set from storage prodige_skills:prodigelib Float.var_910.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2104 set from storage prodige_skills:prodigelib bar.out_161
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2105 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.monument_conqueror
+# prodige_skills::achievementshunting::fill -> §eMonument Conqueror §8• §e@p prodige_skills.hunting.achievement.monument_conqueror§6/§e10(9)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2005 set from storage prodige_skills:prodigelib Float.var_858.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2006 set from storage prodige_skills:prodigelib bar.out_135
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2007 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.monument_conqueror
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro10 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

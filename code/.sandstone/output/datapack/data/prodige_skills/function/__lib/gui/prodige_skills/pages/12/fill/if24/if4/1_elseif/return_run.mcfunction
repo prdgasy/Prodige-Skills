@@ -1,5 +1,5 @@
-# prodige_skills::achievementsforaging::fill -> §eCherrywood Collector(5)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1897 set from storage prodige_skills:prodigelib Float.var_848.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1898 set from storage prodige_skills:prodigelib bar.out_103
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1899 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.cherrywood_collector
+# prodige_skills::achievementsforaging::fill -> §eCherrywood Collector §8• §e@p prodige_skills.foraging.achievement.cherrywood_collector§6/§e500(5)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1815 set from storage prodige_skills:prodigelib Float.var_804.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1816 set from storage prodige_skills:prodigelib bar.out_81
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1817 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.cherrywood_collector
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro24 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

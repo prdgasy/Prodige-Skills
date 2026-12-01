@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2878 set value 'spyglass'
-data modify storage __sandstone:variable anon_cnoL-r-9_2876 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2877 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2674 set value 'hay_block'
+data modify storage __sandstone:variable anon_cnoL-r-9_2672 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2673 set value ' §8• §a§lEQUIP'

@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.hunt_endermen.$(env_0)

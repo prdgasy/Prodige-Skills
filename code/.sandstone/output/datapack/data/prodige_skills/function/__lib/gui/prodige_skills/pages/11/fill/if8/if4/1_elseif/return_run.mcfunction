@@ -1,5 +1,5 @@
-# prodige_skills::achievementsmining::fill -> §eIron Age I(7)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1683 set from storage prodige_skills:prodigelib Float.var_780.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1684 set from storage prodige_skills:prodigelib bar.out_37
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1685 int 1 run scoreboard players get @p prodige_skills.mining.achievement.iron_age_i
+# prodige_skills::achievementsmining::fill -> §eIron Age I §8• §e@p prodige_skills.mining.achievement.iron_age_i§6/§e50(7)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1609 set from storage prodige_skills:prodigelib Float.var_740.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1610 set from storage prodige_skills:prodigelib bar.out_17
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1611 int 1 run scoreboard players get @p prodige_skills.mining.achievement.iron_age_i
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro8 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

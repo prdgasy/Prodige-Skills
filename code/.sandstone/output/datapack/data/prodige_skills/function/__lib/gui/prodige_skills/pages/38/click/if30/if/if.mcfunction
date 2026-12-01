@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4565 int 1 run scoreboard players get anon_cnoL-r-9_6933 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4566 int 1 run scoreboard players get @p prodige_skills.reward.pending.first_harvest_hoe
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4567 int 1 run scoreboard players get @p prodige_skills.reward.pending.first_harvest_hoe
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro30 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§dNether Delver §8× §e$(macro_arg_6062)($(macro_arg_6061))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if30/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §b24 Bread(15)
-item replace entity @s container.15 with bread[custom_name={text: "§b24 Bread", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.7%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+data modify storage __sandstone:variable anon_cnoL-r-9_1342 set value 'arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1343 set value '§7Next'

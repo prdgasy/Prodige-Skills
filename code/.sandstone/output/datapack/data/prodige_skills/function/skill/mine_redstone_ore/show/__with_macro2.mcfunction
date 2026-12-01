@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.mine_redstone_ore.$(env_0)

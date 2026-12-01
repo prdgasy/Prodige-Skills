@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.harvest_potatoes.$(env_0)

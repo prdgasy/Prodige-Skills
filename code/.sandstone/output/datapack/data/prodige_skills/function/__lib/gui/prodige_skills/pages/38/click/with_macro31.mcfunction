@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§aFieldhand Hoe §8× §e$(macro_arg_4569)($(macro_arg_4568))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4568)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro31/execute_unless
+# prodige_skills::vault::click::macro -> §a§l§dObsidian Breaker §8× §e$(macro_arg_6065)($(macro_arg_6064))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6064)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro31/execute_unless

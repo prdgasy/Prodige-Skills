@@ -1,0 +1,3 @@
+scoreboard players operation @p prodige_skills.task.progress.harvest_carrots_weekly += @p prodige_skills.task.watcher.harvest_carrots_weekly
+execute if entity @p[tag=prodige_skills.player.task_notif] run function prodige_skills:skill/harvest_carrots_weekly/show
+execute if score @p prodige_skills.task.progress.harvest_carrots_weekly matches 256.. run function prodige_skills:misc/task/on_event/39/if2

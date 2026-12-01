@@ -1,11 +1,11 @@
-scoreboard players operation anon_cnoL-r-9_6300 __sandstone = anon_cnoL-r-9_6171 __sandstone
-scoreboard players operation anon_cnoL-r-9_6300 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2700 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2701 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2702 set value 'charcoal'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_crop_keeper] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch23/case_0/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2701 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2703 set value '§8You cannot buy this.'
-# prodige_skills::titles::click -> §dNew Title: §eCrop Keeper$(macro_arg_3520)($(macro_arg_3519))
+scoreboard players operation anon_cnoL-r-9_5691 __sandstone = anon_cnoL-r-9_5562 __sandstone
+scoreboard players operation anon_cnoL-r-9_5691 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2496 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2497 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2498 set value 'charcoal'
+execute if entity @p[tag=prodige_skills.title.owned.timber_baron] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch23/case_0/if/if
+execute if entity @p[tag=prodige_skills.title.equipped.title_timber_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2497 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2499 set value '§8You cannot buy this.'
+# prodige_skills::titles::click -> §2Timber Baron$(macro_arg_3696)($(macro_arg_3695))
 execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch23/case_0/if/if3
-scoreboard players add anon_cnoL-r-9_6172 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5563 __sandstone 1

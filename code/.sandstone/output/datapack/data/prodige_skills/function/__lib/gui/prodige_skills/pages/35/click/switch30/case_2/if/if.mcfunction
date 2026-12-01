@@ -1,12 +1,11 @@
-scoreboard players operation anon_cnoL-r-9_6346 __sandstone = anon_cnoL-r-9_6171 __sandstone
-scoreboard players operation anon_cnoL-r-9_6346 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2792 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2793 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2794 set value 'charcoal'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_orchard_master] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch30/case_2/if/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_orchard_master] run data modify storage __sandstone:variable anon_cnoL-r-9_2793 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2795 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_orchard_master] run data modify storage __sandstone:variable anon_cnoL-r-9_2795 set value '§bClick to equip or unequip this title!'
-# prodige_skills::titles::click -> §dNew Title: §aOrchard Master$(macro_arg_3635)($(macro_arg_3634))
-execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch30/case_2/if/if/if4
-scoreboard players add anon_cnoL-r-9_6172 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_5737 __sandstone = anon_cnoL-r-9_5562 __sandstone
+scoreboard players operation anon_cnoL-r-9_5737 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2588 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2589 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2590 set value 'charcoal'
+execute if entity @p[tag=prodige_skills.title.owned.field_hand] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch30/case_2/if/if/if
+execute if entity @p[tag=prodige_skills.title.equipped.title_field_hand] run data modify storage __sandstone:variable anon_cnoL-r-9_2589 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2591 set value '§8You cannot buy this.'
+# prodige_skills::titles::click -> §aField Hand$(macro_arg_3811)($(macro_arg_3810))
+execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch30/case_2/if/if/if3
+scoreboard players add anon_cnoL-r-9_5563 __sandstone 1

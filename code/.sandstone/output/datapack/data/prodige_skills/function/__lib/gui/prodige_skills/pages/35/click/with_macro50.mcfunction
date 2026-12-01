@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §aHeart of the Forest$(macro_arg_3450)($(macro_arg_3449))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3449)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro50/execute_unless
+# prodige_skills::titles::click::macro -> §6Canopy Keeper$(macro_arg_3626)($(macro_arg_3625))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3625)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro50/execute_unless

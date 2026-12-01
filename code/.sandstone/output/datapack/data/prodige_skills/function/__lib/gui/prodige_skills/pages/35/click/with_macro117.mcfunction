@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §7Dirt Digger$(macro_arg_3785)($(macro_arg_3784))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3784)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro117/execute_unless
+# prodige_skills::titles::click::macro -> Farming §bVeteran$(macro_arg_3961)($(macro_arg_3960))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3960)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro117/execute_unless

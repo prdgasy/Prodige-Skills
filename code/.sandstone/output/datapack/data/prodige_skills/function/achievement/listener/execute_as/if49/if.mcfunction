@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.64_oak_logs 1
-scoreboard players add @p prodige_skills.reward.pending.256_redstone 1
+scoreboard players add @p prodige_skills.reward.pending.32_obsidian 1
+scoreboard players add @p prodige_skills.reward.pending.32_emerald 1
 scoreboard players add @p prodige_skills.player.pts 400
-scoreboard players add @p prodige_skills.reward.pending.32_redstone 1
+scoreboard players add @p prodige_skills.reward.pending.4_golden_carrots 1
 scoreboard players add @p prodige_skills.reward.pending.common_crate_key 1
 scoreboard players add @p prodige_skills.farming.achievement 1
 scoreboard players reset @p prodige_skills.farming.achievement.golden_fields

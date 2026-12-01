@@ -64,96 +64,35 @@ execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function
 execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if46
 execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if47
 execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if48
-execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if49
-execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if50
-execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if51
-execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if52
-execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if53
-execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if54
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if55
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if56
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if57
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if58
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if59
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if60
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if61
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if62
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if63
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if64
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if65
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if66
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if67
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if68
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if69
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if70
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if71
-execute if score @s prodige_skills.menu.shop.crates.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if72
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if73
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if74
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if75
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if76
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if77
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if78
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if79
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if80
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if81
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if82
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if83
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if84
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if85
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if86
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if87
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if88
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if89
-execute if score @s prodige_skills.menu.shop.crates.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if90
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if91
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if92
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if93
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if94
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if95
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if96
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if97
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if98
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if99
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if100
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if101
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if102
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if103
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if104
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if105
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if106
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if107
-execute if score @s prodige_skills.menu.shop.crates.index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if108
-execute if score @s prodige_skills.menu.shop.crates.index matches 6 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if109
-data modify storage __sandstone:variable anon_cnoL-r-9_1828 set value '§7No Xp Booster active'
-execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if110
-data modify storage __sandstone:variable anon_cnoL-r-9_1830 set value '§7No Pts Booster active'
-execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if111
-# prodige_skills::crate_mythic_rewards::fill -> §aShop §8• §e$(macro_arg_2442) Pts(19)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2442 int 1 run scoreboard players get @p prodige_skills.player.pts
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2443 set from storage __sandstone:variable anon_cnoL-r-9_1828
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2444 set from storage __sandstone:variable anon_cnoL-r-9_1830
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2445 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage __sandstone:variable anon_cnoL-r-9_1384 set value '§7No Xp Booster active'
+execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if49
+data modify storage __sandstone:variable anon_cnoL-r-9_1386 set value '§7No Pts Booster active'
+execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if50
+# prodige_skills::crate_mythic_rewards::fill -> §aShop §8• §e$(macro_arg_2318) Pts(19)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2318 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2319 set from storage __sandstone:variable anon_cnoL-r-9_1384
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2320 set from storage __sandstone:variable anon_cnoL-r-9_1386
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2321 int 1 run scoreboard players get @p prodige_skills.player.pts
 function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards
 # prodige_skills::crate_mythic_rewards::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_rewards::fill -> §5Crates(20)
-item replace entity @s container.20 with ender_chest[custom_name={text: "§5Crates", italic: false, color: "white"},lore=[{text: "§5§l┃ Rewards & Surprises", italic: false, color: "white"},{text: "§5┃ §7Buy matching keys for several", italic: false, color: "white"},{text: "§5┃ §7rolls of points, skill XP,", italic: false, color: "white"},{text: "§5┃ §7boosters, and gear.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to browse the crates!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.20 with ender_chest[custom_name={text: "§5Crates", italic: false, color: "white"},lore=[{text: "§5§l┃ Rewards & Surprises", italic: false, color: "white"},{text: "§5┃ §7Buy a matching key to", italic: false, color: "white"},{text: "§5┃ §7open a crate and win", italic: false, color: "white"},{text: "§5┃ §7points, skill XP, boosters, or", italic: false, color: "white"},{text: "§5┃ §7gear.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to browse the crates!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_rewards::fill -> §c§lMythic Crate Key §8• §610000 Pts(23)
 item replace entity @s container.23 with tripwire_hook[custom_name={text: "§c§lMythic Crate Key §8• §610000 Pts", italic: false, color: "white"},lore=[{text: "§e§l┃ Matching Crate Key", italic: false, color: "white"},{text: "§e┃ §7This key opens: §l§c§lMythic Crate§7.", italic: false, color: "white"},{text: "§e┃ §7Price: §610000 Pts", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to buy!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_rewards::fill -> §eOpen §c§lMythic Crate(22)
-item replace entity @s container.22 with dragon_egg[custom_name={text: "§eOpen §c§lMythic Crate", italic: false, color: "white"},lore=[{text: "§eClick to open!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1832 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1833 set value '§ePrevious'
-execute if score @s prodige_skills.menu.shop.crates.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if112
-# prodige_skills::crate_mythic_rewards::fill -> $(macro_arg_2447)(25)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2446 set from storage __sandstone:variable anon_cnoL-r-9_1832
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2447 set from storage __sandstone:variable anon_cnoL-r-9_1833
+item replace entity @s container.22 with dragon_egg[custom_name={text: "§eOpen §c§lMythic Crate", italic: false, color: "white"},lore=[{text: "§7Uses one matching crate key.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to open!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+data modify storage __sandstone:variable anon_cnoL-r-9_1388 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1389 set value '§ePrevious'
+execute if score @s prodige_skills.menu.shop.crates.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if51
+# prodige_skills::crate_mythic_rewards::fill -> $(macro_arg_2323)(25)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2322 set from storage __sandstone:variable anon_cnoL-r-9_1388
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2323 set from storage __sandstone:variable anon_cnoL-r-9_1389
 function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/with_macro2 with storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards
-data modify storage __sandstone:variable anon_cnoL-r-9_1834 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1835 set value '§eNext'
-execute if score @s prodige_skills.menu.shop.crates.index matches 6 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if113
-# prodige_skills::crate_mythic_rewards::fill -> $(macro_arg_2449)(26)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2448 set from storage __sandstone:variable anon_cnoL-r-9_1834
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2449 set from storage __sandstone:variable anon_cnoL-r-9_1835
+data modify storage __sandstone:variable anon_cnoL-r-9_1390 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1391 set value '§eNext'
+execute if score @s prodige_skills.menu.shop.crates.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/if52
+# prodige_skills::crate_mythic_rewards::fill -> $(macro_arg_2325)(26)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2324 set from storage __sandstone:variable anon_cnoL-r-9_1390
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards.macro_arg_2325 set from storage __sandstone:variable anon_cnoL-r-9_1391
 function prodige_skills:__lib/gui/prodige_skills/pages/31/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.crate_mythic_rewards

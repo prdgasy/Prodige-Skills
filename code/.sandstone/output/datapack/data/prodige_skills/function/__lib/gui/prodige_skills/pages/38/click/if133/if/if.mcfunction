@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4874 int 1 run scoreboard players get anon_cnoL-r-9_7139 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4875 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_diamond_block
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4876 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_diamond_block
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro133 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §6§l§b32 Cooked Beef §8× §e$(macro_arg_6371)($(macro_arg_6370))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if133/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

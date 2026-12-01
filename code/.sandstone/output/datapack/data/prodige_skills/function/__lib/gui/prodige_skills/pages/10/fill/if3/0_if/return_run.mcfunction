@@ -1,2 +1,2 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_990 set value '§f§lProgress:'
-data modify storage __sandstone:variable anon_cnoL-r-9_991 set value ' §8• §aMaximum level reached.'
+scoreboard players operation anon_cnoL-r-9_3191 __sandstone *= -1 __sandstone
+data modify storage prodige_skills:prodigelib Float.sign set value '-'

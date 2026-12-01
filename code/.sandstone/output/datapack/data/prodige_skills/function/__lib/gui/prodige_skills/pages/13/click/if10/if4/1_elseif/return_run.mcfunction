@@ -1,2 +1,2 @@
-# prodige_skills::achievementsfarming::click -> §eBerry Picker(9)
+# prodige_skills::achievementsfarming::click -> §eBerry Picker §8• §e@p prodige_skills.farming.achievement.berry_picker§6/§e500(9)
 execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:9b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if10/if4/1_elseif/return_run/if/if

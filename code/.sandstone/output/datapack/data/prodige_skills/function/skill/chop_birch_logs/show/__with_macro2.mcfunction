@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.chop_birch_logs.$(env_0)

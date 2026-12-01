@@ -1,5 +1,5 @@
-# prodige_skills::achievementshunting::fill -> §eRavager Breaker(8)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2100 set from storage prodige_skills:prodigelib Float.var_909.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2101 set from storage prodige_skills:prodigelib bar.out_160
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2102 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.ravager_breaker
+# prodige_skills::achievementshunting::fill -> §eRavager Breaker §8• §e@p prodige_skills.hunting.achievement.ravager_breaker§6/§e25(8)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2002 set from storage prodige_skills:prodigelib Float.var_857.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2003 set from storage prodige_skills:prodigelib bar.out_134
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2004 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.ravager_breaker
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro9 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

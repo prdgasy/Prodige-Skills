@@ -1,2 +1,0 @@
-# prodige_skills::crate_legendary_rewards::fill -> §b128 Redstone(5)
-item replace entity @s container.5 with redstone[custom_name={text: "§b128 Redstone", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.4%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

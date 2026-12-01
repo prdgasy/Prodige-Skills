@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4778 int 1 run scoreboard players get anon_cnoL-r-9_7075 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4779 int 1 run scoreboard players get @p prodige_skills.reward.pending.24_lapis_lazuli
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4780 int 1 run scoreboard players get @p prodige_skills.reward.pending.24_lapis_lazuli
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro101 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§aDune Walker Spade §8× §e$(macro_arg_6275)($(macro_arg_6274))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if101/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

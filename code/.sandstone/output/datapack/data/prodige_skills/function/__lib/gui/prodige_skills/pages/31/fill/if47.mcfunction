@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §b2 Diamond Block(10)
-item replace entity @s container.10 with diamond_block[custom_name={text: "§b2 Diamond Block", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.1%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §b8 Netherite Scrap(10)
+item replace entity @s container.10 with netherite_scrap[custom_name={text: "§b8 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.11%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

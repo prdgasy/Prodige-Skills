@@ -1,3 +1,0 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_3992 int 1 run scoreboard players get anon_cnoL-r-9_6512 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_3993 int 1 run scoreboard players get @p prodige_skills.task.progress.mine_dirt
-return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro4 with storage prodige_skills:prodigelib gui.prodige_skills.tasks

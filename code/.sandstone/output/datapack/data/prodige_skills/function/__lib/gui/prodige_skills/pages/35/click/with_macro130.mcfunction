@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §eDune Walker$(macro_arg_3850)($(macro_arg_3849))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3849)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro130/execute_unless
+# prodige_skills::titles::click::macro -> §6Beast Hunter$(macro_arg_4026)($(macro_arg_4025))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4025)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro130/execute_unless

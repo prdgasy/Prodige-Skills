@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §aSapling$(macro_arg_3365)($(macro_arg_3364))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3364)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro33/execute_unless
+# prodige_skills::titles::click::macro -> Mining §aAdept$(macro_arg_3541)($(macro_arg_3540))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3540)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro33/execute_unless

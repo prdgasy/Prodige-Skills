@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Chop Birch Logs §8• §e32§6/§e32 §8• §a§lCOMPLETE($(macro_arg_4845))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4845)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro28/execute_unless

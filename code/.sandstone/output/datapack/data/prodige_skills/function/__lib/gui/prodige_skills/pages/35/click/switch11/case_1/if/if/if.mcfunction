@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2562 set value 'diamond'
-data modify storage __sandstone:variable anon_cnoL-r-9_2560 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2561 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2358 set value 'diamond'
+data modify storage __sandstone:variable anon_cnoL-r-9_2356 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2357 set value ' §8• §a§lEQUIP'

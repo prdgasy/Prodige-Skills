@@ -1,2 +1,2 @@
-# prodige_skills::achievementsexcavating::click -> §eRuin Prospector(9)
+# prodige_skills::achievementsexcavating::click -> §eRuin Prospector §8• §e@p prodige_skills.excavating.achievement.ruin_prospector§6/§e10(9)
 execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:9b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if10/if4/1_elseif/return_run/if/if

@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4571 int 1 run scoreboard players get anon_cnoL-r-9_6937 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4572 int 1 run scoreboard players get @p prodige_skills.reward.pending.cropkeeper_hoe
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4573 int 1 run scoreboard players get @p prodige_skills.reward.pending.cropkeeper_hoe
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro32 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§dObsidian Breaker §8× §e$(macro_arg_6068)($(macro_arg_6067))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if32/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

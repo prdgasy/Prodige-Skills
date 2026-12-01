@@ -1,5 +1,5 @@
-# prodige_skills::achievementsforaging::fill -> §eTaiga Worker I(2)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1834 set from storage prodige_skills:prodigelib Float.var_827.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1835 set from storage prodige_skills:prodigelib bar.out_82
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1836 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.taiga_worker_i
+# prodige_skills::achievementsforaging::fill -> §eTaiga Worker I §8• §e@p prodige_skills.foraging.achievement.taiga_worker_i§6/§e100(2)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1752 set from storage prodige_skills:prodigelib Float.var_783.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1753 set from storage prodige_skills:prodigelib bar.out_60
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1754 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.taiga_worker_i
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§b24 Blaze Rod §8× §e$(macro_arg_4376)($(macro_arg_4375))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4375 int 1 run scoreboard players get anon_cnoL-r-9_6804 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4376 int 1 run scoreboard players get @p prodige_skills.reward.pending.24_blaze_rod
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4377 int 1 run scoreboard players get @p prodige_skills.reward.pending.24_blaze_rod
-function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro118 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6567 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_7068 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_7068 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_7069 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_7069 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7068 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if118/if/if
+scoreboard players add anon_cnoL-r-9_6833 __sandstone 1

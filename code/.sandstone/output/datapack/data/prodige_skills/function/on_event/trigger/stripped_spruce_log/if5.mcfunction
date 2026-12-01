@@ -1,2 +1,2 @@
-execute if score anon_cnoL-r-9_7706 __sandstone matches ..-1 run return run function prodige_skills:on_event/trigger/stripped_spruce_log/if5/0_if/return_run
+execute if score anon_cnoL-r-9_8558 __sandstone matches ..-1 run return run function prodige_skills:on_event/trigger/stripped_spruce_log/if5/0_if/return_run
 data modify storage prodige_skills:prodigelib Float.sign set value ''

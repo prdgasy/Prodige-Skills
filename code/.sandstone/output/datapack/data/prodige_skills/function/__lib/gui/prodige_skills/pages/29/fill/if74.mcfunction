@@ -1,2 +1,0 @@
-# prodige_skills::crate_legendary_rewards::fill -> §b16 Iron Ingot(1)
-item replace entity @s container.1 with iron_ingot[custom_name={text: "§b16 Iron Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.5%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

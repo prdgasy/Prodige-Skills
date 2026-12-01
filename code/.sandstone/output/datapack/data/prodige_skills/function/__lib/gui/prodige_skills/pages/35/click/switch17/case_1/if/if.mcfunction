@@ -1,12 +1,11 @@
-scoreboard players operation anon_cnoL-r-9_6266 __sandstone = anon_cnoL-r-9_6171 __sandstone
-scoreboard players operation anon_cnoL-r-9_6266 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2632 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2633 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2634 set value 'charcoal'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_verdant_legend] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch17/case_1/if/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_verdant_legend] run data modify storage __sandstone:variable anon_cnoL-r-9_2633 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2635 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_verdant_legend] run data modify storage __sandstone:variable anon_cnoL-r-9_2635 set value '§bClick to equip or unequip this title!'
-# prodige_skills::titles::click -> §dNew Title: §5Verdant Legend$(macro_arg_3435)($(macro_arg_3434))
-execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch17/case_1/if/if/if4
-scoreboard players add anon_cnoL-r-9_6172 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_5657 __sandstone = anon_cnoL-r-9_5562 __sandstone
+scoreboard players operation anon_cnoL-r-9_5657 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2428 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2429 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2430 set value 'charcoal'
+execute if entity @p[tag=prodige_skills.title.owned.forest_guardian] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch17/case_1/if/if/if
+execute if entity @p[tag=prodige_skills.title.equipped.title_forest_guardian] run data modify storage __sandstone:variable anon_cnoL-r-9_2429 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2431 set value '§8You cannot buy this.'
+# prodige_skills::titles::click -> §2Forest Guardian$(macro_arg_3611)($(macro_arg_3610))
+execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch17/case_1/if/if/if3
+scoreboard players add anon_cnoL-r-9_5563 __sandstone 1

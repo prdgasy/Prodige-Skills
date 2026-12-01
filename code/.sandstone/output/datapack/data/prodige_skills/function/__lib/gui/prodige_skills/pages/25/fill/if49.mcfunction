@@ -1,2 +1,3 @@
-# prodige_skills::crate_rare_rewards::fill -> §b8 Gold Block(12)
-item replace entity @s container.12 with gold_block[custom_name={text: "§b8 Gold Block", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.2%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+execute store result storage __sandstone:variable anon_cnoL-r-9_1337.env_0 int 1 run scoreboard players get @p prodige_skills.misc.booster.Xp.multiplier
+execute store result storage __sandstone:variable anon_cnoL-r-9_1337.env_1 int 1 run scoreboard players get @p prodige_skills.misc.booster.Xp.timer
+function prodige_skills:__lib/gui/prodige_skills/pages/25/fill/__with_macro with storage __sandstone:variable anon_cnoL-r-9_1337

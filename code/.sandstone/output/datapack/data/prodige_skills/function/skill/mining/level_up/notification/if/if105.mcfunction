@@ -1,17 +1,17 @@
-execute store result storage __sandstone:variable anon_cnoL-r-9_3295.param_0 int 1 run scoreboard players get @p prodige_skills.Mining.ability.tier
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_3295
-data modify storage prodige_skills:prodigelib RomanNumbers.out_101 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_9867 __sandstone = @p prodige_skills.Mining.ability.buff
+execute store result storage __sandstone:variable anon_cnoL-r-9_3619.param_0 int 1 run scoreboard players get @p prodige_skills.Mining.ability.tier
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_3619
+data modify storage prodige_skills:prodigelib RomanNumbers.out_71 set from storage prodige_skills:prodigelib RomanNumbers.temp
+scoreboard players operation anon_cnoL-r-9_11000 __sandstone = @p prodige_skills.Mining.ability.buff
 function prodige_skills:skill/mining/level_up/notification/if/if105/if
-scoreboard players operation anon_cnoL-r-9_9868 __sandstone = anon_cnoL-r-9_9867 __sandstone
-scoreboard players operation anon_cnoL-r-9_9868 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_9868 __sandstone
-scoreboard players operation anon_cnoL-r-9_9869 __sandstone = anon_cnoL-r-9_9867 __sandstone
-scoreboard players operation anon_cnoL-r-9_9869 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_9869 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_3296.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_3296.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_3296.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3296
+scoreboard players operation anon_cnoL-r-9_11001 __sandstone = anon_cnoL-r-9_11000 __sandstone
+scoreboard players operation anon_cnoL-r-9_11001 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_11001 __sandstone
+scoreboard players operation anon_cnoL-r-9_11002 __sandstone = anon_cnoL-r-9_11000 __sandstone
+scoreboard players operation anon_cnoL-r-9_11002 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_11002 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_3620.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_3620.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_3620.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3620
 data modify storage prodige_skills:prodigelib Float.Mining.ability.buff.out set from storage prodige_skills:prodigelib Float.temp
 data modify storage prodige_skills:level_up_args args.abilityNotice set value '{"text":"\\n §d§lABILITY UNLOCKED! §fOre Rush §8[§7[object Object]§8] §8• §e[object Object]%\\n","italic":false}'

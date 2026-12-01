@@ -1,11 +1,11 @@
-scoreboard players operation anon_cnoL-r-9_6188 __sandstone = anon_cnoL-r-9_6171 __sandstone
-scoreboard players operation anon_cnoL-r-9_6188 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2476 set value '§cNOT OWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2477 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_2478 set value 'charcoal'
-execute if entity @p[tag=prodige_skills.title.owned.new_title_cavern_pathfinder] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch4/case_1/if/if/if
-execute if entity @p[tag=prodige_skills.title.equipped.new_title_cavern_pathfinder] run data modify storage __sandstone:variable anon_cnoL-r-9_2477 set value ' §8• §b§lUNEQUIP'
-data modify storage __sandstone:variable anon_cnoL-r-9_2479 set value '§8You cannot buy this.'
-# prodige_skills::titles::click -> §dNew Title: §eCavern Pathfinder$(macro_arg_3240)($(macro_arg_3239))
+scoreboard players operation anon_cnoL-r-9_5579 __sandstone = anon_cnoL-r-9_5562 __sandstone
+scoreboard players operation anon_cnoL-r-9_5579 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2272 set value '§cNOT OWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2273 set value ''
+data modify storage __sandstone:variable anon_cnoL-r-9_2274 set value 'charcoal'
+execute if entity @p[tag=prodige_skills.title.owned.cavern_pathfinder] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch4/case_1/if/if/if
+execute if entity @p[tag=prodige_skills.title.equipped.title_cavern_pathfinder] run data modify storage __sandstone:variable anon_cnoL-r-9_2273 set value ' §8• §b§lUNEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2275 set value '§8You cannot buy this.'
+# prodige_skills::titles::click -> §eCavern Pathfinder$(macro_arg_3416)($(macro_arg_3415))
 execute if score anon_cnoL-r-9_37 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch4/case_1/if/if/if3
-scoreboard players add anon_cnoL-r-9_6172 __sandstone 1
+scoreboard players add anon_cnoL-r-9_5563 __sandstone 1

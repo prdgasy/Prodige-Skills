@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §5Bedrock Baron$(macro_arg_3295)($(macro_arg_3294))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3294)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro19/execute_unless
+# prodige_skills::titles::click::macro -> §5Bedrock Baron$(macro_arg_3471)($(macro_arg_3470))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3470)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro19/execute_unless

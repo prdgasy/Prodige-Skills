@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> Excavating §bVeteran$(macro_arg_4341)($(macro_arg_4340))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4340)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro193/execute_unless

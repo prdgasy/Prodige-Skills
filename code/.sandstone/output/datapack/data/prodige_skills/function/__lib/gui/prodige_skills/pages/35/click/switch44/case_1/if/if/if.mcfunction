@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2958 set value 'netherite_shovel'
-data modify storage __sandstone:variable anon_cnoL-r-9_2956 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2957 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2754 set value 'rabbit_hide'
+data modify storage __sandstone:variable anon_cnoL-r-9_2752 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2753 set value ' §8• §a§lEQUIP'

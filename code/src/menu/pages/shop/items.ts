@@ -72,24 +72,16 @@ export class Items {
   }
 
   private static displayItem(tool: Tool, slot: number) {
-    const statLore: string[] = ['§d§l┃ Stats'];
-
-    for (const [name, stat] of Object.entries(tool.stats)) {
-      statLore.push(
-        `§d┃ §8• §f${name}: ${Tool.stars(stat.stars)}`
-      );
-    }
-
     return new Button(
       tool.icon!,
       slot,
-      `§a§l${tool.rawName} §8• §e${tool.price} Pts`,
+      `${tool.getDisplayName()} §8• §e${tool.price} Pts`,
       [
         "§9Prodige Skills",
         "",
         ...Text.wrap(tool.description!, '§7'),
         "",
-        ...statLore,
+        ...Tool.statsLore(tool.stats),
         "",
         `§7Price §8• §e${tool.price} Pts`,
         "",

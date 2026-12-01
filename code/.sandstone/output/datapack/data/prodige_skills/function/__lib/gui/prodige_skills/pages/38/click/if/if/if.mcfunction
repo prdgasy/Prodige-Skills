@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4478 int 1 run scoreboard players get anon_cnoL-r-9_6875 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4479 int 1 run scoreboard players get @p prodige_skills.reward.pending.novice_pickaxe
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4480 int 1 run scoreboard players get @p prodige_skills.reward.pending.novice_pickaxe
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§aNovice Pickaxe §8× §e$(macro_arg_5975)($(macro_arg_5974))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

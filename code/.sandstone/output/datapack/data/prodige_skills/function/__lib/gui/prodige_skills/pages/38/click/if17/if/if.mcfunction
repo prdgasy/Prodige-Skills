@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4526 int 1 run scoreboard players get anon_cnoL-r-9_6907 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4527 int 1 run scoreboard players get @p prodige_skills.reward.pending.ancient_vein_pick
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4528 int 1 run scoreboard players get @p prodige_skills.reward.pending.ancient_vein_pick
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro17 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§6Voidfall Pickaxe §8× §e$(macro_arg_6023)($(macro_arg_6022))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if17/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

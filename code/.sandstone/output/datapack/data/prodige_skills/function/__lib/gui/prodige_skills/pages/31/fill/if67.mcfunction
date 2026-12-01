@@ -1,2 +1,0 @@
-# prodige_skills::crate_mythic_rewards::fill -> §b4 Diamond Block(12)
-item replace entity @s container.12 with diamond_block[custom_name={text: "§b4 Diamond Block", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.1%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

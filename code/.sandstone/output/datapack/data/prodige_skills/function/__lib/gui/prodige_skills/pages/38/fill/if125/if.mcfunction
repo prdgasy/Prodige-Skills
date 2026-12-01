@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§b1 Enchanted Golden Apple §8× §e$(macro_arg_4397)($(macro_arg_4396))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4396 int 1 run scoreboard players get anon_cnoL-r-9_6818 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4397 int 1 run scoreboard players get @p prodige_skills.reward.pending.1_enchanted_golden_apple
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4398 int 1 run scoreboard players get @p prodige_skills.reward.pending.1_enchanted_golden_apple
-function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro125 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6567 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_7082 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_7082 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_7083 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_7083 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7082 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if125/if/if
+scoreboard players add anon_cnoL-r-9_6833 __sandstone 1

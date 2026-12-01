@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4616 int 1 run scoreboard players get anon_cnoL-r-9_6967 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4617 int 1 run scoreboard players get @p prodige_skills.reward.pending.ender_tracker_bow
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4618 int 1 run scoreboard players get @p prodige_skills.reward.pending.ender_tracker_bow
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro47 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§dHeartwood Chopper §8× §e$(macro_arg_6113)($(macro_arg_6112))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if47/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

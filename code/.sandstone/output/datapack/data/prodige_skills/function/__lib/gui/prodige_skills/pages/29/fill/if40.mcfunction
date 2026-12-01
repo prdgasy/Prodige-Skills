@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §b3 Diamond(3)
-item replace entity @s container.3 with diamond[custom_name={text: "§b3 Diamond", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.2%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §b64 Experience Bottles(3)
+item replace entity @s container.3 with experience_bottle[custom_name={text: "§b64 Experience Bottles", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.46%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

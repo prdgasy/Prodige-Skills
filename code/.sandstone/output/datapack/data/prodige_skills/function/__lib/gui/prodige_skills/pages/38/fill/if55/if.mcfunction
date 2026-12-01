@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§dTerracotta Breaker §8× §e$(macro_arg_4187)($(macro_arg_4186))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4186 int 1 run scoreboard players get anon_cnoL-r-9_6678 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4187 int 1 run scoreboard players get @p prodige_skills.reward.pending.terracotta_breaker
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4188 int 1 run scoreboard players get @p prodige_skills.reward.pending.terracotta_breaker
-function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro55 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6567 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_6942 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_6942 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_6943 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_6943 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_6942 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if55/if/if
+scoreboard players add anon_cnoL-r-9_6833 __sandstone 1

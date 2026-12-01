@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.defeat_zombies_weekly.$(env_0)

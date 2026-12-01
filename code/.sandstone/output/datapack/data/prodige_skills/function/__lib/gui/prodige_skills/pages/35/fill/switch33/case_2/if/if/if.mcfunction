@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2258 set value 'bow'
-data modify storage __sandstone:variable anon_cnoL-r-9_2256 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2257 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_1814 set value 'golden_hoe'
+data modify storage __sandstone:variable anon_cnoL-r-9_1812 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1813 set value ' §8• §a§lEQUIP'

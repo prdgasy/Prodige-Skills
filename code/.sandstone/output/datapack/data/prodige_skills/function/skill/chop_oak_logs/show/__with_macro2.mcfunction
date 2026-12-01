@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.chop_oak_logs.$(env_0)

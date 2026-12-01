@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.plant_wheat_seeds.$(env_0)

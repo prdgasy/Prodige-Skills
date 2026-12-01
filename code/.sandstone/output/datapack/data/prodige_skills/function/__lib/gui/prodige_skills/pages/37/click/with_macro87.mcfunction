@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Defeat the Wither §8• §e$(macro_arg_5051)§6/§e1($(macro_arg_5050))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5050)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro87/execute_unless

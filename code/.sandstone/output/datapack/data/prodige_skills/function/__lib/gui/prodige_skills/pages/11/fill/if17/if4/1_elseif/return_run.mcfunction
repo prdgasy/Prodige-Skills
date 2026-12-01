@@ -1,5 +1,5 @@
-# prodige_skills::achievementsmining::fill -> §eNether Miner I(16)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1710 set from storage prodige_skills:prodigelib Float.var_789.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1711 set from storage prodige_skills:prodigelib bar.out_46
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1712 int 1 run scoreboard players get @p prodige_skills.mining.achievement.nether_miner_i
+# prodige_skills::achievementsmining::fill -> §eNether Miner I §8• §e@p prodige_skills.mining.achievement.nether_miner_i§6/§e5(16)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1636 set from storage prodige_skills:prodigelib Float.var_749.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1637 set from storage prodige_skills:prodigelib bar.out_26
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_1638 int 1 run scoreboard players get @p prodige_skills.mining.achievement.nether_miner_i
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro17 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

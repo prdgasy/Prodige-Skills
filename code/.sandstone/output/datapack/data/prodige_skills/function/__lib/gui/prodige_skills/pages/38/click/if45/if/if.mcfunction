@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4610 int 1 run scoreboard players get anon_cnoL-r-9_6963 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4611 int 1 run scoreboard players get @p prodige_skills.reward.pending.dragonfang_sword
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4612 int 1 run scoreboard players get @p prodige_skills.reward.pending.dragonfang_sword
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro45 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§9Wildwood Axe §8× §e$(macro_arg_6107)($(macro_arg_6106))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if45/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

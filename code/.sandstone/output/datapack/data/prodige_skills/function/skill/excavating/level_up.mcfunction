@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_9723 __sandstone = @p prodige_skills.excavating.goal
-scoreboard players operation anon_cnoL-r-9_9723 __sandstone *= 10 __sandstone
-scoreboard players operation @p prodige_skills.excavating.xp -= anon_cnoL-r-9_9723 __sandstone
+scoreboard players operation anon_cnoL-r-9_10575 __sandstone = @p prodige_skills.excavating.goal
+scoreboard players operation anon_cnoL-r-9_10575 __sandstone *= 10 __sandstone
+scoreboard players operation @p prodige_skills.excavating.xp -= anon_cnoL-r-9_10575 __sandstone
 scoreboard players operation @p prodige_skills.excavating.goal *= 13 __sandstone
 scoreboard players operation @p prodige_skills.excavating.goal /= 10 __sandstone
 execute if score @p prodige_skills.excavating.goal matches 5001.. run scoreboard players set @p prodige_skills.excavating.goal 5000
@@ -117,16 +117,20 @@ execute if score @p prodige_skills.excavating.level matches 97 run function prod
 execute if score @p prodige_skills.excavating.level matches 98 run function prodige_skills:skill/excavating/level_up/if111
 execute if score @p prodige_skills.excavating.level matches 99 run function prodige_skills:skill/excavating/level_up/if112
 execute if score @p prodige_skills.excavating.level matches 100 run function prodige_skills:skill/excavating/level_up/if113
-execute if score @p prodige_skills.excavating.level matches 10 run tag @p add prodige_skills.title.owned.new_title_dirt_digger
-execute if score @p prodige_skills.excavating.level matches 30 run tag @p add prodige_skills.title.owned.new_title_sand_strider
-execute if score @p prodige_skills.excavating.level matches 50 run tag @p add prodige_skills.title.owned.new_title_clay_delver
-execute if score @p prodige_skills.excavating.level matches 70 run tag @p add prodige_skills.title.owned.new_title_deep_digger
-execute if score @p prodige_skills.excavating.level matches 90 run tag @p add prodige_skills.title.owned.new_title_earthshaper
-execute if score @p prodige_skills.excavating.level matches 15000 run tag @p add prodige_skills.title.owned.new_title_dune_walker
-execute if score @p prodige_skills.excavating.level matches 50000 run tag @p add prodige_skills.title.owned.new_title_lord_of_the_strata
-execute if score @p prodige_skills.excavating.level matches 20 run tag @p add prodige_skills.title.owned.new_title_desert_cartographer
-execute if score @p prodige_skills.excavating.level matches 30000 run tag @p add prodige_skills.title.owned.new_title_dune_sovereign
+execute if score @p prodige_skills.excavating.level matches 10 run tag @p add prodige_skills.title.owned.dirt_digger
+execute if score @p prodige_skills.excavating.level matches 30 run tag @p add prodige_skills.title.owned.sand_strider
+execute if score @p prodige_skills.excavating.level matches 50 run tag @p add prodige_skills.title.owned.clay_delver
+execute if score @p prodige_skills.excavating.level matches 70 run tag @p add prodige_skills.title.owned.deep_digger
+execute if score @p prodige_skills.excavating.level matches 90 run tag @p add prodige_skills.title.owned.earthshaper
+execute if score @p prodige_skills.excavating.level matches 15000 run tag @p add prodige_skills.title.owned.dune_walker
+execute if score @p prodige_skills.excavating.level matches 50000 run tag @p add prodige_skills.title.owned.lord_of_the_strata
+execute if score @p prodige_skills.excavating.level matches 20 run tag @p add prodige_skills.title.owned.desert_cartographer
+execute if score @p prodige_skills.excavating.level matches 30000 run tag @p add prodige_skills.title.owned.dune_sovereign
+execute if score @p prodige_skills.excavating.level matches 25 run tag @p add prodige_skills.title.owned.excavating_adept
+execute if score @p prodige_skills.excavating.level matches 50 run tag @p add prodige_skills.title.owned.excavating_veteran
+execute if score @p prodige_skills.excavating.level matches 75 run tag @p add prodige_skills.title.owned.excavating_champion
+execute if score @p prodige_skills.excavating.level matches 100 run tag @p add prodige_skills.title.owned.excavating_master
 function prodige_skills:skill/excavating/level_up/notification
-scoreboard players operation anon_cnoL-r-9_9735 __sandstone = @p prodige_skills.excavating.goal
-scoreboard players operation anon_cnoL-r-9_9735 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.excavating.level matches ..99 if score @p prodige_skills.excavating.goal matches 1.. if score @p prodige_skills.excavating.xp >= anon_cnoL-r-9_9735 __sandstone run function prodige_skills:skill/excavating/level_up
+scoreboard players operation anon_cnoL-r-9_10587 __sandstone = @p prodige_skills.excavating.goal
+scoreboard players operation anon_cnoL-r-9_10587 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.excavating.level matches ..99 if score @p prodige_skills.excavating.goal matches 1.. if score @p prodige_skills.excavating.xp >= anon_cnoL-r-9_10587 __sandstone run function prodige_skills:skill/excavating/level_up

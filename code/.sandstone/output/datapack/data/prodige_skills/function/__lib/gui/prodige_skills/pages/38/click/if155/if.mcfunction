@@ -1,2 +1,6 @@
-execute unless score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7174 __sandstone run scoreboard players add @s prodige_skills.menu.rewards.index 1
-scoreboard players set anon_cnoL-r-9_40 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_7740 __sandstone = anon_cnoL-r-9_7431 __sandstone
+scoreboard players operation anon_cnoL-r-9_7740 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_7741 __sandstone = anon_cnoL-r-9_7431 __sandstone
+scoreboard players operation anon_cnoL-r-9_7741 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_7740 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if155/if/if
+scoreboard players add anon_cnoL-r-9_7431 __sandstone 1

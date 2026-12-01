@@ -1,2 +1,0 @@
-# prodige_skills::crate_legendary_rewards::fill -> §b48 Bread(17)
-item replace entity @s container.17 with bread[custom_name={text: "§b48 Bread", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.6%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

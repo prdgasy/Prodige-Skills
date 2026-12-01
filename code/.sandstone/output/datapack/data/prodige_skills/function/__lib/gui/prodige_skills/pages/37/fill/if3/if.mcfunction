@@ -1,5 +1,3 @@
-execute if entity @p[tag=prodige_skills.misc.task.1.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/if3/if/0_if/return_run
-# prodige_skills::tasks::fill -> §9Mine Dirt §8• §e1000§6/§e1000 §8• §a§lCLAIM!($(macro_arg_3948))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_3948 int 1 run scoreboard players get anon_cnoL-r-9_6457 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_3949 int 1 run scoreboard players get @p prodige_skills.task.progress.mine_dirt
-return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro4 with storage prodige_skills:prodigelib gui.prodige_skills.tasks
+function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/if3/if/if
+scoreboard players add anon_cnoL-r-9_5973 __sandstone 2
+scoreboard players add anon_cnoL-r-9_5975 __sandstone 1

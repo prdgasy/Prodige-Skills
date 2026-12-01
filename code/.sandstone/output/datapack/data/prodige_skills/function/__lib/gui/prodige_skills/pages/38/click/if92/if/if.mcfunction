@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4751 int 1 run scoreboard players get anon_cnoL-r-9_7057 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4752 int 1 run scoreboard players get @p prodige_skills.reward.pending.128_cooked_porkchop
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4753 int 1 run scoreboard players get @p prodige_skills.reward.pending.128_cooked_porkchop
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro92 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§dDreadhunter Blade §8× §e$(macro_arg_6248)($(macro_arg_6247))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if92/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

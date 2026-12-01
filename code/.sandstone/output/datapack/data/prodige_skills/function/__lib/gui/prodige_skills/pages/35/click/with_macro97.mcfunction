@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §cApex Predator$(macro_arg_3685)($(macro_arg_3684))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3684)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro97/execute_unless
+# prodige_skills::titles::click::macro -> §dEternal Harvest$(macro_arg_3861)($(macro_arg_3860))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3860)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro97/execute_unless

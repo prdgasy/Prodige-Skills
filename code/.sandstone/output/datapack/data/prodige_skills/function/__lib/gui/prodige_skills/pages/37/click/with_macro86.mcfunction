@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Hunt Endermen §8• §e32§6/§e32 §8• §a§lCOMPLETE($(macro_arg_5048))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5048)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro86/execute_unless

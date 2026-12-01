@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.mine_copper_ore.$(env_0)

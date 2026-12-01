@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dNew Title: §6Harvest Warden$(macro_arg_3535)($(macro_arg_3534))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3534)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro67/execute_unless
+# prodige_skills::titles::click::macro -> §aBloomkeeper$(macro_arg_3711)($(macro_arg_3710))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3710)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro67/execute_unless

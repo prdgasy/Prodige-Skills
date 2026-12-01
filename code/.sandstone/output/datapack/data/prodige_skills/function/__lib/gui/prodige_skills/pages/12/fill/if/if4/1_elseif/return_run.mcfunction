@@ -1,5 +1,5 @@
-# prodige_skills::achievementsforaging::fill -> §eOak Cutter I(0)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1828 set from storage prodige_skills:prodigelib Float.var_825.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1829 set from storage prodige_skills:prodigelib bar.out_80
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1830 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.oak_cutter_i
+# prodige_skills::achievementsforaging::fill -> §eOak Cutter I §8• §e@p prodige_skills.foraging.achievement.oak_cutter_i§6/§e100(0)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1746 set from storage prodige_skills:prodigelib Float.var_781.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1747 set from storage prodige_skills:prodigelib bar.out_58
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1748 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.oak_cutter_i
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

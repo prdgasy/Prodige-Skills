@@ -1,5 +1,5 @@
-# prodige_skills::achievementsexcavating::fill -> §eRuin Prospector(9)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2185 set from storage prodige_skills:prodigelib Float.var_934.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2186 set from storage prodige_skills:prodigelib bar.out_183
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2187 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.ruin_prospector
+# prodige_skills::achievementsexcavating::fill -> §eRuin Prospector §8• §e@p prodige_skills.excavating.achievement.ruin_prospector§6/§e10(9)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2079 set from storage prodige_skills:prodigelib Float.var_878.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2080 set from storage prodige_skills:prodigelib bar.out_155
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2081 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.ruin_prospector
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro10 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

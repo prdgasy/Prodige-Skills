@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §eSwamp Forester I(10)
+# prodige_skills::achievementsforaging::click -> §eSwamp Forester I §8• §e@p prodige_skills.foraging.achievement.swamp_forester_i§6/§e100(10)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:10b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if11/if4/1_elseif/return_run/if/if

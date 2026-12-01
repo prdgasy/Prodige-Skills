@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§9Gale Recurve §8× §e$(macro_arg_4037)($(macro_arg_4036))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4036 int 1 run scoreboard players get anon_cnoL-r-9_6578 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4037 int 1 run scoreboard players get @p prodige_skills.reward.pending.gale_recurve
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4038 int 1 run scoreboard players get @p prodige_skills.reward.pending.gale_recurve
-function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/with_macro5 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6567 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_6842 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_6842 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_6843 __sandstone = anon_cnoL-r-9_6833 __sandstone
+scoreboard players operation anon_cnoL-r-9_6843 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_6842 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/38/fill/if5/if/if
+scoreboard players add anon_cnoL-r-9_6833 __sandstone 1

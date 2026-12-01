@@ -1,5 +1,5 @@
-# prodige_skills::achievementsexcavating::fill -> §eGravel Gatherer(2)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2164 set from storage prodige_skills:prodigelib Float.var_927.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2165 set from storage prodige_skills:prodigelib bar.out_176
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2166 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.gravel_gatherer
+# prodige_skills::achievementsexcavating::fill -> §eGravel Gatherer §8• §e@p prodige_skills.excavating.achievement.gravel_gatherer§6/§e500(2)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2058 set from storage prodige_skills:prodigelib Float.var_871.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2059 set from storage prodige_skills:prodigelib bar.out_148
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2060 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.gravel_gatherer
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

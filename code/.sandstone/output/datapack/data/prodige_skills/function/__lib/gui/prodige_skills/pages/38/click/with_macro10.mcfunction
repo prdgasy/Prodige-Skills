@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§aStonewake Pickaxe §8× §e$(macro_arg_4506)($(macro_arg_4505))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4505)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro10/execute_unless
+# prodige_skills::vault::click::macro -> §a§l§9Gale Recurve §8× §e$(macro_arg_6002)($(macro_arg_6001))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6001)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro10/execute_unless

@@ -18,50 +18,30 @@ item replace entity @s container.25 with gray_stained_glass_pane[lore=[],custom_
 item replace entity @s container.26 with gray_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
 execute if score @s prodige_skills.menu.actions.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/if
 execute if score @s prodige_skills.menu.actions.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/if2
-scoreboard players operation anon_cnoL-r-9_2002 __sandstone = @p prodige_skills.farming.xp
-scoreboard players set anon_cnoL-r-9_2003 __sandstone 1000
-scoreboard players operation anon_cnoL-r-9_2002 __sandstone *= anon_cnoL-r-9_2003 __sandstone
-scoreboard players operation anon_cnoL-r-9_2002 __sandstone /= 10 __sandstone
-scoreboard players operation var_373 prodige_skills.prodigelib.float = anon_cnoL-r-9_2002 __sandstone
-scoreboard players operation anon_cnoL-r-9_2004 __sandstone = @p prodige_skills.farming.goal
-scoreboard players operation anon_cnoL-r-9_2004 __sandstone *= 10 __sandstone
-scoreboard players operation anon_cnoL-r-9_2005 __sandstone = var_373 prodige_skills.prodigelib.float
-scoreboard players operation anon_cnoL-r-9_2005 __sandstone *= 10 __sandstone
-scoreboard players operation anon_cnoL-r-9_2005 __sandstone /= anon_cnoL-r-9_2004 __sandstone
-scoreboard players operation var_374 prodige_skills.prodigelib.float = anon_cnoL-r-9_2005 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_604 set value '§f§lProgress:'
-data modify storage __sandstone:variable anon_cnoL-r-9_605 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_606 set value ''
-data modify storage __sandstone:variable anon_cnoL-r-9_607 set value ''
+execute store result storage __sandstone:variable anon_cnoL-r-9_446.param_0 int 1 run scoreboard players get @p prodige_skills.farming.level
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_446
+data modify storage prodige_skills:prodigelib RomanNumbers.out_14 set from storage prodige_skills:prodigelib RomanNumbers.temp
+scoreboard players operation anon_cnoL-r-9_1748 __sandstone = @p prodige_skills.farming.totalXp
 function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/if3
-execute store result storage __sandstone:variable anon_cnoL-r-9_615.param_0 int 1 run scoreboard players get @p prodige_skills.farming.level
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_615
-data modify storage prodige_skills:prodigelib RomanNumbers.out_29 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_2022 __sandstone = @p prodige_skills.farming.totalXp
-function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/if8
-scoreboard players operation anon_cnoL-r-9_2023 __sandstone = anon_cnoL-r-9_2022 __sandstone
-scoreboard players operation anon_cnoL-r-9_2023 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_2023 __sandstone
-scoreboard players operation anon_cnoL-r-9_2024 __sandstone = anon_cnoL-r-9_2022 __sandstone
-scoreboard players operation anon_cnoL-r-9_2024 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_2024 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_616.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_616.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_616.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_616
+scoreboard players operation anon_cnoL-r-9_1749 __sandstone = anon_cnoL-r-9_1748 __sandstone
+scoreboard players operation anon_cnoL-r-9_1749 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_1749 __sandstone
+scoreboard players operation anon_cnoL-r-9_1750 __sandstone = anon_cnoL-r-9_1748 __sandstone
+scoreboard players operation anon_cnoL-r-9_1750 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_1750 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_447.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_447.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_447.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_447
 data modify storage prodige_skills:prodigelib Float.farming.totalXp.out set from storage prodige_skills:prodigelib Float.temp
 # prodige_skills::actionsfarming::fill -> §aProgress(21)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_820 set from storage __sandstone:variable anon_cnoL-r-9_604
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_821 set from storage prodige_skills:prodigelib RomanNumbers.out_29
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_822 set from storage __sandstone:variable anon_cnoL-r-9_605
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_823 set from storage __sandstone:variable anon_cnoL-r-9_606
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_824 set from storage __sandstone:variable anon_cnoL-r-9_607
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_770 set from storage prodige_skills:prodigelib RomanNumbers.out_14
 function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/with_macro25 with storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming
 # prodige_skills::actionsfarming::fill -> §bAbility(22)
 item replace entity @s container.22 with ender_eye[custom_name={text: "§bAbility", italic: false, color: "white"},lore=[{text: "§b§l┃ Skill Ability", italic: false, color: "white"},{text: "§b┃ §7Discover the unique passive ability", italic: false, color: "white"},{text: "§b┃ §7for Farming.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§b§l┃ Tier Progression", italic: false, color: "white"},{text: "§b┃ §8• §7Unlock the ability at skill level §e10§7.", italic: false, color: "white"},{text: "§b┃ §8• §7Upgrade it every §e10 skill levels§7.", italic: false, color: "white"},{text: "§b┃ §8• §7Reach up to §cTier X §7at level §e100§7.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§b§l┃ Perks", italic: false, color: "white"},{text: "§b┃ §7Review the current effect and next tier bonus.", italic: false, color: "white"},{text: "§b┃ §7Check level and point requirements to upgrade.", italic: false, color: "white"},{text: "§b┃ §7Toggle the ability perk on or off on its page.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::actionsfarming::fill -> §6Actions(23)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_825 set from storage prodige_skills:prodigelib Float.farming.totalXp.out
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_826 int 1 run scoreboard players get @p prodige_skills.farming.totalPts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_771 set from storage prodige_skills:prodigelib Float.farming.totalXp.out
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_772 int 1 run scoreboard players get @p prodige_skills.farming.totalPts
 function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/with_macro26 with storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming
 # prodige_skills::actionsfarming::fill -> §dAchievements(24)
 item replace entity @s container.24 with diamond[custom_name={text: "§dAchievements", italic: false, color: "white"},lore=[{text: "§d§l┃ Milestones", italic: false, color: "white"},{text: "§d┃ §7Track milestones earned while mastering", italic: false, color: "white"},{text: "§d┃ §7Farming.", italic: false, color: "white"},{text: "§d┃ §7See each requirement and its current status.", italic: false, color: "white"},{text: "§d┃ §7Locked milestones become available in order.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
@@ -69,17 +49,17 @@ item replace entity @s container.24 with diamond[custom_name={text: "§dAchievem
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::actionsfarming::fill -> §dFarming(20)
 item replace entity @s container.20 with golden_hoe[custom_name={text: "§dFarming", italic: false, color: "white"},lore=[{text: "§7Grow crops, gather harvests, and", italic: false, color: "white"},{text: "§7become a master farmer.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_617 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_618 set value '§ePrevious'
-execute if score @s prodige_skills.menu.actions.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/if9
-# prodige_skills::actionsfarming::fill -> $(macro_arg_828)(25)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_827 set from storage __sandstone:variable anon_cnoL-r-9_617
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_828 set from storage __sandstone:variable anon_cnoL-r-9_618
+data modify storage __sandstone:variable anon_cnoL-r-9_448 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_449 set value '§ePrevious'
+execute if score @s prodige_skills.menu.actions.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/if4
+# prodige_skills::actionsfarming::fill -> $(macro_arg_774)(25)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_773 set from storage __sandstone:variable anon_cnoL-r-9_448
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_774 set from storage __sandstone:variable anon_cnoL-r-9_449
 function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/with_macro27 with storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming
-data modify storage __sandstone:variable anon_cnoL-r-9_619 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_620 set value '§eNext'
-execute if score @s prodige_skills.menu.actions.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/if10
-# prodige_skills::actionsfarming::fill -> $(macro_arg_830)(26)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_829 set from storage __sandstone:variable anon_cnoL-r-9_619
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_830 set from storage __sandstone:variable anon_cnoL-r-9_620
+data modify storage __sandstone:variable anon_cnoL-r-9_450 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_451 set value '§eNext'
+execute if score @s prodige_skills.menu.actions.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/if5
+# prodige_skills::actionsfarming::fill -> $(macro_arg_776)(26)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_775 set from storage __sandstone:variable anon_cnoL-r-9_450
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming.macro_arg_776 set from storage __sandstone:variable anon_cnoL-r-9_451
 function prodige_skills:__lib/gui/prodige_skills/pages/8/fill/with_macro28 with storage prodige_skills:prodigelib gui.prodige_skills.actionsfarming

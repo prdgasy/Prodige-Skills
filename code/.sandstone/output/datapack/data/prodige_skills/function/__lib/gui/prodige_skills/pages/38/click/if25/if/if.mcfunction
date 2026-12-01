@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4550 int 1 run scoreboard players get anon_cnoL-r-9_6923 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4551 int 1 run scoreboard players get @p prodige_skills.reward.pending.crimson_timber_axe
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4552 int 1 run scoreboard players get @p prodige_skills.reward.pending.crimson_timber_axe
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro25 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§9Redstone Extractor §8× §e$(macro_arg_6047)($(macro_arg_6046))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if25/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

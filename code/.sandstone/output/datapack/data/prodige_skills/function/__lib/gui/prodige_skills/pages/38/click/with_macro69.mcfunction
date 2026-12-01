@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§b8 Oak Logs §8× §e$(macro_arg_4683)($(macro_arg_4682))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4682)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro69/execute_unless
+# prodige_skills::vault::click::macro -> §a§l§dBountiful Planter §8× §e$(macro_arg_6179)($(macro_arg_6178))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6178)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro69/execute_unless

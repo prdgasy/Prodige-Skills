@@ -1,2 +1,2 @@
-# prodige_skills::achievementsfarming::click -> §eGolden Fields(1)
+# prodige_skills::achievementsfarming::click -> §eGolden Fields §8• §e@p prodige_skills.farming.achievement.golden_fields§6/§e1000(1)
 execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:1b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if2/if4/1_elseif/return_run/if/if

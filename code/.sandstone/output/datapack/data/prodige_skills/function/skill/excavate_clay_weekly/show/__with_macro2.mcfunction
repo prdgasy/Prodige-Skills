@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.excavate_clay_weekly.$(env_0)

@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.dig_terracotta.$(env_0)

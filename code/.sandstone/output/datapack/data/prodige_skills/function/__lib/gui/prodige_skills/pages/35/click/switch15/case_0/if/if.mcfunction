@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2606 set value 'dark_oak_log'
-data modify storage __sandstone:variable anon_cnoL-r-9_2604 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2605 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_2402 set value 'diamond_pickaxe'
+data modify storage __sandstone:variable anon_cnoL-r-9_2400 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2401 set value ' §8• §a§lEQUIP'

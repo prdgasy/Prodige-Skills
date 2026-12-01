@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.dig_clay.$(env_0)

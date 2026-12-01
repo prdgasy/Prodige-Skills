@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2110 set value 'dark_oak_sapling'
-data modify storage __sandstone:variable anon_cnoL-r-9_2108 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2109 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_1666 set value 'cherry_sapling'
+data modify storage __sandstone:variable anon_cnoL-r-9_1664 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1665 set value ' §8• §a§lEQUIP'

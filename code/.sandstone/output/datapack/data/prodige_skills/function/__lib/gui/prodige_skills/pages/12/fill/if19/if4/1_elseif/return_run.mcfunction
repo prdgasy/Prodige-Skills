@@ -1,5 +1,5 @@
-# prodige_skills::achievementsforaging::fill -> §ePale Forest Forager(0)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1882 set from storage prodige_skills:prodigelib Float.var_843.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1883 set from storage prodige_skills:prodigelib bar.out_98
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1884 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.pale_forest_forager
+# prodige_skills::achievementsforaging::fill -> §ePale Forest Forager §8• §e@p prodige_skills.foraging.achievement.pale_forest_forager§6/§e100(0)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1800 set from storage prodige_skills:prodigelib Float.var_799.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1801 set from storage prodige_skills:prodigelib bar.out_76
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1802 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.pale_forest_forager
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro19 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

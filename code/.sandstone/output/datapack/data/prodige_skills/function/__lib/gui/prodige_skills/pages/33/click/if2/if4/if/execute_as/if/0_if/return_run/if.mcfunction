@@ -2,4 +2,4 @@ execute if score @p prodige_skills.player.inventory.slots matches 36.. run retur
 scoreboard players remove @p prodige_skills.player.pts 500
 function prodige_skills:misc/tool/trailwatch_bow/give
 execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound entity.arrow.hit_player master @p ~ ~ ~ 1 2
-tellraw @p "§a[Prodige Skill] §8• §aYou bought §8[§aTrailwatch Bow§8] §afor §e500 Pts§a!"
+tellraw @p "§a[Prodige Skill] §8• §aYou bought §8[§9Tool: §aTrailwatch Bow§8] §afor §e500 Pts§a!"

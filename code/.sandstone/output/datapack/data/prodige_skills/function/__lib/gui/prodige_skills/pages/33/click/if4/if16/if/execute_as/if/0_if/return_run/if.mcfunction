@@ -2,4 +2,4 @@ execute if score @p prodige_skills.player.inventory.slots matches 36.. run retur
 scoreboard players remove @p prodige_skills.player.pts 35000
 function prodige_skills:misc/tool/deep_digger/give
 execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound entity.arrow.hit_player master @p ~ ~ ~ 1 2
-tellraw @p "§a[Prodige Skill] §8• §aYou bought §8[§6Deep Digger§8] §afor §e35000 Pts§a!"
+tellraw @p "§a[Prodige Skill] §8• §aYou bought §8[§9Tool: §6Deep Digger§8] §afor §e35000 Pts§a!"

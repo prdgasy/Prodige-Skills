@@ -1,0 +1,3 @@
+scoreboard players operation @p prodige_skills.task.progress.brush_suspicious_blocks += @p prodige_skills.task.watcher.brush_suspicious_blocks
+execute if entity @p[tag=prodige_skills.player.task_notif] run function prodige_skills:skill/brush_suspicious_blocks/show
+execute if score @p prodige_skills.task.progress.brush_suspicious_blocks matches 32.. run function prodige_skills:misc/task/on_event/46/if2

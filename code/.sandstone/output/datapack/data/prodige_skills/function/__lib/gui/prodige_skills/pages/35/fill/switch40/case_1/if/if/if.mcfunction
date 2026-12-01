@@ -1,3 +1,3 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_2338 set value 'wooden_shovel'
-data modify storage __sandstone:variable anon_cnoL-r-9_2336 set value '§a§lOWNED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2337 set value ' §8• §a§lEQUIP'
+data modify storage __sandstone:variable anon_cnoL-r-9_1894 set value 'golden_hoe'
+data modify storage __sandstone:variable anon_cnoL-r-9_1892 set value '§a§lOWNED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1893 set value ' §8• §a§lEQUIP'

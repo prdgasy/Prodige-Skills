@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.chop_jungle_logs.$(env_0)

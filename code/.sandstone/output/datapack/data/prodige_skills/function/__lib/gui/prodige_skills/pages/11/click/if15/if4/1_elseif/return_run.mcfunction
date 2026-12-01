@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §eDiamond Seeker II(14)
+# prodige_skills::achievementsmining::click -> §eDiamond Seeker II §8• §e@p prodige_skills.mining.achievement.diamond_seeker_ii§6/§e100(14)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:14b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if15/if4/1_elseif/return_run/if/if

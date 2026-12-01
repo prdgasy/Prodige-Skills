@@ -1,4 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4622 int 1 run scoreboard players get anon_cnoL-r-9_6971 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4623 int 1 run scoreboard players get @p prodige_skills.reward.pending.legend_of_the_hunt
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4624 int 1 run scoreboard players get @p prodige_skills.reward.pending.legend_of_the_hunt
-return run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro49 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+# prodige_skills::vault::click -> §a§l§dCrimson Timber Axe §8× §e$(macro_arg_6119)($(macro_arg_6118))
+execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if49/if/if/if
+scoreboard players set anon_cnoL-r-9_7430 __sandstone 1
