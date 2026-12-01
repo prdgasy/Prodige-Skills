@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.harvest_wheat_weekly.$(env_0)

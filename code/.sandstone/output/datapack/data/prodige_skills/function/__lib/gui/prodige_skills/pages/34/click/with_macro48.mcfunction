@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §2Twig Treader($(macro_arg_4268))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4268)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro48/execute_unless
+# prodige_skills::titles::click::macro -> §2Twig Treader($(macro_arg_4574))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4574)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro48/execute_unless

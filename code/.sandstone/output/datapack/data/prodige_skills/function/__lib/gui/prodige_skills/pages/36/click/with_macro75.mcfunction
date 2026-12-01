@@ -1,2 +1,0 @@
-# prodige_skills::tasks::click::macro -> §9Gather Cherry Logs §8• §e$(macro_arg_5509)§6/§e192($(macro_arg_5508))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5508)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro75/execute_unless

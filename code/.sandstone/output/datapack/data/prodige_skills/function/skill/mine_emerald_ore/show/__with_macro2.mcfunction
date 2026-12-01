@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.mine_emerald_ore.$(env_0)

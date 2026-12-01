@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.dig_gravel.$(env_0)

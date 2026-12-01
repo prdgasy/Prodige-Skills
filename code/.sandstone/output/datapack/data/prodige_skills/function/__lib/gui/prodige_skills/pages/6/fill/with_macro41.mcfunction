@@ -1,2 +1,2 @@
-# prodige_skills::actionsmining::fill::macro -> $(macro_arg_250)(25)
-$item replace entity @s container.25 with $(macro_arg_249)[custom_name={text: "$(macro_arg_250)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::actionsmining::fill::macro -> $(macro_arg_244)(25)
+$item replace entity @s container.25 with $(macro_arg_243)[custom_name={text: "$(macro_arg_244)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

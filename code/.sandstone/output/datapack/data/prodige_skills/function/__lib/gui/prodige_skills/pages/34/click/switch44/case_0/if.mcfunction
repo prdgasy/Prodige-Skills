@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_7843 __sandstone = anon_cnoL-r-9_7588 __sandstone
-scoreboard players operation anon_cnoL-r-9_7843 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2913 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2914 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.monster_stalker] run data modify storage __sandstone:variable anon_cnoL-r-9_2913 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_monster_stalker] run data modify storage __sandstone:variable anon_cnoL-r-9_2914 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2915 set value '§8You cannot buy this.'
-execute if entity @p[tag=prodige_skills.title.owned.monster_stalker] run data modify storage __sandstone:variable anon_cnoL-r-9_2915 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_monster_stalker] run data modify storage __sandstone:variable anon_cnoL-r-9_2915 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §cMonster Stalker($(macro_arg_4584))
+scoreboard players operation anon_cnoL-r-9_7817 __sandstone = anon_cnoL-r-9_7562 __sandstone
+scoreboard players operation anon_cnoL-r-9_7817 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2917 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2918 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.monster_stalker] run data modify storage __sandstone:variable anon_cnoL-r-9_2917 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_monster_stalker] run data modify storage __sandstone:variable anon_cnoL-r-9_2918 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2919 set value '§8You cannot buy this.'
+execute if entity @p[tag=prodige_skills.title.owned.monster_stalker] run data modify storage __sandstone:variable anon_cnoL-r-9_2919 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_monster_stalker] run data modify storage __sandstone:variable anon_cnoL-r-9_2919 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §cMonster Stalker($(macro_arg_4890))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch44/case_0/if/if5
-scoreboard players add anon_cnoL-r-9_7589 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7563 __sandstone 1

@@ -1,2 +1,2 @@
-# prodige_skills::achievementsexcavating::click -> §aSoul Sand Prospector §8• §a@p prodige_skills.excavating.achievement.soul_sand_prospector§2/§a250(5)
+# prodige_skills::achievementsexcavating::click -> §aSoul Sand Prospector §8• §a$(macro_arg_3324)§2/§a250(5)
 execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:5b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if6/if4/0_if/return_run/if/if

@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.harvest_pumpkins.$(env_0)

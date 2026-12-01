@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §bDeep Digger($(macro_arg_4800))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4800)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro181/execute_unless
+# prodige_skills::titles::click::macro -> §bDeep Digger($(macro_arg_5106))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5106)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro181/execute_unless

@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §aBamboo Gatherer §8• §a@p prodige_skills.foraging.achievement.bamboo_gatherer§2/§a250(2)
+# prodige_skills::achievementsforaging::click -> §aBamboo Gatherer §8• §a$(macro_arg_2987)§2/§a250(2)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:2b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if21/if4/0_if/return_run/if/if

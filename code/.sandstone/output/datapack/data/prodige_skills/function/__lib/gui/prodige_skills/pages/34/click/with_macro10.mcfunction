@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §eOre Runner($(macro_arg_4116))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4116)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro10/execute_unless
+# prodige_skills::titles::click::macro -> §eOre Runner($(macro_arg_4422))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4422)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro10/execute_unless

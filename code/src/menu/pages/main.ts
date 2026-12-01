@@ -121,16 +121,22 @@ export class Main {
       });
     }
 
+    const refresh = DataVariable('§aReady to roll');
+    _.if(Task.timer['>'](0), () => {
+      _.with([Task.timer], () => {
+        S.data.modify(refresh).set.value(S`§c${Task.timer} min`);
+      });
+    });
+
     return p.emit(
-      new Button("wheat", 23, $`§6Tasks §8• §e${done}§6/§e4`,
+      new Button("wheat", 23, $`§6Tasks §8• §e${done}§6/§e3`,
         [
           '§l§6┃ §lChallenge Board',
-          '§6┃ §7Complete daily and weekly challenges.',
-          '§6┃ §7Rewards are granted automatically.',
+          '§6┃ §7Complete tasks to earn their rewards.',
+          '§6┃ §7Claim finished tasks from this menu.',
           '',
-          $`§8• §7Completed: §e${done}§6/§e4`,
-          $`§8• §7Daily refresh: §e${Task.dailyTimer['/'](60)}h ${Task.dailyTimer['%'](60)}m played`,
-          $`§8• §7Weekly refresh: §e${Task.weeklyTimer['/'](1440)}d ${Task.weeklyTimer['/'](60)['%'](24)}h played`,
+          $`§8• §7Completed: §e${done}§6/§e3`,
+          $`§8• §7Next refresh: ${refresh}`,
           '',
           '§eClick to view your tasks!'
         ], () => {

@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §aEmerald Expert §8• §a@p prodige_skills.mining.achievement.emerald_expert§2/§a50(2)
+# prodige_skills::achievementsmining::click -> §aEmerald Expert §8• §a$(macro_arg_2733)§2/§a50(2)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:2b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if21/if4/0_if/return_run/if/if

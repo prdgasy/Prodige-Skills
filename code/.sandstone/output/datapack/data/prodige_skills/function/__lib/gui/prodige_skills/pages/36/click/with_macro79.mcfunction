@@ -1,2 +1,0 @@
-# prodige_skills::tasks::click::macro -> §9Harvest Carrots Weekly §8• §e$(macro_arg_5523)§6/§e256($(macro_arg_5522))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5522)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro79/execute_unless

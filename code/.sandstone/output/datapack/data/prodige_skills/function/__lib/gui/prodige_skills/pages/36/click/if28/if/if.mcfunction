@@ -1,3 +1,0 @@
-execute if entity @p[tag=prodige_skills.misc.task.27.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if28/if/if/0_if/return_run
-# prodige_skills::tasks::click -> §9Defeat Creepers §8• §e5§6/§e5 §8• §a§lCOMPLETE($(macro_arg_5443))
-execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if28/if/if/if

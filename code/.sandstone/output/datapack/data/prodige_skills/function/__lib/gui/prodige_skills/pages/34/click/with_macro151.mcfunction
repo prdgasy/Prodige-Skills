@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dPrimal Legend($(macro_arg_4680))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4680)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro151/execute_unless
+# prodige_skills::titles::click::macro -> §dPrimal Legend($(macro_arg_4986))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4986)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro151/execute_unless

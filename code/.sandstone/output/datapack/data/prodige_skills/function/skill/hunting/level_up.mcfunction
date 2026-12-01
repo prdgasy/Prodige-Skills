@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_9790 __sandstone = @p prodige_skills.hunting.goal
-scoreboard players operation anon_cnoL-r-9_9790 __sandstone *= 10 __sandstone
-scoreboard players operation @p prodige_skills.hunting.xp -= anon_cnoL-r-9_9790 __sandstone
+scoreboard players operation anon_cnoL-r-9_9010 __sandstone = @p prodige_skills.hunting.goal
+scoreboard players operation anon_cnoL-r-9_9010 __sandstone *= 10 __sandstone
+scoreboard players operation @p prodige_skills.hunting.xp -= anon_cnoL-r-9_9010 __sandstone
 scoreboard players operation @p prodige_skills.hunting.goal *= 13 __sandstone
 scoreboard players operation @p prodige_skills.hunting.goal /= 10 __sandstone
 execute if score @p prodige_skills.hunting.goal matches 5001.. run scoreboard players set @p prodige_skills.hunting.goal 5000
@@ -131,6 +131,6 @@ execute if score @p prodige_skills.hunting.level matches 15000 run tag @p add pr
 execute if score @p prodige_skills.hunting.level matches 50000 run tag @p add prodige_skills.title.owned.the_unerring
 execute if score @p prodige_skills.hunting.level matches 40000 run tag @p add prodige_skills.title.owned.dragon_tracker
 function prodige_skills:skill/hunting/level_up/notification
-scoreboard players operation anon_cnoL-r-9_9802 __sandstone = @p prodige_skills.hunting.goal
-scoreboard players operation anon_cnoL-r-9_9802 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.hunting.level matches ..99 if score @p prodige_skills.hunting.goal matches 1.. if score @p prodige_skills.hunting.xp >= anon_cnoL-r-9_9802 __sandstone run function prodige_skills:skill/hunting/level_up
+scoreboard players operation anon_cnoL-r-9_9022 __sandstone = @p prodige_skills.hunting.goal
+scoreboard players operation anon_cnoL-r-9_9022 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.hunting.level matches ..99 if score @p prodige_skills.hunting.goal matches 1.. if score @p prodige_skills.hunting.xp >= anon_cnoL-r-9_9022 __sandstone run function prodige_skills:skill/hunting/level_up

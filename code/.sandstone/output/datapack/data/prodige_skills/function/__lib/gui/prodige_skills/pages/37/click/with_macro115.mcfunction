@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§f32 Experience Bottles §8× §e$(macro_arg_6593)($(macro_arg_6592))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6592)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro115/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§f32 Experience Bottles §8× §e$(macro_arg_6321)($(macro_arg_6320))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6320)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro115/execute_unless

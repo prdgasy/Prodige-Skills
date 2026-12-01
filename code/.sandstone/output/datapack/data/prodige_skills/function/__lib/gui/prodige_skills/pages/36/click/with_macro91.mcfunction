@@ -1,2 +1,0 @@
-# prodige_skills::tasks::click::macro -> §9Excavate Clay Weekly §8• §e$(macro_arg_5565)§6/§e128($(macro_arg_5564))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5564)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro91/execute_unless

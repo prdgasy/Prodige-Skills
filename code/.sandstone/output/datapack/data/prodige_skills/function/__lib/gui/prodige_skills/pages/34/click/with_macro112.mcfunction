@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §6Bountiful Sovereign($(macro_arg_4524))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4524)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro112/execute_unless
+# prodige_skills::titles::click::macro -> §6Bountiful Sovereign($(macro_arg_4830))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4830)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro112/execute_unless

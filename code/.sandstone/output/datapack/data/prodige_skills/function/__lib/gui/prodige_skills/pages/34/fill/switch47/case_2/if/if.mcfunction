@@ -1,16 +1,16 @@
-scoreboard players operation anon_cnoL-r-9_7459 __sandstone = anon_cnoL-r-9_7182 __sandstone
-scoreboard players operation anon_cnoL-r-9_7459 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2326 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2327 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2326 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2327 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2328 set value '§8You cannot buy this.'
-execute if entity @p[tag=prodige_skills.title.owned.beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2328 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2328 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::fill -> §6Beast Hunter($(macro_arg_3807))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3807 int 1 run scoreboard players get anon_cnoL-r-9_7459 __sandstone
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3808 set from storage __sandstone:variable anon_cnoL-r-9_2326
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3809 set from storage __sandstone:variable anon_cnoL-r-9_2327
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3810 set from storage __sandstone:variable anon_cnoL-r-9_2328
+scoreboard players operation anon_cnoL-r-9_7433 __sandstone = anon_cnoL-r-9_7156 __sandstone
+scoreboard players operation anon_cnoL-r-9_7433 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2330 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2331 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2330 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2331 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2332 set value '§8You cannot buy this.'
+execute if entity @p[tag=prodige_skills.title.owned.beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2332 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2332 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::fill -> §6Beast Hunter($(macro_arg_4113))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_4113 int 1 run scoreboard players get anon_cnoL-r-9_7433 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_4114 set from storage __sandstone:variable anon_cnoL-r-9_2330
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_4115 set from storage __sandstone:variable anon_cnoL-r-9_2331
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_4116 set from storage __sandstone:variable anon_cnoL-r-9_2332
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/with_macro141 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_7183 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7157 __sandstone 1

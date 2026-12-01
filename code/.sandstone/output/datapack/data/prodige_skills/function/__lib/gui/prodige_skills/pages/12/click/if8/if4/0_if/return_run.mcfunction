@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §aSavanna Harvester I §8• §a@p prodige_skills.foraging.achievement.savanna_harvester_i§2/§a100(7)
+# prodige_skills::achievementsforaging::click -> §aSavanna Harvester I §8• §a$(macro_arg_2922)§2/§a100(7)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:7b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if8/if4/0_if/return_run/if/if

@@ -1,2 +1,2 @@
-# prodige_skills::achievementsfarming::click -> §eMelon Merchant §8• §e@p prodige_skills.farming.achievement.melon_merchant§6/§e250(7)
+# prodige_skills::achievementsfarming::click -> §eMelon Merchant §8• §e$(macro_arg_3102)§6/§e250(7)
 execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:7b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if8/if4/1_elseif/return_run/if/if

@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §aTimber Finisher §8• §a@p prodige_skills.foraging.achievement.timber_finisher§2/§a500(3)
+# prodige_skills::achievementsforaging::click -> §aTimber Finisher §8• §a$(macro_arg_2992)§2/§a500(3)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:3b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if22/if4/0_if/return_run/if/if

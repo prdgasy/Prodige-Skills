@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §eQuarry Keeper($(macro_arg_4612))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4612)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro134/execute_unless
+# prodige_skills::titles::click::macro -> §eQuarry Keeper($(macro_arg_4918))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4918)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro134/execute_unless

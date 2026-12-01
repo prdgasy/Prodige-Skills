@@ -1,2 +1,2 @@
-execute store result storage __sandstone:variable anon_cnoL-r-9_4041.env_0 int 1 run scoreboard players get @s prodige_skills.title.filter
-return run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch21/dispatch with storage __sandstone:variable anon_cnoL-r-9_4041
+execute store result storage __sandstone:variable anon_cnoL-r-9_3761.env_0 int 1 run scoreboard players get @s prodige_skills.title.filter
+return run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch21/dispatch with storage __sandstone:variable anon_cnoL-r-9_3761

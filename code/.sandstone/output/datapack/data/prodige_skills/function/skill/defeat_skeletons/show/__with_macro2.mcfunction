@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.defeat_skeletons.$(env_0)

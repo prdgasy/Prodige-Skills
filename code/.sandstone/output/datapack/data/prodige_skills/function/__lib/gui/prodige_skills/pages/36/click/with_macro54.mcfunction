@@ -1,2 +1,0 @@
-# prodige_skills::tasks::click::macro -> §9Defeat Spiders §8• §e8§6/§e8 §8• §a§lCOMPLETE($(macro_arg_5436))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5436)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro54/execute_unless

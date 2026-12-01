@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_7627 __sandstone = anon_cnoL-r-9_7588 __sandstone
-scoreboard players operation anon_cnoL-r-9_7627 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2589 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2590 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.deep_core_delver] run data modify storage __sandstone:variable anon_cnoL-r-9_2589 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_deep_core_delver] run data modify storage __sandstone:variable anon_cnoL-r-9_2590 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2591 set value '§8You cannot buy this.'
-execute if entity @p[tag=prodige_skills.title.owned.deep_core_delver] run data modify storage __sandstone:variable anon_cnoL-r-9_2591 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_deep_core_delver] run data modify storage __sandstone:variable anon_cnoL-r-9_2591 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §4Deep Core Delver($(macro_arg_4152))
+scoreboard players operation anon_cnoL-r-9_7601 __sandstone = anon_cnoL-r-9_7562 __sandstone
+scoreboard players operation anon_cnoL-r-9_7601 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2593 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2594 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.deep_core_delver] run data modify storage __sandstone:variable anon_cnoL-r-9_2593 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_deep_core_delver] run data modify storage __sandstone:variable anon_cnoL-r-9_2594 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2595 set value '§8You cannot buy this.'
+execute if entity @p[tag=prodige_skills.title.owned.deep_core_delver] run data modify storage __sandstone:variable anon_cnoL-r-9_2595 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_deep_core_delver] run data modify storage __sandstone:variable anon_cnoL-r-9_2595 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §4Deep Core Delver($(macro_arg_4458))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch8/case_0/if/if5
-scoreboard players add anon_cnoL-r-9_7589 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7563 __sandstone 1

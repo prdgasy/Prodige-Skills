@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.brush_suspicious_blocks.$(env_0)

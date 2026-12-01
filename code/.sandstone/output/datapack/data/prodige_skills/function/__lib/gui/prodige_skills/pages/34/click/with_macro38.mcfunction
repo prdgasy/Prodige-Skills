@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §6Ore Oracle($(macro_arg_4228))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4228)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro38/execute_unless
+# prodige_skills::titles::click::macro -> §6Ore Oracle($(macro_arg_4534))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4534)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro38/execute_unless

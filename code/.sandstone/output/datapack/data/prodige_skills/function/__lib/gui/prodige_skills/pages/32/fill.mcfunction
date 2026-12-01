@@ -74,15 +74,15 @@ item replace entity @s container.14 with tripwire_hook[custom_name={text: "§6Le
 item replace entity @s container.6 with dragon_egg[custom_name={text: "§cMythic Crate", italic: false, color: "white"},lore=[{text: "§7The rarest cache, offering powerful", italic: false, color: "white"},{text: "§7boosters, keys, points, and valuable", italic: false, color: "white"},{text: "§7resources.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§e§l┃ Crate Rewards", italic: false, color: "white"},{text: "§e┃ §8• §7§e3000 Pts §8• §e28.53%", italic: false, color: "white"},{text: "§e┃ §8• §7§bx4 Xp Booster §8(120m) §8• §e14.27%", italic: false, color: "white"},{text: "§e┃ §8• §7§6x4 Pts Booster §8(120m) §8• §e14.27%", italic: false, color: "white"},{text: "§e┃ §8• §7§6Legendary Crate Key §8• §e14.27%", italic: false, color: "white"},{text: "§e┃ §8• §7§cMythic Crate Key §8• §e7.13%", italic: false, color: "white"},{text: "§e┃ §8• §7§f112 Cooked Beef §8• §e2.14%", italic: false, color: "white"},{text: "§e┃ §8• §7§f112 Bread §8• §e1.85%", italic: false, color: "white"},{text: "§e┃ §8• §7§f112 Cooked Porkchop §8• §e1.57%", italic: false, color: "white"},{text: "§e┃ §8• §7... and 16 more", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view the rewards and open!", italic: false, color: "white"}],enchantment_glint_override=true,!bundle_contents,custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crates::fill -> §cMythic Crate Key §8• §e10000 Pts(15)
 item replace entity @s container.15 with tripwire_hook[custom_name={text: "§cMythic Crate Key §8• §e10000 Pts", italic: false, color: "white"},lore=[{text: "§e§l┃ Matching Crate Key", italic: false, color: "white"},{text: "§e┃ §7This key opens: §l§cMythic Crate§7.", italic: false, color: "white"},{text: "§e┃ §7Price: §e10000 Pts", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to buy!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1890 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1894 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/32/fill/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1892 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1896 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/32/fill/if2
-# prodige_skills::crates::fill -> §aShop §8• §e$(macro_arg_3234) Pts(19)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.crates.macro_arg_3234 int 1 run scoreboard players get @p prodige_skills.player.pts
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crates.macro_arg_3235 set from storage __sandstone:variable anon_cnoL-r-9_1890
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crates.macro_arg_3236 set from storage __sandstone:variable anon_cnoL-r-9_1892
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.crates.macro_arg_3237 int 1 run scoreboard players get @p prodige_skills.player.pts
+# prodige_skills::crates::fill -> §aShop §8• §e$(macro_arg_3540) Pts(19)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.crates.macro_arg_3540 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crates.macro_arg_3541 set from storage __sandstone:variable anon_cnoL-r-9_1894
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crates.macro_arg_3542 set from storage __sandstone:variable anon_cnoL-r-9_1896
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.crates.macro_arg_3543 int 1 run scoreboard players get @p prodige_skills.player.pts
 function prodige_skills:__lib/gui/prodige_skills/pages/32/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.crates
 # prodige_skills::crates::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

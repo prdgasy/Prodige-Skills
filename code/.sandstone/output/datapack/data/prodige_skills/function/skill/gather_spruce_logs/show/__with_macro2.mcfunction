@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.gather_spruce_logs.$(env_0)

@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§f16 Cooked Porkchop §8× §e$(macro_arg_5678)($(macro_arg_5677))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5677 int 1 run scoreboard players get anon_cnoL-r-9_8927 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5678 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_cooked_porkchop
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5679 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_cooked_porkchop
+# prodige_skills::vault::fill -> §6§l§f16 Cooked Porkchop §8× §e$(macro_arg_5406)($(macro_arg_5405))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5405 int 1 run scoreboard players get anon_cnoL-r-9_8147 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5406 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_cooked_porkchop
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5407 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_cooked_porkchop
 function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro34 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_8858 __sandstone 1
+scoreboard players set anon_cnoL-r-9_8078 __sandstone 1

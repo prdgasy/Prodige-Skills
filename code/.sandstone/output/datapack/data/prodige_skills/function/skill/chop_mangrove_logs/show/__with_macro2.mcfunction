@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.chop_mangrove_logs.$(env_0)

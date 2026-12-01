@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Mine Ancient Debris §8• §e5§6/§e5 §8• §a§lCOMPLETE($(macro_arg_5289))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5289)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro12/execute_unless
+# prodige_skills::tasks::click::macro -> §9Mine Ancient Debris §8• §e5§6/§e5 §8• §a§lCLAIM!($(macro_arg_5302))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5302)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro12/execute_unless

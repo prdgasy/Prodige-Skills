@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §aBirch Collector I §8• §a@p prodige_skills.foraging.achievement.birch_collector_i§2/§a100(4)
+# prodige_skills::achievementsforaging::click -> §aBirch Collector I §8• §a$(macro_arg_2907)§2/§a100(4)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:4b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if5/if4/0_if/return_run/if/if

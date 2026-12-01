@@ -1,2 +1,0 @@
-# prodige_skills::tasks::click::macro -> §9Chop Spruce Logs §8• §e$(macro_arg_5334)§6/§e32($(macro_arg_5333))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5333)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro25/execute_unless

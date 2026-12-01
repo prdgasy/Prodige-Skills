@@ -1,8 +1,8 @@
-scoreboard players add @p prodige_skills.reward.pending.80_cooked_beef 1
-scoreboard players add @p prodige_skills.reward.pending.80_redstone 1
-scoreboard players add @p prodige_skills.player.pts 3000
-scoreboard players add @p prodige_skills.reward.pending.32_arrows 1
-scoreboard players add @p prodige_skills.reward.pending.16_golden_carrots 1
+scoreboard players add @p prodige_skills.reward.pending.10_netherite_scrap 1
+scoreboard players add @p prodige_skills.reward.pending.80_lapis_lazuli 1
+scoreboard players add @p prodige_skills.player.pts 5000
+scoreboard players add @p prodige_skills.reward.pending.4_netherite_scrap 1
+scoreboard players add @p prodige_skills.reward.pending.8_diamond 1
 scoreboard players add @p prodige_skills.reward.pending.epic_crate_key 1
 scoreboard players add @p prodige_skills.foraging.achievement 1
 scoreboard players reset @p prodige_skills.foraging.achievement.jungle_explorer_i

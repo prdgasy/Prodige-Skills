@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §eDeep Copper §8• §e@p prodige_skills.mining.achievement.deep_copper§6/§e100(0)
+# prodige_skills::achievementsmining::click -> §eDeep Copper §8• §e$(macro_arg_2719)§6/§e100(0)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:0b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if19/if4/1_elseif/return_run/if/if

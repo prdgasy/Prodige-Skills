@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§f80 Cooked Porkchop §8× §e$(macro_arg_6362)($(macro_arg_6361))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6361)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro38/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§f80 Cooked Porkchop §8× §e$(macro_arg_6090)($(macro_arg_6089))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6089)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro38/execute_unless

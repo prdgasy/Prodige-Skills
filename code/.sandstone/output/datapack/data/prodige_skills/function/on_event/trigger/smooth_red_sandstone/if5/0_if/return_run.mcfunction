@@ -1,2 +1,2 @@
-scoreboard players operation anon_cnoL-r-9_13901 __sandstone *= -1 __sandstone
+scoreboard players operation anon_cnoL-r-9_13121 __sandstone *= -1 __sandstone
 data modify storage prodige_skills:prodigelib Float.sign set value '-'

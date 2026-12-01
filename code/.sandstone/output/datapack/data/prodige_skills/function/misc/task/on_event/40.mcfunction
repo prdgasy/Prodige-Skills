@@ -1,3 +1,0 @@
-scoreboard players operation @p prodige_skills.task.progress.harvest_pumpkins_weekly += @p prodige_skills.task.watcher.harvest_pumpkins_weekly
-execute if entity @p[tag=prodige_skills.player.task_notif] run function prodige_skills:skill/harvest_pumpkins_weekly/show
-execute if score @p prodige_skills.task.progress.harvest_pumpkins_weekly matches 64.. run function prodige_skills:misc/task/on_event/40/if2

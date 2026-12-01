@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.harvest_carrots_weekly.$(env_0)

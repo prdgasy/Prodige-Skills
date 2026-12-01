@@ -3,8 +3,7 @@ scoreboard objectives add prodige_skills.player.pts dummy
 scoreboard objectives add prodige_skills.player.inventory.slots dummy
 scoreboard objectives add prodige_skills.boost.used minecraft.used:minecraft.warped_fungus_on_a_stick
 scoreboard objectives add prodige_skills.crate.key.used minecraft.used:minecraft.carrot_on_a_stick
-scoreboard objectives add prodige_skills.task.daily.timer dummy
-scoreboard objectives add prodige_skills.task.weekly.timer dummy
+scoreboard objectives add prodige_skills.task.timer dummy
 scoreboard objectives add prodige_skills.bossbar.id dummy
 scoreboard objectives add prodige_skills.bossbar.tick dummy
 scoreboard objectives add prodige_skills.prodigelib.float dummy
@@ -1432,88 +1431,6 @@ scoreboard objectives add prodige_skills.task.progress.mine_diamond_ore dummy
 scoreboard objectives add prodige_skills.task.watcher.mine_diamond_ore minecraft.mined:minecraft.diamond_ore
 scoreboard objectives add prodige_skills.task.progress.mine_ancient_debris dummy
 scoreboard objectives add prodige_skills.task.watcher.mine_ancient_debris minecraft.mined:minecraft.ancient_debris
-scoreboard objectives add prodige_skills.task.progress.mine_coal_ore dummy
-scoreboard objectives add prodige_skills.task.watcher.mine_coal_ore minecraft.mined:minecraft.coal_ore
-scoreboard objectives add prodige_skills.task.progress.mine_iron_ore dummy
-scoreboard objectives add prodige_skills.task.watcher.mine_iron_ore minecraft.mined:minecraft.iron_ore
-scoreboard objectives add prodige_skills.task.progress.mine_copper_ore dummy
-scoreboard objectives add prodige_skills.task.watcher.mine_copper_ore minecraft.mined:minecraft.copper_ore
-scoreboard objectives add prodige_skills.task.progress.mine_redstone_ore dummy
-scoreboard objectives add prodige_skills.task.watcher.mine_redstone_ore minecraft.mined:minecraft.redstone_ore
-scoreboard objectives add prodige_skills.task.progress.mine_lapis_lazuli dummy
-scoreboard objectives add prodige_skills.task.watcher.mine_lapis_lazuli minecraft.mined:minecraft.lapis_ore
-scoreboard objectives add prodige_skills.task.progress.chop_oak_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.chop_oak_logs minecraft.mined:minecraft.oak_log
-scoreboard objectives add prodige_skills.task.progress.chop_spruce_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.chop_spruce_logs minecraft.mined:minecraft.spruce_log
-scoreboard objectives add prodige_skills.task.progress.chop_birch_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.chop_birch_logs minecraft.mined:minecraft.birch_log
-scoreboard objectives add prodige_skills.task.progress.strip_oak_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.strip_oak_logs minecraft.mined:minecraft.stripped_oak_log
-scoreboard objectives add prodige_skills.task.progress.chop_jungle_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.chop_jungle_logs minecraft.mined:minecraft.jungle_log
-scoreboard objectives add prodige_skills.task.progress.chop_mangrove_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.chop_mangrove_logs minecraft.mined:minecraft.mangrove_log
-scoreboard objectives add prodige_skills.task.progress.harvest_wheat dummy
-scoreboard objectives add prodige_skills.task.watcher.harvest_wheat minecraft.mined:minecraft.wheat
-scoreboard objectives add prodige_skills.task.progress.harvest_carrots dummy
-scoreboard objectives add prodige_skills.task.watcher.harvest_carrots minecraft.mined:minecraft.carrots
-scoreboard objectives add prodige_skills.task.progress.harvest_potatoes dummy
-scoreboard objectives add prodige_skills.task.watcher.harvest_potatoes minecraft.mined:minecraft.potatoes
-scoreboard objectives add prodige_skills.task.progress.plant_wheat_seeds dummy
-scoreboard objectives add prodige_skills.task.watcher.plant_wheat_seeds minecraft.used:minecraft.wheat_seeds
-scoreboard objectives add prodige_skills.task.progress.harvest_sugar_cane dummy
-scoreboard objectives add prodige_skills.task.watcher.harvest_sugar_cane minecraft.mined:minecraft.sugar_cane
-scoreboard objectives add prodige_skills.task.progress.harvest_pumpkins dummy
-scoreboard objectives add prodige_skills.task.watcher.harvest_pumpkins minecraft.mined:minecraft.pumpkin
-scoreboard objectives add prodige_skills.task.progress.defeat_zombies dummy
-scoreboard objectives add prodige_skills.task.watcher.defeat_zombies minecraft.killed:minecraft.zombie
-scoreboard objectives add prodige_skills.task.progress.defeat_skeletons dummy
-scoreboard objectives add prodige_skills.task.watcher.defeat_skeletons minecraft.killed:minecraft.skeleton
-scoreboard objectives add prodige_skills.task.progress.hunt_cows dummy
-scoreboard objectives add prodige_skills.task.watcher.hunt_cows minecraft.killed:minecraft.cow
-scoreboard objectives add prodige_skills.task.progress.defeat_spiders dummy
-scoreboard objectives add prodige_skills.task.watcher.defeat_spiders minecraft.killed:minecraft.spider
-scoreboard objectives add prodige_skills.task.progress.defeat_creepers dummy
-scoreboard objectives add prodige_skills.task.watcher.defeat_creepers minecraft.killed:minecraft.creeper
-scoreboard objectives add prodige_skills.task.progress.hunt_sheep dummy
-scoreboard objectives add prodige_skills.task.watcher.hunt_sheep minecraft.killed:minecraft.sheep
-scoreboard objectives add prodige_skills.task.progress.dig_gravel dummy
-scoreboard objectives add prodige_skills.task.watcher.dig_gravel minecraft.mined:minecraft.gravel
-scoreboard objectives add prodige_skills.task.progress.dig_clay dummy
-scoreboard objectives add prodige_skills.task.watcher.dig_clay minecraft.mined:minecraft.clay
-scoreboard objectives add prodige_skills.task.progress.clear_snow_blocks dummy
-scoreboard objectives add prodige_skills.task.watcher.clear_snow_blocks minecraft.mined:minecraft.snow_block
-scoreboard objectives add prodige_skills.task.progress.dig_terracotta dummy
-scoreboard objectives add prodige_skills.task.watcher.dig_terracotta minecraft.mined:minecraft.terracotta
-scoreboard objectives add prodige_skills.task.progress.mine_obsidian dummy
-scoreboard objectives add prodige_skills.task.watcher.mine_obsidian minecraft.mined:minecraft.obsidian
-scoreboard objectives add prodige_skills.task.progress.mine_emerald_ore dummy
-scoreboard objectives add prodige_skills.task.watcher.mine_emerald_ore minecraft.mined:minecraft.emerald_ore
-scoreboard objectives add prodige_skills.task.progress.gather_oak_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.gather_oak_logs minecraft.mined:minecraft.oak_log
-scoreboard objectives add prodige_skills.task.progress.gather_spruce_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.gather_spruce_logs minecraft.mined:minecraft.spruce_log
-scoreboard objectives add prodige_skills.task.progress.gather_cherry_logs dummy
-scoreboard objectives add prodige_skills.task.watcher.gather_cherry_logs minecraft.mined:minecraft.cherry_log
-scoreboard objectives add prodige_skills.task.progress.harvest_wheat_weekly dummy
-scoreboard objectives add prodige_skills.task.watcher.harvest_wheat_weekly minecraft.mined:minecraft.wheat
-scoreboard objectives add prodige_skills.task.progress.harvest_carrots_weekly dummy
-scoreboard objectives add prodige_skills.task.watcher.harvest_carrots_weekly minecraft.mined:minecraft.carrots
-scoreboard objectives add prodige_skills.task.progress.harvest_pumpkins_weekly dummy
-scoreboard objectives add prodige_skills.task.watcher.harvest_pumpkins_weekly minecraft.mined:minecraft.pumpkin
-scoreboard objectives add prodige_skills.task.progress.defeat_zombies_weekly dummy
-scoreboard objectives add prodige_skills.task.watcher.defeat_zombies_weekly minecraft.killed:minecraft.zombie
-scoreboard objectives add prodige_skills.task.progress.hunt_endermen dummy
-scoreboard objectives add prodige_skills.task.watcher.hunt_endermen minecraft.killed:minecraft.enderman
-scoreboard objectives add prodige_skills.task.progress.defeat_the_wither dummy
-scoreboard objectives add prodige_skills.task.watcher.defeat_the_wither minecraft.killed:minecraft.wither
-scoreboard objectives add prodige_skills.task.progress.excavate_sand_weekly dummy
-scoreboard objectives add prodige_skills.task.watcher.excavate_sand_weekly minecraft.mined:minecraft.sand
-scoreboard objectives add prodige_skills.task.progress.excavate_clay_weekly dummy
-scoreboard objectives add prodige_skills.task.watcher.excavate_clay_weekly minecraft.mined:minecraft.clay
-scoreboard objectives add prodige_skills.task.progress.brush_suspicious_blocks dummy
-scoreboard objectives add prodige_skills.task.watcher.brush_suspicious_blocks minecraft.used:minecraft.brush
 scoreboard objectives add prodige_skills.misc.booster.Xp.multiplier dummy
 scoreboard objectives add prodige_skills.misc.booster.Xp.timer dummy
 scoreboard objectives add prodige_skills.misc.booster.Pts.multiplier dummy
@@ -1688,47 +1605,6 @@ scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_sand.
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_bricks.show.__sleep dummy
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_diamond_ore.show.__sleep dummy
 scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_ancient_debris.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_coal_ore.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_iron_ore.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_copper_ore.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_redstone_ore.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_lapis_lazuli.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.chop_oak_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.chop_spruce_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.chop_birch_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.strip_oak_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.chop_jungle_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.chop_mangrove_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.harvest_wheat.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.harvest_carrots.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.harvest_potatoes.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.plant_wheat_seeds.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.harvest_sugar_cane.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.harvest_pumpkins.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.defeat_zombies.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.defeat_skeletons.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.hunt_cows.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.defeat_spiders.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.defeat_creepers.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.hunt_sheep.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.dig_gravel.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.dig_clay.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.clear_snow_blocks.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.dig_terracotta.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_obsidian.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.mine_emerald_ore.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.gather_oak_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.gather_spruce_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.gather_cherry_logs.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.harvest_wheat_weekly.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.harvest_carrots_weekly.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.harvest_pumpkins_weekly.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.defeat_zombies_weekly.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.hunt_endermen.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.defeat_the_wither.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.excavate_sand_weekly.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.excavate_clay_weekly.show.__sleep dummy
-scoreboard objectives add __sandstone.asyncTimer.prodige_skills.skill.brush_suspicious_blocks.show.__sleep dummy
 scoreboard players set prodige_skills load.status 1
 scoreboard players set anon_cnoL-r-9_0 __sandstone 0
 scoreboard players set anon_cnoL-r-9_2 __sandstone 0
@@ -1770,9 +1646,6 @@ scoreboard players set anon_cnoL-r-9_37 __sandstone 0
 scoreboard players set anon_cnoL-r-9_38 __sandstone 0
 scoreboard players set anon_cnoL-r-9_39 __sandstone 0
 scoreboard players set 10 __sandstone 10
-scoreboard players set 60 __sandstone 60
-scoreboard players set 1440 __sandstone 1440
-scoreboard players set 24 __sandstone 24
 scoreboard players set -1 __sandstone -1
 scoreboard players set 15 __sandstone 15
 scoreboard players set 100 __sandstone 100

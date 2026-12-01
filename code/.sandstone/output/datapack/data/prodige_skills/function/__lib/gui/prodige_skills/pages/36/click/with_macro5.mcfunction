@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Mine Sand §8• §e$(macro_arg_5264)§6/§e128($(macro_arg_5263))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5263)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro5/execute_unless
+# prodige_skills::tasks::click::macro -> §9Mine Sand §8• §e$(macro_arg_5277)§6/§e10000($(macro_arg_5276))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5276)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro5/execute_unless

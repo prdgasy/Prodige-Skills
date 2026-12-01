@@ -1,3 +1,3 @@
-function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if4/if/if
-scoreboard players add anon_cnoL-r-9_8431 __sandstone 2
-scoreboard players add anon_cnoL-r-9_8433 __sandstone 1
+execute if entity @p[tag=prodige_skills.misc.task.2.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if4/if/0_if/return_run
+# prodige_skills::tasks::click -> §9Mine Sand §8• §e10000§6/§e10000 §8• §a§lCLAIM!($(macro_arg_5281))
+execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if/if3/if2

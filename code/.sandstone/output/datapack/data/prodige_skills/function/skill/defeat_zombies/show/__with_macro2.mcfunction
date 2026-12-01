@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.defeat_zombies.$(env_0)

@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dRootkeeper($(macro_arg_4504))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4504)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro107/execute_unless
+# prodige_skills::titles::click::macro -> §dRootkeeper($(macro_arg_4810))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4810)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro107/execute_unless

@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §2Forest Guardian($(macro_arg_4272))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4272)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro49/execute_unless
+# prodige_skills::titles::click::macro -> §2Forest Guardian($(macro_arg_4578))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4578)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro49/execute_unless

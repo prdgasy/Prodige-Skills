@@ -1,4 +1,4 @@
-scoreboard players add @p prodige_skills.player.pts 200
-scoreboard players add @p prodige_skills.reward.pending.8_redstone 1
-scoreboard players add @p prodige_skills.reward.pending.2_diamond 1
-scoreboard players add @p prodige_skills.reward.pending.x2_xp_booster_15m 1
+scoreboard players add @p prodige_skills.player.pts 500
+scoreboard players add @p prodige_skills.reward.pending.8_cooked_beef 1
+scoreboard players add @p prodige_skills.reward.pending.8_coal 1
+scoreboard players add @p prodige_skills.reward.pending.x2_pts_booster_15m 1

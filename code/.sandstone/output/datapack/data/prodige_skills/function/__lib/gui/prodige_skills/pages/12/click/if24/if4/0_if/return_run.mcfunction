@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §aCherrywood Collector §8• §a@p prodige_skills.foraging.achievement.cherrywood_collector§2/§a500(5)
+# prodige_skills::achievementsforaging::click -> §aCherrywood Collector §8• §a$(macro_arg_3002)§2/§a500(5)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:5b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if24/if4/0_if/return_run/if/if

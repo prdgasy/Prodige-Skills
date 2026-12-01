@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §6Grain Baron($(macro_arg_4428))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4428)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro88/execute_unless
+# prodige_skills::titles::click::macro -> §6Grain Baron($(macro_arg_4734))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4734)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro88/execute_unless

@@ -1,1 +1,1 @@
-execute as @a at @s run function prodige_skills:misc/task/timer/execute_as
+execute as @a if score @p prodige_skills.task.timer matches 1.. run scoreboard players remove @p prodige_skills.task.timer 1

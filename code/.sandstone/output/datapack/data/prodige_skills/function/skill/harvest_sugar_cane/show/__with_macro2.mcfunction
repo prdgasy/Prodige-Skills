@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.harvest_sugar_cane.$(env_0)

@@ -1,1 +1,0 @@
-$bossbar remove prodige_skills.task.mine_lapis_lazuli.$(env_0)

@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §bCanopy Sovereign($(macro_arg_4340))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4340)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro66/execute_unless
+# prodige_skills::titles::click::macro -> §bCanopy Sovereign($(macro_arg_4646))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4646)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro66/execute_unless

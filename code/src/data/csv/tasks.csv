@@ -1,48 +1,7 @@
-item,name,goal,criteria,rarity,period
-stone,Mine Stone,100,minecraft.mined:minecraft.stone,common,daily
-dirt,Mine Dirt,256,minecraft.mined:minecraft.dirt,common,daily
-sand,Mine Sand,128,minecraft.mined:minecraft.sand,common,daily
-brick,Mine Bricks,64,minecraft.mined:minecraft.bricks,rare,daily
-diamond_ore,Mine Diamond Ore,25,minecraft.mined:minecraft.diamond_ore,epic,weekly
-ancient_debris,Mine Ancient Debris,5,minecraft.mined:minecraft.ancient_debris,legendary,weekly
-coal_ore,Mine Coal Ore,20,minecraft.mined:minecraft.coal_ore,common,daily
-iron_ore,Mine Iron Ore,12,minecraft.mined:minecraft.iron_ore,common,daily
-copper_ore,Mine Copper Ore,20,minecraft.mined:minecraft.copper_ore,common,daily
-redstone_ore,Mine Redstone Ore,12,minecraft.mined:minecraft.redstone_ore,rare,daily
-lapis_ore,Mine Lapis Lazuli,10,minecraft.mined:minecraft.lapis_ore,rare,daily
-oak_log,Chop Oak Logs,32,minecraft.mined:minecraft.oak_log,common,daily
-spruce_log,Chop Spruce Logs,32,minecraft.mined:minecraft.spruce_log,common,daily
-birch_log,Chop Birch Logs,32,minecraft.mined:minecraft.birch_log,common,daily
-stripped_oak_log,Strip Oak Logs,24,minecraft.mined:minecraft.stripped_oak_log,rare,daily
-jungle_log,Chop Jungle Logs,24,minecraft.mined:minecraft.jungle_log,rare,daily
-mangrove_log,Chop Mangrove Logs,24,minecraft.mined:minecraft.mangrove_log,rare,daily
-wheat,Harvest Wheat,64,minecraft.mined:minecraft.wheat,common,daily
-carrots,Harvest Carrots,32,minecraft.mined:minecraft.carrots,common,daily
-potatoes,Harvest Potatoes,32,minecraft.mined:minecraft.potatoes,common,daily
-wheat_seeds,Plant Wheat Seeds,32,minecraft.used:minecraft.wheat_seeds,common,daily
-sugar_cane,Harvest Sugar Cane,64,minecraft.mined:minecraft.sugar_cane,rare,daily
-pumpkin,Harvest Pumpkins,10,minecraft.mined:minecraft.pumpkin,rare,daily
-zombie,Defeat Zombies,10,minecraft.killed:minecraft.zombie,common,daily
-skeleton,Defeat Skeletons,10,minecraft.killed:minecraft.skeleton,common,daily
-cow,Hunt Cows,6,minecraft.killed:minecraft.cow,common,daily
-spider,Defeat Spiders,8,minecraft.killed:minecraft.spider,rare,daily
-creeper,Defeat Creepers,5,minecraft.killed:minecraft.creeper,rare,daily
-sheep,Hunt Sheep,6,minecraft.killed:minecraft.sheep,common,daily
-gravel,Dig Gravel,32,minecraft.mined:minecraft.gravel,common,daily
-clay,Dig Clay,16,minecraft.mined:minecraft.clay,rare,daily
-snow_block,Clear Snow Blocks,40,minecraft.mined:minecraft.snow_block,common,daily
-terracotta,Dig Terracotta,24,minecraft.mined:minecraft.terracotta,rare,daily
-obsidian,Mine Obsidian,64,minecraft.mined:minecraft.obsidian,epic,weekly
-emerald_ore,Mine Emerald Ore,12,minecraft.mined:minecraft.emerald_ore,legendary,weekly
-oak_log,Gather Oak Logs,256,minecraft.mined:minecraft.oak_log,epic,weekly
-spruce_log,Gather Spruce Logs,256,minecraft.mined:minecraft.spruce_log,epic,weekly
-cherry_log,Gather Cherry Logs,192,minecraft.mined:minecraft.cherry_log,epic,weekly
-wheat,Harvest Wheat Weekly,512,minecraft.mined:minecraft.wheat,epic,weekly
-carrots,Harvest Carrots Weekly,256,minecraft.mined:minecraft.carrots,epic,weekly
-pumpkin,Harvest Pumpkins Weekly,64,minecraft.mined:minecraft.pumpkin,legendary,weekly
-zombie,Defeat Zombies Weekly,100,minecraft.killed:minecraft.zombie,epic,weekly
-enderman,Hunt Endermen,32,minecraft.killed:minecraft.enderman,epic,weekly
-wither,Defeat the Wither,1,minecraft.killed:minecraft.wither,legendary,weekly
-sand,Excavate Sand Weekly,512,minecraft.mined:minecraft.sand,epic,weekly
-clay,Excavate Clay Weekly,128,minecraft.mined:minecraft.clay,epic,weekly
-brush,Brush Suspicious Blocks,32,minecraft.used:minecraft.brush,legendary,weekly
+item,name,goal,criteria,rarity
+stone,Mine Stone,100,minecraft.mined:minecraft.stone,common
+dirt,Mine Dirt,1000,minecraft.mined:minecraft.dirt,common
+sand,Mine Sand,10000,minecraft.mined:minecraft.sand,rare
+brick,Mine Bricks,500,minecraft.mined:minecraft.bricks,rare
+diamond_ore,Mine Diamond Ore,25,minecraft.mined:minecraft.diamond_ore,epic
+ancient_debris,Mine Ancient Debris,5,minecraft.mined:minecraft.ancient_debris,legendary

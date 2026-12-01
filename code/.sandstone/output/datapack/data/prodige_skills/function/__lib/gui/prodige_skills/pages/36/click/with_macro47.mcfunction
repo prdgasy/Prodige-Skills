@@ -1,2 +1,0 @@
-# prodige_skills::tasks::click::macro -> §9Defeat Zombies §8• §e$(macro_arg_5411)§6/§e10($(macro_arg_5410))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5410)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro47/execute_unless

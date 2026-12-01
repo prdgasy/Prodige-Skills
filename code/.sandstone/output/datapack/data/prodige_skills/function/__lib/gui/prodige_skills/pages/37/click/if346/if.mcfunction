@@ -1,4 +1,4 @@
-scoreboard players set anon_cnoL-r-9_9750 __sandstone 0
+scoreboard players set anon_cnoL-r-9_8970 __sandstone 0
 execute if score @s prodige_skills.menu.rewards.filter matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if346/if/if
 execute if score @s prodige_skills.menu.rewards.filter matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if346/if/if2
 execute if score @s prodige_skills.menu.rewards.filter matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if346/if/if3
@@ -219,6 +219,6 @@ execute if score @s prodige_skills.menu.rewards.filter matches 0 run function pr
 execute if score @s prodige_skills.menu.rewards.filter matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if346/if/if218
 execute if score @s prodige_skills.menu.rewards.filter matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if346/if/if219
 execute if score @s prodige_skills.menu.rewards.filter matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if346/if/if220
-execute if score anon_cnoL-r-9_9750 __sandstone matches 1.. run tellraw @p "§7[Prodige Skill] §8• §7Your inventory is full. Remaining rewards are safe in your vault."
+execute if score anon_cnoL-r-9_8970 __sandstone matches 1.. run tellraw @p "§7[Prodige Skill] §8• §7Your inventory is full. Remaining rewards are safe in your vault."
 scoreboard players set @s prodige_skills.menu.rewards.index 0
 scoreboard players set anon_cnoL-r-9_39 __sandstone 1

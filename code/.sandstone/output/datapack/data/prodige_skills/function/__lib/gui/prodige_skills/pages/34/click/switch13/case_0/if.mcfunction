@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_7657 __sandstone = anon_cnoL-r-9_7588 __sandstone
-scoreboard players operation anon_cnoL-r-9_7657 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2634 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2635 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.bedrock_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2634 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_bedrock_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2635 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2636 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.bedrock_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2636 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_bedrock_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2636 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §5Bedrock Baron($(macro_arg_4212))
+scoreboard players operation anon_cnoL-r-9_7631 __sandstone = anon_cnoL-r-9_7562 __sandstone
+scoreboard players operation anon_cnoL-r-9_7631 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2638 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2639 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.bedrock_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2638 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_bedrock_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2639 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2640 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.bedrock_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2640 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_bedrock_baron] run data modify storage __sandstone:variable anon_cnoL-r-9_2640 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §5Bedrock Baron($(macro_arg_4518))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch13/case_0/if/if5
-scoreboard players add anon_cnoL-r-9_7589 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7563 __sandstone 1

@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §2Field Warden($(macro_arg_4484))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4484)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro102/execute_unless
+# prodige_skills::titles::click::macro -> §2Field Warden($(macro_arg_4790))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4790)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro102/execute_unless
