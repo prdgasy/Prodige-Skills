@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §bDeep Delver($(macro_arg_3180))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3180)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro6/execute_unless
+# prodige_skills::titles::click::macro -> §8Cave Cartographer($(macro_arg_4100))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4100)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro6/execute_unless

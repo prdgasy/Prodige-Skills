@@ -1,1 +1,1 @@
-execute unless entity @p[tag=prodige_skills.title.owned.green_thumb] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch35/case_2/if
+execute unless entity @p[tag=prodige_skills.title.owned.field_warden] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch35/case_2/if

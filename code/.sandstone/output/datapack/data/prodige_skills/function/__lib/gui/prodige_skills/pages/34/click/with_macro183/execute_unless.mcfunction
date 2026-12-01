@@ -1,2 +1,2 @@
-function prodige_skills:title/interact/title_-_lord_of_the_strata
+function prodige_skills:title/interact/title_-_deep_digger
 scoreboard players set anon_cnoL-r-9_36 __sandstone 1

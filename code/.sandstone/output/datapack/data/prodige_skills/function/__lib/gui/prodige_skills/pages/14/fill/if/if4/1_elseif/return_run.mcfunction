@@ -1,5 +1,5 @@
 # prodige_skills::achievementshunting::fill -> §eZombie Slayer §8• §e@p prodige_skills.hunting.achievement.zombie_slayer§6/§e100(0)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_1978 set from storage prodige_skills:prodigelib Float.var_849.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_1979 set from storage prodige_skills:prodigelib bar.out_126
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_1980 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.zombie_slayer
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2898 set from storage prodige_skills:prodigelib Float.var_1309.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2899 set from storage prodige_skills:prodigelib bar.out_126
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2900 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.zombie_slayer
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

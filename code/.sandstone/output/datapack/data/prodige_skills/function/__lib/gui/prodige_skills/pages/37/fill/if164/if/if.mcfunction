@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§bx2 Xp Booster §8(15m) §8× §e$(macro_arg_5148)($(macro_arg_5147))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5147 int 1 run scoreboard players get anon_cnoL-r-9_7117 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5148 int 1 run scoreboard players get @p prodige_skills.reward.pending.x2_xp_booster_15m
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5149 int 1 run scoreboard players get @p prodige_skills.reward.pending.x2_xp_booster_15m
+# prodige_skills::vault::fill -> §6§l§f2 Ender Pearl §8× §e$(macro_arg_6068)($(macro_arg_6067))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6067 int 1 run scoreboard players get anon_cnoL-r-9_9187 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6068 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_ender_pearl
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6069 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_ender_pearl
 function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro164 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6788 __sandstone 1
+scoreboard players set anon_cnoL-r-9_8858 __sandstone 1

@@ -1,0 +1,2 @@
+execute if score anon_cnoL-r-9_13033 __sandstone matches ..-1 run return run function prodige_skills:on_event/trigger/excavate_blue_concrete_powder/if5/0_if/return_run
+data modify storage prodige_skills:prodigelib Float.sign set value ''

@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_5653 __sandstone = anon_cnoL-r-9_5518 __sandstone
-scoreboard players operation anon_cnoL-r-9_5653 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2273 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2274 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.bloomkeeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2273 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_bloomkeeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2274 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2275 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.bloomkeeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2275 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_bloomkeeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2275 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §aBloomkeeper($(macro_arg_3424))
+scoreboard players operation anon_cnoL-r-9_7723 __sandstone = anon_cnoL-r-9_7588 __sandstone
+scoreboard players operation anon_cnoL-r-9_7723 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2733 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2734 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.verdant_sovereign] run data modify storage __sandstone:variable anon_cnoL-r-9_2733 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_verdant_sovereign] run data modify storage __sandstone:variable anon_cnoL-r-9_2734 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2735 set value '§8You cannot buy this.'
+execute if entity @p[tag=prodige_skills.title.owned.verdant_sovereign] run data modify storage __sandstone:variable anon_cnoL-r-9_2735 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_verdant_sovereign] run data modify storage __sandstone:variable anon_cnoL-r-9_2735 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §dVerdant Sovereign($(macro_arg_4344))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch24/case_0/if/if5
-scoreboard players add anon_cnoL-r-9_5519 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7589 __sandstone 1

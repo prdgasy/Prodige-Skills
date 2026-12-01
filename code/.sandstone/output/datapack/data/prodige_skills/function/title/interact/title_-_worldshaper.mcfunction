@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.worldshaper] run return run function prodige_skills:title/interact/title_-_worldshaper/0_if/return_run
+function prodige_skills:title/interact/title_-_worldshaper/if

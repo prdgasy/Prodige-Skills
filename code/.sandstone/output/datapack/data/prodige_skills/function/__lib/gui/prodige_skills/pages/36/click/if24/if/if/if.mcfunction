@@ -1,3 +1,3 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4495 int 1 run scoreboard players get anon_cnoL-r-9_6361 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4496 int 1 run scoreboard players get @p prodige_skills.task.progress.defeat_zombies
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_5415 int 1 run scoreboard players get anon_cnoL-r-9_8431 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_5416 int 1 run scoreboard players get @p prodige_skills.task.progress.defeat_zombies
 return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro48 with storage prodige_skills:prodigelib gui.prodige_skills.tasks

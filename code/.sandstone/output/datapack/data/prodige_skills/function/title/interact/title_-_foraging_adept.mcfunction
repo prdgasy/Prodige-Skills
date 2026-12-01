@@ -1,2 +1,0 @@
-execute unless entity @p[tag=prodige_skills.title.owned.foraging_adept] run return run function prodige_skills:title/interact/title_-_foraging_adept/0_if/return_run
-function prodige_skills:title/interact/title_-_foraging_adept/if

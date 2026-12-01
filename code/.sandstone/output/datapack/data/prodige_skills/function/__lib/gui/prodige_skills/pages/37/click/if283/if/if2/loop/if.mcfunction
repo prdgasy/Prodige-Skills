@@ -1,4 +1,0 @@
-execute if score @p prodige_skills.player.inventory.slots matches 36.. run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if283/if/if2/loop/if/0_if/return_run
-scoreboard players remove @p prodige_skills.reward.pending.common_crate_key 1
-give @p carrot_on_a_stick[minecraft:item_model='minecraft:tripwire_hook',minecraft:custom_name='§aCommon Crate Key',minecraft:lore=['§9Prodige Skills','§7A starter cache with points,','§7boosters, keys, and useful resources.'],minecraft:custom_data={prodige_skills:{crate_key:'common'}},minecraft:max_stack_size=64d,!max_damage,enchantment_glint_override=true]
-execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound block.note_block.pling master @p ~ ~ ~ 1 2

@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §f64 Lapis Lazuli(14)
-item replace entity @s container.14 with lapis_lazuli[custom_name={text: "§f64 Lapis Lazuli", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.13%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §f80 Lapis Lazuli(14)
+item replace entity @s container.14 with lapis_lazuli[custom_name={text: "§f80 Lapis Lazuli", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.13%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

@@ -1,5 +1,5 @@
 # prodige_skills::achievementsforaging::fill -> §eDark Forest I §8• §e@p prodige_skills.foraging.achievement.dark_forest_i§6/§e100(8)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1770 set from storage prodige_skills:prodigelib Float.var_789.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1771 set from storage prodige_skills:prodigelib bar.out_66
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1772 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.dark_forest_i
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2690 set from storage prodige_skills:prodigelib Float.var_1249.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2691 set from storage prodige_skills:prodigelib bar.out_66
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2692 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.dark_forest_i
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro9 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

@@ -1,3 +1,3 @@
 execute if entity @p[tag=prodige_skills.misc.task.6.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if7/if/if/0_if/return_run
-# prodige_skills::tasks::click -> §9Mine Coal Ore §8• §e20§6/§e20 §8• §a§lCOMPLETE($(macro_arg_4376))
+# prodige_skills::tasks::click -> §9Mine Coal Ore §8• §e20§6/§e20 §8• §a§lCOMPLETE($(macro_arg_5296))
 execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if7/if/if/if

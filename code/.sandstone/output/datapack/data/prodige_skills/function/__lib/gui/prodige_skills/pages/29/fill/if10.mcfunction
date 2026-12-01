@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §f64 Oak Logs(9)
-item replace entity @s container.9 with oak_log[custom_name={text: "§f64 Oak Logs", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.69%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §f80 Oak Logs(9)
+item replace entity @s container.9 with oak_log[custom_name={text: "§f80 Oak Logs", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.69%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

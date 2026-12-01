@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.strata_seeker] run return run function prodige_skills:title/interact/title_-_strata_seeker/0_if/return_run
+function prodige_skills:title/interact/title_-_strata_seeker/if

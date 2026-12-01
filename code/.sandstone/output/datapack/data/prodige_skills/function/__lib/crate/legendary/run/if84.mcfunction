@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §f8 Netherite Scrap§e!"
-give @p netherite_scrap 8
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §f10 Netherite Scrap§e!"
+give @p netherite_scrap 10

@@ -11,9 +11,9 @@ execute if score anon_cnoL-r-9_35 __sandstone matches 0 unless data entity @s It
 execute if score anon_cnoL-r-9_35 __sandstone matches 0 unless data entity @s Items[{Slot:12b}] run function prodige_skills:__lib/gui/prodige_skills/pages/33/click/if5/if
 # prodige_skills::boosters::click -> §6§l4x Pts Booster(16)
 execute if score anon_cnoL-r-9_35 __sandstone matches 0 unless data entity @s Items[{Slot:16b}] run function prodige_skills:__lib/gui/prodige_skills/pages/33/click/if6/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1442 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1902 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/33/click/if7
-data modify storage __sandstone:variable anon_cnoL-r-9_1444 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1904 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/33/click/if8
 # prodige_skills::boosters::click -> §cBack(18)
 execute if score anon_cnoL-r-9_35 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/33/click/if9/if

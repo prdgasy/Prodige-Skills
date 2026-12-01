@@ -34,7 +34,7 @@ export const rewardTiers: Record<RewardTier, TierConfig> = {
     crate: "§5Epic",
   },
   legendary: {
-    points: [6000, 7500, 9000, 12000],
+    points: [8000, 10000, 12000, 15000, 18000],
     xp: { multiplier: 4, minutes: 120 },
     pts: { multiplier: 4, minutes: 120 },
     crate: "§6Legendary",
@@ -42,10 +42,10 @@ export const rewardTiers: Record<RewardTier, TierConfig> = {
 };
 
 export const skillMilestones = [
-  { level: 25, points: 2500, title: "§aAdept" },
-  { level: 50, points: 7500, title: "§bVeteran" },
-  { level: 75, points: 15000, title: "§dChampion" },
-  { level: 100, points: 30000, title: "§6Master" },
+  { level: 25, points: 2500 },
+  { level: 50, points: 7500 },
+  { level: 75, points: 15000 },
+  { level: 100, points: 30000 },
 ] as const;
 
 export function rewardTierForLevel(level: number): RewardTier {

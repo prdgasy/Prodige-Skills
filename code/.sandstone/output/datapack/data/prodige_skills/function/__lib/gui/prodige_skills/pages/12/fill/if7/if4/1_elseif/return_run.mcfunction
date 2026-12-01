@@ -1,5 +1,5 @@
 # prodige_skills::achievementsforaging::fill -> §eJungle Explorer II §8• §e@p prodige_skills.foraging.achievement.jungle_explorer_ii§6/§e1000(6)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1764 set from storage prodige_skills:prodigelib Float.var_787.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1765 set from storage prodige_skills:prodigelib bar.out_64
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1766 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.jungle_explorer_ii
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2684 set from storage prodige_skills:prodigelib Float.var_1247.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2685 set from storage prodige_skills:prodigelib bar.out_64
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2686 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.jungle_explorer_ii
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro7 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

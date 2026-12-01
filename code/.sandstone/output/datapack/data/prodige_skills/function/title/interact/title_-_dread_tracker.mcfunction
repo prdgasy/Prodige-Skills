@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.dread_tracker] run return run function prodige_skills:title/interact/title_-_dread_tracker/0_if/return_run
+function prodige_skills:title/interact/title_-_dread_tracker/if

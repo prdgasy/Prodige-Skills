@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §aBloomkeeper($(macro_arg_3432))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3432)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro69/execute_unless
+# prodige_skills::titles::click::macro -> §dVerdant Sovereign($(macro_arg_4352))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4352)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro69/execute_unless

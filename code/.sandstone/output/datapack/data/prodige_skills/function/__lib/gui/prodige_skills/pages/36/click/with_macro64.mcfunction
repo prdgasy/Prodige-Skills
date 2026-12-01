@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Clear Snow Blocks §8• §e40§6/§e40 §8• §a§lCOMPLETE($(macro_arg_4551))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4551)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro64/execute_unless
+# prodige_skills::tasks::click::macro -> §9Clear Snow Blocks §8• §e40§6/§e40 §8• §a§lCOMPLETE($(macro_arg_5471))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5471)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro64/execute_unless

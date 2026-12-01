@@ -55,48 +55,50 @@ item replace entity @s container.26 with black_stained_glass_pane[lore=[],custom
 execute if score @s prodige_skills.menu.actions.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if
 execute if score @s prodige_skills.menu.actions.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if2
 execute if score @s prodige_skills.menu.actions.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if3
-execute store result storage __sandstone:variable anon_cnoL-r-9_294.param_0 int 1 run scoreboard players get @p prodige_skills.foraging.level
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_294
+execute if score @s prodige_skills.menu.actions.index matches 3 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if4
+execute if score @s prodige_skills.menu.actions.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if5
+execute store result storage __sandstone:variable anon_cnoL-r-9_408.param_0 int 1 run scoreboard players get @p prodige_skills.foraging.level
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_408
 data modify storage prodige_skills:prodigelib RomanNumbers.out_12 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_1133 __sandstone = @p prodige_skills.foraging.totalXp
-function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if4
-scoreboard players operation anon_cnoL-r-9_1134 __sandstone = anon_cnoL-r-9_1133 __sandstone
-scoreboard players operation anon_cnoL-r-9_1134 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_1134 __sandstone
-scoreboard players operation anon_cnoL-r-9_1135 __sandstone = anon_cnoL-r-9_1133 __sandstone
-scoreboard players operation anon_cnoL-r-9_1135 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_1135 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_295.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_295.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_295.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_295
+scoreboard players operation anon_cnoL-r-9_1646 __sandstone = @p prodige_skills.foraging.totalXp
+function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if6
+scoreboard players operation anon_cnoL-r-9_1647 __sandstone = anon_cnoL-r-9_1646 __sandstone
+scoreboard players operation anon_cnoL-r-9_1647 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_1647 __sandstone
+scoreboard players operation anon_cnoL-r-9_1648 __sandstone = anon_cnoL-r-9_1646 __sandstone
+scoreboard players operation anon_cnoL-r-9_1648 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_1648 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_409.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_409.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_409.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_409
 data modify storage prodige_skills:prodigelib Float.foraging.totalXp.out set from storage prodige_skills:prodigelib Float.temp
 # prodige_skills::actionsforaging::fill -> §aProgress(21)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_476 set from storage prodige_skills:prodigelib RomanNumbers.out_12
-function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/with_macro47 with storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_704 set from storage prodige_skills:prodigelib RomanNumbers.out_12
+function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/with_macro74 with storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging
 # prodige_skills::actionsforaging::fill -> §bAbility(22)
 item replace entity @s container.22 with ender_eye[custom_name={text: "§bAbility", italic: false, color: "white"},lore=[{text: "§b§l┃ Skill Ability", italic: false, color: "white"},{text: "§b┃ §7Discover the unique passive ability", italic: false, color: "white"},{text: "§b┃ §7for Foraging.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§b§l┃ Tier Progression", italic: false, color: "white"},{text: "§b┃ §8• §7Unlock the ability at skill level §e10§7.", italic: false, color: "white"},{text: "§b┃ §8• §7Upgrade it every §e10 skill levels§7.", italic: false, color: "white"},{text: "§b┃ §8• §7Reach up to §cTier X §7at level §e100§7.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§b§l┃ Perks", italic: false, color: "white"},{text: "§b┃ §7Review the current effect and next tier bonus.", italic: false, color: "white"},{text: "§b┃ §7Check level and point requirements to upgrade.", italic: false, color: "white"},{text: "§b┃ §7Toggle the ability perk on or off on its page.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::actionsforaging::fill -> §6Actions(23)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_477 set from storage prodige_skills:prodigelib Float.foraging.totalXp.out
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_478 int 1 run scoreboard players get @p prodige_skills.foraging.totalPts
-function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/with_macro48 with storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_705 set from storage prodige_skills:prodigelib Float.foraging.totalXp.out
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_706 int 1 run scoreboard players get @p prodige_skills.foraging.totalPts
+function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/with_macro75 with storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging
 # prodige_skills::actionsforaging::fill -> §dAchievements(24)
 item replace entity @s container.24 with diamond[custom_name={text: "§dAchievements", italic: false, color: "white"},lore=[{text: "§d§l┃ Milestones", italic: false, color: "white"},{text: "§d┃ §7Track milestones earned while mastering", italic: false, color: "white"},{text: "§d┃ §7Foraging.", italic: false, color: "white"},{text: "§d┃ §7See each requirement and its current status.", italic: false, color: "white"},{text: "§d┃ §7Locked milestones become available in order.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::actionsforaging::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::actionsforaging::fill -> §dForaging(20)
 item replace entity @s container.20 with oak_sapling[custom_name={text: "§dForaging", italic: false, color: "white"},lore=[{text: "§7Chop trees, gather wood, and", italic: false, color: "white"},{text: "§7master the art of forestry.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_296 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_297 set value '§ePrevious'
-execute if score @s prodige_skills.menu.actions.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if5
-# prodige_skills::actionsforaging::fill -> $(macro_arg_480)(25)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_479 set from storage __sandstone:variable anon_cnoL-r-9_296
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_480 set from storage __sandstone:variable anon_cnoL-r-9_297
-function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/with_macro49 with storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging
-data modify storage __sandstone:variable anon_cnoL-r-9_298 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_299 set value '§eNext'
-execute if score @s prodige_skills.menu.actions.index matches 2 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if6
-# prodige_skills::actionsforaging::fill -> $(macro_arg_482)(26)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_481 set from storage __sandstone:variable anon_cnoL-r-9_298
-data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_482 set from storage __sandstone:variable anon_cnoL-r-9_299
-function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/with_macro50 with storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging
+data modify storage __sandstone:variable anon_cnoL-r-9_410 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_411 set value '§ePrevious'
+execute if score @s prodige_skills.menu.actions.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if7
+# prodige_skills::actionsforaging::fill -> $(macro_arg_708)(25)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_707 set from storage __sandstone:variable anon_cnoL-r-9_410
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_708 set from storage __sandstone:variable anon_cnoL-r-9_411
+function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/with_macro76 with storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging
+data modify storage __sandstone:variable anon_cnoL-r-9_412 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_413 set value '§eNext'
+execute if score @s prodige_skills.menu.actions.index matches 4 run function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/if8
+# prodige_skills::actionsforaging::fill -> $(macro_arg_710)(26)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_709 set from storage __sandstone:variable anon_cnoL-r-9_412
+data modify storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging.macro_arg_710 set from storage __sandstone:variable anon_cnoL-r-9_413
+function prodige_skills:__lib/gui/prodige_skills/pages/7/fill/with_macro77 with storage prodige_skills:prodigelib gui.prodige_skills.actionsforaging

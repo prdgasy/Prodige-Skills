@@ -52,72 +52,72 @@ item replace entity @s container.24 with brown_stained_glass_pane[lore=[],custom
 item replace entity @s container.25 with brown_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::tasks::fill -> (26)
 item replace entity @s container.26 with brown_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
-scoreboard players operation anon_cnoL-r-9_5924 __sandstone = @p prodige_skills.task.daily.timer
-scoreboard players operation anon_cnoL-r-9_5924 __sandstone /= 60 __sandstone
-scoreboard players operation anon_cnoL-r-9_5925 __sandstone = @p prodige_skills.task.daily.timer
-scoreboard players operation anon_cnoL-r-9_5925 __sandstone %= 60 __sandstone
-scoreboard players operation anon_cnoL-r-9_5926 __sandstone = @p prodige_skills.task.weekly.timer
-scoreboard players operation anon_cnoL-r-9_5926 __sandstone /= 1440 __sandstone
-scoreboard players operation anon_cnoL-r-9_5927 __sandstone = @p prodige_skills.task.weekly.timer
-scoreboard players operation anon_cnoL-r-9_5927 __sandstone /= 60 __sandstone
-scoreboard players operation anon_cnoL-r-9_5928 __sandstone = anon_cnoL-r-9_5927 __sandstone
-scoreboard players operation anon_cnoL-r-9_5928 __sandstone %= 24 __sandstone
+scoreboard players operation anon_cnoL-r-9_7994 __sandstone = @p prodige_skills.task.daily.timer
+scoreboard players operation anon_cnoL-r-9_7994 __sandstone /= 60 __sandstone
+scoreboard players operation anon_cnoL-r-9_7995 __sandstone = @p prodige_skills.task.daily.timer
+scoreboard players operation anon_cnoL-r-9_7995 __sandstone %= 60 __sandstone
+scoreboard players operation anon_cnoL-r-9_7996 __sandstone = @p prodige_skills.task.weekly.timer
+scoreboard players operation anon_cnoL-r-9_7996 __sandstone /= 1440 __sandstone
+scoreboard players operation anon_cnoL-r-9_7997 __sandstone = @p prodige_skills.task.weekly.timer
+scoreboard players operation anon_cnoL-r-9_7997 __sandstone /= 60 __sandstone
+scoreboard players operation anon_cnoL-r-9_7998 __sandstone = anon_cnoL-r-9_7997 __sandstone
+scoreboard players operation anon_cnoL-r-9_7998 __sandstone %= 24 __sandstone
 # prodige_skills::tasks::fill -> §6Daily & Weekly Tasks(20)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_3992 int 1 run scoreboard players get anon_cnoL-r-9_5924 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_3993 int 1 run scoreboard players get anon_cnoL-r-9_5925 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_3994 int 1 run scoreboard players get anon_cnoL-r-9_5926 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_3995 int 1 run scoreboard players get anon_cnoL-r-9_5928 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4912 int 1 run scoreboard players get anon_cnoL-r-9_7994 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4913 int 1 run scoreboard players get anon_cnoL-r-9_7995 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4914 int 1 run scoreboard players get anon_cnoL-r-9_7996 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4915 int 1 run scoreboard players get anon_cnoL-r-9_7998 __sandstone
 function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.tasks
-scoreboard players set anon_cnoL-r-9_5929 __sandstone 10
-scoreboard players set anon_cnoL-r-9_5930 __sandstone 16
-scoreboard players set anon_cnoL-r-9_5931 __sandstone 0
-scoreboard players set anon_cnoL-r-9_5932 __sandstone 0
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check2 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if2/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check3 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if3/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check4 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if4/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check5 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if5/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check6 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if6/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check7 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if7/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check8 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if8/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check9 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if9/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check10 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if10/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check11 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if11/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check12 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if12/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check13 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if13/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check14 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if14/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check15 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if15/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check16 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if16/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check17 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if17/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check18 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if18/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check19 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if19/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check20 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if20/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check21 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if21/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check22 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if22/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check23 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if23/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check24 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if24/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check25 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if25/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check26 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if26/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check27 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if27/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check28 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if28/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check29 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if29/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check30 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if30/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check31 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if31/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check32 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if32/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check33 if score anon_cnoL-r-9_5931 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if33/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check34 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if34/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check35 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if35/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check36 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if36/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check37 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if37/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check38 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if38/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check39 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if39/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check40 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if40/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check41 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if41/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check42 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if42/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check43 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if43/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check44 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if44/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check45 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if45/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check46 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if46/if
-execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check47 if score anon_cnoL-r-9_5932 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if47/if
+scoreboard players set anon_cnoL-r-9_7999 __sandstone 10
+scoreboard players set anon_cnoL-r-9_8000 __sandstone 16
+scoreboard players set anon_cnoL-r-9_8001 __sandstone 0
+scoreboard players set anon_cnoL-r-9_8002 __sandstone 0
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check2 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if2/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check3 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if3/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check4 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if4/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check5 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if5/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check6 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if6/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check7 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if7/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check8 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if8/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check9 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if9/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check10 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if10/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check11 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if11/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check12 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if12/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check13 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if13/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check14 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if14/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check15 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if15/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check16 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if16/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check17 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if17/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check18 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if18/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check19 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if19/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check20 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if20/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check21 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if21/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check22 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if22/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check23 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if23/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check24 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if24/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check25 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if25/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check26 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if26/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check27 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if27/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check28 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if28/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check29 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if29/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check30 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if30/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check31 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if31/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check32 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if32/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check33 if score anon_cnoL-r-9_8001 __sandstone matches ..2 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if33/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check34 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if34/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check35 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if35/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check36 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if36/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check37 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if37/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check38 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if38/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check39 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if39/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check40 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if40/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check41 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if41/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check42 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if42/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check43 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if43/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check44 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if44/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check45 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if45/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check46 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if46/if
+execute if function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/or_check47 if score anon_cnoL-r-9_8002 __sandstone matches ..0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if47/if
 # prodige_skills::tasks::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

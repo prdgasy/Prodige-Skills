@@ -1,5 +1,5 @@
 # prodige_skills::achievementsforaging::fill -> §eBamboo Gatherer §8• §e@p prodige_skills.foraging.achievement.bamboo_gatherer§6/§e250(2)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1806 set from storage prodige_skills:prodigelib Float.var_801.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1807 set from storage prodige_skills:prodigelib bar.out_78
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1808 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.bamboo_gatherer
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2726 set from storage prodige_skills:prodigelib Float.var_1261.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2727 set from storage prodige_skills:prodigelib bar.out_78
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2728 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.bamboo_gatherer
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro21 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

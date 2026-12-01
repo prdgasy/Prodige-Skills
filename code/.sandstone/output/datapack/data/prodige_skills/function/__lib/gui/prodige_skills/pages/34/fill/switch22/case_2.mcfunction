@@ -1,1 +1,1 @@
-execute unless entity @p[tag=prodige_skills.title.owned.heart_of_the_forest] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch22/case_2/if
+execute unless entity @p[tag=prodige_skills.title.owned.wildwood_elder] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch22/case_2/if

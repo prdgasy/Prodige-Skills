@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §f8 Golden Apple(3)
-item replace entity @s container.3 with golden_apple[custom_name={text: "§f8 Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.56%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §f10 Golden Apple(3)
+item replace entity @s container.3 with golden_apple[custom_name={text: "§f10 Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.56%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

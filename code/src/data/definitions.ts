@@ -58,8 +58,8 @@ export const crateDefs = {
     keyPrice: 5000,
     rewards: context => new Map<Reward, number>([
       [Reward.point(1000), 20],
-      [Booster.get("Xp", 4), 10],
-      [Booster.get("Pts", 4), 10],
+      [Booster.get("Xp", 4, 90), 10],
+      [Booster.get("Pts", 4, 90), 10],
       [context.keys["§5Epic"], 10],
       [context.keys["§6Legendary"], 6],
     ]),
@@ -70,9 +70,9 @@ export const crateDefs = {
     item: "dragon_egg",
     keyPrice: 10000,
     rewards: context => new Map<Reward, number>([
-      [Reward.point(2000), 20],
-      [Booster.get("Xp", 4), 10],
-      [Booster.get("Pts", 4), 10],
+      [Reward.point(3000), 20],
+      [Booster.get("Xp", 4, 120), 10],
+      [Booster.get("Pts", 4, 120), 10],
       [context.keys["§6Legendary"], 10],
       [context.keys["§cMythic"], 5],
     ]),

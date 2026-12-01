@@ -1,0 +1,2 @@
+# prodige_skills::vault::click::macro -> §6§l§f10 Netherite Scrap §8× §e$(macro_arg_6812)($(macro_arg_6811))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6811)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro188/execute_unless

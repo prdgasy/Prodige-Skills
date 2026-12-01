@@ -1,1 +1,1 @@
-execute if entity @p[tag=prodige_skills.title.owned.bedrock_baron] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch8/case_1/if
+execute if entity @p[tag=prodige_skills.title.owned.deep_core_delver] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch8/case_1/if

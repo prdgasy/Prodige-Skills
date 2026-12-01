@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.canopy_sovereign] run return run function prodige_skills:title/interact/title_-_canopy_sovereign/0_if/return_run
+function prodige_skills:title/interact/title_-_canopy_sovereign/if

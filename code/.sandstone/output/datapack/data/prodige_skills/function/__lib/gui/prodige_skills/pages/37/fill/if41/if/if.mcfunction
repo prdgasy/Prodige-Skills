@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§f32 Golden Carrots §8× §e$(macro_arg_4779)($(macro_arg_4778))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4778 int 1 run scoreboard players get anon_cnoL-r-9_6871 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4779 int 1 run scoreboard players get @p prodige_skills.reward.pending.32_golden_carrots
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4780 int 1 run scoreboard players get @p prodige_skills.reward.pending.32_golden_carrots
+# prodige_skills::vault::fill -> §6§l§f4 Golden Carrots §8× §e$(macro_arg_5699)($(macro_arg_5698))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5698 int 1 run scoreboard players get anon_cnoL-r-9_8941 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5699 int 1 run scoreboard players get @p prodige_skills.reward.pending.4_golden_carrots
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5700 int 1 run scoreboard players get @p prodige_skills.reward.pending.4_golden_carrots
 function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro41 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6788 __sandstone 1
+scoreboard players set anon_cnoL-r-9_8858 __sandstone 1

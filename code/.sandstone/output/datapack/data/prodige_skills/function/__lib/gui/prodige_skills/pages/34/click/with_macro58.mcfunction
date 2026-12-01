@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §5Verdant Legend($(macro_arg_3388))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3388)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro58/execute_unless
+# prodige_skills::titles::click::macro -> §aWildwood Walker($(macro_arg_4308))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4308)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro58/execute_unless

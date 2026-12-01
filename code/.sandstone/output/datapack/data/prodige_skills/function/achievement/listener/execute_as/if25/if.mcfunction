@@ -1,7 +1,8 @@
-scoreboard players add @p prodige_skills.reward.pending.8_netherite_scrap 1
-scoreboard players add @p prodige_skills.reward.pending.64_arrows 1
-scoreboard players add @p prodige_skills.player.pts 400
-scoreboard players add @p prodige_skills.reward.pending.8_coal 1
+scoreboard players add @p prodige_skills.reward.pending.10_golden_apple 1
+scoreboard players add @p prodige_skills.reward.pending.40_emerald 1
+scoreboard players add @p prodige_skills.player.pts 300
+scoreboard players add @p prodige_skills.reward.pending.2_diamond 1
+scoreboard players add @p prodige_skills.reward.pending.4_emerald 1
 scoreboard players add @p prodige_skills.reward.pending.common_crate_key 1
 scoreboard players add @p prodige_skills.foraging.achievement 1
 scoreboard players reset @p prodige_skills.foraging.achievement.oak_cutter_ii

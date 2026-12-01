@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §bDiamond Crown($(macro_arg_3276))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3276)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro30/execute_unless
+# prodige_skills::titles::click::macro -> §6Underground Legend($(macro_arg_4196))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4196)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro30/execute_unless

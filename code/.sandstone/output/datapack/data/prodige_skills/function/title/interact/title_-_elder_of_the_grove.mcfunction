@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.elder_of_the_grove] run return run function prodige_skills:title/interact/title_-_elder_of_the_grove/0_if/return_run
+function prodige_skills:title/interact/title_-_elder_of_the_grove/if

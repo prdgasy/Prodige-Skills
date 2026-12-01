@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §aGreen Thumb($(macro_arg_3556))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3556)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro100/execute_unless
+# prodige_skills::titles::click::macro -> §2Field Warden($(macro_arg_4476))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4476)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro100/execute_unless

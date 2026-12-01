@@ -74,6 +74,7 @@ export class Shop {
         '§eClick to browse the titles.'
       ],
       () => {
+        Titles.resetFilter();
         Titles.index.set(0);
         g.switch(Titles.getName());
       }

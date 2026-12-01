@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.seed_sage] run return run function prodige_skills:title/interact/title_-_seed_sage/0_if/return_run
+function prodige_skills:title/interact/title_-_seed_sage/if

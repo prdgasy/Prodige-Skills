@@ -1,3 +1,4 @@
 scoreboard players add @p prodige_skills.player.pts 100
-scoreboard players add @p prodige_skills.reward.pending.8_bread 1
+scoreboard players add @p prodige_skills.reward.pending.4_gold_ingot 1
+scoreboard players add @p prodige_skills.reward.pending.4_emerald 1
 scoreboard players add @p prodige_skills.reward.pending.x2_pts_booster_15m 1

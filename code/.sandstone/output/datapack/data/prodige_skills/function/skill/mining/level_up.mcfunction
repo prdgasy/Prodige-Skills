@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_7513 __sandstone = @p prodige_skills.mining.goal
-scoreboard players operation anon_cnoL-r-9_7513 __sandstone *= 10 __sandstone
-scoreboard players operation @p prodige_skills.mining.xp -= anon_cnoL-r-9_7513 __sandstone
+scoreboard players operation anon_cnoL-r-9_9751 __sandstone = @p prodige_skills.mining.goal
+scoreboard players operation anon_cnoL-r-9_9751 __sandstone *= 10 __sandstone
+scoreboard players operation @p prodige_skills.mining.xp -= anon_cnoL-r-9_9751 __sandstone
 scoreboard players operation @p prodige_skills.mining.goal *= 13 __sandstone
 scoreboard players operation @p prodige_skills.mining.goal /= 10 __sandstone
 execute if score @p prodige_skills.mining.goal matches 5001.. run scoreboard players set @p prodige_skills.mining.goal 5000
@@ -118,20 +118,20 @@ execute if score @p prodige_skills.mining.level matches 98 run function prodige_
 execute if score @p prodige_skills.mining.level matches 99 run function prodige_skills:skill/mining/level_up/if112
 execute if score @p prodige_skills.mining.level matches 100 run function prodige_skills:skill/mining/level_up/if113
 execute if score @p prodige_skills.mining.level matches 10 run tag @p add prodige_skills.title.owned.stone_seeker
+execute if score @p prodige_skills.mining.level matches 20 run tag @p add prodige_skills.title.owned.cave_cartographer
 execute if score @p prodige_skills.mining.level matches 30 run tag @p add prodige_skills.title.owned.deep_delver
+execute if score @p prodige_skills.mining.level matches 40 run tag @p add prodige_skills.title.owned.ore_runner
 execute if score @p prodige_skills.mining.level matches 50 run tag @p add prodige_skills.title.owned.cavern_pathfinder
+execute if score @p prodige_skills.mining.level matches 60 run tag @p add prodige_skills.title.owned.vein_breaker
 execute if score @p prodige_skills.mining.level matches 70 run tag @p add prodige_skills.title.owned.deep_core_delver
+execute if score @p prodige_skills.mining.level matches 80 run tag @p add prodige_skills.title.owned.crystal_prospector
 execute if score @p prodige_skills.mining.level matches 90 run tag @p add prodige_skills.title.owned.vein_sovereign
+execute if score @p prodige_skills.mining.level matches 100 run tag @p add prodige_skills.title.owned.underground_legend
 execute if score @p prodige_skills.mining.level matches 25000 run tag @p add prodige_skills.title.owned.master_miner
 execute if score @p prodige_skills.mining.level matches 50000 run tag @p add prodige_skills.title.owned.bedrock_baron
-execute if score @p prodige_skills.mining.level matches 20 run tag @p add prodige_skills.title.owned.cave_cartographer
 execute if score @p prodige_skills.mining.level matches 35000 run tag @p add prodige_skills.title.owned.ore_oracle
 execute if score @p prodige_skills.mining.level matches 75000 run tag @p add prodige_skills.title.owned.diamond_crown
-execute if score @p prodige_skills.mining.level matches 25 run tag @p add prodige_skills.title.owned.mining_adept
-execute if score @p prodige_skills.mining.level matches 50 run tag @p add prodige_skills.title.owned.mining_veteran
-execute if score @p prodige_skills.mining.level matches 75 run tag @p add prodige_skills.title.owned.mining_champion
-execute if score @p prodige_skills.mining.level matches 100 run tag @p add prodige_skills.title.owned.mining_master
 function prodige_skills:skill/mining/level_up/notification
-scoreboard players operation anon_cnoL-r-9_7525 __sandstone = @p prodige_skills.mining.goal
-scoreboard players operation anon_cnoL-r-9_7525 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.mining.level matches ..99 if score @p prodige_skills.mining.goal matches 1.. if score @p prodige_skills.mining.xp >= anon_cnoL-r-9_7525 __sandstone run function prodige_skills:skill/mining/level_up
+scoreboard players operation anon_cnoL-r-9_9763 __sandstone = @p prodige_skills.mining.goal
+scoreboard players operation anon_cnoL-r-9_9763 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.mining.level matches ..99 if score @p prodige_skills.mining.goal matches 1.. if score @p prodige_skills.mining.xp >= anon_cnoL-r-9_9763 __sandstone run function prodige_skills:skill/mining/level_up

@@ -1,7 +1,8 @@
-scoreboard players add @p prodige_skills.reward.pending.8_ender_pearl 1
-scoreboard players add @p prodige_skills.reward.pending.64_redstone 1
+scoreboard players add @p prodige_skills.reward.pending.80_coal 1
+scoreboard players add @p prodige_skills.reward.pending.10_enchanted_golden_apple 1
 scoreboard players add @p prodige_skills.player.pts 300
-scoreboard players add @p prodige_skills.reward.pending.4_iron_ingot 1
+scoreboard players add @p prodige_skills.reward.pending.8_arrows 1
+scoreboard players add @p prodige_skills.reward.pending.4_gold_ingot 1
 scoreboard players add @p prodige_skills.reward.pending.x2_xp_booster_15m 1
 scoreboard players add @p prodige_skills.foraging.achievement 1
 scoreboard players reset @p prodige_skills.foraging.achievement.mangrove_rooter

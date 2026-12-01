@@ -60,13 +60,13 @@ item replace entity @s container.13 with ender_chest[custom_name={text: "§5Crat
 item replace entity @s container.15 with name_tag[custom_name={text: "§aTitles", italic: false, color: "white"},lore=[{text: "§a§l┃ Make Your Mark", italic: false, color: "white"},{text: "§a┃ §7Unlock titles through skill milestones", italic: false, color: "white"},{text: "§a┃ §7or purchase them here.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to browse the titles.", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::shop::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1342 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1802 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/21/fill/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1344 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1804 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/21/fill/if2
-# prodige_skills::shop::fill -> §aShop §8• §e$(macro_arg_2226) Pts(19)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.shop.macro_arg_2226 int 1 run scoreboard players get @p prodige_skills.player.pts
-data modify storage prodige_skills:prodigelib gui.prodige_skills.shop.macro_arg_2227 set from storage __sandstone:variable anon_cnoL-r-9_1342
-data modify storage prodige_skills:prodigelib gui.prodige_skills.shop.macro_arg_2228 set from storage __sandstone:variable anon_cnoL-r-9_1344
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.shop.macro_arg_2229 int 1 run scoreboard players get @p prodige_skills.player.pts
+# prodige_skills::shop::fill -> §aShop §8• §e$(macro_arg_3146) Pts(19)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.shop.macro_arg_3146 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.shop.macro_arg_3147 set from storage __sandstone:variable anon_cnoL-r-9_1802
+data modify storage prodige_skills:prodigelib gui.prodige_skills.shop.macro_arg_3148 set from storage __sandstone:variable anon_cnoL-r-9_1804
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.shop.macro_arg_3149 int 1 run scoreboard players get @p prodige_skills.player.pts
 function prodige_skills:__lib/gui/prodige_skills/pages/21/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.shop

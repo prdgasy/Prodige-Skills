@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§f32 Emerald §8× §e$(macro_arg_5568)($(macro_arg_5567))
+# prodige_skills::vault::click -> §6§l§f4 Gold Ingot §8× §e$(macro_arg_6614)($(macro_arg_6613))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if122/if/if/if
-scoreboard players set anon_cnoL-r-9_7150 __sandstone 1
+scoreboard players set anon_cnoL-r-9_9304 __sandstone 1

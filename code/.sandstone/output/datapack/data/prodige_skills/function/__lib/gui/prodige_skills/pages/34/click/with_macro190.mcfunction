@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> Excavating §aAdept($(macro_arg_3916))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3916)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro190/execute_unless
+# prodige_skills::titles::click::macro -> §5Worldshaper($(macro_arg_4836))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4836)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro190/execute_unless

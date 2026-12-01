@@ -1,2 +1,2 @@
-function prodige_skills:title/interact/title_-_apex_predator
+function prodige_skills:title/interact/title_-_quarry_keeper
 scoreboard players set anon_cnoL-r-9_36 __sandstone 1

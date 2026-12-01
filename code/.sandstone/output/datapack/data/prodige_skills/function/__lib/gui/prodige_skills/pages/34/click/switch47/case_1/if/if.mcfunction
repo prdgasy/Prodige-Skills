@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_5793 __sandstone = anon_cnoL-r-9_5518 __sandstone
-scoreboard players operation anon_cnoL-r-9_5793 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2483 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2484 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.legend_of_the_hunt] run data modify storage __sandstone:variable anon_cnoL-r-9_2483 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_legend_of_the_hunt] run data modify storage __sandstone:variable anon_cnoL-r-9_2484 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2485 set value '§8You cannot buy this.'
-execute if entity @p[tag=prodige_skills.title.owned.legend_of_the_hunt] run data modify storage __sandstone:variable anon_cnoL-r-9_2485 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_legend_of_the_hunt] run data modify storage __sandstone:variable anon_cnoL-r-9_2485 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §4Legend of the Hunt($(macro_arg_3704))
+scoreboard players operation anon_cnoL-r-9_7863 __sandstone = anon_cnoL-r-9_7588 __sandstone
+scoreboard players operation anon_cnoL-r-9_7863 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2943 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2944 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2943 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2944 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2945 set value '§8You cannot buy this.'
+execute if entity @p[tag=prodige_skills.title.owned.beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2945 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_beast_hunter] run data modify storage __sandstone:variable anon_cnoL-r-9_2945 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §6Beast Hunter($(macro_arg_4624))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch47/case_1/if/if/if5
-scoreboard players add anon_cnoL-r-9_5519 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7589 __sandstone 1

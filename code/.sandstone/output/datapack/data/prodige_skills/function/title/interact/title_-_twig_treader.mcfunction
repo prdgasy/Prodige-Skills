@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.twig_treader] run return run function prodige_skills:title/interact/title_-_twig_treader/0_if/return_run
+function prodige_skills:title/interact/title_-_twig_treader/if

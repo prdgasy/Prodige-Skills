@@ -1,1 +1,1 @@
-execute if entity @p[tag=prodige_skills.title.owned.monster_stalker] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch50/case_1/if
+execute if entity @p[tag=prodige_skills.title.owned.fang_of_the_wild] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch50/case_1/if

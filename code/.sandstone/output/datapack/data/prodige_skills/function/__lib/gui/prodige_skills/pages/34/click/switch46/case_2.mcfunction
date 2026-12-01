@@ -1,1 +1,1 @@
-execute unless entity @p[tag=prodige_skills.title.owned.apex_predator] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch46/case_2/if
+execute unless entity @p[tag=prodige_skills.title.owned.quarry_keeper] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch46/case_2/if

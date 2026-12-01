@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_7552 __sandstone = @p prodige_skills.hunting.goal
-scoreboard players operation anon_cnoL-r-9_7552 __sandstone *= 10 __sandstone
-scoreboard players operation @p prodige_skills.hunting.xp -= anon_cnoL-r-9_7552 __sandstone
+scoreboard players operation anon_cnoL-r-9_9790 __sandstone = @p prodige_skills.hunting.goal
+scoreboard players operation anon_cnoL-r-9_9790 __sandstone *= 10 __sandstone
+scoreboard players operation @p prodige_skills.hunting.xp -= anon_cnoL-r-9_9790 __sandstone
 scoreboard players operation @p prodige_skills.hunting.goal *= 13 __sandstone
 scoreboard players operation @p prodige_skills.hunting.goal /= 10 __sandstone
 execute if score @p prodige_skills.hunting.goal matches 5001.. run scoreboard players set @p prodige_skills.hunting.goal 5000
@@ -118,19 +118,19 @@ execute if score @p prodige_skills.hunting.level matches 98 run function prodige
 execute if score @p prodige_skills.hunting.level matches 99 run function prodige_skills:skill/hunting/level_up/if112
 execute if score @p prodige_skills.hunting.level matches 100 run function prodige_skills:skill/hunting/level_up/if113
 execute if score @p prodige_skills.hunting.level matches 10 run tag @p add prodige_skills.title.owned.trail_scout
+execute if score @p prodige_skills.hunting.level matches 20 run tag @p add prodige_skills.title.owned.monster_stalker
 execute if score @p prodige_skills.hunting.level matches 30 run tag @p add prodige_skills.title.owned.wild_stalker
+execute if score @p prodige_skills.hunting.level matches 40 run tag @p add prodige_skills.title.owned.quarry_keeper
 execute if score @p prodige_skills.hunting.level matches 50 run tag @p add prodige_skills.title.owned.beast_hunter
+execute if score @p prodige_skills.hunting.level matches 60 run tag @p add prodige_skills.title.owned.dread_tracker
 execute if score @p prodige_skills.hunting.level matches 70 run tag @p add prodige_skills.title.owned.apex_predator
+execute if score @p prodige_skills.hunting.level matches 80 run tag @p add prodige_skills.title.owned.fang_of_the_wild
 execute if score @p prodige_skills.hunting.level matches 90 run tag @p add prodige_skills.title.owned.legend_of_the_hunt
+execute if score @p prodige_skills.hunting.level matches 100 run tag @p add prodige_skills.title.owned.primal_legend
 execute if score @p prodige_skills.hunting.level matches 15000 run tag @p add prodige_skills.title.owned.keeper_of_the_wild
 execute if score @p prodige_skills.hunting.level matches 50000 run tag @p add prodige_skills.title.owned.the_unerring
-execute if score @p prodige_skills.hunting.level matches 20 run tag @p add prodige_skills.title.owned.monster_stalker
 execute if score @p prodige_skills.hunting.level matches 40000 run tag @p add prodige_skills.title.owned.dragon_tracker
-execute if score @p prodige_skills.hunting.level matches 25 run tag @p add prodige_skills.title.owned.hunting_adept
-execute if score @p prodige_skills.hunting.level matches 50 run tag @p add prodige_skills.title.owned.hunting_veteran
-execute if score @p prodige_skills.hunting.level matches 75 run tag @p add prodige_skills.title.owned.hunting_champion
-execute if score @p prodige_skills.hunting.level matches 100 run tag @p add prodige_skills.title.owned.hunting_master
 function prodige_skills:skill/hunting/level_up/notification
-scoreboard players operation anon_cnoL-r-9_7564 __sandstone = @p prodige_skills.hunting.goal
-scoreboard players operation anon_cnoL-r-9_7564 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.hunting.level matches ..99 if score @p prodige_skills.hunting.goal matches 1.. if score @p prodige_skills.hunting.xp >= anon_cnoL-r-9_7564 __sandstone run function prodige_skills:skill/hunting/level_up
+scoreboard players operation anon_cnoL-r-9_9802 __sandstone = @p prodige_skills.hunting.goal
+scoreboard players operation anon_cnoL-r-9_9802 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.hunting.level matches ..99 if score @p prodige_skills.hunting.goal matches 1.. if score @p prodige_skills.hunting.xp >= anon_cnoL-r-9_9802 __sandstone run function prodige_skills:skill/hunting/level_up

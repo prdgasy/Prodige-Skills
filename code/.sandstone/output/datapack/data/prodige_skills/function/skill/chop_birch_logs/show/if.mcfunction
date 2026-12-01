@@ -1,2 +1,2 @@
-execute if score anon_cnoL-r-9_10472 __sandstone matches ..-1 run return run function prodige_skills:skill/chop_birch_logs/show/if/0_if/return_run
+execute if score anon_cnoL-r-9_14320 __sandstone matches ..-1 run return run function prodige_skills:skill/chop_birch_logs/show/if/0_if/return_run
 data modify storage prodige_skills:prodigelib Float.sign set value ''

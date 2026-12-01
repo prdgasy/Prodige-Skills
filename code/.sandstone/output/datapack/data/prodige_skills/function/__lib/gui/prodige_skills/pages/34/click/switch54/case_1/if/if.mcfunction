@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_5835 __sandstone = anon_cnoL-r-9_5518 __sandstone
-scoreboard players operation anon_cnoL-r-9_5835 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2546 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2547 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.hunting_champion] run data modify storage __sandstone:variable anon_cnoL-r-9_2546 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_hunting_champion] run data modify storage __sandstone:variable anon_cnoL-r-9_2547 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2548 set value '§8You cannot buy this.'
-execute if entity @p[tag=prodige_skills.title.owned.hunting_champion] run data modify storage __sandstone:variable anon_cnoL-r-9_2548 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_hunting_champion] run data modify storage __sandstone:variable anon_cnoL-r-9_2548 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> Hunting §dChampion($(macro_arg_3788))
+scoreboard players operation anon_cnoL-r-9_7905 __sandstone = anon_cnoL-r-9_7588 __sandstone
+scoreboard players operation anon_cnoL-r-9_7905 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_3006 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_3007 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.the_unerring] run data modify storage __sandstone:variable anon_cnoL-r-9_3006 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_the_unerring] run data modify storage __sandstone:variable anon_cnoL-r-9_3007 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_3008 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.the_unerring] run data modify storage __sandstone:variable anon_cnoL-r-9_3008 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_the_unerring] run data modify storage __sandstone:variable anon_cnoL-r-9_3008 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §4The Unerring($(macro_arg_4708))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch54/case_1/if/if/if5
-scoreboard players add anon_cnoL-r-9_5519 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7589 __sandstone 1

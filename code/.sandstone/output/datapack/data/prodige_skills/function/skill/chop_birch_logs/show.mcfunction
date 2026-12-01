@@ -1,31 +1,31 @@
 scoreboard players add anon_cnoL-r-9_0 __sandstone 1
-scoreboard players operation anon_cnoL-r-9_10468 __sandstone = anon_cnoL-r-9_0 __sandstone
-scoreboard players operation anon_cnoL-r-9_10469 __sandstone = @p prodige_skills.task.progress.chop_birch_logs
-scoreboard players operation anon_cnoL-r-9_10469 __sandstone *= 10 __sandstone
-scoreboard players operation var_1565 prodige_skills.prodigelib.float = anon_cnoL-r-9_10469 __sandstone
-scoreboard players set anon_cnoL-r-9_10470 __sandstone 1000
-scoreboard players operation var_1565 prodige_skills.prodigelib.float *= anon_cnoL-r-9_10470 __sandstone
-scoreboard players operation var_1565 prodige_skills.prodigelib.float /= 10 __sandstone
-scoreboard players set anon_cnoL-r-9_10471 __sandstone 320
-scoreboard players operation var_1565 prodige_skills.prodigelib.float *= 10 __sandstone
-scoreboard players operation var_1565 prodige_skills.prodigelib.float /= anon_cnoL-r-9_10471 __sandstone
-scoreboard players operation anon_cnoL-r-9_10472 __sandstone = var_1565 prodige_skills.prodigelib.float
+scoreboard players operation anon_cnoL-r-9_14316 __sandstone = anon_cnoL-r-9_0 __sandstone
+scoreboard players operation anon_cnoL-r-9_14317 __sandstone = @p prodige_skills.task.progress.chop_birch_logs
+scoreboard players operation anon_cnoL-r-9_14317 __sandstone *= 10 __sandstone
+scoreboard players operation var_2370 prodige_skills.prodigelib.float = anon_cnoL-r-9_14317 __sandstone
+scoreboard players set anon_cnoL-r-9_14318 __sandstone 1000
+scoreboard players operation var_2370 prodige_skills.prodigelib.float *= anon_cnoL-r-9_14318 __sandstone
+scoreboard players operation var_2370 prodige_skills.prodigelib.float /= 10 __sandstone
+scoreboard players set anon_cnoL-r-9_14319 __sandstone 320
+scoreboard players operation var_2370 prodige_skills.prodigelib.float *= 10 __sandstone
+scoreboard players operation var_2370 prodige_skills.prodigelib.float /= anon_cnoL-r-9_14319 __sandstone
+scoreboard players operation anon_cnoL-r-9_14320 __sandstone = var_2370 prodige_skills.prodigelib.float
 function prodige_skills:skill/chop_birch_logs/show/if
-scoreboard players operation anon_cnoL-r-9_10473 __sandstone = anon_cnoL-r-9_10472 __sandstone
-scoreboard players operation anon_cnoL-r-9_10473 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_10473 __sandstone
-scoreboard players operation anon_cnoL-r-9_10474 __sandstone = anon_cnoL-r-9_10472 __sandstone
-scoreboard players operation anon_cnoL-r-9_10474 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_10474 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_3276.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_3276.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_3276.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3276
-data modify storage prodige_skills:prodigelib Float.var_1565.out set from storage prodige_skills:prodigelib Float.temp
-execute store result storage __sandstone:variable anon_cnoL-r-9_3277.env_0 int 1 run scoreboard players get anon_cnoL-r-9_10468 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_3277.env_1 set from storage prodige_skills:prodigelib Float.var_1565.out
-execute store result storage __sandstone:variable anon_cnoL-r-9_3277.env_2 int 1 run scoreboard players get @p prodige_skills.task.progress.chop_birch_logs
-function prodige_skills:skill/chop_birch_logs/show/__with_macro with storage __sandstone:variable anon_cnoL-r-9_3277
+scoreboard players operation anon_cnoL-r-9_14321 __sandstone = anon_cnoL-r-9_14320 __sandstone
+scoreboard players operation anon_cnoL-r-9_14321 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_14321 __sandstone
+scoreboard players operation anon_cnoL-r-9_14322 __sandstone = anon_cnoL-r-9_14320 __sandstone
+scoreboard players operation anon_cnoL-r-9_14322 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_14322 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_3851.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_3851.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_3851.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3851
+data modify storage prodige_skills:prodigelib Float.var_2370.out set from storage prodige_skills:prodigelib Float.temp
+execute store result storage __sandstone:variable anon_cnoL-r-9_3852.env_0 int 1 run scoreboard players get anon_cnoL-r-9_14316 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_3852.env_1 set from storage prodige_skills:prodigelib Float.var_2370.out
+execute store result storage __sandstone:variable anon_cnoL-r-9_3852.env_2 int 1 run scoreboard players get @p prodige_skills.task.progress.chop_birch_logs
+function prodige_skills:skill/chop_birch_logs/show/__with_macro with storage __sandstone:variable anon_cnoL-r-9_3852
 execute store result score @s __sandstone.asyncTimer.prodige_skills.skill.chop_birch_logs.show.__sleep run time query gametime
 scoreboard players add @s __sandstone.asyncTimer.prodige_skills.skill.chop_birch_logs.show.__sleep 100
 tag @s add __sandstone.asyncTimer.prodige_skills.skill.chop_birch_logs.show.__sleep

@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §f16 Diamond§e!"
-give @p diamond 16
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §f20 Diamond§e!"
+give @p diamond 20

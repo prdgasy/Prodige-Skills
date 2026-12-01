@@ -1,1 +1,1 @@
-execute if entity @p[tag=prodige_skills.title.owned.cave_cartographer] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch9/case_1/if
+execute if entity @p[tag=prodige_skills.title.owned.crystal_prospector] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch9/case_1/if

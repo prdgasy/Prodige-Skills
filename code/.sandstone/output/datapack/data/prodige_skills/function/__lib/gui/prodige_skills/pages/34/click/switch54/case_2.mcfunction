@@ -1,1 +1,1 @@
-execute unless entity @p[tag=prodige_skills.title.owned.hunting_champion] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch54/case_2/if
+execute unless entity @p[tag=prodige_skills.title.owned.the_unerring] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch54/case_2/if

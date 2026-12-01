@@ -1,5 +1,5 @@
 # prodige_skills::achievementshunting::fill -> §eEnder Tracker §8• §e@p prodige_skills.hunting.achievement.ender_tracker§6/§e50(3)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_1987 set from storage prodige_skills:prodigelib Float.var_852.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_1988 set from storage prodige_skills:prodigelib bar.out_129
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_1989 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.ender_tracker
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2907 set from storage prodige_skills:prodigelib Float.var_1312.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2908 set from storage prodige_skills:prodigelib bar.out_129
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2909 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.ender_tracker
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro4 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

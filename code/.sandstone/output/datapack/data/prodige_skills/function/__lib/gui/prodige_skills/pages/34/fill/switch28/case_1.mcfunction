@@ -1,1 +1,1 @@
-execute if entity @p[tag=prodige_skills.title.owned.foraging_champion] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch28/case_1/if
+execute if entity @p[tag=prodige_skills.title.owned.bloomkeeper] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch28/case_1/if

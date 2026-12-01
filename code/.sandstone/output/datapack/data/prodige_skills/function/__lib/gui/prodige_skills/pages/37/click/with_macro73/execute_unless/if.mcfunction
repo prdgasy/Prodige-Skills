@@ -1,4 +1,4 @@
 execute if score @p prodige_skills.player.inventory.slots matches 36.. run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro73/execute_unless/if/0_if/return_run
-scoreboard players remove @p prodige_skills.reward.pending.32_iron_ingot 1
-give @p iron_ingot 32
+scoreboard players remove @p prodige_skills.reward.pending.16_arrows 1
+give @p arrow 16
 execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound block.note_block.pling master @p ~ ~ ~ 1 2

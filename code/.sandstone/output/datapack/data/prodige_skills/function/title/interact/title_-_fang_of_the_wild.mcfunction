@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.fang_of_the_wild] run return run function prodige_skills:title/interact/title_-_fang_of_the_wild/0_if/return_run
+function prodige_skills:title/interact/title_-_fang_of_the_wild/if

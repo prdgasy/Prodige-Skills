@@ -1,1 +1,1 @@
-execute unless entity @p[tag=prodige_skills.title.owned.mining_champion] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch14/case_2/if
+execute unless entity @p[tag=prodige_skills.title.owned.ore_oracle] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch14/case_2/if

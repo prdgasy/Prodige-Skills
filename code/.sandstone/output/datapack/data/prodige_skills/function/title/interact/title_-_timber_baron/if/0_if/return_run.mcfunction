@@ -1,3 +1,3 @@
 team leave @p
 tag @p remove prodige_skills.title.equipped.title_-_timber_baron
-tellraw @p "§e[Prodige Skill] §8• §eThe title §2Timber Baron §eis no longer displayed."
+tellraw @p "§e[Prodige Skill] §8• §eThe title §6Timber Baron §eis no longer displayed."

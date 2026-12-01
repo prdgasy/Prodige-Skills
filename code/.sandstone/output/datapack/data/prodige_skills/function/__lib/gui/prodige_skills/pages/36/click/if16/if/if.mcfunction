@@ -1,3 +1,3 @@
 execute if entity @p[tag=prodige_skills.misc.task.15.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if16/if/if/0_if/return_run
-# prodige_skills::tasks::click -> §9Chop Jungle Logs §8• §e24§6/§e24 §8• §a§lCOMPLETE($(macro_arg_4439))
+# prodige_skills::tasks::click -> §9Chop Jungle Logs §8• §e24§6/§e24 §8• §a§lCOMPLETE($(macro_arg_5359))
 execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if16/if/if/if

@@ -1,5 +1,5 @@
 # prodige_skills::achievementsforaging::fill -> §eTimber Finisher §8• §e@p prodige_skills.foraging.achievement.timber_finisher§6/§e500(3)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1809 set from storage prodige_skills:prodigelib Float.var_802.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1810 set from storage prodige_skills:prodigelib bar.out_79
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_1811 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.timber_finisher
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2729 set from storage prodige_skills:prodigelib Float.var_1262.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2730 set from storage prodige_skills:prodigelib bar.out_79
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2731 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.timber_finisher
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro22 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

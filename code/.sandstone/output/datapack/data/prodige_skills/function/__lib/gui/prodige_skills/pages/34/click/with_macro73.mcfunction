@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> Foraging §aAdept($(macro_arg_3448))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3448)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro73/execute_unless
+# prodige_skills::titles::click::macro -> §5Verdant Legend($(macro_arg_4368))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4368)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro73/execute_unless

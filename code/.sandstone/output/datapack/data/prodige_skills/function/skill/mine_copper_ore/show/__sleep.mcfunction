@@ -1,4 +1,4 @@
 tag @s remove __sandstone.asyncTimer.prodige_skills.skill.mine_copper_ore.show.__sleep
-execute store result storage __sandstone:variable anon_cnoL-r-9_3263.env_0 int 1 run scoreboard players get anon_cnoL-r-9_10433 __sandstone
-function prodige_skills:skill/mine_copper_ore/show/__with_macro2 with storage __sandstone:variable anon_cnoL-r-9_3263
+execute store result storage __sandstone:variable anon_cnoL-r-9_3838.env_0 int 1 run scoreboard players get anon_cnoL-r-9_14281 __sandstone
+function prodige_skills:skill/mine_copper_ore/show/__with_macro2 with storage __sandstone:variable anon_cnoL-r-9_3838
 scoreboard players remove anon_cnoL-r-9_0 __sandstone 1

@@ -1,2 +1,2 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_610 set value 'arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_611 set value '§7Next'
+execute if score anon_cnoL-r-9_3611 __sandstone matches ..-1 run return run function prodige_skills:__lib/gui/prodige_skills/pages/9/fill/if6/0_if/return_run
+data modify storage prodige_skills:prodigelib Float.sign set value ''

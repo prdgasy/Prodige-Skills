@@ -1,1 +1,1 @@
-execute unless entity @p[tag=prodige_skills.title.owned.cavern_pathfinder] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch4/case_2/if
+execute unless entity @p[tag=prodige_skills.title.owned.deep_delver] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch4/case_2/if

@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.buried_relic_hunter] run return run function prodige_skills:title/interact/title_-_buried_relic_hunter/0_if/return_run
+function prodige_skills:title/interact/title_-_buried_relic_hunter/if

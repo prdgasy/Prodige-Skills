@@ -1,2 +1,2 @@
-function prodige_skills:title/interact/title_-_excavating_veteran
+function prodige_skills:title/interact/title_-_dune_walker
 scoreboard players set anon_cnoL-r-9_36 __sandstone 1

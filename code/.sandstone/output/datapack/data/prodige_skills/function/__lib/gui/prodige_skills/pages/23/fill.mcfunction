@@ -76,15 +76,15 @@ execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function
 execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/if22
 execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/if23
 execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/if24
-data modify storage __sandstone:variable anon_cnoL-r-9_1350 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1810 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/if25
-data modify storage __sandstone:variable anon_cnoL-r-9_1352 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1812 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/if26
-# prodige_skills::crate_common_rewards::fill -> §aShop §8• §e$(macro_arg_2234) Pts(19)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_2234 int 1 run scoreboard players get @p prodige_skills.player.pts
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_2235 set from storage __sandstone:variable anon_cnoL-r-9_1350
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_2236 set from storage __sandstone:variable anon_cnoL-r-9_1352
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_2237 int 1 run scoreboard players get @p prodige_skills.player.pts
+# prodige_skills::crate_common_rewards::fill -> §aShop §8• §e$(macro_arg_3154) Pts(19)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_3154 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_3155 set from storage __sandstone:variable anon_cnoL-r-9_1810
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_3156 set from storage __sandstone:variable anon_cnoL-r-9_1812
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_3157 int 1 run scoreboard players get @p prodige_skills.player.pts
 function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards
 # prodige_skills::crate_common_rewards::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
@@ -94,17 +94,17 @@ item replace entity @s container.20 with ender_chest[custom_name={text: "§5Crat
 item replace entity @s container.23 with tripwire_hook[custom_name={text: "§aCommon Crate Key §8• §e250 Pts", italic: false, color: "white"},lore=[{text: "§e§l┃ Matching Crate Key", italic: false, color: "white"},{text: "§e┃ §7This key opens: §l§aCommon Crate§7.", italic: false, color: "white"},{text: "§e┃ §7Price: §e250 Pts", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to buy!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_common_rewards::fill -> §aCommon Crate §8• §e§lOPEN!(22)
 item replace entity @s container.22 with bundle[custom_name={text: "§aCommon Crate §8• §e§lOPEN!", italic: false, color: "white"},lore=[{text: "§7Uses one matching crate key.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to open!", italic: false, color: "white"}],enchantment_glint_override=true,!bundle_contents,custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1354 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1355 set value '§ePrevious'
+data modify storage __sandstone:variable anon_cnoL-r-9_1814 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1815 set value '§ePrevious'
 execute if score @s prodige_skills.menu.shop.crates.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/if27
-# prodige_skills::crate_common_rewards::fill -> $(macro_arg_2239)(25)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_2238 set from storage __sandstone:variable anon_cnoL-r-9_1354
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_2239 set from storage __sandstone:variable anon_cnoL-r-9_1355
+# prodige_skills::crate_common_rewards::fill -> $(macro_arg_3159)(25)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_3158 set from storage __sandstone:variable anon_cnoL-r-9_1814
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_3159 set from storage __sandstone:variable anon_cnoL-r-9_1815
 function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/with_macro2 with storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards
-data modify storage __sandstone:variable anon_cnoL-r-9_1356 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1357 set value '§eNext'
+data modify storage __sandstone:variable anon_cnoL-r-9_1816 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1817 set value '§eNext'
 execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/if28
-# prodige_skills::crate_common_rewards::fill -> $(macro_arg_2241)(26)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_2240 set from storage __sandstone:variable anon_cnoL-r-9_1356
-data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_2241 set from storage __sandstone:variable anon_cnoL-r-9_1357
+# prodige_skills::crate_common_rewards::fill -> $(macro_arg_3161)(26)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_3160 set from storage __sandstone:variable anon_cnoL-r-9_1816
+data modify storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards.macro_arg_3161 set from storage __sandstone:variable anon_cnoL-r-9_1817
 function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.crate_common_rewards

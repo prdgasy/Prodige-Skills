@@ -1,5 +1,5 @@
 # prodige_skills::achievementsfarming::fill -> §eWheat Planter §8• §e@p prodige_skills.farming.achievement.wheat_planter§6/§e250(2)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1910 set from storage prodige_skills:prodigelib Float.var_831.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1911 set from storage prodige_skills:prodigelib bar.out_108
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_1912 int 1 run scoreboard players get @p prodige_skills.farming.achievement.wheat_planter
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_2830 set from storage prodige_skills:prodigelib Float.var_1291.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_2831 set from storage prodige_skills:prodigelib bar.out_108
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_2832 int 1 run scoreboard players get @p prodige_skills.farming.achievement.wheat_planter
 return run function prodige_skills:__lib/gui/prodige_skills/pages/13/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming

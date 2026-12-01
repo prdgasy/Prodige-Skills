@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Gather Spruce Logs §8• §e256§6/§e256 §8• §a§lCOMPLETE($(macro_arg_4586))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4586)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro74/execute_unless
+# prodige_skills::tasks::click::macro -> §9Gather Spruce Logs §8• §e256§6/§e256 §8• §a§lCOMPLETE($(macro_arg_5506))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5506)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro74/execute_unless

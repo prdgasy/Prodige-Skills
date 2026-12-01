@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§f64 Cooked Porkchop §8× §e$(macro_arg_5301)($(macro_arg_5300))
+# prodige_skills::vault::click -> §6§l§f16 Cooked Porkchop §8× §e$(macro_arg_6347)($(macro_arg_6346))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if33/if/if/if
-scoreboard players set anon_cnoL-r-9_7150 __sandstone 1
+scoreboard players set anon_cnoL-r-9_9304 __sandstone 1

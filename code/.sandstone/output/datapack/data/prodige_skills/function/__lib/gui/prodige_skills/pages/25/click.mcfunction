@@ -1,7 +1,7 @@
 scoreboard players set anon_cnoL-r-9_27 __sandstone 0
-data modify storage __sandstone:variable anon_cnoL-r-9_1374 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1834 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1376 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1836 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if2
 # prodige_skills::crate_rare_rewards::click -> §cBack(18)
 execute if score anon_cnoL-r-9_27 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if3/if
@@ -9,13 +9,13 @@ execute if score anon_cnoL-r-9_27 __sandstone matches 0 unless data entity @s It
 execute if score anon_cnoL-r-9_27 __sandstone matches 0 unless data entity @s Items[{Slot:23b}] run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if4/if
 # prodige_skills::crate_rare_rewards::click -> §9Rare Crate §8• §e§lOPEN!(22)
 execute if score anon_cnoL-r-9_27 __sandstone matches 0 unless data entity @s Items[{Slot:22b}] run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if5/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1378 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1379 set value '§ePrevious'
+data modify storage __sandstone:variable anon_cnoL-r-9_1838 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1839 set value '§ePrevious'
 execute if score @s prodige_skills.menu.shop.crates.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if6
-# prodige_skills::crate_rare_rewards::click -> $(macro_arg_2263)(25)
+# prodige_skills::crate_rare_rewards::click -> $(macro_arg_3183)(25)
 execute if score anon_cnoL-r-9_27 __sandstone matches 0 unless data entity @s Items[{Slot:25b}] run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if7/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1380 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1381 set value '§eNext'
+data modify storage __sandstone:variable anon_cnoL-r-9_1840 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1841 set value '§eNext'
 execute if score @s prodige_skills.menu.shop.crates.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if8
-# prodige_skills::crate_rare_rewards::click -> $(macro_arg_2265)(26)
+# prodige_skills::crate_rare_rewards::click -> $(macro_arg_3185)(26)
 execute if score anon_cnoL-r-9_27 __sandstone matches 0 unless data entity @s Items[{Slot:26b}] run function prodige_skills:__lib/gui/prodige_skills/pages/25/click/if9/if

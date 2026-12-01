@@ -30,7 +30,9 @@ export class Abilities {
 
 
   private static perk(a: Ability) {
-    return $`§4§l${a.name} §8[${Roman.get(a.tier)}»§4§l${Roman.get(a.tier['+'](1))}§8] • ${a.buff.show()}%»§4§l${a.buff['+'](2.5).show()}%`;
+    const buff = a.buff.show();
+    const nextbuff = a.buff['+'](2.5).show();
+    return $`§4§l${a.name} §8[${Roman.get(a.tier)}»§4§l${Roman.get(a.tier['+'](1))}§8] • ${buff}%»§4§l${nextbuff}%`;
   }
 
   private static unlocked(p: Page, s: Skill, a: Ability) {

@@ -1,6 +1,6 @@
-# prodige_skills::vault::fill -> §6§l§f4 Netherite Scrap §8× §e$(macro_arg_5112)($(macro_arg_5111))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5111 int 1 run scoreboard players get anon_cnoL-r-9_7093 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5112 int 1 run scoreboard players get @p prodige_skills.reward.pending.4_netherite_scrap
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5113 int 1 run scoreboard players get @p prodige_skills.reward.pending.4_netherite_scrap
+# prodige_skills::vault::fill -> §6§l§f2 Diamond §8× §e$(macro_arg_6032)($(macro_arg_6031))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6031 int 1 run scoreboard players get anon_cnoL-r-9_9163 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6032 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_diamond
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6033 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_diamond
 function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro152 with storage prodige_skills:prodigelib gui.prodige_skills.vault
-scoreboard players set anon_cnoL-r-9_6788 __sandstone 1
+scoreboard players set anon_cnoL-r-9_8858 __sandstone 1

@@ -1,5 +1,5 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3456 int 1 run scoreboard players get anon_cnoL-r-9_5669 __sandstone
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3457 set from storage __sandstone:variable anon_cnoL-r-9_2297
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3458 set from storage __sandstone:variable anon_cnoL-r-9_2298
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3459 set from storage __sandstone:variable anon_cnoL-r-9_2299
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_4376 int 1 run scoreboard players get anon_cnoL-r-9_7739 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_4377 set from storage __sandstone:variable anon_cnoL-r-9_2757
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_4378 set from storage __sandstone:variable anon_cnoL-r-9_2758
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_4379 set from storage __sandstone:variable anon_cnoL-r-9_2759
 return run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro75 with storage prodige_skills:prodigelib gui.prodige_skills.titles
