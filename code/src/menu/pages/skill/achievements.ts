@@ -33,7 +33,7 @@ export class Achievements {
         const progress = Float.variable(a.progress)['*='](100)['/='](a.goal);
         const bar = new Bar(progress.toScore()).toData();
         const current = new Button(
-          a.item, slot, `§e${a.name} §8• §e${a.progress}§6/§e${a.goal}`,
+          a.item, slot, $`§e${a.name} §8• §e${a.progress}§6/§e${a.goal}`,
           [
             ...Text.wrap(a.description),
             ``,
@@ -51,7 +51,7 @@ export class Achievements {
         );
 
         const done = new Button(
-          a.item, slot, `§a${a.name} §8• §a${a.progress}§2/§a${a.goal}`,
+          a.item, slot, $`§a${a.name} §8• §a${a.progress}§2/§a${a.goal}`,
           [
             ...Text.wrap(a.description),
             ``,

@@ -8,23 +8,11 @@ import { Float } from "@prodigelib/floatVar";
 
 export const TASK_RARITIES = ['common', 'rare', 'epic', 'legendary'] as const;
 export type TaskRarity = typeof TASK_RARITIES[number];
-export const TASK_PERIODS = ['daily', 'weekly'] as const;
-export type TaskPeriod = typeof TASK_PERIODS[number];
-
-const REFRESH_MINUTES: Record<TaskPeriod, number> = {
-  daily: 24 * 60,
-  weekly: 7 * 24 * 60,
-};
-const TASKS_PER_PERIOD: Record<TaskPeriod, number> = {
-  daily: 3,
-  weekly: 1,
-};
 
 export class Task {
   public static tasks: Task[] = [];
   public static nextId = 0;
-  public static dailyTimer = Objective.create('task.daily.timer')('@p');
-  public static weeklyTimer = Objective.create('task.weekly.timer')('@p');
+  public static timer = Objective.create('task.timer')('@p');
   public static bossbar = Variable(0);
   public executed: Score;
   public name: string;
@@ -35,7 +23,6 @@ export class Task {
   public id = Task.nextId++;
   public rewards: Reward[];
   public rarity: TaskRarity;
-  public period: TaskPeriod;
 
   constructor(
     item: Item,
@@ -43,7 +30,6 @@ export class Task {
     goal: number,
     criteria: Criteria,
     rarity: TaskRarity,
-    period: TaskPeriod,
     rewards: Reward[]
   ) {
     this.item = item;
@@ -51,7 +37,6 @@ export class Task {
     this.resource = Global.toResource(this.name);
     this.goal = goal;
     this.rarity = rarity;
-    this.period = period;
 
     this.executed = Objective.create(`task.progress.${this.resource}`)('@p');
     this.watcher = Objective.create(`task.watcher.${this.resource}`, criteria)('@p');
@@ -117,68 +102,50 @@ export class Task {
       ` §e§lTASK COMPLETE!\n\n`,
       ` §f§lTask:\n`,
       `  §8• §9${this.name}§7: §e${this.goal}§6/§e${this.goal}\n\n`,
-      ' §f§lRewards Earned:\n',
+      ' §f§lRewards Collected: §7(See the Reward Vault)\n',
       ...this.rewards.map(r => `  §8• ${r.asRewardName}\n`),
       '\n',
-      ' §8Items sent to your vault can be claimed there.\n',
+      ' §8Keep going and take on your next challenge!\n',
       Global.encapsuler
     ], '@p');
   }
 
   public static manageTimer() {
     return MCFunction('misc/task/timer', () => {
-      execute.as('@a').at('@s').run(() => {
-        for (const period of TASK_PERIODS) {
-          const timer = period === 'daily' ? Task.dailyTimer : Task.weeklyTimer;
-          _.if(timer['>'](0), () => timer['--']);
-          _.if(timer['<='](0), () => {
-            Task.rotate(period, true);
-            timer.set(REFRESH_MINUTES[period]);
-          });
-        }
+      execute.as('@a').run(() => {
+        _.if(Task.timer['>'](0), () => Task.timer['--']);
       });
     }, { runEvery: '60s' })
   }
 
-  private static rotate(period: TaskPeriod, notify: boolean) {
-    const pool = Task.tasks.filter(task => task.period === period);
-    const taskCount = pool.length;
-    const assignmentCount = TASKS_PER_PERIOD[period];
+  public static roll() {
+    const fn = MCFunction('misc/task/roll', () => {
+      Player.gotFirstTask.add();
+      Player.playSound('success', 2);
+      this.reset();
+      const assigned: Score[] = [];
+      const taskCount = Task.tasks.length;
+      for (let i = 0; i < 3; i++) {
+        const roll = Variable();
+        execute.store.result(roll).run.random.value([0, taskCount - 1]);
 
-    if (taskCount < assignmentCount) {
-      throw new Error(`Not enough ${period} tasks: expected ${assignmentCount}, found ${taskCount}.`);
-    }
-
-    for (const task of pool) {
-      task.executed.reset();
-      Player.task(task.id, 'progress').remove();
-      Player.task(task.id, 'done').remove();
-    }
-
-    const assigned: Score[] = [];
-    for (let i = 0; i < assignmentCount; i++) {
-      const roll = Variable(0);
-      execute.store.result(roll).run.random.value([0, taskCount - 1]);
-
-      for (let attempt = 0; attempt < taskCount; attempt++) {
-        for (const previous of assigned) {
+        for (let attempt = 0; attempt < taskCount; attempt++) for (const previous of assigned) {
           _.if(roll['=='](previous), () => {
             roll['++'];
             _.if(roll['>='](taskCount), () => roll.set(0));
           });
         }
+
+        _.with([roll], () => {
+          Player.addMacroTask(roll, "progress");
+        });
+        assigned.push(Variable(roll));
       }
 
-      pool.forEach((task, index) => {
-        _.if(roll['=='](index), () => Player.task(task.id, 'progress').add());
-      });
-      assigned.push(Variable(roll));
-    }
+      Task.timer.set(60);
+    }, { onConflict: 'ignore' });
 
-    if (notify) {
-      Player.playSound('success', 2);
-      Player.send(`Your ${period} tasks have refreshed.`, '§a');
-    }
+    return fn();
   }
 
   public static reset() {
@@ -192,7 +159,7 @@ export class Task {
 
   public static watch() {
     return MCFunction('misc/task/watch', () => {
-      execute.as('@a').at('@s').run(() => {
+      execute.as('@a').run(() => {
         for (const task of Task.tasks) {
           _.if(task.watcher['>'](0), () => {
             _.if(Player.task(task.id, 'progress'), () => {
@@ -207,9 +174,5 @@ export class Task {
 
   public static firstJoin() {
     Task.reset();
-    Task.dailyTimer.set(REFRESH_MINUTES.daily);
-    Task.weeklyTimer.set(REFRESH_MINUTES.weekly);
-    Task.rotate('daily', false);
-    Task.rotate('weekly', false);
   }
 }

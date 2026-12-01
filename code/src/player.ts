@@ -1,4 +1,4 @@
-import { _, execute, Label, MCFunction, NonEmptyString, Objective, playsound, rel, tellraw } from "sandstone";
+import { _, execute, Label, MCFunction, NonEmptyString, Objective, playsound, rel, tellraw, Macro as $, Score } from "sandstone";
 import type { ConditionClass } from "sandstone/variables";
 import { macro as E, smartTellraw } from "@prodigelib/easymacro";
 
@@ -10,6 +10,7 @@ export class Player {
 	static onEventNotif = Label('player.on_event_notif')('@p');
 	static achievementNotif = Label('player.achievement_notif')('@p');
 	public static taskNotif = Label('player.task_notif')('@p');
+	public static gotFirstTask = Label('player.gotFirstTask')('@p');
 	private static inventorySlots = Objective.create('player.inventory.slots')('@p');
 
 	public static init(setup: () => void) {
@@ -67,6 +68,10 @@ export class Player {
 
 	public static smartSend(msg: string, color = '§e') {
 		return smartTellraw([E`${color}[Prodige Skill] §8• ${color}${msg}`], '@p');
+	}
+
+	public static addMacroTask(id: Score, type: 'progress' | 'done') {
+		return $.tag('@p').add($`prodige_skills.misc.task.${id}.${type}`);
 	}
 
 	public static task(id: number, type: 'progress' | 'done') {
