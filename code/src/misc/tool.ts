@@ -47,9 +47,8 @@ export class Tool extends Reward {
 
   constructor(opt: ToolOptions) {
     super('§9Tool: ' + opt.name, opt.name, Tool.getFromOpt(opt), {
-      // the story doubles as the vault description
       description: opt.description,
-      icon: opt.icon, price: opt.price, category: 'vault'
+      icon: opt.icon, price: opt.price, category: 'vault', kind: 'tool'
     });
 
     this.stats = opt.stats;
@@ -69,12 +68,36 @@ export class Tool extends Reward {
     return '§e' + '★'.repeat(n) + '§f' + '☆'.repeat(5 - n);
   }
 
+  public static statsLore(stats: StatType): string[] {
+    return [
+      '§d§l┃ Stats',
+      ...Object.entries(stats).map(
+        ([name, stat]) => `§d┃ §8• §f${name}: ${Tool.stars(stat.stars)}`
+      ),
+    ];
+  }
+
+  public getDisplayName(): string {
+    return `§a§l${this.rawName ?? this.asRewardName}`;
+  }
+
+  public getDisplayLore(): string[] {
+    return [
+      '§9Prodige Skills',
+      '',
+      ...(this.description ? Text.wrap(this.description, '§7') : []),
+      '',
+      ...Tool.statsLore(this.stats),
+      '',
+      this.rarity,
+    ];
+  }
+
   public static getFromOpt(opt: ToolOptions) {
     const fn = MCFunction(`misc/tool/${Global.toResource(opt.name)}/give`, () => {
-      const statLore: string[] = ['§d§l┃ Stats'];
+      const statLore = Tool.statsLore(opt.stats);
       const components: [ComponentType, NBTInt][] = [];
       for (const [k, v] of Object.entries(opt.stats)) {
-        statLore.push(`§d┃ §8• §f${k}: ${Tool.stars(v.stars)}`);
         if (v.component && v.value) {
 
           components.push([v.component, NBT.int(v.value)]);
@@ -102,7 +125,7 @@ export class Tool extends Reward {
   }
 
   public static get(name: string): Tool {
-    const tool = Tool.list.find(tool => tool.asRewardName === name);
+    const tool = Tool.list.find(tool => tool.asRewardName === name || tool.rawName === name);
 
     if (!tool) {
       throw new Error(`Tool "${name}" does not exist.`);

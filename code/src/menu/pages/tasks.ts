@@ -9,8 +9,6 @@ import { Menu } from "@src/menu";
 import { Main } from "@src/menu/main";
 import { Mask } from "../mask";
 
-const SLOTS = [11, 13, 15];
-
 export class Tasks {
   public static getName() {
     return this.name;
@@ -20,68 +18,49 @@ export class Tasks {
     p.add(() => Mask.layered(p, "orange_stained_glass_pane", "brown_stained_glass_pane"));
 
     p.add(() => {
-      _.if(_.not(Player.gotFirstTask), () => {
-        const noTask = (slot: number) =>
-          new Button('gunpowder', slot, '§7§lNo Task', [
-            '§7This slot is waiting for a task.',
-            '§7Roll a new set to begin!',
-            '',
-            '§8Use Get New Tasks §eto get started.'
-          ], () => Player.throw('No task assigned yet!'));
-        p.emit(noTask(SLOTS[0]));
-        p.emit(noTask(SLOTS[1]));
-        p.emit(noTask(SLOTS[2]));
-      }).
-        else(() => {
-          const s = Variable(SLOTS[0]);
-          for (const task of Task.tasks) {
-            const assigned = _.or(Player.task(task.id, 'progress'), Player.task(task.id, 'done'));
-            _.if(assigned, () => {
-              this.btn(p, task, s);
-              s['+='](2);
+      p.emit(new Button('clock', 20, '§6Daily & Weekly Tasks', [
+        '§6§l┃ Challenges',
+        ...Text.wrap('Complete tasks to earn points and rewards for your vault.', '§6┃ §7'),
+        '',
+        $`§a┃ Daily refresh: §e${Task.dailyTimer['/'](60)}h ${Task.dailyTimer['%'](60)}m played`,
+        $`§d┃ Weekly refresh: §e${Task.weeklyTimer['/'](1440)}d ${Task.weeklyTimer['/'](60)['%'](24)}h played`,
+      ]));
+
+      const dailySlot = Variable(10);
+      const weeklySlot = Variable(16);
+      const dailyCount = Variable(0);
+      const weeklyCount = Variable(0);
+
+      for (const task of Task.tasks) {
+        const assigned = _.or(
+          Player.task(task.id, 'progress'),
+          Player.task(task.id, 'done')
+        );
+
+        _.if(assigned, () => {
+          if (task.period === 'daily') {
+            _.if(dailyCount['<'](3), () => {
+              this.btn(p, task, dailySlot);
+              dailySlot['+='](2);
+              dailyCount['++'];
+            });
+          } else {
+            _.if(weeklyCount['<'](1), () => {
+              this.btn(p, task, weeklySlot);
+              weeklyCount['++'];
             });
           }
         });
-
-      this.getNewTasks(p);
-    })
+      }
+    });
     p.add(Menu.back(g, Main));
 
     return p;
   }
 
-  private static getNewTasks(p: Page) {
-    _.if(Task.timer['>'](0), () => {
-      p.emit(new Button(
-        'anvil', 4, $`§cTask Refresh §8• §c${Task.timer}m`,
-        [
-          ...Text.wrap('A fresh set of challenges is on its way.', '§7'),
-          '',
-          $`§7Time until refresh: §c${Task.timer}m`,
-        ], () => {
-          Player.throw('You cannot get new Tasks yet!');
-        }
-      ))
-    }).
-      else(() => {
-        p.emit(new Button(
-          'compass', 4, '§6Get New Tasks',
-          [
-            '',
-            ...Text.wrap('Take on fresh challenges and earn rewards as you complete them.', '§7'),
-            '',
-            '§7Refresh available: §aReady',
-            '§8A new set can be rolled every hour.',
-            '',
-            '§eClick to roll your tasks!'
-          ], () => { Task.roll(); }
-        ))
-      })
-  }
-
   private static btn(p: Page, task: Task, s: Score) {
-    _.if(Player.task(task.id, "progress"), () => this.progress(p, task, s)).
-      else(() => this.done(p, task, s))
+    _.if(Player.task(task.id, "progress"), () => this.progress(p, task, s))
+      .else(() => this.done(p, task, s));
   }
 
   private static progress(p: Page, task: Task, s: Score) {
@@ -91,15 +70,16 @@ export class Tasks {
       task.item, $(s), $`§9${task.name} §8• §e${task.executed}§6/§e${task.goal}`,
       [
         '',
+        task.period === 'daily' ? '§a§l┃ DAILY TASK' : '§d§l┃ WEEKLY TASK',
         $`§7Progress: §e${progress.show()}%`,
         $` §8> ${bar} §e${task.executed}§6/§e${task.goal}`,
         '',
-        '§f§lRewards:',
+        '§f§lRewards earned on completion:',
         ...task.rewards.map(r => ` §8• ${r.asRewardName}`),
         '',
-        '§e• IN PROGRESS',
+        '§e§lIN PROGRESS',
       ], () => {
-        Player.send('This task is still in progress.');
+        Player.send('This task is still in progress.', '§7');
         Player.playSound('tick');
       }, 1, ['!attribute_modifiers']
     ));
@@ -107,20 +87,20 @@ export class Tasks {
 
   private static done(p: Page, task: Task, s: Score) {
     return p.emit(new Button(
-      task.item, $(s), `§9${task.name} §8• §e${task.goal}§6/§e${task.goal} §8• §a§lCLAIM!`,
+      task.item, $(s), `§9${task.name} §8• §e${task.goal}§6/§e${task.goal} §8• §a§lCOMPLETE`,
       [
         '',
+        task.period === 'daily' ? '§a§l┃ DAILY TASK' : '§d§l┃ WEEKLY TASK',
         '§f§lProgress: §e100%',
         $` §8> §a----------- §e${task.executed}§6/§e${task.goal}`,
         '',
         '§a• §lTASK COMPLETE',
-        '§7Your reward is ready to claim.',
+        '§7Rewards were granted automatically.',
         '',
         '§f§lRewards:',
         ...task.rewards.map(r => ` §8• ${r.asRewardName}`),
-        '',
-        '§eClick to collect!'
-      ], () => Player.throw('This Task is already complete!'), 1, ['!attribute_modifiers', 'enchantment_glint_override=true']
+        ''
+      ], () => Player.send('This task is complete. Rewards are already granted.', '§a'), 1, ['!attribute_modifiers', 'enchantment_glint_override=true']
     ))
   }
 }

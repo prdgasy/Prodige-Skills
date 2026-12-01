@@ -51,8 +51,9 @@ export class Crate {
 
     this.key = new Reward(
       `${this.name} Crate Key`,
+      undefined,
       giveFn,
-      { category: 'vault', icon: 'tripwire_hook', price: opt.keyPrice, description: this.description }
+      { category: 'vault', kind: 'key', icon: 'tripwire_hook', price: opt.keyPrice, description: this.description }
     );
   }
 
@@ -79,7 +80,7 @@ export class Crate {
     const rewards = new Map<Reward, { weight: number, chance: number }>();
 
     for (const [r, w] of raw) {
-      const c = Math.round((w / totalWeight) * 1000) / 10;
+      const c = Math.round((w / totalWeight) * 10000) / 100;
       rewards.set(r, { chance: c, weight: w });
     }
 

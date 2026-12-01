@@ -1,5 +1,5 @@
-import { Task, TASK_RARITIES } from '@src/misc/task';
-import type { TaskRarity } from '@src/misc/task';
+import { Task, TASK_PERIODS, TASK_RARITIES } from '@src/misc/task';
+import type { TaskPeriod, TaskRarity } from '@src/misc/task';
 import { Reward } from '@src/misc/reward';
 import type { Item, Criteria } from '@src/types';
 import type { ResourceRewardData } from './rewards';
@@ -60,12 +60,13 @@ export function loadTasks(
   filePath: string,
   resources: ResourceRewardData
 ): Task[] {
-  return readCSV(filePath).map(row => {
+  const tasks = readCSV(filePath).map(row => {
     const item = requiredField(row, 'item', filePath) as Item;
     const name = requiredField(row, 'name', filePath);
     const goal = Number(requiredField(row, 'goal', filePath));
     const criteria = requiredField(row, 'criteria', filePath) as Criteria;
     const rawRarity = requiredField(row, 'rarity', filePath).toLowerCase();
+    const rawPeriod = requiredField(row, 'period', filePath).toLowerCase();
 
     if (!Number.isInteger(goal) || goal <= 0) {
       throw new Error(`${filePath}: invalid goal for task "${name}".`);
@@ -74,14 +75,28 @@ export function loadTasks(
     if (!(TASK_RARITIES as readonly string[]).includes(rawRarity)) {
       throw new Error(`${filePath}: invalid rarity "${rawRarity}" for task "${name}".`);
     }
+    if (!(TASK_PERIODS as readonly string[]).includes(rawPeriod)) {
+      throw new Error(`${filePath}: invalid period "${rawPeriod}" for task "${name}".`);
+    }
 
     const rarity = rawRarity as TaskRarity;
+    const period = rawPeriod as TaskPeriod;
 
     const rewards = [
       Reward.point(TASK_POINTS[rarity]),
       ...chooseWeightedResources(rarity, resources, 3),
     ];
 
-    return new Task(item, name, goal, criteria, rarity, rewards);
+    return new Task(item, name, goal, criteria, rarity, period, rewards);
   });
+
+  for (const period of TASK_PERIODS) {
+    const count = tasks.filter(task => task.period === period).length;
+    const required = period === 'daily' ? 3 : 1;
+    if (count < required) {
+      throw new Error(`${filePath}: expected at least ${required} ${period} tasks, found ${count}.`);
+    }
+  }
+
+  return tasks;
 }

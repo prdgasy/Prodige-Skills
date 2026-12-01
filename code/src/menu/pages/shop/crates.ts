@@ -9,6 +9,7 @@ import { Shop } from ".";
 import { Mask } from "../../mask";
 import { Global } from "@src/global";
 import type { Reward } from "@src/misc/reward";
+import { Tool } from "@src/misc/tool";
 
 // ───────────────────────── Animation settings ─────────────────────────
 const COLORS = [
@@ -34,6 +35,7 @@ export class Crates {
   private static rewardPageIndex = Objective.create('menu.shop.crates.index')('@s');
   private static winner = Objective.create('menu.shop.crates.winner')('@s');
   private static center = Objective.create('menu.shop.crates.center')('@s');
+  private static opening = Objective.create('menu.shop.crates.opening')('@s');
   private static registered = false;
 
   public static getName() {
@@ -72,7 +74,7 @@ export class Crates {
       "§5Crates",
       [
         '§5§l┃ Rewards & Surprises',
-        ...Text.wrap('Buy matching keys for several rolls of points, skill XP, boosters, and gear.', '§5┃ §7'),
+      ...Text.wrap('Buy a matching key to open a crate and win points, skill XP, boosters, or gear.', '§5┃ §7'),
         '',
         '§eClick to browse the crates!',
       ],
@@ -97,8 +99,12 @@ export class Crates {
               p.emit(new Button(
                 reward.icon ?? ('barrier' as Item),
                 i % 18,
-                reward.asRewardName,
-                [`§eReward chance: §7${values.chance}%`],
+                reward instanceof Tool ? reward.getDisplayName() : reward.asRewardName,
+                [
+                  ...(reward instanceof Tool ? reward.getDisplayLore() : []),
+                  ...(reward instanceof Tool ? [''] : []),
+                  `§eReward chance: §7${values.chance}%`,
+                ],
               ));
             });
           }
@@ -158,8 +164,12 @@ export class Crates {
             page.placeItem(new Button(
               reward.icon ?? ('barrier' as Item),
               9 + j,
-              reward.asRewardName,
-              [`§eChance: §7${values.chance}%`],
+              reward instanceof Tool ? reward.getDisplayName() : reward.asRewardName,
+              [
+                ...(reward instanceof Tool ? reward.getDisplayLore() : []),
+                ...(reward instanceof Tool ? [''] : []),
+                `§eChance: §7${values.chance}%`,
+              ],
               undefined,
               1,
               j === 4 ? ['enchantment_glint_override=true'] : [],
@@ -193,32 +203,50 @@ export class Crates {
       g.switch(Crates.pageName(crate, 'rewards'));
       center.reset();
       winner.reset();
+      Crates.opening.reset();
     }, { asyncContext: true, onConflict: 'ignore' });
 
     return () => {
-      // TODO: check + consume the player's key here
-      Crates.rollWinner(entries.map(([, v]) => v.chance));
-      center.set(winner);
-      center.add(K);
-      _.if(center['>='](n), () => center['-='](n));
+      execute.as('@p').at('@s').run(() => {
+        _.if(Crates.opening['>'](0), () => {
+          Player.send('You are already opening a crate.', '§c');
+        }).else(() => {
+          const removed = crate.consumeKey();
+          _.if(removed['>'](0), () => {
+            Crates.opening.set(1);
+            Crates.rollWinner(entries.map(([, values]) => values.weight));
+            center.set(winner);
+            center.add(K);
+            _.if(center['>='](n), () => center['-='](n));
 
-      g.switch(Crates.pageName(crate, 'open'));
-      run();
+            g.switch(Crates.pageName(crate, 'open'));
+            run();
+          }).else(() => {
+            Player.throw(`You need a ${crate.name} Crate Key to open this crate.`);
+          });
+        });
+      });
     };
   }
 
   /** Weighted draw → `winner` = index in the crate's reward list. */
-  private static rollWinner(chances: number[]) {
-    const weights = chances.map(c => Math.max(1, Math.round(c * 100)));
-    const total = weights.reduce((a, b) => a + b, 0);
+  private static rollWinner(weights: number[]) {
+    const decimalPlaces = Math.max(...weights.map(weight => String(weight).split('.')[1]?.length ?? 0));
+    const scale = 10 ** decimalPlaces;
+    const integerWeights = weights.map(weight => Math.round(weight * scale));
+    const total = integerWeights.reduce((a, b) => a + b, 0);
+
+    if (integerWeights.some(weight => !Number.isSafeInteger(weight) || weight <= 0) || !Number.isSafeInteger(total)) {
+      throw new Error('Crate reward weights must be positive, safely representable numbers.');
+    }
 
     const roll = Variable(0);
     execute.store.result(roll).run.random.value([0, total - 1]);
 
     Crates.winner.set(0);
     let acc = 0;
-    for (let k = 0; k < weights.length - 1; k++) {
-      acc += weights[k];
+    for (let k = 0; k < integerWeights.length - 1; k++) {
+      acc += integerWeights[k];
       _.if(roll['>='](acc), () => Crates.winner.add(1));
     }
   }
@@ -234,7 +262,10 @@ export class Crates {
 
   // ───────────────────────── Buttons ─────────────────────────
   private static crateButton(g: Gui, crate: Crate, slot: number) {
-    const lines = [...crate.rewards].map(([r, v]) => `§e┃ §8• §7${r.asRewardName} §8• §e${v.chance}%`);
+    const lines = [...crate.rewards].map(([r, v]) => {
+      const name = r instanceof Tool ? r.getDisplayName() : r.asRewardName;
+      return `§e┃ §8• §7${name} §8• §e${v.chance}%`;
+    });
     const rewards = lines.length > 8
       ? [...lines.slice(0, 8), `§e┃ §8• §7... and ${lines.length - 8} more`]
       : lines;
@@ -281,7 +312,11 @@ export class Crates {
       crate.item,
       slot,
       `§eOpen ${crate.name} Crate`,
-      ['§eClick to open!'],
+      [
+        '§7Uses one matching crate key.',
+        '',
+        '§eClick to open!',
+      ],
       play,
     );
   }

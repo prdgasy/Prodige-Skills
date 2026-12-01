@@ -5,6 +5,7 @@ import { Reward } from '@src/misc/reward';
 import { Booster } from '@src/misc/booster';
 import { Global } from '@src/global';
 import { Skill } from '@src/skill';
+import { Title } from '@src/skill/title';
 import type { Item } from '@src/types';
 import { give } from 'sandstone';
 import { readCSV, requiredField } from './csv';
@@ -31,6 +32,18 @@ const RESOURCE_MULTIPLIERS: Record<ResourceTier, number> = {
   epic: 4,
   legendary: 8,
 };
+const MILESTONE_POINTS = new Map([
+  [25, 2500],
+  [50, 7500],
+  [75, 15000],
+  [100, 30000],
+]);
+const MILESTONE_TITLES = [
+  '§aAdept',
+  '§bVeteran',
+  '§dChampion',
+  '§6Master',
+];
 // Retire les codes couleur d'un nom de coffre.
 function plain(value: string): string {
   return value.replace(/§./g, '');
@@ -47,6 +60,7 @@ function createResourceReward(name: string, item: Item, count: number): Reward {
     {
       icon: item,
       category: 'vault',
+      kind: 'resource',
       description: `§7${displayName}`,
     }
   );
@@ -268,6 +282,17 @@ export function setSkillRewards(tools: ToolData, resources: ResourceRewardData):
         const level = tier * 10;
         skill.rewards.get(level)!.push(Reward.ability(skill.ability, tier));
       }
+    }
+
+    for (const [index, [level, points]] of [...MILESTONE_POINTS].entries()) {
+      const title = new Title(skill, {
+        name: `${skill.name} ${MILESTONE_TITLES[index]}`,
+        description: `Reach level ${level} in ${skill.name} to earn this title.`,
+        icon: skill.item,
+        level,
+      });
+      skill.titles.push(title);
+      skill.rewards.get(level)!.push(Reward.point(points));
     }
 
     for (const title of skill.titles) {
