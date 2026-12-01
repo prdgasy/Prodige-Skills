@@ -17,20 +17,28 @@ function getSkill(name: string, filePath: string): Skill {
 // Charge les actions déclenchées par les statistiques du jeu.
 function loadEvents(dirPath: string): void {
   const filePath = path.join(dirPath, 'on_events.csv');
+  const criteriaSeen = new Set<string>();
 
   for (const row of readCSV(filePath)) {
     const skillName = requiredField(row, 'skillName', filePath);
     const skill = getSkill(skillName, filePath);
     const name = requiredField(row, 'name', filePath);
-    const xp = Number(row.Xp);
+    const xpValue = requiredField(row, 'Xp', filePath);
+    const xp = Number(xpValue);
     const points = Number(row.pts);
 
-    if (!Number.isFinite(xp) || xp < 0) {
+    if (!/^\d+(?:\.\d)?$/.test(xpValue) || !Number.isFinite(xp) || xp < 0) {
       throw new Error(`${filePath}: invalid Xp value for "${name}".`);
     }
     if (!Number.isFinite(points) || points < 0) {
       throw new Error(`${filePath}: invalid pts value for "${name}".`);
     }
+
+    const criteria = requiredField(row, 'criteria', filePath) as Criteria;
+    if (criteriaSeen.has(criteria)) {
+      throw new Error(`${filePath}: duplicate event criteria "${criteria}".`);
+    }
+    criteriaSeen.add(criteria);
 
     skill.onEvents.push(new Action(
       skill,
@@ -38,7 +46,7 @@ function loadEvents(dirPath: string): void {
       requiredField(row, 'item', filePath) as Item,
       xp,
       points,
-      requiredField(row, 'criteria', filePath) as Criteria,
+      criteria,
     ));
   }
 }

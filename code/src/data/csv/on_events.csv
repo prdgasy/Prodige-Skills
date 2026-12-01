@@ -1,179 +1,294 @@
 skillName,name,item,criteria,Xp,pts
-Mining,Stone,stone,minecraft.mined:minecraft.stone,1,2
-Mining,Deepslate,deepslate,minecraft.mined:minecraft.deepslate,2,3
-Mining,Coal Ore,coal_ore,minecraft.mined:minecraft.coal_ore,5,5
-Mining,Copper Ore,copper_ore,minecraft.mined:minecraft.copper_ore,6,6
-Mining,Iron Ore,iron_ore,minecraft.mined:minecraft.iron_ore,10,10
-Mining,Gold Ore,gold_ore,minecraft.mined:minecraft.gold_ore,15,15
-Mining,Redstone Ore,redstone_ore,minecraft.mined:minecraft.redstone_ore,12,10
-Mining,Lapis Ore,lapis_ore,minecraft.mined:minecraft.lapis_ore,12,10
-Mining,Diamond Ore,diamond_ore,minecraft.mined:minecraft.diamond_ore,50,40
-Mining,Ancient Debris,ancient_debris,minecraft.mined:minecraft.ancient_debris,150,100
-Foraging,Oak Log,oak_log,minecraft.mined:minecraft.oak_log,2.2,3
-Foraging,Spruce Log,spruce_log,minecraft.mined:minecraft.spruce_log,2,3
-Foraging,Birch Log,birch_log,minecraft.mined:minecraft.birch_log,2,3
-Foraging,Jungle Log,jungle_log,minecraft.mined:minecraft.jungle_log,3,4
-Foraging,Acacia Log,acacia_log,minecraft.mined:minecraft.acacia_log,3,4
-Foraging,Dark Oak Log,dark_oak_log,minecraft.mined:minecraft.dark_oak_log,3,4
-Foraging,Mangrove Log,mangrove_log,minecraft.mined:minecraft.mangrove_log,4,5
-Foraging,Cherry Log,cherry_log,minecraft.mined:minecraft.cherry_log,4,5
-Foraging,Crimson Stem,crimson_stem,minecraft.mined:minecraft.crimson_stem,10,8
-Foraging,Warped Stem,warped_stem,minecraft.mined:minecraft.warped_stem,10,8
-Farming,Farm Wheat,wheat,minecraft.mined:minecraft.wheat,1,2
-Farming,Farm Carrots,carrot,minecraft.mined:minecraft.carrots,1,2
-Farming,Farm Potatoes,potato,minecraft.mined:minecraft.potatoes,1,2
-Farming,Farm Beetroot,beetroot,minecraft.mined:minecraft.beetroots,1,2
-Farming,Farm Melon,melon,minecraft.mined:minecraft.melon,2,3
-Farming,Farm Pumpkin,pumpkin,minecraft.mined:minecraft.pumpkin,2,3
-Farming,Farm Sugar Cane,sugar_cane,minecraft.mined:minecraft.sugar_cane,1,2
-Farming,Farm Cactus,cactus,minecraft.mined:minecraft.cactus,1,2
-Farming,Farm Nether Wart,nether_wart,minecraft.mined:minecraft.nether_wart,3,4
-Farming,Farm Cocoa,cocoa_beans,minecraft.mined:minecraft.cocoa,2,3
-Farming,Farm Sweet Berries,sweet_berries,minecraft.mined:minecraft.sweet_berry_bush,2,3
-Farming,Farm Bamboo,bamboo,minecraft.mined:minecraft.bamboo,1,2
-Hunting,Hunt Cow,leather,minecraft.killed:minecraft.cow,3,4
-Hunting,Hunt Pig,porkchop,minecraft.killed:minecraft.pig,3,4
-Hunting,Hunt Sheep,mutton,minecraft.killed:minecraft.sheep,3,4
-Hunting,Hunt Chicken,chicken,minecraft.killed:minecraft.chicken,2,3
-Hunting,Hunt Rabbit,rabbit_hide,minecraft.killed:minecraft.rabbit,4,5
-Hunting,Hunt Fox,sweet_berries,minecraft.killed:minecraft.fox,5,6
-Hunting,Hunt Goat,goat_horn,minecraft.killed:minecraft.goat,6,8
-Hunting,Hunt Polar Bear,cod,minecraft.killed:minecraft.polar_bear,8,10
-Hunting,Hunt Wolf,bone,minecraft.killed:minecraft.wolf,6,8
-Hunting,Hunt Bee,honey_bottle,minecraft.killed:minecraft.bee,5,6
-Hunting,Hunt Llama,leather,minecraft.killed:minecraft.llama,5,6
-Hunting,Hunt Hoglin,porkchop,minecraft.killed:minecraft.hoglin,10,12
-Hunting,Hunt Ravager,saddle,minecraft.killed:minecraft.ravager,15,20
-Hunting,Hunt Phantom,phantom_membrane,minecraft.killed:minecraft.phantom,8,10
-Hunting,Hunt Enderman,ender_pearl,minecraft.killed:minecraft.enderman,8,10
-Hunting,Hunt Ender Dragon,dragon_head,minecraft.killed:minecraft.ender_dragon,100,100
-Excavating,Excavate Dirt,dirt,minecraft.mined:minecraft.dirt,1,1
-Excavating,Excavate Grass,grass_block,minecraft.mined:minecraft.grass_block,1,1
-Excavating,Excavate Coarse Dirt,coarse_dirt,minecraft.mined:minecraft.coarse_dirt,2,2
-Excavating,Excavate Rooted Dirt,rooted_dirt,minecraft.mined:minecraft.rooted_dirt,2,2
-Excavating,Excavate Podzol,podzol,minecraft.mined:minecraft.podzol,2,2
-Excavating,Excavate Mycelium,mycelium,minecraft.mined:minecraft.mycelium,2,2
-Excavating,Excavate Sand,sand,minecraft.mined:minecraft.sand,1,1
-Excavating,Excavate Red Sand,red_sand,minecraft.mined:minecraft.red_sand,2,2
-Excavating,Excavate Gravel,gravel,minecraft.mined:minecraft.gravel,2,2
-Excavating,Excavate Clay,clay,minecraft.mined:minecraft.clay,3,3
-Excavating,Excavate Mud,mud,minecraft.mined:minecraft.mud,2,2
-Excavating,Excavate Soul Sand,soul_sand,minecraft.mined:minecraft.soul_sand,4,4
-Excavating,Excavate Soul Soil,soul_soil,minecraft.mined:minecraft.soul_soil,4,4
-Excavating,Excavate Snow,snow_block,minecraft.mined:minecraft.snow_block,2,2
-Excavating,Excavate Powder Snow,powder_snow,minecraft.mined:minecraft.powder_snow,2,2
-Excavating,Excavate Terracotta,terracotta,minecraft.mined:minecraft.terracotta,3,3
-Mining,Deepslate Coal Ore,deepslate_coal_ore,minecraft.mined:minecraft.deepslate_coal_ore,6,6
-Mining,Deepslate Copper Ore,deepslate_copper_ore,minecraft.mined:minecraft.deepslate_copper_ore,7,7
-Mining,Deepslate Iron Ore,deepslate_iron_ore,minecraft.mined:minecraft.deepslate_iron_ore,11,11
-Mining,Deepslate Gold Ore,deepslate_gold_ore,minecraft.mined:minecraft.deepslate_gold_ore,16,16
-Mining,Deepslate Redstone Ore,deepslate_redstone_ore,minecraft.mined:minecraft.deepslate_redstone_ore,14,12
-Mining,Deepslate Lapis Ore,deepslate_lapis_ore,minecraft.mined:minecraft.deepslate_lapis_ore,14,12
-Mining,Deepslate Diamond Ore,deepslate_diamond_ore,minecraft.mined:minecraft.deepslate_diamond_ore,55,45
-Mining,Deepslate Emerald Ore,deepslate_emerald_ore,minecraft.mined:minecraft.deepslate_emerald_ore,60,50
-Mining,Emerald Ore,emerald_ore,minecraft.mined:minecraft.emerald_ore,55,45
-Mining,Nether Quartz Ore,nether_quartz_ore,minecraft.mined:minecraft.nether_quartz_ore,8,7
-Mining,Nether Gold Ore,nether_gold_ore,minecraft.mined:minecraft.nether_gold_ore,12,10
-Mining,Obsidian,obsidian,minecraft.mined:minecraft.obsidian,8,8
-Mining,Amethyst Cluster,amethyst_cluster,minecraft.mined:minecraft.amethyst_cluster,12,10
-Foraging,Oak Wood,oak_wood,minecraft.mined:minecraft.oak_wood,2,3
-Foraging,Stripped Oak Log,stripped_oak_log,minecraft.mined:minecraft.stripped_oak_log,2,3
-Foraging,Stripped Oak Wood,stripped_oak_wood,minecraft.mined:minecraft.stripped_oak_wood,2,3
-Foraging,Spruce Wood,spruce_wood,minecraft.mined:minecraft.spruce_wood,2,3
-Foraging,Stripped Spruce Log,stripped_spruce_log,minecraft.mined:minecraft.stripped_spruce_log,2,3
-Foraging,Stripped Spruce Wood,stripped_spruce_wood,minecraft.mined:minecraft.stripped_spruce_wood,2,3
-Foraging,Birch Wood,birch_wood,minecraft.mined:minecraft.birch_wood,2,3
-Foraging,Stripped Birch Log,stripped_birch_log,minecraft.mined:minecraft.stripped_birch_log,2,3
-Foraging,Stripped Birch Wood,stripped_birch_wood,minecraft.mined:minecraft.stripped_birch_wood,2,3
-Foraging,Jungle Wood,jungle_wood,minecraft.mined:minecraft.jungle_wood,3,4
-Foraging,Stripped Jungle Log,stripped_jungle_log,minecraft.mined:minecraft.stripped_jungle_log,3,4
-Foraging,Stripped Jungle Wood,stripped_jungle_wood,minecraft.mined:minecraft.stripped_jungle_wood,3,4
-Foraging,Acacia Wood,acacia_wood,minecraft.mined:minecraft.acacia_wood,3,4
-Foraging,Stripped Acacia Log,stripped_acacia_log,minecraft.mined:minecraft.stripped_acacia_log,3,4
-Foraging,Stripped Acacia Wood,stripped_acacia_wood,minecraft.mined:minecraft.stripped_acacia_wood,3,4
-Foraging,Dark Oak Wood,dark_oak_wood,minecraft.mined:minecraft.dark_oak_wood,3,4
-Foraging,Stripped Dark Oak Log,stripped_dark_oak_log,minecraft.mined:minecraft.stripped_dark_oak_log,3,4
-Foraging,Stripped Dark Oak Wood,stripped_dark_oak_wood,minecraft.mined:minecraft.stripped_dark_oak_wood,3,4
-Foraging,Mangrove Wood,mangrove_wood,minecraft.mined:minecraft.mangrove_wood,4,5
-Foraging,Stripped Mangrove Log,stripped_mangrove_log,minecraft.mined:minecraft.stripped_mangrove_log,4,5
-Foraging,Stripped Mangrove Wood,stripped_mangrove_wood,minecraft.mined:minecraft.stripped_mangrove_wood,4,5
-Foraging,Cherry Wood,cherry_wood,minecraft.mined:minecraft.cherry_wood,4,5
-Foraging,Stripped Cherry Log,stripped_cherry_log,minecraft.mined:minecraft.stripped_cherry_log,4,5
-Foraging,Stripped Cherry Wood,stripped_cherry_wood,minecraft.mined:minecraft.stripped_cherry_wood,4,5
-Foraging,Crimson Hyphae,crimson_hyphae,minecraft.mined:minecraft.crimson_hyphae,10,8
-Foraging,Stripped Crimson Stem,stripped_crimson_stem,minecraft.mined:minecraft.stripped_crimson_stem,10,8
-Foraging,Stripped Crimson Hyphae,stripped_crimson_hyphae,minecraft.mined:minecraft.stripped_crimson_hyphae,10,8
-Foraging,Warped Hyphae,warped_hyphae,minecraft.mined:minecraft.warped_hyphae,10,8
-Foraging,Stripped Warped Stem,stripped_warped_stem,minecraft.mined:minecraft.stripped_warped_stem,10,8
-Foraging,Stripped Warped Hyphae,stripped_warped_hyphae,minecraft.mined:minecraft.stripped_warped_hyphae,10,8
-Foraging,Pale Oak Log,pale_oak_log,minecraft.mined:minecraft.pale_oak_log,5,6
-Foraging,Pale Oak Wood,pale_oak_wood,minecraft.mined:minecraft.pale_oak_wood,5,6
-Foraging,Stripped Pale Oak Log,stripped_pale_oak_log,minecraft.mined:minecraft.stripped_pale_oak_log,5,6
-Foraging,Stripped Pale Oak Wood,stripped_pale_oak_wood,minecraft.mined:minecraft.stripped_pale_oak_wood,5,6
-Foraging,Bamboo Block,bamboo_block,minecraft.mined:minecraft.bamboo_block,5,5
-Foraging,Mangrove Roots,mangrove_roots,minecraft.mined:minecraft.mangrove_roots,2,3
-Farming,Plant Wheat Seeds,wheat_seeds,minecraft.used:minecraft.wheat_seeds,0.5,1
-Farming,Plant Carrots,carrot,minecraft.used:minecraft.carrot,0.5,1
-Farming,Plant Potatoes,potato,minecraft.used:minecraft.potato,0.5,1
-Farming,Plant Beetroot Seeds,beetroot_seeds,minecraft.used:minecraft.beetroot_seeds,0.5,1
-Farming,Plant Pumpkin Seeds,pumpkin_seeds,minecraft.used:minecraft.pumpkin_seeds,0.5,1
-Farming,Plant Melon Seeds,melon_seeds,minecraft.used:minecraft.melon_seeds,0.5,1
-Farming,Plant Nether Wart,nether_wart,minecraft.used:minecraft.nether_wart,1,1
-Farming,Plant Cocoa Beans,cocoa_beans,minecraft.used:minecraft.cocoa_beans,0.5,1
-Farming,Plant Sweet Berries,sweet_berries,minecraft.used:minecraft.sweet_berries,0.5,1
-Farming,Plant Bamboo,bamboo,minecraft.used:minecraft.bamboo,0.5,1
-Farming,Plant Torchflower,torchflower_seeds,minecraft.used:minecraft.torchflower_seeds,1,1
-Farming,Plant Pitcher Plant,pitcher_pod,minecraft.used:minecraft.pitcher_pod,1,1
-Hunting,Hunt Zombie,zombie,minecraft.killed:minecraft.zombie,4,5
-Hunting,Hunt Skeleton,skeleton,minecraft.killed:minecraft.skeleton,4,5
-Hunting,Hunt Creeper,gunpowder,minecraft.killed:minecraft.creeper,5,6
-Hunting,Hunt Spider,string,minecraft.killed:minecraft.spider,4,5
-Hunting,Hunt Cave Spider,spider_eye,minecraft.killed:minecraft.cave_spider,6,7
-Hunting,Hunt Drowned,trident,minecraft.killed:minecraft.drowned,6,7
-Hunting,Hunt Husk,sand,minecraft.killed:minecraft.husk,5,6
-Hunting,Hunt Stray,arrow,minecraft.killed:minecraft.stray,5,6
-Hunting,Hunt Witch,glass_bottle,minecraft.killed:minecraft.witch,8,9
-Hunting,Hunt Slime,slime_ball,minecraft.killed:minecraft.slime,5,6
-Hunting,Hunt Pillager,crossbow,minecraft.killed:minecraft.pillager,8,9
-Hunting,Hunt Vindicator,emerald,minecraft.killed:minecraft.vindicator,10,12
-Hunting,Hunt Evoker,totem_of_undying,minecraft.killed:minecraft.evoker,15,20
-Hunting,Hunt Vex,iron_sword,minecraft.killed:minecraft.vex,8,10
-Hunting,Hunt Guardian,prismarine_shard,minecraft.killed:minecraft.guardian,8,10
-Hunting,Hunt Elder Guardian,prismarine_crystals,minecraft.killed:minecraft.elder_guardian,20,25
-Hunting,Hunt Blaze,blaze_rod,minecraft.killed:minecraft.blaze,8,10
-Hunting,Hunt Ghast,ghast_tear,minecraft.killed:minecraft.ghast,12,15
-Hunting,Hunt Wither Skeleton,wither_skeleton_skull,minecraft.killed:minecraft.wither_skeleton,12,15
-Hunting,Hunt Piglin Brute,gold_ingot,minecraft.killed:minecraft.piglin_brute,12,15
-Hunting,Hunt Shulker,shulker_shell,minecraft.killed:minecraft.shulker,12,15
-Hunting,Hunt Endermite,ender_pearl,minecraft.killed:minecraft.endermite,5,6
-Hunting,Hunt Silverfish,stone,minecraft.killed:minecraft.silverfish,4,5
-Hunting,Hunt Warden,sculk_catalyst,minecraft.killed:minecraft.warden,30,40
-Hunting,Hunt Wither,nether_star,minecraft.killed:minecraft.wither,50,60
-Hunting,Hunt Turtle,turtle_scute,minecraft.killed:minecraft.turtle,6,7
-Hunting,Hunt Horse,leather,minecraft.killed:minecraft.horse,4,5
-Hunting,Hunt Camel,cactus,minecraft.killed:minecraft.camel,5,6
-Hunting,Hunt Armadillo,armadillo_scute,minecraft.killed:minecraft.armadillo,6,7
-Hunting,Hunt Sniffer,sniffer_egg,minecraft.killed:minecraft.sniffer,8,10
-Hunting,Hunt Frog,froglight,minecraft.killed:minecraft.frog,4,5
-Hunting,Hunt Axolotl,tropical_fish,minecraft.killed:minecraft.axolotl,5,6
-Hunting,Hunt Ocelot,phantom_membrane,minecraft.killed:minecraft.ocelot,5,6
-Hunting,Hunt Panda,bamboo,minecraft.killed:minecraft.panda,6,8
-Excavating,Excavate Dirt Path,dirt_path,minecraft.mined:minecraft.dirt_path,1,1
-Excavating,Excavate Farmland,farmland,minecraft.mined:minecraft.farmland,1,1
-Excavating,Excavate Short Grass,short_grass,minecraft.mined:minecraft.short_grass,0.5,1
-Excavating,Excavate Fern,fern,minecraft.mined:minecraft.fern,0.5,1
-Excavating,Excavate Dead Bush,dead_bush,minecraft.mined:minecraft.dead_bush,1,1
-Excavating,Excavate Suspicious Sand,suspicious_sand,minecraft.mined:minecraft.suspicious_sand,5,5
-Excavating,Excavate Suspicious Gravel,suspicious_gravel,minecraft.mined:minecraft.suspicious_gravel,5,5
-Excavating,Excavate White Terracotta,white_terracotta,minecraft.mined:minecraft.white_terracotta,3,3
-Excavating,Excavate Red Terracotta,red_terracotta,minecraft.mined:minecraft.red_terracotta,3,3
-Excavating,Excavate Yellow Terracotta,yellow_terracotta,minecraft.mined:minecraft.yellow_terracotta,3,3
-Excavating,Excavate Orange Terracotta,orange_terracotta,minecraft.mined:minecraft.orange_terracotta,3,3
-Excavating,Excavate Brown Terracotta,brown_terracotta,minecraft.mined:minecraft.brown_terracotta,3,3
-Excavating,Excavate White Concrete Powder,white_concrete_powder,minecraft.mined:minecraft.white_concrete_powder,2,2
-Excavating,Excavate Sandstone,sandstone,minecraft.mined:minecraft.sandstone,2,2
-Excavating,Excavate Red Sandstone,red_sandstone,minecraft.mined:minecraft.red_sandstone,2,2
-Excavating,Excavate Gravelly Sand,sand,minecraft.mined:minecraft.sand,1,1
-Excavating,Excavate Snow Layer,snow,minecraft.mined:minecraft.snow,1,1
-Excavating,Excavate Packed Mud,packed_mud,minecraft.mined:minecraft.packed_mud,3,3
-Excavating,Excavate Clay Block,clay,minecraft.mined:minecraft.clay,3,3
+Mining,Amethyst Block,amethyst_block,minecraft.mined:minecraft.amethyst_block,0.5,1
+Mining,Amethyst Cluster,amethyst_cluster,minecraft.mined:minecraft.amethyst_cluster,2.4,4
+Mining,Ancient Debris,ancient_debris,minecraft.mined:minecraft.ancient_debris,15.0,20
+Mining,Andesite,andesite,minecraft.mined:minecraft.andesite,0.2,1
+Mining,Basalt,basalt,minecraft.mined:minecraft.basalt,0.3,1
+Mining,Blackstone,blackstone,minecraft.mined:minecraft.blackstone,0.3,1
+Mining,Calcite,calcite,minecraft.mined:minecraft.calcite,0.3,1
+Mining,Coal Ore,coal_ore,minecraft.mined:minecraft.coal_ore,1.0,2
+Mining,Copper Ore,copper_ore,minecraft.mined:minecraft.copper_ore,1.2,2
+Mining,Crying Obsidian,crying_obsidian,minecraft.mined:minecraft.crying_obsidian,1.0,2
+Mining,Deepslate,deepslate,minecraft.mined:minecraft.deepslate,0.4,1
+Mining,Deepslate Coal Ore,deepslate_coal_ore,minecraft.mined:minecraft.deepslate_coal_ore,1.2,2
+Mining,Deepslate Copper Ore,deepslate_copper_ore,minecraft.mined:minecraft.deepslate_copper_ore,1.4,2
+Mining,Deepslate Diamond Ore,deepslate_diamond_ore,minecraft.mined:minecraft.deepslate_diamond_ore,11.0,16
+Mining,Deepslate Emerald Ore,deepslate_emerald_ore,minecraft.mined:minecraft.deepslate_emerald_ore,12.0,18
+Mining,Deepslate Gold Ore,deepslate_gold_ore,minecraft.mined:minecraft.deepslate_gold_ore,3.2,6
+Mining,Deepslate Iron Ore,deepslate_iron_ore,minecraft.mined:minecraft.deepslate_iron_ore,2.2,4
+Mining,Deepslate Lapis Ore,deepslate_lapis_ore,minecraft.mined:minecraft.deepslate_lapis_ore,2.8,4
+Mining,Deepslate Redstone Ore,deepslate_redstone_ore,minecraft.mined:minecraft.deepslate_redstone_ore,2.8,4
+Mining,Diamond Ore,diamond_ore,minecraft.mined:minecraft.diamond_ore,10.0,14
+Mining,Diorite,diorite,minecraft.mined:minecraft.diorite,0.2,1
+Mining,Dripstone Block,dripstone_block,minecraft.mined:minecraft.dripstone_block,0.3,1
+Mining,Emerald Ore,emerald_ore,minecraft.mined:minecraft.emerald_ore,11.0,16
+Mining,End Stone,end_stone,minecraft.mined:minecraft.end_stone,0.4,1
+Mining,Glowstone,glowstone,minecraft.mined:minecraft.glowstone,0.5,1
+Mining,Gold Ore,gold_ore,minecraft.mined:minecraft.gold_ore,3.0,5
+Mining,Granite,granite,minecraft.mined:minecraft.granite,0.2,1
+Mining,Iron Ore,iron_ore,minecraft.mined:minecraft.iron_ore,2.0,4
+Mining,Lapis Ore,lapis_ore,minecraft.mined:minecraft.lapis_ore,2.4,4
+Mining,Magma Block,magma_block,minecraft.mined:minecraft.magma_block,0.4,1
+Mining,Nether Gold Ore,nether_gold_ore,minecraft.mined:minecraft.nether_gold_ore,2.4,4
+Mining,Nether Quartz Ore,nether_quartz_ore,minecraft.mined:minecraft.nether_quartz_ore,1.6,2
+Mining,Netherrack,netherrack,minecraft.mined:minecraft.netherrack,0.2,1
+Mining,Obsidian,obsidian,minecraft.mined:minecraft.obsidian,1.6,3
+Mining,Pointed Dripstone,pointed_dripstone,minecraft.mined:minecraft.pointed_dripstone,0.2,1
+Mining,Redstone Ore,redstone_ore,minecraft.mined:minecraft.redstone_ore,2.4,4
+Mining,Stone,stone,minecraft.mined:minecraft.stone,0.2,1
+Mining,Tuff,tuff,minecraft.mined:minecraft.tuff,0.3,1
+Foraging,Acacia Leaves,acacia_leaves,minecraft.mined:minecraft.acacia_leaves,0.3,1
+Foraging,Acacia Log,acacia_log,minecraft.mined:minecraft.acacia_log,0.8,2
+Foraging,Acacia Sapling,acacia_sapling,minecraft.mined:minecraft.acacia_sapling,0.2,1
+Foraging,Acacia Wood,acacia_wood,minecraft.mined:minecraft.acacia_wood,0.8,2
+Foraging,Azalea,azalea,minecraft.mined:minecraft.azalea,0.2,1
+Foraging,Bamboo Block,bamboo_block,minecraft.mined:minecraft.bamboo_block,1.3,3
+Foraging,Birch Leaves,birch_leaves,minecraft.mined:minecraft.birch_leaves,0.2,1
+Foraging,Birch Log,birch_log,minecraft.mined:minecraft.birch_log,0.5,2
+Foraging,Birch Sapling,birch_sapling,minecraft.mined:minecraft.birch_sapling,0.2,1
+Foraging,Birch Wood,birch_wood,minecraft.mined:minecraft.birch_wood,0.5,2
+Foraging,Cave Vines,cave_vines,minecraft.mined:minecraft.cave_vines,0.3,1
+Foraging,Cherry Leaves,cherry_leaves,minecraft.mined:minecraft.cherry_leaves,0.4,1
+Foraging,Cherry Log,cherry_log,minecraft.mined:minecraft.cherry_log,1.0,3
+Foraging,Cherry Sapling,cherry_sapling,minecraft.mined:minecraft.cherry_sapling,0.2,1
+Foraging,Cherry Wood,cherry_wood,minecraft.mined:minecraft.cherry_wood,1.0,3
+Foraging,Crimson Hyphae,crimson_hyphae,minecraft.mined:minecraft.crimson_hyphae,2.5,5
+Foraging,Crimson Stem,crimson_stem,minecraft.mined:minecraft.crimson_stem,2.5,5
+Foraging,Crimson Wood,crimson_wood,minecraft.mined:minecraft.crimson_wood,1.0,2
+Foraging,Dark Oak Leaves,dark_oak_leaves,minecraft.mined:minecraft.dark_oak_leaves,0.3,1
+Foraging,Dark Oak Log,dark_oak_log,minecraft.mined:minecraft.dark_oak_log,0.8,2
+Foraging,Dark Oak Sapling,dark_oak_sapling,minecraft.mined:minecraft.dark_oak_sapling,0.2,1
+Foraging,Dark Oak Wood,dark_oak_wood,minecraft.mined:minecraft.dark_oak_wood,0.8,2
+Foraging,Flowering Azalea,flowering_azalea,minecraft.mined:minecraft.flowering_azalea,0.2,1
+Foraging,Jungle Leaves,jungle_leaves,minecraft.mined:minecraft.jungle_leaves,0.3,1
+Foraging,Jungle Log,jungle_log,minecraft.mined:minecraft.jungle_log,0.8,2
+Foraging,Jungle Sapling,jungle_sapling,minecraft.mined:minecraft.jungle_sapling,0.2,1
+Foraging,Jungle Wood,jungle_wood,minecraft.mined:minecraft.jungle_wood,0.8,2
+Foraging,Mangrove Leaves,mangrove_leaves,minecraft.mined:minecraft.mangrove_leaves,0.4,1
+Foraging,Mangrove Log,mangrove_log,minecraft.mined:minecraft.mangrove_log,1.0,3
+Foraging,Mangrove Propagule,mangrove_propagule,minecraft.mined:minecraft.mangrove_propagule,0.2,1
+Foraging,Mangrove Roots,mangrove_roots,minecraft.mined:minecraft.mangrove_roots,0.5,2
+Foraging,Mangrove Wood,mangrove_wood,minecraft.mined:minecraft.mangrove_wood,1.0,3
+Foraging,Oak Leaves,oak_leaves,minecraft.mined:minecraft.oak_leaves,0.2,1
+Foraging,Oak Log,oak_log,minecraft.mined:minecraft.oak_log,0.6,2
+Foraging,Oak Sapling,oak_sapling,minecraft.mined:minecraft.oak_sapling,0.2,1
+Foraging,Oak Wood,oak_wood,minecraft.mined:minecraft.oak_wood,0.5,2
+Foraging,Pale Oak Leaves,pale_oak_leaves,minecraft.mined:minecraft.pale_oak_leaves,0.5,1
+Foraging,Pale Oak Log,pale_oak_log,minecraft.mined:minecraft.pale_oak_log,1.3,4
+Foraging,Pale Oak Sapling,pale_oak_sapling,minecraft.mined:minecraft.pale_oak_sapling,0.2,1
+Foraging,Pale Oak Wood,pale_oak_wood,minecraft.mined:minecraft.pale_oak_wood,1.3,4
+Foraging,Spruce Leaves,spruce_leaves,minecraft.mined:minecraft.spruce_leaves,0.2,1
+Foraging,Spruce Log,spruce_log,minecraft.mined:minecraft.spruce_log,0.5,2
+Foraging,Spruce Sapling,spruce_sapling,minecraft.mined:minecraft.spruce_sapling,0.2,1
+Foraging,Spruce Wood,spruce_wood,minecraft.mined:minecraft.spruce_wood,0.5,2
+Foraging,Stripped Acacia Log,stripped_acacia_log,minecraft.mined:minecraft.stripped_acacia_log,0.8,2
+Foraging,Stripped Acacia Wood,stripped_acacia_wood,minecraft.mined:minecraft.stripped_acacia_wood,0.8,2
+Foraging,Stripped Birch Log,stripped_birch_log,minecraft.mined:minecraft.stripped_birch_log,0.5,2
+Foraging,Stripped Birch Wood,stripped_birch_wood,minecraft.mined:minecraft.stripped_birch_wood,0.5,2
+Foraging,Stripped Cherry Log,stripped_cherry_log,minecraft.mined:minecraft.stripped_cherry_log,1.0,3
+Foraging,Stripped Cherry Wood,stripped_cherry_wood,minecraft.mined:minecraft.stripped_cherry_wood,1.0,3
+Foraging,Stripped Crimson Hyphae,stripped_crimson_hyphae,minecraft.mined:minecraft.stripped_crimson_hyphae,2.5,5
+Foraging,Stripped Crimson Stem,stripped_crimson_stem,minecraft.mined:minecraft.stripped_crimson_stem,2.5,5
+Foraging,Stripped Crimson Wood,stripped_crimson_wood,minecraft.mined:minecraft.stripped_crimson_wood,1.0,2
+Foraging,Stripped Dark Oak Log,stripped_dark_oak_log,minecraft.mined:minecraft.stripped_dark_oak_log,0.8,2
+Foraging,Stripped Dark Oak Wood,stripped_dark_oak_wood,minecraft.mined:minecraft.stripped_dark_oak_wood,0.8,2
+Foraging,Stripped Jungle Log,stripped_jungle_log,minecraft.mined:minecraft.stripped_jungle_log,0.8,2
+Foraging,Stripped Jungle Wood,stripped_jungle_wood,minecraft.mined:minecraft.stripped_jungle_wood,0.8,2
+Foraging,Stripped Mangrove Log,stripped_mangrove_log,minecraft.mined:minecraft.stripped_mangrove_log,1.0,3
+Foraging,Stripped Mangrove Wood,stripped_mangrove_wood,minecraft.mined:minecraft.stripped_mangrove_wood,1.0,3
+Foraging,Stripped Oak Log,stripped_oak_log,minecraft.mined:minecraft.stripped_oak_log,0.5,2
+Foraging,Stripped Oak Wood,stripped_oak_wood,minecraft.mined:minecraft.stripped_oak_wood,0.5,2
+Foraging,Stripped Pale Oak Log,stripped_pale_oak_log,minecraft.mined:minecraft.stripped_pale_oak_log,1.3,4
+Foraging,Stripped Pale Oak Wood,stripped_pale_oak_wood,minecraft.mined:minecraft.stripped_pale_oak_wood,1.3,4
+Foraging,Stripped Spruce Log,stripped_spruce_log,minecraft.mined:minecraft.stripped_spruce_log,0.5,2
+Foraging,Stripped Spruce Wood,stripped_spruce_wood,minecraft.mined:minecraft.stripped_spruce_wood,0.5,2
+Foraging,Stripped Warped Hyphae,stripped_warped_hyphae,minecraft.mined:minecraft.stripped_warped_hyphae,2.5,5
+Foraging,Stripped Warped Stem,stripped_warped_stem,minecraft.mined:minecraft.stripped_warped_stem,2.5,5
+Foraging,Stripped Warped Wood,stripped_warped_wood,minecraft.mined:minecraft.stripped_warped_wood,1.0,2
+Foraging,Twisting Vines,twisting_vines,minecraft.mined:minecraft.twisting_vines,0.3,1
+Foraging,Warped Hyphae,warped_hyphae,minecraft.mined:minecraft.warped_hyphae,2.5,5
+Foraging,Warped Stem,warped_stem,minecraft.mined:minecraft.warped_stem,2.5,5
+Foraging,Warped Wood,warped_wood,minecraft.mined:minecraft.warped_wood,1.0,2
+Foraging,Weeping Vines,weeping_vines,minecraft.mined:minecraft.weeping_vines,0.3,1
+Farming,Farm Bamboo,bamboo,minecraft.mined:minecraft.bamboo,0.5,1
+Farming,Farm Beetroot,beetroot,minecraft.mined:minecraft.beetroots,0.5,1
+Farming,Farm Cactus,cactus,minecraft.mined:minecraft.cactus,0.5,1
+Farming,Farm Carrots,carrot,minecraft.mined:minecraft.carrots,0.5,1
+Farming,Farm Cocoa,cocoa_beans,minecraft.mined:minecraft.cocoa,1.0,2
+Farming,Farm Melon,melon,minecraft.mined:minecraft.melon,1.0,2
+Farming,Farm Nether Wart,nether_wart,minecraft.mined:minecraft.nether_wart,1.5,3
+Farming,Farm Potatoes,potato,minecraft.mined:minecraft.potatoes,0.5,1
+Farming,Farm Pumpkin,pumpkin,minecraft.mined:minecraft.pumpkin,1.0,2
+Farming,Farm Sugar Cane,sugar_cane,minecraft.mined:minecraft.sugar_cane,0.5,1
+Farming,Farm Sweet Berries,sweet_berries,minecraft.mined:minecraft.sweet_berry_bush,1.0,2
+Farming,Farm Wheat,wheat,minecraft.mined:minecraft.wheat,0.5,1
+Farming,Harvest Pitcher Plant,pitcher_crop,minecraft.mined:minecraft.pitcher_crop,0.8,1
+Farming,Harvest Torchflower,torchflower_crop,minecraft.mined:minecraft.torchflower_crop,0.8,1
+Farming,Plant Bamboo,bamboo,minecraft.used:minecraft.bamboo,0.3,1
+Farming,Plant Beetroot Seeds,beetroot_seeds,minecraft.used:minecraft.beetroot_seeds,0.3,1
+Farming,Plant Carrots,carrot,minecraft.used:minecraft.carrot,0.3,1
+Farming,Plant Cocoa Beans,cocoa_beans,minecraft.used:minecraft.cocoa_beans,0.3,1
+Farming,Plant Melon Seeds,melon_seeds,minecraft.used:minecraft.melon_seeds,0.3,1
+Farming,Plant Nether Wart,nether_wart,minecraft.used:minecraft.nether_wart,0.5,1
+Farming,Plant Pitcher Plant,pitcher_pod,minecraft.used:minecraft.pitcher_pod,0.5,1
+Farming,Plant Potatoes,potato,minecraft.used:minecraft.potato,0.3,1
+Farming,Plant Pumpkin Seeds,pumpkin_seeds,minecraft.used:minecraft.pumpkin_seeds,0.3,1
+Farming,Plant Sweet Berries,sweet_berries,minecraft.used:minecraft.sweet_berries,0.3,1
+Farming,Plant Torchflower,torchflower_seeds,minecraft.used:minecraft.torchflower_seeds,0.5,1
+Farming,Plant Wheat Seeds,wheat_seeds,minecraft.used:minecraft.wheat_seeds,0.3,1
+Farming,Use Bone Meal,bone_meal,minecraft.used:minecraft.bone_meal,0.1,1
+Farming,Use Diamond Hoe,diamond_hoe,minecraft.used:minecraft.diamond_hoe,0.1,1
+Farming,Use Golden Hoe,golden_hoe,minecraft.used:minecraft.golden_hoe,0.1,1
+Farming,Use Iron Hoe,iron_hoe,minecraft.used:minecraft.iron_hoe,0.1,1
+Farming,Use Netherite Hoe,netherite_hoe,minecraft.used:minecraft.netherite_hoe,0.1,1
+Farming,Use Stone Hoe,stone_hoe,minecraft.used:minecraft.stone_hoe,0.1,1
+Farming,Use Wooden Hoe,wooden_hoe,minecraft.used:minecraft.wooden_hoe,0.1,1
+Hunting,Hunt Allay,allay,minecraft.killed:minecraft.allay,0.5,1
+Hunting,Hunt Armadillo,armadillo_scute,minecraft.killed:minecraft.armadillo,1.2,2
+Hunting,Hunt Axolotl,tropical_fish,minecraft.killed:minecraft.axolotl,1.0,2
+Hunting,Hunt Bat,bat,minecraft.killed:minecraft.bat,0.3,1
+Hunting,Hunt Bee,honey_bottle,minecraft.killed:minecraft.bee,1.0,2
+Hunting,Hunt Blaze,blaze_rod,minecraft.killed:minecraft.blaze,1.6,3
+Hunting,Hunt Bogged,bone,minecraft.killed:minecraft.bogged,1.2,2
+Hunting,Hunt Breeze,breeze_rod,minecraft.killed:minecraft.breeze,2.0,3
+Hunting,Hunt Camel,cactus,minecraft.killed:minecraft.camel,1.0,2
+Hunting,Hunt Cat,string,minecraft.killed:minecraft.cat,0.5,1
+Hunting,Hunt Cave Spider,spider_eye,minecraft.killed:minecraft.cave_spider,1.2,2
+Hunting,Hunt Chicken,chicken,minecraft.killed:minecraft.chicken,0.4,1
+Hunting,Hunt Cod,cod,minecraft.killed:minecraft.cod,0.4,1
+Hunting,Hunt Cow,leather,minecraft.killed:minecraft.cow,0.6,1
+Hunting,Hunt Creaking,resin_clump,minecraft.killed:minecraft.creaking,1.5,2
+Hunting,Hunt Creeper,gunpowder,minecraft.killed:minecraft.creeper,1.0,2
+Hunting,Hunt Dolphin,cod,minecraft.killed:minecraft.dolphin,0.8,1
+Hunting,Hunt Donkey,leather,minecraft.killed:minecraft.donkey,0.5,1
+Hunting,Hunt Drowned,trident,minecraft.killed:minecraft.drowned,1.2,2
+Hunting,Hunt Elder Guardian,prismarine_crystals,minecraft.killed:minecraft.elder_guardian,4.0,8
+Hunting,Hunt Ender Dragon,dragon_head,minecraft.killed:minecraft.ender_dragon,12.0,20
+Hunting,Hunt Enderman,ender_pearl,minecraft.killed:minecraft.enderman,1.6,3
+Hunting,Hunt Endermite,ender_pearl,minecraft.killed:minecraft.endermite,1.0,2
+Hunting,Hunt Evoker,totem_of_undying,minecraft.killed:minecraft.evoker,3.0,6
+Hunting,Hunt Fox,sweet_berries,minecraft.killed:minecraft.fox,1.0,2
+Hunting,Hunt Frog,froglight,minecraft.killed:minecraft.frog,0.8,2
+Hunting,Hunt Ghast,ghast_tear,minecraft.killed:minecraft.ghast,2.4,5
+Hunting,Hunt Glow Squid,glow_ink_sac,minecraft.killed:minecraft.glow_squid,0.6,1
+Hunting,Hunt Goat,goat_horn,minecraft.killed:minecraft.goat,1.2,2
+Hunting,Hunt Guardian,prismarine_shard,minecraft.killed:minecraft.guardian,1.6,3
+Hunting,Hunt Hoglin,porkchop,minecraft.killed:minecraft.hoglin,2.0,4
+Hunting,Hunt Horse,leather,minecraft.killed:minecraft.horse,0.8,2
+Hunting,Hunt Husk,sand,minecraft.killed:minecraft.husk,1.0,2
+Hunting,Hunt Iron Golem,iron_ingot,minecraft.killed:minecraft.iron_golem,1.5,2
+Hunting,Hunt Llama,leather,minecraft.killed:minecraft.llama,1.0,2
+Hunting,Hunt Magma Cube,magma_cream,minecraft.killed:minecraft.magma_cube,1.0,2
+Hunting,Hunt Mooshroom,leather,minecraft.killed:minecraft.mooshroom,0.6,1
+Hunting,Hunt Mule,leather,minecraft.killed:minecraft.mule,0.5,1
+Hunting,Hunt Ocelot,phantom_membrane,minecraft.killed:minecraft.ocelot,1.0,2
+Hunting,Hunt Panda,bamboo,minecraft.killed:minecraft.panda,1.2,2
+Hunting,Hunt Parrot,feather,minecraft.killed:minecraft.parrot,0.5,1
+Hunting,Hunt Phantom,phantom_membrane,minecraft.killed:minecraft.phantom,1.6,3
+Hunting,Hunt Pig,porkchop,minecraft.killed:minecraft.pig,0.6,1
+Hunting,Hunt Piglin,gold_ingot,minecraft.killed:minecraft.piglin,1.2,2
+Hunting,Hunt Piglin Brute,gold_ingot,minecraft.killed:minecraft.piglin_brute,2.4,5
+Hunting,Hunt Pillager,crossbow,minecraft.killed:minecraft.pillager,1.6,3
+Hunting,Hunt Polar Bear,cod,minecraft.killed:minecraft.polar_bear,1.6,3
+Hunting,Hunt Pufferfish,pufferfish,minecraft.killed:minecraft.pufferfish,0.5,1
+Hunting,Hunt Rabbit,rabbit_hide,minecraft.killed:minecraft.rabbit,0.8,2
+Hunting,Hunt Ravager,saddle,minecraft.killed:minecraft.ravager,3.0,6
+Hunting,Hunt Salmon,salmon,minecraft.killed:minecraft.salmon,0.4,1
+Hunting,Hunt Sheep,mutton,minecraft.killed:minecraft.sheep,0.6,1
+Hunting,Hunt Shulker,shulker_shell,minecraft.killed:minecraft.shulker,2.4,5
+Hunting,Hunt Silverfish,stone,minecraft.killed:minecraft.silverfish,0.8,2
+Hunting,Hunt Skeleton,skeleton,minecraft.killed:minecraft.skeleton,0.8,2
+Hunting,Hunt Slime,slime_ball,minecraft.killed:minecraft.slime,1.0,2
+Hunting,Hunt Sniffer,sniffer_egg,minecraft.killed:minecraft.sniffer,1.6,3
+Hunting,Hunt Snow Golem,snowball,minecraft.killed:minecraft.snow_golem,0.4,1
+Hunting,Hunt Spider,string,minecraft.killed:minecraft.spider,0.8,2
+Hunting,Hunt Squid,ink_sac,minecraft.killed:minecraft.squid,0.4,1
+Hunting,Hunt Stray,arrow,minecraft.killed:minecraft.stray,1.0,2
+Hunting,Hunt Strider,string,minecraft.killed:minecraft.strider,0.8,1
+Hunting,Hunt Tadpole,slime_ball,minecraft.killed:minecraft.tadpole,0.3,1
+Hunting,Hunt Tropical Fish,tropical_fish,minecraft.killed:minecraft.tropical_fish,0.5,1
+Hunting,Hunt Turtle,turtle_scute,minecraft.killed:minecraft.turtle,1.2,2
+Hunting,Hunt Vex,iron_sword,minecraft.killed:minecraft.vex,1.6,3
+Hunting,Hunt Villager,emerald,minecraft.killed:minecraft.villager,0.5,1
+Hunting,Hunt Vindicator,emerald,minecraft.killed:minecraft.vindicator,2.0,4
+Hunting,Hunt Wandering Trader,emerald,minecraft.killed:minecraft.wandering_trader,0.8,1
+Hunting,Hunt Warden,sculk_catalyst,minecraft.killed:minecraft.warden,6.0,12
+Hunting,Hunt Witch,glass_bottle,minecraft.killed:minecraft.witch,1.6,3
+Hunting,Hunt Wither,nether_star,minecraft.killed:minecraft.wither,10.0,18
+Hunting,Hunt Wither Skeleton,wither_skeleton_skull,minecraft.killed:minecraft.wither_skeleton,2.4,5
+Hunting,Hunt Wolf,bone,minecraft.killed:minecraft.wolf,1.2,2
+Hunting,Hunt Zoglin,rotten_flesh,minecraft.killed:minecraft.zoglin,2.0,3
+Hunting,Hunt Zombie,zombie,minecraft.killed:minecraft.zombie,0.8,2
+Hunting,Hunt Zombie Villager,rotten_flesh,minecraft.killed:minecraft.zombie_villager,1.0,2
+Hunting,Hunt Zombified Piglin,rotten_flesh,minecraft.killed:minecraft.zombified_piglin,1.2,2
+Excavating,Big Dripleaf,big_dripleaf,minecraft.mined:minecraft.big_dripleaf,0.3,1
+Excavating,Chiseled Red Sandstone,chiseled_red_sandstone,minecraft.mined:minecraft.chiseled_red_sandstone,0.5,1
+Excavating,Chiseled Sandstone,chiseled_sandstone,minecraft.mined:minecraft.chiseled_sandstone,0.5,1
+Excavating,Cut Red Sandstone,cut_red_sandstone,minecraft.mined:minecraft.cut_red_sandstone,0.5,1
+Excavating,Cut Sandstone,cut_sandstone,minecraft.mined:minecraft.cut_sandstone,0.5,1
+Excavating,Excavate Black Concrete Powder,black_concrete_powder,minecraft.mined:minecraft.black_concrete_powder,0.4,1
+Excavating,Excavate Black Terracotta,black_terracotta,minecraft.mined:minecraft.black_terracotta,0.6,1
+Excavating,Excavate Blue Concrete Powder,blue_concrete_powder,minecraft.mined:minecraft.blue_concrete_powder,0.4,1
+Excavating,Excavate Blue Terracotta,blue_terracotta,minecraft.mined:minecraft.blue_terracotta,0.6,1
+Excavating,Excavate Brown Concrete Powder,brown_concrete_powder,minecraft.mined:minecraft.brown_concrete_powder,0.4,1
+Excavating,Excavate Brown Terracotta,brown_terracotta,minecraft.mined:minecraft.brown_terracotta,0.9,2
+Excavating,Excavate Clay,clay,minecraft.mined:minecraft.clay,0.9,2
+Excavating,Excavate Coarse Dirt,coarse_dirt,minecraft.mined:minecraft.coarse_dirt,0.6,1
+Excavating,Excavate Cyan Concrete Powder,cyan_concrete_powder,minecraft.mined:minecraft.cyan_concrete_powder,0.4,1
+Excavating,Excavate Cyan Terracotta,cyan_terracotta,minecraft.mined:minecraft.cyan_terracotta,0.6,1
+Excavating,Excavate Dead Bush,dead_bush,minecraft.mined:minecraft.dead_bush,0.3,1
+Excavating,Excavate Dirt,dirt,minecraft.mined:minecraft.dirt,0.3,1
+Excavating,Excavate Dirt Path,dirt_path,minecraft.mined:minecraft.dirt_path,0.3,1
+Excavating,Excavate Farmland,farmland,minecraft.mined:minecraft.farmland,0.3,1
+Excavating,Excavate Fern,fern,minecraft.mined:minecraft.fern,0.2,1
+Excavating,Excavate Grass,grass_block,minecraft.mined:minecraft.grass_block,0.3,1
+Excavating,Excavate Gravel,gravel,minecraft.mined:minecraft.gravel,0.6,1
+Excavating,Excavate Gray Concrete Powder,gray_concrete_powder,minecraft.mined:minecraft.gray_concrete_powder,0.4,1
+Excavating,Excavate Gray Terracotta,gray_terracotta,minecraft.mined:minecraft.gray_terracotta,0.6,1
+Excavating,Excavate Green Concrete Powder,green_concrete_powder,minecraft.mined:minecraft.green_concrete_powder,0.4,1
+Excavating,Excavate Green Terracotta,green_terracotta,minecraft.mined:minecraft.green_terracotta,0.6,1
+Excavating,Excavate Light Blue Concrete Powder,light_blue_concrete_powder,minecraft.mined:minecraft.light_blue_concrete_powder,0.4,1
+Excavating,Excavate Light Blue Terracotta,light_blue_terracotta,minecraft.mined:minecraft.light_blue_terracotta,0.6,1
+Excavating,Excavate Light Gray Concrete Powder,light_gray_concrete_powder,minecraft.mined:minecraft.light_gray_concrete_powder,0.4,1
+Excavating,Excavate Light Gray Terracotta,light_gray_terracotta,minecraft.mined:minecraft.light_gray_terracotta,0.6,1
+Excavating,Excavate Lime Concrete Powder,lime_concrete_powder,minecraft.mined:minecraft.lime_concrete_powder,0.4,1
+Excavating,Excavate Lime Terracotta,lime_terracotta,minecraft.mined:minecraft.lime_terracotta,0.6,1
+Excavating,Excavate Magenta Concrete Powder,magenta_concrete_powder,minecraft.mined:minecraft.magenta_concrete_powder,0.4,1
+Excavating,Excavate Magenta Terracotta,magenta_terracotta,minecraft.mined:minecraft.magenta_terracotta,0.6,1
+Excavating,Excavate Mud,mud,minecraft.mined:minecraft.mud,0.6,1
+Excavating,Excavate Mycelium,mycelium,minecraft.mined:minecraft.mycelium,0.6,1
+Excavating,Excavate Orange Concrete Powder,orange_concrete_powder,minecraft.mined:minecraft.orange_concrete_powder,0.4,1
+Excavating,Excavate Orange Terracotta,orange_terracotta,minecraft.mined:minecraft.orange_terracotta,0.9,2
+Excavating,Excavate Packed Mud,packed_mud,minecraft.mined:minecraft.packed_mud,0.9,2
+Excavating,Excavate Pink Concrete Powder,pink_concrete_powder,minecraft.mined:minecraft.pink_concrete_powder,0.4,1
+Excavating,Excavate Pink Terracotta,pink_terracotta,minecraft.mined:minecraft.pink_terracotta,0.6,1
+Excavating,Excavate Podzol,podzol,minecraft.mined:minecraft.podzol,0.6,1
+Excavating,Excavate Powder Snow,powder_snow,minecraft.mined:minecraft.powder_snow,0.6,1
+Excavating,Excavate Purple Concrete Powder,purple_concrete_powder,minecraft.mined:minecraft.purple_concrete_powder,0.4,1
+Excavating,Excavate Purple Terracotta,purple_terracotta,minecraft.mined:minecraft.purple_terracotta,0.6,1
+Excavating,Excavate Red Concrete Powder,red_concrete_powder,minecraft.mined:minecraft.red_concrete_powder,0.4,1
+Excavating,Excavate Red Sand,red_sand,minecraft.mined:minecraft.red_sand,0.6,1
+Excavating,Excavate Red Sandstone,red_sandstone,minecraft.mined:minecraft.red_sandstone,0.6,1
+Excavating,Excavate Red Terracotta,red_terracotta,minecraft.mined:minecraft.red_terracotta,0.9,2
+Excavating,Excavate Rooted Dirt,rooted_dirt,minecraft.mined:minecraft.rooted_dirt,0.6,1
+Excavating,Excavate Sand,sand,minecraft.mined:minecraft.sand,0.3,1
+Excavating,Excavate Sandstone,sandstone,minecraft.mined:minecraft.sandstone,0.6,1
+Excavating,Excavate Short Grass,short_grass,minecraft.mined:minecraft.short_grass,0.2,1
+Excavating,Excavate Snow,snow_block,minecraft.mined:minecraft.snow_block,0.6,1
+Excavating,Excavate Snow Layer,snow,minecraft.mined:minecraft.snow,0.3,1
+Excavating,Excavate Soul Sand,soul_sand,minecraft.mined:minecraft.soul_sand,1.2,2
+Excavating,Excavate Soul Soil,soul_soil,minecraft.mined:minecraft.soul_soil,1.2,2
+Excavating,Excavate Suspicious Gravel,suspicious_gravel,minecraft.mined:minecraft.suspicious_gravel,1.5,3
+Excavating,Excavate Suspicious Sand,suspicious_sand,minecraft.mined:minecraft.suspicious_sand,1.5,3
+Excavating,Excavate Terracotta,terracotta,minecraft.mined:minecraft.terracotta,0.9,2
+Excavating,Excavate White Concrete Powder,white_concrete_powder,minecraft.mined:minecraft.white_concrete_powder,0.6,1
+Excavating,Excavate White Terracotta,white_terracotta,minecraft.mined:minecraft.white_terracotta,0.9,2
+Excavating,Excavate Yellow Concrete Powder,yellow_concrete_powder,minecraft.mined:minecraft.yellow_concrete_powder,0.4,1
+Excavating,Excavate Yellow Terracotta,yellow_terracotta,minecraft.mined:minecraft.yellow_terracotta,0.9,2
+Excavating,Hanging Roots,hanging_roots,minecraft.mined:minecraft.hanging_roots,0.2,1
+Excavating,Moss Block,moss_block,minecraft.mined:minecraft.moss_block,0.3,1
+Excavating,Moss Carpet,moss_carpet,minecraft.mined:minecraft.moss_carpet,0.2,1
+Excavating,Muddy Mangrove Roots,muddy_mangrove_roots,minecraft.mined:minecraft.muddy_mangrove_roots,0.4,1
+Excavating,Small Dripleaf,small_dripleaf,minecraft.mined:minecraft.small_dripleaf,0.2,1
+Excavating,Smooth Red Sandstone,smooth_red_sandstone,minecraft.mined:minecraft.smooth_red_sandstone,0.5,1
+Excavating,Smooth Sandstone,smooth_sandstone,minecraft.mined:minecraft.smooth_sandstone,0.5,1

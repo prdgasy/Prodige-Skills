@@ -17,6 +17,8 @@ export type TitleOptions = {
 
 export class Title extends Reward {
   public static allTitles: Title[] = [];
+  private static iconOwners = new Map<Item, string>();
+  private static levelOwners = new Map<string, string>();
   public skill: Skill;
   public obtain: 'level' | 'price';
   public owned: EntityLabel;
@@ -32,6 +34,21 @@ export class Title extends Reward {
     super(`§aTitle §8- ${opt.name}`, opt.name, () => Title.unlock(obtain, owned, opt.price), {
       icon: opt.icon, category: 'unique', description: opt.description, price: opt.price
     });
+
+    const iconOwner = Title.iconOwners.get(opt.icon);
+    if (iconOwner) {
+      throw new Error(`Title "${opt.name}" reuses the icon "${opt.icon}" already assigned to "${iconOwner}".`);
+    }
+    Title.iconOwners.set(opt.icon, opt.name);
+
+    if (obtain === 'level') {
+      const key = `${skill.id}:${requires}`;
+      const levelOwner = Title.levelOwners.get(key);
+      if (levelOwner) {
+        throw new Error(`Skill "${skill.name}" has multiple titles for level ${requires}: "${levelOwner}" and "${opt.name}".`);
+      }
+      Title.levelOwners.set(key, opt.name);
+    }
 
     this.rawName = opt.name;
     this.skill = skill;

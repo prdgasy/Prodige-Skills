@@ -25,6 +25,10 @@ export class Vault {
     return this.name;
   }
 
+  public static resetFilter() {
+    this.filter.set(0);
+  }
+
   public static init(g: Gui, p: Page) {
     const rewards = [...Reward.toVaultReg.values()];
 

@@ -5,13 +5,12 @@ import { Reward } from '@src/misc/reward';
 import { Booster } from '@src/misc/booster';
 import { Global } from '@src/global';
 import { Skill } from '@src/skill';
-import { Title } from '@src/skill/title';
 import { rewardTierForLevel, rewardTiers, skillMilestones } from '@src/data/reward-config';
 import type { Item } from '@src/types';
 import { give } from 'sandstone';
 import { readCSV, requiredField } from './csv';
 
-export const RESOURCE_TIERS = ['common', 'rare', 'epic', 'legendary'] as const;
+export const RESOURCE_TIERS = ['common', 'rare', 'epic', 'legendary', 'mythic'] as const;
 export type ResourceTier = typeof RESOURCE_TIERS[number];
 
 export type ResourceRewardData = {
@@ -24,13 +23,14 @@ const CRATE_RESOURCE_TIER: Record<string, ResourceTier> = {
   Rare: 'rare',
   Epic: 'epic',
   Legendary: 'legendary',
-  Mythic: 'legendary',
+  Mythic: 'mythic',
 };
 const RESOURCE_MULTIPLIERS: Record<ResourceTier, number> = {
   common: 1,
   rare: 2,
   epic: 4,
-  legendary: 8,
+  legendary: 10,
+  mythic: 14,
 };
 // Retire les codes couleur d'un nom de coffre.
 function plain(value: string): string {
@@ -57,7 +57,7 @@ function createResourceReward(name: string, item: Item, count: number): Reward {
 // Charge les ressources et leurs poids depuis resources.csv.
 export function loadResourceRewards(filePath: string): ResourceRewardData {
   const data: ResourceRewardData = {
-    byTier: { common: [], rare: [], epic: [], legendary: [] },
+    byTier: { common: [], rare: [], epic: [], legendary: [], mythic: [] },
     weights: new Map(),
   };
 
@@ -116,7 +116,7 @@ export function setDefaultRewards(resources: ResourceRewardData): void {
 
     return [
       ...Reward.choose(config.points.map(Reward.point)),
-      ...Reward.choose(resources.byTier[tier]),
+      ...Reward.choose(resources.byTier[tier], 2),
       ...Reward.choose([
         Booster.get('Xp', config.xp.multiplier, config.xp.minutes),
         Booster.get('Pts', config.pts.multiplier, config.pts.minutes),
@@ -221,13 +221,6 @@ export function setSkillRewards(resources: ResourceRewardData): void {
     }
 
     for (const milestone of skillMilestones) {
-      const title = new Title(skill, {
-        name: `${skill.name} ${milestone.title}`,
-        description: `Reach level ${milestone.level} in ${skill.name} to earn this title.`,
-        icon: skill.item,
-        level: milestone.level,
-      });
-      skill.titles.push(title);
       skill.rewards.get(milestone.level)!.push(Reward.point(milestone.points));
     }
 

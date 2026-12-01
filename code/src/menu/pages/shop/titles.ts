@@ -21,6 +21,10 @@ export class Titles {
     return this.name;
   }
 
+  public static resetFilter() {
+    this.filter.set(0);
+  }
+
   public static init(g: Gui, p: Page) {
     Mask.mainLayered(p);
     p.add(this.title());

@@ -58,6 +58,7 @@ export class Main {
         '§eClick to filter or claim rewards!'
       ],
       () => {
+        Vault.resetFilter();
         Vault.index.set(0);
         g.switch(Vault.getName());
       }
