@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Defeat Spiders §8• §e$(macro_arg_4932)§6/§e8($(macro_arg_4931))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4931)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro53/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b16 Coal §8× §e$(macro_arg_5382)($(macro_arg_5381))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5381)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro53/execute_unless

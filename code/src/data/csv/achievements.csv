@@ -16,7 +16,7 @@ Mining,mine_diamond_1,Diamond Seeker I,diamond,10,minecraft.mined:minecraft.diam
 Mining,mine_diamond_2,Diamond Seeker II,diamond_ore,100,minecraft.mined:minecraft.diamond_ore,Mine 100 diamond ores.
 Mining,mine_diamond_3,Diamond Hoarder,diamond_block,500,minecraft.mined:minecraft.diamond_ore,Amass 500 diamond ores.
 Mining,mine_debris_1,Nether Miner I,ancient_debris,5,minecraft.mined:minecraft.ancient_debris,Find 5 ancient debris in the Nether.
-Mining,mine_debris_2,Nether Miner II,netherite_ingot,25,minecraft.mined:minecraft.ancient_debris,Extract 25 ancient debris for Netherite gear.
+Mining,mine_debris_2,Nether Miner II,netherite_ingot,25,minecraft.mined:minecraft.ancient_debris,Extract 25 ancient debris to forge Netherite.
 Foraging,chop_oak_1,Oak Cutter I,oak_log,100,minecraft.mined:minecraft.oak_log,Chop 100 oak logs to start your lumberjack journey.
 Foraging,chop_oak_2,Oak Cutter II,oak_wood,1000,minecraft.mined:minecraft.oak_log,Chop 1 000 oak logs. A steady supply of timber.
 Foraging,chop_spruce_1,Taiga Worker I,spruce_log,100,minecraft.mined:minecraft.spruce_log,Gather 100 spruce logs from cold biomes.

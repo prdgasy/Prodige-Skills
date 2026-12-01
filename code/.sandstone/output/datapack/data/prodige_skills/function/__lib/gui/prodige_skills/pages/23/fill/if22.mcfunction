@@ -1,2 +1,2 @@
-# prodige_skills::crate_common_rewards::fill -> §b8 Oak Logs(3)
-item replace entity @s container.3 with oak_log[custom_name={text: "§b8 Oak Logs", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.77%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_rewards::fill -> §b1 Ender Pearl(3)
+item replace entity @s container.3 with ender_pearl[custom_name={text: "§b1 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.4%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

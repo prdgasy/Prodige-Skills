@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Mine Ancient Debris §8• §e5§6/§e5 §8• §a§lCOMPLETE($(macro_arg_4789))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4789)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro12/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b8 Cooked Beef §8× §e$(macro_arg_5259)($(macro_arg_5258))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5258)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro12/execute_unless

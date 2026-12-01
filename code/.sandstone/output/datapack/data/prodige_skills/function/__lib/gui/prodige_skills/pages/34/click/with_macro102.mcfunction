@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §aGreen Thumb($(macro_arg_3584))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3584)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro102/execute_unless

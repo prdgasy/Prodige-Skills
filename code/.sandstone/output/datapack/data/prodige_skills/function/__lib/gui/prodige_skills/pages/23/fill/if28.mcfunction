@@ -1,2 +1,2 @@
-# prodige_skills::crate_common_rewards::fill -> §b8 Experience Bottles(9)
-item replace entity @s container.9 with experience_bottle[custom_name={text: "§b8 Experience Bottles", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.52%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+data modify storage __sandstone:variable anon_cnoL-r-9_1324 set value 'arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1325 set value '§7Previous'

@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §dEarthshaper($(macro_arg_3880))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3880)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro176/execute_unless

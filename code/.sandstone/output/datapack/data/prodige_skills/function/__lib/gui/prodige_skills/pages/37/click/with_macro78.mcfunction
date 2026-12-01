@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Harvest Wheat Weekly §8• §e512§6/§e512 §8• §a§lCOMPLETE($(macro_arg_5020))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5020)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro78/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b16 Redstone §8× §e$(macro_arg_5457)($(macro_arg_5456))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5456)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro78/execute_unless

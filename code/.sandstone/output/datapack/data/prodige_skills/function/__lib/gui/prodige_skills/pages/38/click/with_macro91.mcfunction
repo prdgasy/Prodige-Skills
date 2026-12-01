@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dDreadhunter Blade §8× §e$(macro_arg_6245)($(macro_arg_6244))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6244)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro91/execute_unless

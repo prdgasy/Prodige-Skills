@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Mine Bricks §8• §e64§6/§e64 §8• §a§lCOMPLETE($(macro_arg_4775))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4775)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro8/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§6Legendary Crate Key §8× §e$(macro_arg_5247)($(macro_arg_5246))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5246)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro8/execute_unless

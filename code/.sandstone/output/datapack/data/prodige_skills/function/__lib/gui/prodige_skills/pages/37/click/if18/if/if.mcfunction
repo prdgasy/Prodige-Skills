@@ -1,3 +1,3 @@
-execute if entity @p[tag=prodige_skills.misc.task.17.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if18/if/if/0_if/return_run
-# prodige_skills::tasks::click -> §9Harvest Wheat §8• §e64§6/§e64 §8• §a§lCOMPLETE($(macro_arg_4873))
+# prodige_skills::vault::click -> §6§l§b64 Cooked Beef §8× §e$(macro_arg_5277)($(macro_arg_5276))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if18/if/if/if
+scoreboard players set anon_cnoL-r-9_7215 __sandstone 1

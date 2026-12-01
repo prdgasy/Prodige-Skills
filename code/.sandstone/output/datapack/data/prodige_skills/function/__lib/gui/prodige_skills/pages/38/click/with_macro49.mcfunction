@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dCrimson Timber Axe §8× §e$(macro_arg_6119)($(macro_arg_6118))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6118)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro49/execute_unless

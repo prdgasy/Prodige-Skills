@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §6The Golden Farmer$(macro_arg_3896)($(macro_arg_3895))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3895)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro104/execute_unless

@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Mine Redstone Ore §8• §e12§6/§e12 §8• §a§lCOMPLETE($(macro_arg_4417))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4417)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro20/execute_unless

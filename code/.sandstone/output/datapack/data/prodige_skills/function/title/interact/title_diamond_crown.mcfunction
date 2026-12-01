@@ -1,2 +1,0 @@
-execute unless entity @p[tag=prodige_skills.title.owned.diamond_crown] run return run execute as @p at @s run function prodige_skills:title/interact/title_diamond_crown/if/return_run/execute_as/if
-function prodige_skills:title/interact/title_diamond_crown/if2

@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§9Harvest Warden §8× §e$(macro_arg_6167)($(macro_arg_6166))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6166)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro65/execute_unless

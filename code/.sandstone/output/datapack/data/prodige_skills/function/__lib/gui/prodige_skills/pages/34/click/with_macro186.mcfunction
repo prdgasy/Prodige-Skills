@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §6Desert Cartographer($(macro_arg_3920))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3920)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro186/execute_unless

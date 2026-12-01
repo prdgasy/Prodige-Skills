@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§6Earthshaper Spade §8× §e$(macro_arg_6323)($(macro_arg_6322))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6322)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro117/execute_unless

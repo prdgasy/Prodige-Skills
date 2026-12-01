@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §2Timber Baron($(macro_arg_3440))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3440)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro66/execute_unless

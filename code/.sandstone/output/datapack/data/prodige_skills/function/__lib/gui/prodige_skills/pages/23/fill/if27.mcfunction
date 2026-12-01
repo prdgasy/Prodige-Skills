@@ -1,2 +1,3 @@
-# prodige_skills::crate_common_rewards::fill -> §b8 Lapis Lazuli(8)
-item replace entity @s container.8 with lapis_lazuli[custom_name={text: "§b8 Lapis Lazuli", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.52%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+execute store result storage __sandstone:variable anon_cnoL-r-9_1323.env_0 int 1 run scoreboard players get @p prodige_skills.misc.booster.Pts.multiplier
+execute store result storage __sandstone:variable anon_cnoL-r-9_1323.env_1 int 1 run scoreboard players get @p prodige_skills.misc.booster.Pts.timer
+function prodige_skills:__lib/gui/prodige_skills/pages/23/fill/__with_macro2 with storage __sandstone:variable anon_cnoL-r-9_1323

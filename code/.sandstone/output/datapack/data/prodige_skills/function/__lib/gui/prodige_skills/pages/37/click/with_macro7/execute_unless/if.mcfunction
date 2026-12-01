@@ -1,0 +1,4 @@
+execute if score @p prodige_skills.player.inventory.slots matches 36.. run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro7/execute_unless/if/0_if/return_run
+scoreboard players remove @p prodige_skills.reward.pending.legendary_crate_key 1
+give @p carrot_on_a_stick[minecraft:item_model='minecraft:tripwire_hook',minecraft:custom_name='§6Legendary Crate Key',minecraft:lore=['§9Prodige Skills','A legendary cache with high-value points, skill XP, powerful boosters, and keys.'],minecraft:custom_data={prodige_skills:{crate_key:'legendary'}},minecraft:max_stack_size=64d,!max_damage,enchantment_glint_override=true]
+execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound block.note_block.pling master @p ~ ~ ~ 1 2

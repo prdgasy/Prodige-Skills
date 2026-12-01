@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Excavate Sand Weekly §8• §e512§6/§e512 §8• §a§lCOMPLETE($(macro_arg_4662))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4662)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro90/execute_unless

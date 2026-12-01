@@ -1,14 +1,13 @@
 import { Bar } from "@lib/bar";
-import type { SkillName } from "@src/data/definitions";
+import type { SkillName } from "@src/data/skills";
 import { Reward } from "@src/misc/reward";
 import { Booster, BOOSTER_TYPE, type BoosterType } from "@src/misc/booster";
-import { Tool } from "@src/misc/tool";
 import { Player } from "@src/player";
 import { Achievement } from "@src/skill/achievement";
 import { Action } from '@src/skill/action';
 import { Title } from "@src/skill/title";
 import { Item } from "@src/types";
-import { _, Data, defaultNamespace, functionCmd, Label, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
+import { _, Data, DataPointClass, defaultNamespace, functionCmd, Label, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
 import { Ability } from "./ability";
 import { Global } from "@src/global";
 import { Roman } from "@lib/roman";
@@ -130,7 +129,6 @@ export class Skill {
   public achievementId: Score;
   public titles: Title[];
   public rewards: Map<number, Reward[]>;
-  public customItems: Tool[];
   public onEvents: Action[];
   public ability?: Ability;
 
@@ -158,7 +156,6 @@ export class Skill {
     this.ability = opt.ability
       ? new Ability(this, opt.ability.name, opt.ability.description, opt.ability.trigger)
       : undefined;
-    this.customItems = [];
     this.onEvents = opt.onEvents ?? [];
 
     this.totalXp = Float.objective(`${this.id}.totalXp`)('@p');
@@ -189,7 +186,7 @@ export class Skill {
     this.getShowFn()();
   }
 
-  public grantRewardXp(amount: number | Score) {
+  public grantRewardXp(amount: number | Score | DataPointClass) {
     _.if(this.level['<'](100), () => this.xp.add(amount));
     this.totalXp.add(amount);
     _.if(this.canLevelUp(), () => this.levelUp());

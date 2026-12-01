@@ -1,3 +1,0 @@
-# prodige_skills::vault::click -> §6§l§b2 Netherite Scrap §8× §e$(macro_arg_6776)($(macro_arg_6775))
-execute if score anon_cnoL-r-9_40 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if268/if/if/if
-scoreboard players set anon_cnoL-r-9_7430 __sandstone 1

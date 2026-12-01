@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_10562 __sandstone = @p prodige_skills.hunting.goal
-scoreboard players operation anon_cnoL-r-9_10562 __sandstone *= 10 __sandstone
-scoreboard players operation @p prodige_skills.hunting.xp -= anon_cnoL-r-9_10562 __sandstone
+scoreboard players operation anon_cnoL-r-9_7617 __sandstone = @p prodige_skills.hunting.goal
+scoreboard players operation anon_cnoL-r-9_7617 __sandstone *= 10 __sandstone
+scoreboard players operation @p prodige_skills.hunting.xp -= anon_cnoL-r-9_7617 __sandstone
 scoreboard players operation @p prodige_skills.hunting.goal *= 13 __sandstone
 scoreboard players operation @p prodige_skills.hunting.goal /= 10 __sandstone
 execute if score @p prodige_skills.hunting.goal matches 5001.. run scoreboard players set @p prodige_skills.hunting.goal 5000
@@ -131,6 +131,6 @@ execute if score @p prodige_skills.hunting.level matches 50 run tag @p add prodi
 execute if score @p prodige_skills.hunting.level matches 75 run tag @p add prodige_skills.title.owned.hunting_champion
 execute if score @p prodige_skills.hunting.level matches 100 run tag @p add prodige_skills.title.owned.hunting_master
 function prodige_skills:skill/hunting/level_up/notification
-scoreboard players operation anon_cnoL-r-9_10574 __sandstone = @p prodige_skills.hunting.goal
-scoreboard players operation anon_cnoL-r-9_10574 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.hunting.level matches ..99 if score @p prodige_skills.hunting.goal matches 1.. if score @p prodige_skills.hunting.xp >= anon_cnoL-r-9_10574 __sandstone run function prodige_skills:skill/hunting/level_up
+scoreboard players operation anon_cnoL-r-9_7629 __sandstone = @p prodige_skills.hunting.goal
+scoreboard players operation anon_cnoL-r-9_7629 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.hunting.level matches ..99 if score @p prodige_skills.hunting.goal matches 1.. if score @p prodige_skills.hunting.xp >= anon_cnoL-r-9_7629 __sandstone run function prodige_skills:skill/hunting/level_up

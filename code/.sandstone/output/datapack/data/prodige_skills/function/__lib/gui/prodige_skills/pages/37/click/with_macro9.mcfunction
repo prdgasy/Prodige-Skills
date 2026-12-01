@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Mine Diamond Ore §8• §e$(macro_arg_4778)§6/§e25($(macro_arg_4777))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4777)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro9/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§cMythic Crate Key §8× §e$(macro_arg_5250)($(macro_arg_5249))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5249)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro9/execute_unless

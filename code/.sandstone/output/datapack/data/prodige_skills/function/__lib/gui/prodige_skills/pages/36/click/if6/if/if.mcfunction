@@ -1,2 +1,3 @@
-execute if entity @p[tag=prodige_skills.player.achievement_notif] run return run tag @p remove prodige_skills.player.achievement_notif
-tag @p add prodige_skills.player.achievement_notif
+execute if entity @p[tag=prodige_skills.misc.task.5.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if6/if/if/0_if/return_run
+# prodige_skills::tasks::click -> §9Mine Ancient Debris §8• §e5§6/§e5 §8• §a§lCOMPLETE($(macro_arg_4389))
+execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if6/if/if/if

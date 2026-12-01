@@ -1,17 +1,17 @@
-execute store result storage __sandstone:variable anon_cnoL-r-9_3679.param_0 int 1 run scoreboard players get @p prodige_skills.Farming.ability.tier
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_3679
-data modify storage prodige_skills:prodigelib RomanNumbers.out_101 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_11106 __sandstone = @p prodige_skills.Farming.ability.buff
+execute store result storage __sandstone:variable anon_cnoL-r-9_3133.param_0 int 1 run scoreboard players get @p prodige_skills.Farming.ability.tier
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_3133
+data modify storage prodige_skills:prodigelib RomanNumbers.out_96 set from storage prodige_skills:prodigelib RomanNumbers.temp
+scoreboard players operation anon_cnoL-r-9_10256 __sandstone = @p prodige_skills.Farming.ability.buff
 function prodige_skills:skill/farming/level_up/notification/if/if109/if
-scoreboard players operation anon_cnoL-r-9_11107 __sandstone = anon_cnoL-r-9_11106 __sandstone
-scoreboard players operation anon_cnoL-r-9_11107 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_11107 __sandstone
-scoreboard players operation anon_cnoL-r-9_11108 __sandstone = anon_cnoL-r-9_11106 __sandstone
-scoreboard players operation anon_cnoL-r-9_11108 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_11108 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_3680.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_3680.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_3680.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3680
+scoreboard players operation anon_cnoL-r-9_10257 __sandstone = anon_cnoL-r-9_10256 __sandstone
+scoreboard players operation anon_cnoL-r-9_10257 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_10257 __sandstone
+scoreboard players operation anon_cnoL-r-9_10258 __sandstone = anon_cnoL-r-9_10256 __sandstone
+scoreboard players operation anon_cnoL-r-9_10258 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_10258 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_3134.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_3134.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_3134.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3134
 data modify storage prodige_skills:prodigelib Float.Farming.ability.buff.out set from storage prodige_skills:prodigelib Float.temp
 data modify storage prodige_skills:level_up_args args.abilityNotice set value '{"text":"\\n §d§lABILITY UNLOCKED! §fBountiful Harvest §8[§7[object Object]§8] §8• §e[object Object]%\\n","italic":false}'

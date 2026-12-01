@@ -1,18 +1,18 @@
-# prodige_skills::crate_common_open::fill -> §a§l§aGroundbreaker Shovel(9)
-item replace entity @s container.9 with stone_shovel[custom_name={text: "§a§l§aGroundbreaker Shovel", italic: false, color: "white"},lore=[{text: "§9Prodige Skills", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§7Stone blade for a first", italic: false, color: "white"},{text: "§7dig. Decent bite but dulls", italic: false, color: "white"},{text: "§7quickly.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§d§l┃ Stats", italic: false, color: "white"},{text: "§d┃ §8• §fDamage: §e★★★§f☆☆", italic: false, color: "white"},{text: "§d┃ §8• §fDurability: §e★§f☆☆☆☆", italic: false, color: "white"},{text: "§d┃ §8• §fAttack Speed: §e★★★§f☆☆", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§a§lCOMMON", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eChance: §72.58%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill -> §a§l§aDune Walker Spade(10)
-item replace entity @s container.10 with iron_shovel[custom_name={text: "§a§l§aDune Walker Spade", italic: false, color: "white"},lore=[{text: "§9Prodige Skills", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§7Light spade for sand and", italic: false, color: "white"},{text: "§7gravel. Even pace and fair", italic: false, color: "white"},{text: "§7endurance.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§d§l┃ Stats", italic: false, color: "white"},{text: "§d┃ §8• §fDamage: §e★★★§f☆☆", italic: false, color: "white"},{text: "§d┃ §8• §fDurability: §e★★§f☆☆☆", italic: false, color: "white"},{text: "§d┃ §8• §fAttack Speed: §e★★★§f☆☆", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§a§lCOMMON", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eChance: §72.58%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill -> §b8 Cooked Beef(11)
-item replace entity @s container.11 with cooked_beef[custom_name={text: "§b8 Cooked Beef", italic: false, color: "white"},lore=[{text: "§eChance: §70.97%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill -> §b8 Bread(12)
-item replace entity @s container.12 with bread[custom_name={text: "§b8 Bread", italic: false, color: "white"},lore=[{text: "§eChance: §70.84%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill -> §b8 Cooked Porkchop(13)
-item replace entity @s container.13 with cooked_porkchop[custom_name={text: "§b8 Cooked Porkchop", italic: false, color: "white"},lore=[{text: "§eChance: §70.71%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill -> §b4 Golden Carrots(14)
-item replace entity @s container.14 with golden_carrot[custom_name={text: "§b4 Golden Carrots", italic: false, color: "white"},lore=[{text: "§eChance: §70.64%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill -> §b8 Oak Logs(15)
-item replace entity @s container.15 with oak_log[custom_name={text: "§b8 Oak Logs", italic: false, color: "white"},lore=[{text: "§eChance: §70.77%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill -> §b8 Coal(16)
-item replace entity @s container.16 with coal[custom_name={text: "§b8 Coal", italic: false, color: "white"},lore=[{text: "§eChance: §70.77%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_common_open::fill -> §b8 Arrows(17)
-item replace entity @s container.17 with arrow[custom_name={text: "§b8 Arrows", italic: false, color: "white"},lore=[{text: "§eChance: §70.64%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b8 Lapis Lazuli(9)
+item replace entity @s container.9 with lapis_lazuli[custom_name={text: "§b8 Lapis Lazuli", italic: false, color: "white"},lore=[{text: "§eChance: §70.79%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b8 Experience Bottles(10)
+item replace entity @s container.10 with experience_bottle[custom_name={text: "§b8 Experience Bottles", italic: false, color: "white"},lore=[{text: "§eChance: §70.79%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b4 Gold Ingot(11)
+item replace entity @s container.11 with gold_ingot[custom_name={text: "§b4 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eChance: §70.59%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b4 Obsidian(12)
+item replace entity @s container.12 with obsidian[custom_name={text: "§b4 Obsidian", italic: false, color: "white"},lore=[{text: "§eChance: §70.59%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b4 Emerald(13)
+item replace entity @s container.13 with emerald[custom_name={text: "§b4 Emerald", italic: false, color: "white"},lore=[{text: "§eChance: §70.49%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b2 Diamond(14)
+item replace entity @s container.14 with diamond[custom_name={text: "§b2 Diamond", italic: false, color: "white"},lore=[{text: "§eChance: §70.49%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b1 Ender Pearl(15)
+item replace entity @s container.15 with ender_pearl[custom_name={text: "§b1 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eChance: §70.4%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b1 Golden Apple(16)
+item replace entity @s container.16 with golden_apple[custom_name={text: "§b1 Golden Apple", italic: false, color: "white"},lore=[{text: "§eChance: §70.4%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_open::fill -> §b1 Netherite Scrap(17)
+item replace entity @s container.17 with netherite_scrap[custom_name={text: "§b1 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eChance: §70.2%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

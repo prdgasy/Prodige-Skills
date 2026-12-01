@@ -1,2 +1,0 @@
-# prodige_skills::crate_rare_rewards::fill -> §b2 Enchanted Golden Apple(11)
-item replace entity @s container.11 with enchanted_golden_apple[custom_name={text: "§b2 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.06%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

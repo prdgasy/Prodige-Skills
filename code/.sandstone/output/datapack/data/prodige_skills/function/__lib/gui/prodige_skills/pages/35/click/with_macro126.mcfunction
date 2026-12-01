@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §7Trail Scout$(macro_arg_4006)($(macro_arg_4005))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4005)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro126/execute_unless

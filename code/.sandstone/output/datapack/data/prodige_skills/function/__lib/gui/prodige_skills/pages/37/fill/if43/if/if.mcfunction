@@ -1,5 +1,6 @@
-execute if entity @p[tag=prodige_skills.misc.task.42.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/if43/if/if/0_if/return_run
-# prodige_skills::tasks::fill -> §9Hunt Endermen §8• §e32§6/§e32 §8• §a§lCOMPLETE($(macro_arg_4715))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4715 int 1 run scoreboard players get anon_cnoL-r-9_5974 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4716 int 1 run scoreboard players get @p prodige_skills.task.progress.hunt_endermen
-return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro87 with storage prodige_skills:prodigelib gui.prodige_skills.tasks
+# prodige_skills::vault::fill -> §6§l§b8 Oak Logs §8× §e$(macro_arg_4805)($(macro_arg_4804))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4804 int 1 run scoreboard players get anon_cnoL-r-9_6940 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4805 int 1 run scoreboard players get @p prodige_skills.reward.pending.8_oak_logs
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4806 int 1 run scoreboard players get @p prodige_skills.reward.pending.8_oak_logs
+function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro43 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+scoreboard players set anon_cnoL-r-9_6853 __sandstone 1

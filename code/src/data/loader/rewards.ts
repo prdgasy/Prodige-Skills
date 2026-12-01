@@ -6,10 +6,10 @@ import { Booster } from '@src/misc/booster';
 import { Global } from '@src/global';
 import { Skill } from '@src/skill';
 import { Title } from '@src/skill/title';
+import { rewardTierForLevel, rewardTiers, skillMilestones } from '@src/data/reward-config';
 import type { Item } from '@src/types';
 import { give } from 'sandstone';
 import { readCSV, requiredField } from './csv';
-import type { ToolData } from './tools';
 
 export const RESOURCE_TIERS = ['common', 'rare', 'epic', 'legendary'] as const;
 export type ResourceTier = typeof RESOURCE_TIERS[number];
@@ -32,18 +32,6 @@ const RESOURCE_MULTIPLIERS: Record<ResourceTier, number> = {
   epic: 4,
   legendary: 8,
 };
-const MILESTONE_POINTS = new Map([
-  [25, 2500],
-  [50, 7500],
-  [75, 15000],
-  [100, 30000],
-]);
-const MILESTONE_TITLES = [
-  '§aAdept',
-  '§bVeteran',
-  '§dChampion',
-  '§6Master',
-];
 // Retire les codes couleur d'un nom de coffre.
 function plain(value: string): string {
   return value.replace(/§./g, '');
@@ -117,67 +105,38 @@ export function loadResourceRewards(filePath: string): ResourceRewardData {
 
 // Définit les récompenses utilisées par les niveaux et les achievements.
 export function setDefaultRewards(resources: ResourceRewardData): void {
-  const commonPoints = [100, 200, 300, 400, 500].map(Reward.point);
-  const rarePoints = [800, 1000, 1300, 1700].map(Reward.point);
-  const epicPoints = [3000, 3600, 4000, 5000].map(Reward.point);
-  const legendaryPoints = [6000, 7500, 9000, 12000].map(Reward.point);
-  const skills = Object.values(Skill.skills);
+  const createRewards = (tier: ResourceTier) => () => {
+    const config = rewardTiers[tier];
+    const crate = Crate.crates[config.crate];
+    if (!crate) {
+      throw new Error(
+        `Reward tier "${tier}" references unknown crate "${config.crate}". Known crates: ${Object.keys(Crate.crates).join(", ")}.`
+      );
+    }
 
-  Reward.common = () => [
-    ...Reward.choose(commonPoints),
-    ...Reward.choose(resources.byTier.common),
-    ...Reward.choose([
-      Booster.get('Xp', 2, 15),
-      Booster.get('Pts', 2, 15),
-      Crate.get('§a§lCommon').key,
-    ]),
-  ];
+    return [
+      ...Reward.choose(config.points.map(Reward.point)),
+      ...Reward.choose(resources.byTier[tier]),
+      ...Reward.choose([
+        Booster.get('Xp', config.xp.multiplier, config.xp.minutes),
+        Booster.get('Pts', config.pts.multiplier, config.pts.minutes),
+        crate.key,
+      ]),
+    ];
+  };
 
-  Reward.rare = () => [
-    ...Reward.choose(rarePoints),
-    ...Reward.choose(resources.byTier.rare),
-    ...Reward.choose([
-      Booster.get('Xp', 3, 30),
-      Booster.get('Pts', 3, 30),
-      Crate.get('§9§lRare').key,
-    ]),
-  ];
-
-  Reward.epic = () => [
-    ...Reward.choose(epicPoints),
-    ...Reward.choose(resources.byTier.epic),
-    ...Reward.choose([
-      Booster.get('Xp', 4, 60),
-      Booster.get('Pts', 4, 60),
-      Crate.get('§5§lEpic').key,
-    ]),
-  ];
-
-  Reward.legendary = () => [
-    ...Reward.choose(legendaryPoints),
-    ...Reward.choose(resources.byTier.legendary),
-    ...Reward.choose([
-      Booster.get('Xp', 4, 120),
-      Booster.get('Pts', 4, 120),
-      Crate.get('§6§lLegendary').key,
-    ]),
-  ];
+  Reward.common = createRewards('common');
+  Reward.rare = createRewards('rare');
+  Reward.epic = createRewards('epic');
+  Reward.legendary = createRewards('legendary');
 }
 
-// Ajoute les outils et les ressources aux probabilités de chaque coffre.
-export function setCrateRewards(tools: ToolData, resources: ResourceRewardData): void {
+// Ajoute les ressources aux probabilités de chaque coffre.
+export function setCrateRewards(resources: ResourceRewardData): void {
   const keys = Object.fromEntries(
     Object.entries(Crate.crates).map(([name, crate]) => [name, crate.key])
   ) as Record<string, Reward>;
   const skills = Object.values(Skill.skills);
-  const knownCrates = new Set(Object.keys(crateDefs).map(plain));
-
-  for (const crateName of Object.keys(tools.crateTools)) {
-    if (!knownCrates.has(crateName)) {
-      throw new Error(`tools.csv: unknown crate "${crateName}".`);
-    }
-  }
-
   for (const [name, definition] of Object.entries(crateDefs)) {
     const normalizedName = plain(name);
     const maxTier = CRATE_RESOURCE_TIER[normalizedName];
@@ -188,8 +147,6 @@ export function setCrateRewards(tools: ToolData, resources: ResourceRewardData):
     const raw = definition.rewards({
       keys,
       randomSkillXp: (min, max) => Reward.randomXp(min, max, skills),
-      skillTools: tools.skillToolTiers,
-      tools: tools.crateTools[normalizedName] ?? [],
     });
 
     // Uniquement le tier du coffre : une seule version de chaque ressource.
@@ -243,21 +200,11 @@ function chooseWeightedResource(tier: ResourceTier, resources: ResourceRewardDat
 }
 
 // Prépare les récompenses de chaque niveau de compétence.
-export function setSkillRewards(tools: ToolData, resources: ResourceRewardData): void {
+export function setSkillRewards(resources: ResourceRewardData): void {
   for (const skill of Object.values(Skill.skills)) {
     for (let level = 0; level <= 100; level++) {
-      const tier: ResourceTier =
-        level > 0 && level % 25 === 0 ? 'legendary'
-          : level > 0 && level % 10 === 0 ? 'epic'
-            : level > 0 && level % 5 === 0 ? 'rare'
-              : 'common';
-      const rewards = level > 0 && level % 25 === 0
-        ? Reward.legendary()
-        : level > 0 && level % 10 === 0
-          ? Reward.epic()
-          : level > 0 && level % 5 === 0
-            ? Reward.rare()
-            : Reward.common();
+      const tier = rewardTierForLevel(level);
+      const rewards = Reward[tier]();
 
       const resourceIndex = rewards.findIndex(reward =>
         resources.byTier[tier].includes(reward)
@@ -270,13 +217,6 @@ export function setSkillRewards(tools: ToolData, resources: ResourceRewardData):
       skill.rewards.set(level, rewards);
     }
 
-    for (const entry of tools.skillToolEntries) {
-      if (entry.skill !== skill) continue;
-      const rewards = skill.rewards.get(entry.level);
-      if (!rewards) throw new Error(`Missing reward slot for ${skill.name} level ${entry.level}.`);
-      rewards.push(entry.tool);
-    }
-
     if (skill.ability) {
       for (let tier = 1; tier <= 10; tier++) {
         const level = tier * 10;
@@ -284,15 +224,15 @@ export function setSkillRewards(tools: ToolData, resources: ResourceRewardData):
       }
     }
 
-    for (const [index, [level, points]] of [...MILESTONE_POINTS].entries()) {
+    for (const milestone of skillMilestones) {
       const title = new Title(skill, {
-        name: `${skill.name} ${MILESTONE_TITLES[index]}`,
-        description: `Reach level ${level} in ${skill.name} to earn this title.`,
+        name: `${skill.name} ${milestone.title}`,
+        description: `Reach level ${milestone.level} in ${skill.name} to earn this title.`,
         icon: skill.item,
-        level,
+        level: milestone.level,
       });
       skill.titles.push(title);
-      skill.rewards.get(level)!.push(Reward.point(points));
+      skill.rewards.get(milestone.level)!.push(Reward.point(milestone.points));
     }
 
     for (const title of skill.titles) {
@@ -302,14 +242,6 @@ export function setSkillRewards(tools: ToolData, resources: ResourceRewardData):
         throw new Error(`Title "${title.asRewardName}" references an invalid level on skill "${skill.name}".`);
       }
       rewards.push(title);
-    }
-  }
-
-  // Vérifie que chaque compétence a bien reçu ses dix outils de palier.
-  for (const skill of Object.values(Skill.skills)) {
-    const count = tools.skillToolEntries.filter(entry => entry.skill === skill).length;
-    if (count !== 10) {
-      throw new Error(`Skill "${skill.name}" must have 10 level tools; found ${count}.`);
     }
   }
 }

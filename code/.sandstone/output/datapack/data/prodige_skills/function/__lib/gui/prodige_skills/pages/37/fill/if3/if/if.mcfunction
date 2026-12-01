@@ -1,5 +1,6 @@
-execute if entity @p[tag=prodige_skills.misc.task.2.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/if3/if/if/0_if/return_run
-# prodige_skills::tasks::fill -> §9Mine Sand §8• §e128§6/§e128 §8• §a§lCOMPLETE($(macro_arg_4435))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4435 int 1 run scoreboard players get anon_cnoL-r-9_5973 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4436 int 1 run scoreboard players get @p prodige_skills.task.progress.mine_sand
-return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro7 with storage prodige_skills:prodigelib gui.prodige_skills.tasks
+# prodige_skills::vault::fill -> §6§l§9Rare Crate Key §8× §e$(macro_arg_4685)($(macro_arg_4684))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4684 int 1 run scoreboard players get anon_cnoL-r-9_6860 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4685 int 1 run scoreboard players get @p prodige_skills.reward.pending.rare_crate_key
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4686 int 1 run scoreboard players get @p prodige_skills.reward.pending.rare_crate_key
+function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+scoreboard players set anon_cnoL-r-9_6853 __sandstone 1

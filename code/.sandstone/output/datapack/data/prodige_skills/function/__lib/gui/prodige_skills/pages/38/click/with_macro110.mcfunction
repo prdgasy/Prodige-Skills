@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dTerracotta Breaker §8× §e$(macro_arg_6302)($(macro_arg_6301))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6301)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro110/execute_unless

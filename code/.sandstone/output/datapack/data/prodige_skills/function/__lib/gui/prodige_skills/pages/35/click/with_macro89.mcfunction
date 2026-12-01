@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §eCrop Keeper$(macro_arg_3821)($(macro_arg_3820))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3820)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro89/execute_unless

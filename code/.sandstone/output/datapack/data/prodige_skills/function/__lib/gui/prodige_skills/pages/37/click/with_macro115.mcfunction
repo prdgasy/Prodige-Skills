@@ -1,0 +1,2 @@
+# prodige_skills::vault::click::macro -> §6§l§b4 Emerald §8× §e$(macro_arg_5568)($(macro_arg_5567))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5567)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro115/execute_unless

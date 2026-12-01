@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §9Tool: §aNovice Pickaxe§e!"
-return run function prodige_skills:misc/tool/novice_pickaxe/give
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §5Epic Crate Key§e!"
+give @p carrot_on_a_stick[minecraft:item_model='minecraft:tripwire_hook',minecraft:custom_name='§5Epic Crate Key',minecraft:lore=['§9Prodige Skills','An epic cache with substantial points, skill XP, powerful boosters, and keys.'],minecraft:custom_data={prodige_skills:{crate_key:'epic'}},minecraft:max_stack_size=64d,!max_damage,enchantment_glint_override=true]

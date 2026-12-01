@@ -1,2 +1,2 @@
-execute unless score @s prodige_skills.menu.shop.items.index matches 3 run scoreboard players add @s prodige_skills.menu.shop.items.index 1
+function prodige_skills:__lib/gui/prodige_skills/switch/shop
 scoreboard players set anon_cnoL-r-9_35 __sandstone 1

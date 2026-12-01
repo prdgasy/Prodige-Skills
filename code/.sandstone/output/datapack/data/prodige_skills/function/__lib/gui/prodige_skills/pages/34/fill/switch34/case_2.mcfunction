@@ -1,0 +1,1 @@
+execute unless entity @p[tag=prodige_skills.title.owned.eternal_harvest] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch34/case_2/if

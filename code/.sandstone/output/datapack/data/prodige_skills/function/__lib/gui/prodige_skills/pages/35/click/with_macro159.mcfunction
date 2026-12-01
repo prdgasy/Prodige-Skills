@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> Hunting §dChampion$(macro_arg_4171)($(macro_arg_4170))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4170)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro159/execute_unless

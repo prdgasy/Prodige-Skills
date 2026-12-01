@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.desert_cartographer] run return run function prodige_skills:title/interact/title_-_desert_cartographer/0_if/return_run
+function prodige_skills:title/interact/title_-_desert_cartographer/if

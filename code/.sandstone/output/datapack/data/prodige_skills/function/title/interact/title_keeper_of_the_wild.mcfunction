@@ -1,2 +1,0 @@
-execute unless entity @p[tag=prodige_skills.title.owned.keeper_of_the_wild] run return run execute as @p at @s run function prodige_skills:title/interact/title_keeper_of_the_wild/if/return_run/execute_as/if
-function prodige_skills:title/interact/title_keeper_of_the_wild/if2

@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.wild_stalker] run return run function prodige_skills:title/interact/title_-_wild_stalker/0_if/return_run
+function prodige_skills:title/interact/title_-_wild_stalker/if

@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §31393 Xp in a random Skill(1)
-item replace entity @s container.1 with experience_bottle[custom_name={text: "§31393 Xp in a random Skill", italic: false, color: "white"},lore=[{text: "§eReward chance: §711.42%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §31182 Xp in a random Skill(1)
+item replace entity @s container.1 with experience_bottle[custom_name={text: "§31182 Xp in a random Skill", italic: false, color: "white"},lore=[{text: "§eReward chance: §722.2%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

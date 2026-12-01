@@ -1,2 +1,0 @@
-execute unless entity @p[tag=prodige_skills.title.owned.eternal_harvest] run return run function prodige_skills:title/interact/title_eternal_harvest/0_if/return_run
-function prodige_skills:title/interact/title_eternal_harvest/if

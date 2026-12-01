@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§6Legend of the Hunt §8× §e$(macro_arg_6266)($(macro_arg_6265))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6265)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro98/execute_unless

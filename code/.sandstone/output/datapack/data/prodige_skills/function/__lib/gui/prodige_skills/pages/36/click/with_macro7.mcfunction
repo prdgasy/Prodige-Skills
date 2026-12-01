@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Mine Bricks §8• §e$(macro_arg_4371)§6/§e64($(macro_arg_4370))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4370)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro7/execute_unless

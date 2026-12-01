@@ -1,2 +1,0 @@
-# prodige_skills::crate_epic_rewards::fill -> §b32 Oak Logs(15)
-item replace entity @s container.15 with oak_log[custom_name={text: "§b32 Oak Logs", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.69%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

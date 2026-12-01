@@ -1,1 +1,0 @@
-execute unless entity @p[tag=prodige_skills.title.owned.wild_stalker] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch44/case_2/if

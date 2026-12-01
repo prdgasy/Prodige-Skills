@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.verdant_legend] run return run execute as @p at @s run function prodige_skills:title/interact/title_-_verdant_legend/if/return_run/execute_as/if
+function prodige_skills:title/interact/title_-_verdant_legend/if2

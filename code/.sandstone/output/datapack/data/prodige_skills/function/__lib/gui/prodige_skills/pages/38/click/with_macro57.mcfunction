@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§6Evergreen Reaper §8× §e$(macro_arg_6143)($(macro_arg_6142))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6142)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro57/execute_unless

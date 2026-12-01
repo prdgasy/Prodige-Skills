@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §b16 Cooked Beef(11)
-item replace entity @s container.11 with cooked_beef[custom_name={text: "§b16 Cooked Beef", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.86%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+data modify storage __sandstone:variable anon_cnoL-r-9_1342 set value 'arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1343 set value '§7Next'

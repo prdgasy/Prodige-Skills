@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Hunt Sheep §8• §e6§6/§e6 §8• §a§lCOMPLETE($(macro_arg_4550))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4550)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro58/execute_unless

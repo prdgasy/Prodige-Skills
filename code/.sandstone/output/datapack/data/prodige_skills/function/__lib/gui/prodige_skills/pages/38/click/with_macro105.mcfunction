@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§9Gravel Prospector §8× §e$(macro_arg_6287)($(macro_arg_6286))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6286)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro105/execute_unless

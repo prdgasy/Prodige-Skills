@@ -62,28 +62,6 @@ execute if score @s prodige_skills.menu.shop.crates.winner matches 22 run functi
 execute if score @s prodige_skills.menu.shop.crates.winner matches 23 run function prodige_skills:__lib/crate/rare/run/if85
 execute if score @s prodige_skills.menu.shop.crates.winner matches 24 run function prodige_skills:__lib/crate/rare/run/if86
 execute if score @s prodige_skills.menu.shop.crates.winner matches 25 run function prodige_skills:__lib/crate/rare/run/if87
-execute if score @s prodige_skills.menu.shop.crates.winner matches 26 run function prodige_skills:__lib/crate/rare/run/if88
-execute if score @s prodige_skills.menu.shop.crates.winner matches 27 run function prodige_skills:__lib/crate/rare/run/if89
-execute if score @s prodige_skills.menu.shop.crates.winner matches 28 run function prodige_skills:__lib/crate/rare/run/if90
-execute if score @s prodige_skills.menu.shop.crates.winner matches 29 run function prodige_skills:__lib/crate/rare/run/if91
-execute if score @s prodige_skills.menu.shop.crates.winner matches 30 run function prodige_skills:__lib/crate/rare/run/if92
-execute if score @s prodige_skills.menu.shop.crates.winner matches 31 run function prodige_skills:__lib/crate/rare/run/if93
-execute if score @s prodige_skills.menu.shop.crates.winner matches 32 run function prodige_skills:__lib/crate/rare/run/if94
-execute if score @s prodige_skills.menu.shop.crates.winner matches 33 run function prodige_skills:__lib/crate/rare/run/if95
-execute if score @s prodige_skills.menu.shop.crates.winner matches 34 run function prodige_skills:__lib/crate/rare/run/if96
-execute if score @s prodige_skills.menu.shop.crates.winner matches 35 run function prodige_skills:__lib/crate/rare/run/if97
-execute if score @s prodige_skills.menu.shop.crates.winner matches 36 run function prodige_skills:__lib/crate/rare/run/if98
-execute if score @s prodige_skills.menu.shop.crates.winner matches 37 run function prodige_skills:__lib/crate/rare/run/if99
-execute if score @s prodige_skills.menu.shop.crates.winner matches 38 run function prodige_skills:__lib/crate/rare/run/if100
-execute if score @s prodige_skills.menu.shop.crates.winner matches 39 run function prodige_skills:__lib/crate/rare/run/if101
-execute if score @s prodige_skills.menu.shop.crates.winner matches 40 run function prodige_skills:__lib/crate/rare/run/if102
-execute if score @s prodige_skills.menu.shop.crates.winner matches 41 run function prodige_skills:__lib/crate/rare/run/if103
-execute if score @s prodige_skills.menu.shop.crates.winner matches 42 run function prodige_skills:__lib/crate/rare/run/if104
-execute if score @s prodige_skills.menu.shop.crates.winner matches 43 run function prodige_skills:__lib/crate/rare/run/if105
-execute if score @s prodige_skills.menu.shop.crates.winner matches 44 run function prodige_skills:__lib/crate/rare/run/if106
-execute if score @s prodige_skills.menu.shop.crates.winner matches 45 run function prodige_skills:__lib/crate/rare/run/if107
-execute if score @s prodige_skills.menu.shop.crates.winner matches 46 run function prodige_skills:__lib/crate/rare/run/if108
-execute if score @s prodige_skills.menu.shop.crates.winner matches 47 run function prodige_skills:__lib/crate/rare/run/if109
 execute store result score @s __sandstone.asyncTimer.prodige_skills.__lib.crate.rare.run.__sleep32 run time query gametime
 scoreboard players add @s __sandstone.asyncTimer.prodige_skills.__lib.crate.rare.run.__sleep32 50
 tag @s add __sandstone.asyncTimer.prodige_skills.__lib.crate.rare.run.__sleep32

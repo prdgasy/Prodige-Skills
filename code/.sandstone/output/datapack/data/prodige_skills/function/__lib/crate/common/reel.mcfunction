@@ -23,14 +23,3 @@ execute if score @s prodige_skills.menu.shop.crates.center matches 21 run functi
 execute if score @s prodige_skills.menu.shop.crates.center matches 22 run function prodige_skills:__lib/crate/common/reel/if23
 execute if score @s prodige_skills.menu.shop.crates.center matches 23 run function prodige_skills:__lib/crate/common/reel/if24
 execute if score @s prodige_skills.menu.shop.crates.center matches 24 run function prodige_skills:__lib/crate/common/reel/if25
-execute if score @s prodige_skills.menu.shop.crates.center matches 25 run function prodige_skills:__lib/crate/common/reel/if26
-execute if score @s prodige_skills.menu.shop.crates.center matches 26 run function prodige_skills:__lib/crate/common/reel/if27
-execute if score @s prodige_skills.menu.shop.crates.center matches 27 run function prodige_skills:__lib/crate/common/reel/if28
-execute if score @s prodige_skills.menu.shop.crates.center matches 28 run function prodige_skills:__lib/crate/common/reel/if29
-execute if score @s prodige_skills.menu.shop.crates.center matches 29 run function prodige_skills:__lib/crate/common/reel/if30
-execute if score @s prodige_skills.menu.shop.crates.center matches 30 run function prodige_skills:__lib/crate/common/reel/if31
-execute if score @s prodige_skills.menu.shop.crates.center matches 31 run function prodige_skills:__lib/crate/common/reel/if32
-execute if score @s prodige_skills.menu.shop.crates.center matches 32 run function prodige_skills:__lib/crate/common/reel/if33
-execute if score @s prodige_skills.menu.shop.crates.center matches 33 run function prodige_skills:__lib/crate/common/reel/if34
-execute if score @s prodige_skills.menu.shop.crates.center matches 34 run function prodige_skills:__lib/crate/common/reel/if35
-execute if score @s prodige_skills.menu.shop.crates.center matches 35 run function prodige_skills:__lib/crate/common/reel/if36

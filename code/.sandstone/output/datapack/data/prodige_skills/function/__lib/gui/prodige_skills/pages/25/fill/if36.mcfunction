@@ -1,2 +1,0 @@
-# prodige_skills::crate_rare_rewards::fill -> §b16 Arrows(17)
-item replace entity @s container.17 with arrow[custom_name={text: "§b16 Arrows", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.57%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

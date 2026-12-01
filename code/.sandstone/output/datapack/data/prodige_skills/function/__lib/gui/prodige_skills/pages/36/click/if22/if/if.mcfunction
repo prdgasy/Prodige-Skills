@@ -1,0 +1,3 @@
+execute if entity @p[tag=prodige_skills.misc.task.21.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if22/if/if/0_if/return_run
+# prodige_skills::tasks::click -> §9Harvest Sugar Cane §8• §e64§6/§e64 §8• §a§lCOMPLETE($(macro_arg_4501))
+execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if22/if/if/if

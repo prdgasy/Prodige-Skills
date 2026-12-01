@@ -11,7 +11,7 @@ export class Boosters {
   }
 
   public static init(g: Gui, p: Page) {
-    Shop.mask(p);
+    Mask.mainLayered(p);
     p.add(this.boosters());
     for (let i = 1; i <= 3; i++) {
       const multiplier = i + 1;
@@ -21,7 +21,6 @@ export class Boosters {
       );
     }
 
-    p.add(this.howItWorks());
     p.add(() => Shop.balance(p), Menu.back(g, Shop));
     return p;
   }
@@ -60,20 +59,4 @@ export class Boosters {
       () => booster.buy());
   }
 
-  private static howItWorks() {
-    return new Button(
-      'knowledge_book',
-      22,
-      '§6§lHow Boosters Work',
-      [
-        '§6§l┃ Activate a Booster',
-        ...Text.wrap('Purchase a booster to receive its activation item.', '§6┃ §7'),
-        ...Text.wrap('Hold the item and right-click to use it.', '§6┃ §7'),
-        ...Text.wrap('The multiplier activates for the duration shown on the item.', '§6┃ §7'),
-        '',
-        '§8Use your boosters wisely!'
-      ],
-      () => { }
-    );
-  }
 }

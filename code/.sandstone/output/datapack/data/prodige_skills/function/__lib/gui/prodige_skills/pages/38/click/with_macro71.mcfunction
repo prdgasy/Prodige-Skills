@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dOrchard Keeper §8× §e$(macro_arg_6185)($(macro_arg_6184))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6184)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro71/execute_unless

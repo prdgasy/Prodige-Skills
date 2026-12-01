@@ -1,2 +1,0 @@
-execute if entity @p[tag=prodige_skills.title.owned.the_unerring] run return run function prodige_skills:title/interact/title_the_unerring/if/return_run/execute_as/if/0_if/return_run/if/0_if/return_run
-tag @p add prodige_skills.title.owned.the_unerring

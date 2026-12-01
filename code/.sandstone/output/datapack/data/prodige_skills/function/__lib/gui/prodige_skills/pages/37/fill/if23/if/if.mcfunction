@@ -1,5 +1,6 @@
-execute if entity @p[tag=prodige_skills.misc.task.22.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/if23/if/if/0_if/return_run
-# prodige_skills::tasks::fill -> §9Harvest Pumpkins §8• §e10§6/§e10 §8• §a§lCOMPLETE($(macro_arg_4575))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4575 int 1 run scoreboard players get anon_cnoL-r-9_5973 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4576 int 1 run scoreboard players get @p prodige_skills.task.progress.harvest_pumpkins
-return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro47 with storage prodige_skills:prodigelib gui.prodige_skills.tasks
+# prodige_skills::vault::fill -> §6§l§b32 Bread §8× §e$(macro_arg_4745)($(macro_arg_4744))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4744 int 1 run scoreboard players get anon_cnoL-r-9_6900 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4745 int 1 run scoreboard players get @p prodige_skills.reward.pending.32_bread
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4746 int 1 run scoreboard players get @p prodige_skills.reward.pending.32_bread
+function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro23 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+scoreboard players set anon_cnoL-r-9_6853 __sandstone 1

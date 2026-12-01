@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.verdant_sovereign] run return run function prodige_skills:title/interact/title_-_verdant_sovereign/0_if/return_run
+function prodige_skills:title/interact/title_-_verdant_sovereign/if

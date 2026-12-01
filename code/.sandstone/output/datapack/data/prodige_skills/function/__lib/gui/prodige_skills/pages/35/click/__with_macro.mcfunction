@@ -1,1 +1,0 @@
-$data modify storage __sandstone:variable anon_cnoL-r-9_3052 set value "§bx$(env_0) Xp Booster §8• §c$(env_1)m"

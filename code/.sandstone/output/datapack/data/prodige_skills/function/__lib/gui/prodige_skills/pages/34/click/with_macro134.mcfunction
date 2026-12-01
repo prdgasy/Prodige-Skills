@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §cApex Predator($(macro_arg_3712))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3712)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro134/execute_unless

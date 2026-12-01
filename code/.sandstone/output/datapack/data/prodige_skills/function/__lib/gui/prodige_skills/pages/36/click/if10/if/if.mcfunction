@@ -1,2 +1,3 @@
-execute if entity @p[tag=prodige_skills.player.task_notif] run return run tag @p remove prodige_skills.player.task_notif
-tag @p add prodige_skills.player.task_notif
+execute if entity @p[tag=prodige_skills.misc.task.9.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if10/if/if/0_if/return_run
+# prodige_skills::tasks::click -> §9Mine Redstone Ore §8• §e12§6/§e12 §8• §a§lCOMPLETE($(macro_arg_4417))
+execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if10/if/if/if

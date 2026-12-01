@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.dragon_tracker] run return run execute as @p at @s run function prodige_skills:title/interact/title_-_dragon_tracker/if/return_run/execute_as/if
+function prodige_skills:title/interact/title_-_dragon_tracker/if2

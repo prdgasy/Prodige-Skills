@@ -2,14 +2,14 @@ scoreboard players set anon_cnoL-r-9_3 __sandstone 0
 execute store result storage __sandstone:variable anon_cnoL-r-9_32.param_0 int 1 run scoreboard players get @p prodige_skills.mining.level
 function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_32
 data modify storage prodige_skills:prodigelib RomanNumbers.out_1 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_183 __sandstone = @p prodige_skills.mining.totalXp
+scoreboard players operation anon_cnoL-r-9_204 __sandstone = @p prodige_skills.mining.totalXp
 function prodige_skills:__lib/gui/prodige_skills/pages/1/click/if
-scoreboard players operation anon_cnoL-r-9_184 __sandstone = anon_cnoL-r-9_183 __sandstone
-scoreboard players operation anon_cnoL-r-9_184 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_184 __sandstone
-scoreboard players operation anon_cnoL-r-9_185 __sandstone = anon_cnoL-r-9_183 __sandstone
-scoreboard players operation anon_cnoL-r-9_185 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_185 __sandstone
+scoreboard players operation anon_cnoL-r-9_205 __sandstone = anon_cnoL-r-9_204 __sandstone
+scoreboard players operation anon_cnoL-r-9_205 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_205 __sandstone
+scoreboard players operation anon_cnoL-r-9_206 __sandstone = anon_cnoL-r-9_204 __sandstone
+scoreboard players operation anon_cnoL-r-9_206 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_206 __sandstone
 data modify storage __sandstone:variable anon_cnoL-r-9_33.env_0 set from storage prodige_skills:prodigelib Float.sign
 data modify storage __sandstone:variable anon_cnoL-r-9_33.env_1 set from storage prodige_skills:prodigelib Float.unit
 data modify storage __sandstone:variable anon_cnoL-r-9_33.env_2 set from storage prodige_skills:prodigelib Float.d0

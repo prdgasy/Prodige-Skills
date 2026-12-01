@@ -1,2 +1,2 @@
-execute as @p at @s run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/if/if/execute_as/if
-scoreboard players set anon_cnoL-r-9_36 __sandstone 1
+# prodige_skills::titles::click -> §cNo Titles Here(13)
+execute if score anon_cnoL-r-9_36 __sandstone matches 0 unless data entity @s Items[{Slot:13b}] run scoreboard players set anon_cnoL-r-9_36 __sandstone 1

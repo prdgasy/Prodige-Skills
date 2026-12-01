@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §9Tool: §9Cropkeeper Hoe§e!"
-return run function prodige_skills:misc/tool/cropkeeper_hoe/give
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §b2 Golden Apple§e!"
+give @p golden_apple 2

@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§9Deepslate Prospector §8× §e$(macro_arg_6041)($(macro_arg_6040))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6040)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro23/execute_unless

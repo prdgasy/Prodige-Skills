@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§aStonewake Pickaxe §8× §e$(macro_arg_6032)($(macro_arg_6031))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6031)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro20/execute_unless

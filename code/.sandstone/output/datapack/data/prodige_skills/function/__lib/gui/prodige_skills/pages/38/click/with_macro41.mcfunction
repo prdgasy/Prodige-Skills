@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§aBark Stripper §8× §e$(macro_arg_6095)($(macro_arg_6094))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6094)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro41/execute_unless

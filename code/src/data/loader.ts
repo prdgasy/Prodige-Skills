@@ -1,14 +1,16 @@
-import { crateDefs, skillDefs } from '@src/data/definitions';
-import type { CrateName, SkillName } from '@src/data/definitions';
+import { crateDefs } from '@src/data/definitions';
+import type { CrateName } from '@src/data/definitions';
+import { skillDefs } from '@src/data/skills';
+import type { SkillName } from '@src/data/skills';
 import { Crate } from '@src/misc/crate';
 import { Task } from '@src/misc/task';
 import { Reward } from '@src/misc/reward';
 import { Skill } from '@src/skill';
 import * as path from 'path';
 import { loadResourceRewards, setCrateRewards, setDefaultRewards, setSkillRewards } from './loader/rewards';
-import { loadTools } from './loader/tools';
 import { loadSkillData } from './loader/skill-data';
 import { loadTasks } from './loader/tasks';
+import { registerApi } from '@src/api';
 
 // Construit toutes les compétences définies dans definitions.ts.
 function createSkills(): Record<SkillName, Skill> {
@@ -33,14 +35,14 @@ export class Loader {
     const csvDir = path.join(__dirname, 'csv');
 
     Skill.skills = createSkills();
-    const tools = loadTools(path.join(csvDir, 'tools.csv'));
     Crate.crates = createCrates();
 
     const resources = loadResourceRewards(path.join(csvDir, 'resources.csv'));
     setDefaultRewards(resources);
-    setCrateRewards(tools, resources);
-    setSkillRewards(tools, resources);
+    setCrateRewards(resources);
+    setSkillRewards(resources);
     loadSkillData(csvDir, resources.byTier.legendary);
     Task.tasks = loadTasks(path.join(csvDir, 'tasks.csv'), resources);
+    registerApi(Object.values(Skill.skills));
   }
 }

@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§6Deep Digger §8× §e$(macro_arg_6320)($(macro_arg_6319))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6319)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro116/execute_unless

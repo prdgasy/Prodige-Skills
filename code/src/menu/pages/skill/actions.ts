@@ -3,6 +3,7 @@ import { Skill } from "@src/skill";
 import { _, Objective } from "sandstone";
 import { Navigation } from "./navigation";
 import { Menu } from "@src/menu";
+import { Mask } from "../../mask";
 
 export class Actions {
   public static index = Objective.create('menu.actions.index')('@s');
@@ -12,7 +13,7 @@ export class Actions {
   }
 
   public static init(g: Gui, p: Page, skill: Skill) {
-    Navigation.addBottomMask(p);
+    Mask.mainLayered(p);
     p.add(() => this.renderActions(p, skill));
     p.add(() => Navigation.render(g, p, skill));
     p.add(() => Menu.sliders(p, Actions.index, Math.max(0, Math.ceil(skill.onEvents.length / 18) - 1)));

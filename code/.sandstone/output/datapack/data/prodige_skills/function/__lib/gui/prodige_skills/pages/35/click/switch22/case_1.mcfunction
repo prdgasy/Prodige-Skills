@@ -1,1 +1,0 @@
-execute if entity @p[tag=prodige_skills.title.owned.heart_of_the_forest] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch22/case_1/if

@@ -1,3 +1,4 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4922 int 1 run scoreboard players get anon_cnoL-r-9_6405 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4923 int 1 run scoreboard players get @p prodige_skills.task.progress.defeat_skeletons
-return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro50 with storage prodige_skills:prodigelib gui.prodige_skills.tasks
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5297 int 1 run scoreboard players get anon_cnoL-r-9_7266 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5298 int 1 run scoreboard players get @p prodige_skills.reward.pending.64_bread
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5299 int 1 run scoreboard players get @p prodige_skills.reward.pending.64_bread
+return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro25 with storage prodige_skills:prodigelib gui.prodige_skills.vault

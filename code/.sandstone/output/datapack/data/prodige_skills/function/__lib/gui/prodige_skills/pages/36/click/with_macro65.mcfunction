@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Dig Terracotta §8• §e$(macro_arg_4574)§6/§e24($(macro_arg_4573))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4573)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro65/execute_unless

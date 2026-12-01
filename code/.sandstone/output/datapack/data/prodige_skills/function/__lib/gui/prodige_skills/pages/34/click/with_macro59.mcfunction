@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §5Verdant Legend($(macro_arg_3412))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3412)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro59/execute_unless

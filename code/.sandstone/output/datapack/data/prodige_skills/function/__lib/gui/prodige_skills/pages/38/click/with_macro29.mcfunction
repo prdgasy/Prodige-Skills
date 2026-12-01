@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dNether Delver §8× §e$(macro_arg_6059)($(macro_arg_6058))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6058)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro29/execute_unless

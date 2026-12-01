@@ -1,1 +1,0 @@
-execute if entity @p[tag=prodige_skills.title.owned.foraging_champion] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch28/case_1/if

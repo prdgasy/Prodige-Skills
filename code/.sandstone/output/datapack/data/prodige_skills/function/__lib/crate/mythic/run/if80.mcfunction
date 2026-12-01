@@ -1,2 +1,2 @@
-tellraw @p "§e[Prodige Skill] §8• §eYou won: §9Tool: §6Strata Shaper§e!"
-return run function prodige_skills:misc/tool/strata_shaper/give
+tellraw @p "§e[Prodige Skill] §8• §eYou won: §b32 Obsidian§e!"
+give @p obsidian 32

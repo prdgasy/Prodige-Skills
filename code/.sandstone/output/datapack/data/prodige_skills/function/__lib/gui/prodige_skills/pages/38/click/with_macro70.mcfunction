@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dBountiful Planter §8× §e$(macro_arg_6182)($(macro_arg_6181))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6181)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro70/execute_unless

@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Chop Birch Logs §8• §e32§6/§e32 §8• §a§lCOMPLETE($(macro_arg_4845))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4845)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro28/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b8 Cooked Porkchop §8× §e$(macro_arg_5307)($(macro_arg_5306))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5306)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro28/execute_unless

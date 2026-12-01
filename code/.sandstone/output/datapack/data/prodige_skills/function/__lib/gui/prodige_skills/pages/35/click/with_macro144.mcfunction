@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §4The Unerring$(macro_arg_4096)($(macro_arg_4095))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4095)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro144/execute_unless

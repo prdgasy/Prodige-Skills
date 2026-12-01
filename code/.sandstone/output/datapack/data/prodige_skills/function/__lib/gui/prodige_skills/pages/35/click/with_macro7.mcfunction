@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §eCavern Pathfinder$(macro_arg_3411)($(macro_arg_3410))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3410)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro7/execute_unless

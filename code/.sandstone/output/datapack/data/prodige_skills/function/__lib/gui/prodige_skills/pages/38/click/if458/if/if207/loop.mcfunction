@@ -1,3 +1,0 @@
-execute store result score @p prodige_skills.player.inventory.slots if slots entity @p inventory.*
-function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if458/if/if207/loop/if
-execute if score @p prodige_skills.reward.pending.64_lapis_lazuli matches 1.. unless score @p prodige_skills.player.inventory.slots matches 36.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if458/if/if207/loop

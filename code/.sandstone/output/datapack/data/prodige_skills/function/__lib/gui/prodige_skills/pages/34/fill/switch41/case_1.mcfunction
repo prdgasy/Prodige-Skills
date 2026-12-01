@@ -1,0 +1,1 @@
+execute if entity @p[tag=prodige_skills.title.owned.farming_champion] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch41/case_1/if

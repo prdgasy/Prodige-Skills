@@ -1,2 +1,0 @@
-# prodige_skills::crate_rare_rewards::fill -> §b8 Gold Ingot(4)
-item replace entity @s container.4 with gold_ingot[custom_name={text: "§b8 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.34%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

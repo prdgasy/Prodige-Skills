@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§aGroundbreaker Shovel §8× §e$(macro_arg_6272)($(macro_arg_6271))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6271)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro100/execute_unless

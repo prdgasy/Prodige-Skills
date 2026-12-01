@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§9Canopy Hatchet §8× §e$(macro_arg_6104)($(macro_arg_6103))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6103)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro44/execute_unless

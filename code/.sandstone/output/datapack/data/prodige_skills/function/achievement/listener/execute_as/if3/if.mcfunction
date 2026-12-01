@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.32_golden_carrots 1
-scoreboard players add @p prodige_skills.reward.pending.8_ender_pearl 1
-scoreboard players add @p prodige_skills.player.pts 1000
-scoreboard players add @p prodige_skills.reward.pending.4_diamond 1
+scoreboard players add @p prodige_skills.reward.pending.64_cooked_porkchop 1
+scoreboard players add @p prodige_skills.reward.pending.32_emerald 1
+scoreboard players add @p prodige_skills.player.pts 1700
+scoreboard players add @p prodige_skills.reward.pending.16_bread 1
 scoreboard players add @p prodige_skills.reward.pending.x3_pts_booster_30m 1
 scoreboard players add @p prodige_skills.mining.achievement 1
 scoreboard players reset @p prodige_skills.mining.achievement.into_the_depths_i

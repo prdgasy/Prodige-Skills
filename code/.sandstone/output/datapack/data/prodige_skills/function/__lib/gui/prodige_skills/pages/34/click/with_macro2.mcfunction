@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §6Stone Seeker($(macro_arg_3184))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3184)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro2/execute_unless

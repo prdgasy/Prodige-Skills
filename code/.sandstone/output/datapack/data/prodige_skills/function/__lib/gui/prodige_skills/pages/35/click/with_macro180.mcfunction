@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §eDune Walker$(macro_arg_4276)($(macro_arg_4275))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4275)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro180/execute_unless

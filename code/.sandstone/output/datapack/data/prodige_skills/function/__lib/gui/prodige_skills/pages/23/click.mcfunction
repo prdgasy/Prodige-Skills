@@ -5,9 +5,9 @@ data modify storage __sandstone:variable anon_cnoL-r-9_1330 set value '§7No Pts
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/23/click/if2
 # prodige_skills::crate_common_rewards::click -> §cBack(18)
 execute if score anon_cnoL-r-9_25 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/23/click/if3/if
-# prodige_skills::crate_common_rewards::click -> §a§lCommon Crate Key §8• §6250 Pts(23)
+# prodige_skills::crate_common_rewards::click -> §aCommon Crate Key §8• §e250 Pts(23)
 execute if score anon_cnoL-r-9_25 __sandstone matches 0 unless data entity @s Items[{Slot:23b}] run function prodige_skills:__lib/gui/prodige_skills/pages/23/click/if4/if
-# prodige_skills::crate_common_rewards::click -> §eOpen §a§lCommon Crate(22)
+# prodige_skills::crate_common_rewards::click -> §aCommon Crate §8• §e§lOPEN!(22)
 execute if score anon_cnoL-r-9_25 __sandstone matches 0 unless data entity @s Items[{Slot:22b}] run function prodige_skills:__lib/gui/prodige_skills/pages/23/click/if5/if
 data modify storage __sandstone:variable anon_cnoL-r-9_1332 set value 'spectral_arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_1333 set value '§ePrevious'

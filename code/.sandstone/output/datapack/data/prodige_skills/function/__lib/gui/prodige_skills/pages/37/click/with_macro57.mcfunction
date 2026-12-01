@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Hunt Sheep §8• §e$(macro_arg_4946)§6/§e6($(macro_arg_4945))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4945)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro57/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b64 Coal §8× §e$(macro_arg_5394)($(macro_arg_5393))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5393)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro57/execute_unless

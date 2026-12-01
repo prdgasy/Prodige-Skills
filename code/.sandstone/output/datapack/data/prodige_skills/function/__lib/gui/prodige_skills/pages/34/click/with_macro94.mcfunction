@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §2Grand Agronomist($(macro_arg_3552))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3552)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro94/execute_unless

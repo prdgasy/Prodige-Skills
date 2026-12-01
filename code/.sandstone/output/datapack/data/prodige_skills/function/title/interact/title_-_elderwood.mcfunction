@@ -1,0 +1,2 @@
+execute unless entity @p[tag=prodige_skills.title.owned.elderwood] run return run execute as @p at @s run function prodige_skills:title/interact/title_-_elderwood/if/return_run/execute_as/if
+function prodige_skills:title/interact/title_-_elderwood/if2

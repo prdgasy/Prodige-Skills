@@ -1,2 +1,0 @@
-# prodige_skills::crate_common_rewards::fill -> §b1 Ender Pearl(14)
-item replace entity @s container.14 with ender_pearl[custom_name={text: "§b1 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.26%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

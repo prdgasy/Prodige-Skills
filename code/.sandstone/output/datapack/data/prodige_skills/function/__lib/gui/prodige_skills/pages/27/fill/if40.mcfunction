@@ -1,2 +1,0 @@
-# prodige_skills::crate_epic_rewards::fill -> §b32 Experience Bottles(3)
-item replace entity @s container.3 with experience_bottle[custom_name={text: "§b32 Experience Bottles", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.46%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

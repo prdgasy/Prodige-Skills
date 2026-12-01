@@ -1,6 +1,6 @@
 tag @s remove __sandstone.asyncTimer.prodige_skills.__lib.crate.legendary.run.__sleep22
 scoreboard players add @s prodige_skills.menu.shop.crates.center 1
-execute if score @s prodige_skills.menu.shop.crates.center matches 48.. run scoreboard players set @s prodige_skills.menu.shop.crates.center 0
+execute if score @s prodige_skills.menu.shop.crates.center matches 25.. run scoreboard players set @s prodige_skills.menu.shop.crates.center 0
 # prodige_skills::crate_legendary_open::fill ->  (0)
 item replace entity @s container.0 with pink_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_legendary_open::fill ->  (18)

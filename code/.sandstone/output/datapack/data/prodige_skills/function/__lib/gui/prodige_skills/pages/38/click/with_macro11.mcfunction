@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dDeepstone Drill §8× §e$(macro_arg_6005)($(macro_arg_6004))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6004)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro11/execute_unless

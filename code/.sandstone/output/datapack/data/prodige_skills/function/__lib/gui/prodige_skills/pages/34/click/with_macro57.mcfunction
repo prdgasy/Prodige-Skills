@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §dVerdant Sovereign($(macro_arg_3404))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3404)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro57/execute_unless

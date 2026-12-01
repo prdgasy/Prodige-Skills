@@ -1,3 +1,4 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_5034 int 1 run scoreboard players get anon_cnoL-r-9_6406 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_5035 int 1 run scoreboard players get @p prodige_skills.task.progress.harvest_pumpkins_weekly
-return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro82 with storage prodige_skills:prodigelib gui.prodige_skills.tasks
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5345 int 1 run scoreboard players get anon_cnoL-r-9_7298 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5346 int 1 run scoreboard players get @p prodige_skills.reward.pending.32_golden_carrots
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_5347 int 1 run scoreboard players get @p prodige_skills.reward.pending.32_golden_carrots
+return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro41 with storage prodige_skills:prodigelib gui.prodige_skills.vault

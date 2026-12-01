@@ -1,0 +1,1 @@
+execute if entity @p[tag=prodige_skills.title.owned.mining_veteran] run function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/switch13/case_1/if

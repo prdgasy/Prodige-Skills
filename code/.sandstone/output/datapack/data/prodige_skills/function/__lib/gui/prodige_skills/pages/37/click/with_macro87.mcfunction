@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Defeat the Wither §8• §e$(macro_arg_5051)§6/§e1($(macro_arg_5050))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5050)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro87/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b32 Lapis Lazuli §8× §e$(macro_arg_5484)($(macro_arg_5483))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5483)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro87/execute_unless

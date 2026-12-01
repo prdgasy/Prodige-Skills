@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Gather Spruce Logs §8• §e$(macro_arg_4602)§6/§e256($(macro_arg_4601))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4601)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro73/execute_unless

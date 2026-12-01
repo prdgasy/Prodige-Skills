@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dObsidian Breaker §8× §e$(macro_arg_6068)($(macro_arg_6067))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6067)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro32/execute_unless

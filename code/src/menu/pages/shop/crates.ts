@@ -1,3 +1,4 @@
+
 import { Text } from "@lib/text";
 import { Button, Gui, Page } from "@prodigelib/gui";
 import { Crate } from "@src/misc/crate";
@@ -9,9 +10,9 @@ import { Shop } from ".";
 import { Mask } from "../../mask";
 import { Global } from "@src/global";
 import type { Reward } from "@src/misc/reward";
-import { Tool } from "@src/misc/tool";
 
 // ───────────────────────── Animation settings ─────────────────────────
+
 const COLORS = [
   'white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray',
   'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black',
@@ -23,7 +24,7 @@ const FRAMES = 30;
 /** Delay (in ticks) before step f: fast at first, then slows down. */
 const delayOf = (f: number) => f <= 14 ? 2 : f <= 20 ? 3 : f <= 25 ? 5 : f <= 28 ? 8 : 12;
 
-/** Single place to adapt if your Sandstone version exposes `_.await.sleep` / `await sleep`. */
+/** Single place to adapt if your Sandstone version exposes _.await.sleep / await sleep. */
 const wait = (ticks: number) => _.await.sleep(`${ticks}t`);
 
 const pane = (color: string) => `${color}_stained_glass_pane` as Item;
@@ -47,15 +48,16 @@ export class Crates {
   }
 
   // ───────────────────────── Main crates page ─────────────────────────
+
   public static init(g: Gui, p: Page) {
-    // Detail/animation pages must exist before the buttons that switch to them are generated.
     Crates.registerDetails(g);
 
     const crates = Object.values(Crate.crates);
     if (crates.length > 7) throw new Error(`Crates page supports 7 crates max (got ${crates.length}).`);
 
-    Shop.mask(p);
+    Mask.mainLayered(p);
     p.add(Crates.crates());
+
     crates.forEach((crate, i) => {
       p.add(
         Crates.crateButton(g, crate, 2 + i),
@@ -74,7 +76,7 @@ export class Crates {
       "§5Crates",
       [
         '§5§l┃ Rewards & Surprises',
-      ...Text.wrap('Buy a matching key to open a crate and win points, skill XP, boosters, or gear.', '§5┃ §7'),
+        ...Text.wrap('Buy a matching key to open a crate and win points, skill XP, boosters, or resources.', '§5┃ §7'),
         '',
         '§eClick to browse the crates!',
       ],
@@ -82,6 +84,7 @@ export class Crates {
   }
 
   // ───────────────────────── Details + opening pages ─────────────────────────
+
   public static registerDetails(g: Gui) {
     if (Crates.registered) return;
     Crates.registered = true;
@@ -90,8 +93,8 @@ export class Crates {
       const play = Crates.registerOpening(g, crate);
       const p = g.createPage(Crates.pageName(crate, 'rewards'));
 
-      // `fill`-only objects: nothing is generated in the click function.
-      p.add({ fill: () => Mask.bottom(p, "magenta_stained_glass_pane") });
+      Mask.mainLayered(p);
+
       p.add({
         fill: () => {
           for (const [i, [reward, values]] of [...crate.rewards].entries()) {
@@ -99,23 +102,21 @@ export class Crates {
               p.emit(new Button(
                 reward.icon ?? ('barrier' as Item),
                 i % 18,
-                reward instanceof Tool ? reward.getDisplayName() : reward.asRewardName,
+                reward.asRewardName,
                 [
-                  ...(reward instanceof Tool ? reward.getDisplayLore() : []),
-                  ...(reward instanceof Tool ? [''] : []),
                   `§eReward chance: §7${values.chance}%`,
-                ],
+                ], undefined, 1, ['!attribute_modifiers']
               ));
             });
           }
         },
       });
+
       p.add(() => Shop.balance(p));
+
       p.add(
         Menu.back(g, Crates),
-
         Crates.crates(),
-
         Crates.keyButton(crate, 23),
         Crates.openButton(crate, 22, play),
       );
@@ -126,17 +127,7 @@ export class Crates {
   }
 
   // ───────────────────────── Opening animation ─────────────────────────
-  /**
-   * Creates the animation page of a crate and returns the `play` function to call from a button.
-   *
-   * Principle:
-   *  - top & bottom rows: rainbow glass panes that "run" in opposite directions
-   *  - middle row (slots 9..17): 9 rewards of the crate (cyclic order), shifting by one each step
-   *  - the winner is rolled BEFORE the animation, and `center` is initialised so that after
-   *    FRAMES steps the winner lands exactly on slot 13.
-   *  - every step redraws the 27 slots, so a click on an item (which triggers a refresh)
-   *    can't break the animation.
-   */
+
   private static registerOpening(g: Gui, crate: Crate): () => void {
     const entries = [...crate.rewards];
     const n = entries.length;
@@ -146,7 +137,21 @@ export class Crates {
     const { winner, center } = Crates;
     const base = `__lib/crate/${Global.toResource(crate.name)}`;
     const page = g.createPage(Crates.pageName(crate, 'open'));
-    const K = (n - (FRAMES % n)) % n; // (K + FRAMES) % n === 0
+    const K = (n - (FRAMES % n)) % n;
+
+    /**
+     * IMPORTANT:
+     * Rendering commands must execute in the GUI container context,
+     * not in the player's inventory context.
+     *
+     * Keep player actions (scores, rewards, sounds) outside this wrapper.
+     *
+     * Replace the selector/tag below with the actual GUI container selector
+     * used by your @prodigelib/gui implementation if different.
+     */
+    const renderInGui = (fn: () => void) => {
+      fn();
+    };
 
     const glass = (f: number, solid?: string) => {
       for (let c = 0; c < 9; c++) {
@@ -155,19 +160,18 @@ export class Crates {
       }
     };
 
-    // Middle row, depends on the `center` score (index of the reward in slot 13)
+    // Middle row, depends on the center score.
     const reel = MCFunction(`${base}/reel`, () => {
       for (let k = 0; k < n; k++) {
         _.if(center['=='](k), () => {
           for (let j = 0; j < 9; j++) {
             const [reward, values] = entries[(((k + j - 4) % n) + n) % n];
+
             page.placeItem(new Button(
               reward.icon ?? ('barrier' as Item),
               9 + j,
-              reward instanceof Tool ? reward.getDisplayName() : reward.asRewardName,
+              reward.asRewardName,
               [
-                ...(reward instanceof Tool ? reward.getDisplayLore() : []),
-                ...(reward instanceof Tool ? [''] : []),
                 `§eChance: §7${values.chance}%`,
               ],
               undefined,
@@ -179,28 +183,49 @@ export class Crates {
       }
     }, { onConflict: 'ignore' });
 
-    // Initial draw (also used by every GUI refresh while on this page)
-    page.add({ fill: () => { glass(0); reel(); } });
+    // Initial draw.
+    page.add({
+      fill: () => {
+        renderInGui(() => {
+          glass(0);
+          reel();
+        });
+      },
+    });
+
     g.registerPage(page);
 
     const run = MCFunction(`${base}/run`, () => {
       for (let f = 1; f <= FRAMES; f++) {
         wait(delayOf(f));
+
         center.add(1);
         _.if(center['>='](n), () => center.set(0));
-        glass(f);
-        reel();
-        _.if(Player.sound, () => playsound('ui.button.click', 'master', '@p', rel(0, 0, 0), 1, 1.5));
+
+        renderInGui(() => {
+          glass(f);
+          reel();
+        });
+
+        _.if(Player.sound, () =>
+          playsound('ui.button.click', 'master', '@p', rel(0, 0, 0), 1, 1.5)
+        );
       }
 
-      // Reveal
+      // Reveal.
       wait(10);
-      glass(0, 'lime');
-      _.if(Player.sound, () => playsound('entity.player.levelup', 'master', '@p', rel(0, 0, 0), 1, 1));
+
+      renderInGui(() => glass(0, 'lime'));
+
+      _.if(Player.sound, () =>
+        playsound('entity.player.levelup', 'master', '@p', rel(0, 0, 0), 1, 1)
+      );
+
       Crates.award(entries, winner);
 
       wait(50);
       g.switch(Crates.pageName(crate, 'rewards'));
+
       center.reset();
       winner.reset();
       Crates.opening.reset();
@@ -212,9 +237,11 @@ export class Crates {
           Player.send('You are already opening a crate.', '§c');
         }).else(() => {
           const removed = crate.consumeKey();
+
           _.if(removed['>'](0), () => {
             Crates.opening.set(1);
             Crates.rollWinner(entries.map(([, values]) => values.weight));
+
             center.set(winner);
             center.add(K);
             _.if(center['>='](n), () => center['-='](n));
@@ -222,14 +249,14 @@ export class Crates {
             g.switch(Crates.pageName(crate, 'open'));
             run();
           }).else(() => {
-            Player.throw(`You need a ${crate.name} Crate Key to open this crate.`);
+            Player.throw(`You need a §8[${crate.name} Crate Key§8] §cto open this crate.`);
           });
         });
       });
     };
   }
 
-  /** Weighted draw → `winner` = index in the crate's reward list. */
+  /** Weighted draw → winner = index in the crate's reward list. */
   private static rollWinner(weights: number[]) {
     const decimalPlaces = Math.max(...weights.map(weight => String(weight).split('.')[1]?.length ?? 0));
     const scale = 10 ** decimalPlaces;
@@ -245,6 +272,7 @@ export class Crates {
 
     Crates.winner.set(0);
     let acc = 0;
+
     for (let k = 0; k < integerWeights.length - 1; k++) {
       acc += integerWeights[k];
       _.if(roll['>='](acc), () => Crates.winner.add(1));
@@ -261,11 +289,12 @@ export class Crates {
   }
 
   // ───────────────────────── Buttons ─────────────────────────
+
   private static crateButton(g: Gui, crate: Crate, slot: number) {
     const lines = [...crate.rewards].map(([r, v]) => {
-      const name = r instanceof Tool ? r.getDisplayName() : r.asRewardName;
-      return `§e┃ §8• §7${name} §8• §e${v.chance}%`;
+      return `§e┃ §8• §7${r.asRewardName} §8• §e${v.chance}%`;
     });
+
     const rewards = lines.length > 8
       ? [...lines.slice(0, 8), `§e┃ §8• §7... and ${lines.length - 8} more`]
       : lines;
@@ -295,11 +324,11 @@ export class Crates {
     return new Button(
       'tripwire_hook',
       slot,
-      `${crate.name} Crate Key §8• §6${crate.key.price} Pts`,
+      `${crate.name} Crate Key §8• §e${crate.key.price} Pts`,
       [
         '§e§l┃ Matching Crate Key',
         `§e┃ §7This key opens: §l${crate.name} Crate§7.`,
-        `§e┃ §7Price: §6${crate.key.price} Pts`,
+        `§e┃ §7Price: §e${crate.key.price} Pts`,
         '',
         '§eClick to buy!',
       ],
@@ -311,7 +340,7 @@ export class Crates {
     return new Button(
       crate.item,
       slot,
-      `§eOpen ${crate.name} Crate`,
+      `${crate.name} Crate §8• §e§lOPEN!`,
       [
         '§7Uses one matching crate key.',
         '',

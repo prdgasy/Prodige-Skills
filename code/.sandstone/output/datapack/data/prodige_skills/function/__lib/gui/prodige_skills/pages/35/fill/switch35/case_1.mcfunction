@@ -1,1 +1,0 @@
-execute if entity @p[tag=prodige_skills.title.owned.green_thumb] run function prodige_skills:__lib/gui/prodige_skills/pages/35/fill/switch35/case_1/if

@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§aSapling Cutter §8× §e$(macro_arg_6092)($(macro_arg_6091))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6091)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro40/execute_unless

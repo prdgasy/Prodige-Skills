@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Gather Oak Logs §8• §e256§6/§e256 §8• §a§lCOMPLETE($(macro_arg_4999))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4999)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro72/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b16 Iron Ingot §8× §e$(macro_arg_5439)($(macro_arg_5438))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5438)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro72/execute_unless

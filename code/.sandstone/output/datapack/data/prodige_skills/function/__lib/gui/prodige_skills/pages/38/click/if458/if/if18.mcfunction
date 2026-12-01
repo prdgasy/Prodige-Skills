@@ -1,3 +1,0 @@
-execute store result score @p prodige_skills.player.inventory.slots if slots entity @p inventory.*
-execute if score @p prodige_skills.reward.pending.tool_voidfall_pickaxe matches 1.. unless score @p prodige_skills.player.inventory.slots matches 36.. run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/if458/if/if18/loop
-execute if score @p prodige_skills.reward.pending.tool_voidfall_pickaxe matches 1.. run scoreboard players set anon_cnoL-r-9_8028 __sandstone 1

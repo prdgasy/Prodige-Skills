@@ -103,88 +103,6 @@ export class Navigation {
     }
   }
 
-  private static progress(g: Gui, p: Page) {
-    let slot = 11;
-    const argsStorage = `${Gui.ns}:main_skill_args`;
-    const rewardStorage = `${Gui.ns}:reward_display`;
-    const component = (text: string) =>
-      `{text:${JSON.stringify(text)},italic:false,color:"white"}`;
-
-    for (const skill of Object.values(Skill.skills)) {
-      const s = slot++;
-      const openProgress = () => {
-        Progress.index.set(skill.level["/"](18));
-        g.switch(Progress.getName(skill));
-      };
-
-      const set_data = MCFunction(`menu/main/skill/${skill.id}/set_data`, () => {
-        raw(`$data modify storage ${argsStorage} args.roman set from storage ${rewardStorage} $(skill).$(level).roman`);
-        raw(`data modify storage ${argsStorage} args.nextRoman set value ""`);
-        raw(`data modify storage ${argsStorage} args.rewardLore set value ""`);
-        raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.nextRoman set from storage ${rewardStorage} $(skill).$(nextLevel).roman`);
-        raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(skill).$(nextLevel).rewardLore`);
-      });
-
-      const render = MCFunction(`menu/main/skill/${skill.id}/render`, () => {
-        const description = Text.wrap(skill.description).map(component);
-        const baseLore = [
-          component(`§9${skill.name} $(level)`),
-          component(''),
-          ...description,
-          component(''),
-        ];
-        const maxLore = [
-          ...baseLore,
-          component('§f§lProgress:'),
-          component(' §8• §aMaximum level reached!'),
-          component(' §8• §7All skill milestones are complete.'),
-          component(''),
-          component('§eClick to view!'),
-        ].join(',');
-        const progressLore = [
-          ...baseLore,
-          component('§f§lProgress:'),
-          component(' §8• §7Target: §d$(skillName) $(nextRoman)'),
-          component(' §8• §7Progress: §e$(progress)%'),
-          component(' §8> $(bar) §e$(xp)§6/§e$(goal)'),
-          component(''),
-          component('§f§l$(skillName) $(nextRoman) Rewards:'),
-          '$(rewardLore)',
-          component(''),
-          component('§eClick to view!'),
-        ].join(',');
-
-        raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.${s} with ${skill.item}[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${maxLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
-        raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.${s} with ${skill.item}[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${progressLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
-      }, { onConflict: 'ignore' });
-
-      p.add({
-        fill: () => {
-          const args = Data('storage', argsStorage, 'args');
-          args.set({});
-          args.select('skill').set(skill.id);
-          args.select('skillName').set(skill.name);
-          args.select('level').set(skill.level);
-          args.select('nextLevel').set(skill.level['+'](1));
-
-          const progress = skill.xp["*"](100)["/"](skill.goal);
-          args.select('progress').set(progress.show());
-          args.select('bar').set(new Bar(progress.toScore()).toData());
-          args.select('xp').set(skill.xp.show());
-          args.select('goal').set(skill.goal);
-
-          functionCmd(set_data, 'with', args);
-          functionCmd(render, 'with', args);
-        },
-        click: () => {
-          p.emit(new Button(skill.item, s, undefined, undefined, openProgress, 1, ["!attribute_modifiers"]));
-        },
-      });
-    }
-
-  }
-
-
   public static render(g: Gui, p: Page, skill: Skill) {
     this.generateTabs(g, p, skill);
     p.emit(new Button(
@@ -199,9 +117,5 @@ export class Navigation {
       1,
       ['!attribute_modifiers']
     ));
-  }
-
-  public static addBottomMask(p: Page) {
-    p.add(() => Mask.bottom(p, 'gray_stained_glass_pane'));
   }
 }

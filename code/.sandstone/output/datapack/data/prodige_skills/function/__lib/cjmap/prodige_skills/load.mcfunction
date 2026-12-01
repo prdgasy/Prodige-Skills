@@ -31,9 +31,8 @@ data modify storage prodige_skills:prodigelib map.prodige_skills.crate_legendary
 data modify storage prodige_skills:prodigelib map.prodige_skills.crate_mythic_open set value 30d
 data modify storage prodige_skills:prodigelib map.prodige_skills.crate_mythic_rewards set value 31d
 data modify storage prodige_skills:prodigelib map.prodige_skills.crates set value 32d
-data modify storage prodige_skills:prodigelib map.prodige_skills.items set value 33d
-data modify storage prodige_skills:prodigelib map.prodige_skills.boosters set value 34d
-data modify storage prodige_skills:prodigelib map.prodige_skills.titles set value 35d
-data modify storage prodige_skills:prodigelib map.prodige_skills.preferences set value 36d
-data modify storage prodige_skills:prodigelib map.prodige_skills.tasks set value 37d
-data modify storage prodige_skills:prodigelib map.prodige_skills.vault set value 38d
+data modify storage prodige_skills:prodigelib map.prodige_skills.boosters set value 33d
+data modify storage prodige_skills:prodigelib map.prodige_skills.titles set value 34d
+data modify storage prodige_skills:prodigelib map.prodige_skills.preferences set value 35d
+data modify storage prodige_skills:prodigelib map.prodige_skills.tasks set value 36d
+data modify storage prodige_skills:prodigelib map.prodige_skills.vault set value 37d

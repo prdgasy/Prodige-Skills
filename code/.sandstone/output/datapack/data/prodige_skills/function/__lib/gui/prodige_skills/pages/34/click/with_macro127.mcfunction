@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §aWild Stalker($(macro_arg_3684))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3684)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro127/execute_unless

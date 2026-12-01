@@ -1,3 +1,3 @@
-execute if entity @p[tag=prodige_skills.misc.task.1.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if2/if/if/0_if/return_run
-# prodige_skills::tasks::click -> §9Mine Dirt §8• §e256§6/§e256 §8• §a§lCOMPLETE($(macro_arg_4761))
+# prodige_skills::vault::click -> §6§l§aCommon Crate Key §8× §e$(macro_arg_5229)($(macro_arg_5228))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if2/if/if/if
+scoreboard players set anon_cnoL-r-9_7215 __sandstone 1

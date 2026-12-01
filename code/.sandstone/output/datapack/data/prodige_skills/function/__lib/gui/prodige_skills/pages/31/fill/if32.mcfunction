@@ -1,2 +1,0 @@
-# prodige_skills::crate_mythic_rewards::fill -> §b64 Cooked Porkchop(13)
-item replace entity @s container.13 with cooked_porkchop[custom_name={text: "§b64 Cooked Porkchop", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.63%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Defeat Skeletons §8• §e$(macro_arg_4918)§6/§e10($(macro_arg_4917))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4917)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro49/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b64 Oak Logs §8× §e$(macro_arg_5370)($(macro_arg_5369))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5369)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro49/execute_unless

@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Gather Oak Logs §8• §e256§6/§e256 §8• §a§lCOMPLETE($(macro_arg_4599))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4599)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro72/execute_unless

@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> Foraging §6Master($(macro_arg_3508))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3508)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro83/execute_unless

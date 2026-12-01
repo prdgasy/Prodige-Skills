@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Chop Jungle Logs §8• §e$(macro_arg_4455)§6/§e24($(macro_arg_4454))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4454)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro31/execute_unless

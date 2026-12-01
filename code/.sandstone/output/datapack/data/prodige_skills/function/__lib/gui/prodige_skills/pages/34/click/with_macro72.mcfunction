@@ -1,0 +1,2 @@
+# prodige_skills::titles::click::macro -> §dElderwood($(macro_arg_3464))
+$execute unless data entity @s Items[{Slot:$(macro_arg_3464)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro72/execute_unless

@@ -1,3 +1,3 @@
-execute if entity @p[tag=prodige_skills.misc.task.41.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if42/if/if/0_if/return_run
-# prodige_skills::tasks::click -> §9Defeat Zombies Weekly §8• §e100§6/§e100 §8• §a§lCOMPLETE($(macro_arg_5041))
+# prodige_skills::vault::click -> §6§l§b32 Golden Carrots §8× §e$(macro_arg_5349)($(macro_arg_5348))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if42/if/if/if
+scoreboard players set anon_cnoL-r-9_7215 __sandstone 1

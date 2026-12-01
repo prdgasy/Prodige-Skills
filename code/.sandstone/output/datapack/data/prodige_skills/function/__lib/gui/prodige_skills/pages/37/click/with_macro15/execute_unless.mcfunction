@@ -1,3 +1,3 @@
-tellraw @p "§7[Prodige Skill] §8• §7This task is still in progress."
-execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound block.note_block.hat master @p ~ ~ ~ 1 1
+execute store result score @p prodige_skills.player.inventory.slots if slots entity @p inventory.*
+function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro15/execute_unless/if
 scoreboard players set anon_cnoL-r-9_39 __sandstone 1

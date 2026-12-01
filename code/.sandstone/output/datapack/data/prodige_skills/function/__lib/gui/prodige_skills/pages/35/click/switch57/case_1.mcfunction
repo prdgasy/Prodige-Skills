@@ -1,1 +1,0 @@
-execute if entity @p[tag=prodige_skills.title.owned.sand_strider] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/switch57/case_1/if

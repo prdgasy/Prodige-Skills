@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Hunt Endermen §8• §e$(macro_arg_5044)§6/§e32($(macro_arg_5043))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5043)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro85/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b16 Lapis Lazuli §8× §e$(macro_arg_5478)($(macro_arg_5477))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5477)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro85/execute_unless

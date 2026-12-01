@@ -3,7 +3,6 @@ import { Main } from '@src/menu/main';
 import { Shop } from '@src/menu/shop';
 import { Boosters } from '@src/menu/shop/boosters';
 import { Crates } from '@src/menu/shop/crates';
-import { Items } from '@src/menu/shop/items';
 import { Titles } from '@src/menu/shop/titles';
 import { Progress } from '@src/menu/skill/progress';
 import { Skill } from '@src/skill';
@@ -22,7 +21,7 @@ export class Menu {
     const M = new Gui('§5Prodige Skills', 'menu');
 
     const pages: (SkillPage | SubSkillPage)[] = [
-      Main, Progress, Actions, Achievements, Abilities, Shop, Crates, Items, Boosters, Titles, Preferences, Tasks, Vault
+      Main, Progress, Actions, Achievements, Abilities, Shop, Crates, Boosters, Titles, Preferences, Tasks, Vault
     ];
 
 

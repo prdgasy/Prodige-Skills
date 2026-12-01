@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Mine Obsidian §8• §e64§6/§e64 §8• §a§lCOMPLETE($(macro_arg_4985))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4985)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro68/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b4 Iron Ingot §8× §e$(macro_arg_5427)($(macro_arg_5426))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5426)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro68/execute_unless

@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Brush Suspicious Blocks §8• §e32§6/§e32 §8• §a§lCOMPLETE($(macro_arg_5076))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5076)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro94/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b16 Experience Bottles §8× §e$(macro_arg_5505)($(macro_arg_5504))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5504)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro94/execute_unless

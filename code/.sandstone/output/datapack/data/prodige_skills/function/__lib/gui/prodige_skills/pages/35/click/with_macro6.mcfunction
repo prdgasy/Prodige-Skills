@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §bDeep Delver$(macro_arg_3406)($(macro_arg_3405))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3405)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro6/execute_unless

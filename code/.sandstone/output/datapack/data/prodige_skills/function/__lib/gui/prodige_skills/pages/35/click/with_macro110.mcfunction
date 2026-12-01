@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §aOrchard Master$(macro_arg_3926)($(macro_arg_3925))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3925)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro110/execute_unless

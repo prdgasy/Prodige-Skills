@@ -8,7 +8,6 @@ scoreboard objectives add prodige_skills.task.weekly.timer dummy
 scoreboard objectives add prodige_skills.bossbar.id dummy
 scoreboard objectives add prodige_skills.bossbar.tick dummy
 scoreboard objectives add prodige_skills.prodigelib.float dummy
-scoreboard objectives add prodige_skills.menu.shop.items.index dummy
 scoreboard objectives add prodige_skills.menu.shop.crates.index dummy
 scoreboard objectives add prodige_skills.menu.shop.crates.winner dummy
 scoreboard objectives add prodige_skills.menu.shop.crates.center dummy
@@ -61,65 +60,6 @@ scoreboard objectives add prodige_skills.Excavating.ability.tier dummy
 scoreboard objectives add prodige_skills.Excavating.ability.buff dummy
 scoreboard objectives add prodige_skills.excavating.totalXp dummy
 scoreboard objectives add prodige_skills.excavating.totalPts dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_novice_pickaxe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_expert_sword dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_field_shovel dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_verdant_hatchet dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_gale_recurve dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_deepstone_drill dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_warden_edge dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_astral_cleaver dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_voidfall_pickaxe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_stonewake_pickaxe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_coppervein_pickaxe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_deepslate_prospector dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_redstone_extractor dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_diamond_seeker dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_nether_delver dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_obsidian_breaker dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_ancient_vein_pick dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_bedrock_borer dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_worldshaper_pickaxe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_sapling_cutter dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_bark_stripper dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_canopy_hatchet dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_wildwood_axe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_heartwood_chopper dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_crimson_timber_axe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_palegrove_cleaver dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_elderwood_hatchet dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_worldroot_axe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_evergreen_reaper dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_first_harvest_hoe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_fieldhand_hoe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_cropkeeper_hoe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_harvest_warden dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_golden_furrow dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_bountiful_planter dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_orchard_keeper dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_everbloom_hoe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_world_harvester dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_eternal_harvest_hoe dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_trailwatch_bow dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_pathfinder_crossbow dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_beasttracker_blade dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_wildstalker_bow dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_apex_crossbow dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_dragonfang_sword dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_dreadhunter_blade dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_ender_tracker_bow dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_wardenbreaker_sword dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_legend_of_the_hunt dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_groundbreaker_shovel dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_dune_walker_spade dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_clay_delver dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_gravel_prospector dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_soul_sand_spade dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_terracotta_breaker dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_ruin_prospector dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_strata_shaper dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_deep_digger dummy
-scoreboard objectives add prodige_skills.reward.pending.tool_earthshaper_spade dummy
 scoreboard objectives add prodige_skills.reward.pending.common_crate_key dummy
 scoreboard objectives add prodige_skills.reward.pending.rare_crate_key dummy
 scoreboard objectives add prodige_skills.reward.pending.epic_crate_key dummy
@@ -1348,16 +1288,15 @@ scoreboard players set anon_cnoL-r-9_36 __sandstone 0
 scoreboard players set anon_cnoL-r-9_37 __sandstone 0
 scoreboard players set anon_cnoL-r-9_38 __sandstone 0
 scoreboard players set anon_cnoL-r-9_39 __sandstone 0
-scoreboard players set anon_cnoL-r-9_40 __sandstone 0
+scoreboard players set 10 __sandstone 10
 scoreboard players set 60 __sandstone 60
 scoreboard players set 1440 __sandstone 1440
 scoreboard players set 24 __sandstone 24
-scoreboard players set 10 __sandstone 10
 scoreboard players set -1 __sandstone -1
 scoreboard players set 15 __sandstone 15
 scoreboard players set 100 __sandstone 100
 scoreboard players set 18 __sandstone 18
 scoreboard players set 25 __sandstone 25
 scoreboard players set 3 __sandstone 3
-scoreboard players set 6 __sandstone 6
+scoreboard players set 5 __sandstone 5
 scoreboard players set 13 __sandstone 13

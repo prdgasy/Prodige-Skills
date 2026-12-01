@@ -1,5 +1,6 @@
-execute if entity @p[tag=prodige_skills.misc.task.31.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/if32/if/if/0_if/return_run
-# prodige_skills::tasks::fill -> §9Clear Snow Blocks §8• §e40§6/§e40 §8• §a§lCOMPLETE($(macro_arg_4638))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4638 int 1 run scoreboard players get anon_cnoL-r-9_5973 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.tasks.macro_arg_4639 int 1 run scoreboard players get @p prodige_skills.task.progress.clear_snow_blocks
-return run function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro65 with storage prodige_skills:prodigelib gui.prodige_skills.tasks
+# prodige_skills::vault::fill -> §6§l§b32 Cooked Porkchop §8× §e$(macro_arg_4772)($(macro_arg_4771))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4771 int 1 run scoreboard players get anon_cnoL-r-9_6918 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4772 int 1 run scoreboard players get @p prodige_skills.reward.pending.32_cooked_porkchop
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_4773 int 1 run scoreboard players get @p prodige_skills.reward.pending.32_cooked_porkchop
+function prodige_skills:__lib/gui/prodige_skills/pages/37/fill/with_macro32 with storage prodige_skills:prodigelib gui.prodige_skills.vault
+scoreboard players set anon_cnoL-r-9_6853 __sandstone 1

@@ -1,7 +1,7 @@
-scoreboard players add @p prodige_skills.reward.pending.32_golden_carrots 1
-scoreboard players add @p prodige_skills.reward.pending.64_arrows 1
-scoreboard players add @p prodige_skills.player.pts 500
-scoreboard players add @p prodige_skills.reward.pending.8_oak_logs 1
+scoreboard players add @p prodige_skills.reward.pending.32_obsidian 1
+scoreboard players add @p prodige_skills.reward.pending.64_coal 1
+scoreboard players add @p prodige_skills.player.pts 100
+scoreboard players add @p prodige_skills.reward.pending.8_cooked_beef 1
 scoreboard players add @p prodige_skills.reward.pending.x2_xp_booster_15m 1
 scoreboard players add @p prodige_skills.farming.achievement 1
 scoreboard players reset @p prodige_skills.farming.achievement.nether_cultivator

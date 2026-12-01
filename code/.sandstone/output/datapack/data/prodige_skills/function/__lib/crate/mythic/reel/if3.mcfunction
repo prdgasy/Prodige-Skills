@@ -1,18 +1,18 @@
 # prodige_skills::crate_mythic_open::fill -> §b8 Netherite Scrap(9)
-item replace entity @s container.9 with netherite_scrap[custom_name={text: "§b8 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eChance: §70.11%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.9 with netherite_scrap[custom_name={text: "§b8 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eChance: §70.22%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_open::fill -> §b8 Enchanted Golden Apple(10)
-item replace entity @s container.10 with enchanted_golden_apple[custom_name={text: "§b8 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eChance: §70.06%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.10 with enchanted_golden_apple[custom_name={text: "§b8 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eChance: §70.11%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_open::fill -> §e2000 Pts(11)
-item replace entity @s container.11 with gold_ingot[custom_name={text: "§e2000 Pts", italic: false, color: "white"},lore=[{text: "§eChance: §711.42%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §31393 Xp in a random Skill(12)
-item replace entity @s container.12 with experience_bottle[custom_name={text: "§31393 Xp in a random Skill", italic: false, color: "white"},lore=[{text: "§eChance: §711.42%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.11 with gold_nugget[custom_name={text: "§e2000 Pts", italic: false, color: "white"},lore=[{text: "§eChance: §722.2%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_open::fill -> §31182 Xp in a random Skill(12)
+item replace entity @s container.12 with experience_bottle[custom_name={text: "§31182 Xp in a random Skill", italic: false, color: "white"},lore=[{text: "§eChance: §722.2%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_open::fill -> §bx4 Xp Booster §8(60m)(13)
-item replace entity @s container.13 with experience_bottle[custom_name={text: "§bx4 Xp Booster §8(60m)", italic: false, color: "white"},lore=[{text: "§eChance: §75.71%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.13 with experience_bottle[custom_name={text: "§bx4 Xp Booster §8(60m)", italic: false, color: "white"},lore=[{text: "§eChance: §711.1%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1
 # prodige_skills::crate_mythic_open::fill -> §6x4 Pts Booster §8(60m)(14)
-item replace entity @s container.14 with gold_ingot[custom_name={text: "§6x4 Pts Booster §8(60m)", italic: false, color: "white"},lore=[{text: "§eChance: §75.71%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §6§lLegendary Crate Key(15)
-item replace entity @s container.15 with tripwire_hook[custom_name={text: "§6§lLegendary Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §75.71%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §c§lMythic Crate Key(16)
-item replace entity @s container.16 with tripwire_hook[custom_name={text: "§c§lMythic Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §72.86%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §a§l§6Astral Cleaver(17)
-item replace entity @s container.17 with netherite_axe[custom_name={text: "§a§l§6Astral Cleaver", italic: false, color: "white"},lore=[{text: "§9Prodige Skills", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§7Star-metal blade of crushing force.", italic: false, color: "white"},{text: "§7Nearly unbreakable though it swings", italic: false, color: "white"},{text: "§7at a moderate pace.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§d§l┃ Stats", italic: false, color: "white"},{text: "§d┃ §8• §fDamage: §e★★★★★§f", italic: false, color: "white"},{text: "§d┃ §8• §fDurability: §e★★★★★§f", italic: false, color: "white"},{text: "§d┃ §8• §fAttack Speed: §e★★★§f☆☆", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§6§lLEGENDARY", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eChance: §75.71%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.14 with gold_ingot[custom_name={text: "§6x4 Pts Booster §8(60m)", italic: false, color: "white"},lore=[{text: "§eChance: §711.1%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_open::fill -> §6Legendary Crate Key(15)
+item replace entity @s container.15 with tripwire_hook[custom_name={text: "§6Legendary Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §711.1%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_open::fill -> §cMythic Crate Key(16)
+item replace entity @s container.16 with tripwire_hook[custom_name={text: "§cMythic Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §75.55%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_open::fill -> §b64 Cooked Beef(17)
+item replace entity @s container.17 with cooked_beef[custom_name={text: "§b64 Cooked Beef", italic: false, color: "white"},lore=[{text: "§eChance: §71.66%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

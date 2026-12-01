@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Excavate Sand Weekly §8• §e$(macro_arg_5058)§6/§e512($(macro_arg_5057))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5057)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro89/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§b64 Lapis Lazuli §8× §e$(macro_arg_5490)($(macro_arg_5489))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5489)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro89/execute_unless

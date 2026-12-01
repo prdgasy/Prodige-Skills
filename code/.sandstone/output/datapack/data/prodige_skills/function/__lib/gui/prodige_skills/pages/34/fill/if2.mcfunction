@@ -1,3 +1,2 @@
-execute store result storage __sandstone:variable anon_cnoL-r-9_1427.env_0 int 1 run scoreboard players get @p prodige_skills.misc.booster.Pts.multiplier
-execute store result storage __sandstone:variable anon_cnoL-r-9_1427.env_1 int 1 run scoreboard players get @p prodige_skills.misc.booster.Pts.timer
-function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/__with_macro2 with storage __sandstone:variable anon_cnoL-r-9_1427
+# prodige_skills::titles::fill -> §cNo Titles Here(13)
+item replace entity @s container.13 with barrier[custom_name={text: "§cNo Titles Here", italic: false, color: "white"},lore=[{text: "", italic: false, color: "white"},{text: "§7There are no titles on", italic: false, color: "white"},{text: "§7this page.", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

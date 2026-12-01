@@ -1,2 +1,0 @@
-# prodige_skills::vault::click::macro -> §a§l§dPalegrove Cleaver §8× §e$(macro_arg_6128)($(macro_arg_6127))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6127)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/38/click/with_macro52/execute_unless

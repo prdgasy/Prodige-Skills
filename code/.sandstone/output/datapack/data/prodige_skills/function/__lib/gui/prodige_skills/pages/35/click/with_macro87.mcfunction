@@ -1,2 +1,0 @@
-# prodige_skills::titles::click::macro -> §aField Hand$(macro_arg_3811)($(macro_arg_3810))
-$execute unless data entity @s Items[{Slot:$(macro_arg_3810)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/35/click/with_macro87/execute_unless

@@ -1,2 +1,2 @@
 # prodige_skills::crate_mythic_rewards::fill -> §e2000 Pts(0)
-item replace entity @s container.0 with gold_ingot[custom_name={text: "§e2000 Pts", italic: false, color: "white"},lore=[{text: "§eReward chance: §711.42%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.0 with gold_nugget[custom_name={text: "§e2000 Pts", italic: false, color: "white"},lore=[{text: "§eReward chance: §722.2%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
