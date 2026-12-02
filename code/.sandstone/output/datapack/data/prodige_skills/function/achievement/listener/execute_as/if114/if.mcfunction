@@ -1,8 +1,8 @@
-scoreboard players add @p prodige_skills.reward.pending.80_redstone 1
-scoreboard players add @p prodige_skills.reward.pending.40_golden_carrots 1
-scoreboard players add @p prodige_skills.player.pts 500
-scoreboard players add @p prodige_skills.reward.pending.8_bread 1
-scoreboard players add @p prodige_skills.reward.pending.8_coal 1
+scoreboard players add @p prodige_skills.reward.pending.40_emerald 1
+scoreboard players add @p prodige_skills.reward.pending.40_iron_ingot 1
+scoreboard players add @p prodige_skills.player.pts 100
+scoreboard players add @p prodige_skills.reward.pending.4_obsidian 1
+scoreboard players add @p prodige_skills.reward.pending.1_golden_apple 1
 scoreboard players add @p prodige_skills.reward.pending.x2_xp_booster_15m 1
 scoreboard players add @p prodige_skills.hunting.achievement 1
 scoreboard players reset @p prodige_skills.hunting.achievement.hunt_skeleton_1

@@ -1,4 +1,4 @@
-scoreboard players add @p prodige_skills.player.pts 200
-scoreboard players add @p prodige_skills.reward.pending.8_experience_bottles 1
-scoreboard players add @p prodige_skills.reward.pending.8_redstone 1
-scoreboard players add @p prodige_skills.reward.pending.x2_xp_booster_15m 1
+scoreboard players add @p prodige_skills.player.pts 100
+scoreboard players add @p prodige_skills.reward.pending.8_oak_logs 1
+scoreboard players add @p prodige_skills.reward.pending.4_emerald 1
+scoreboard players add @p prodige_skills.reward.pending.common_crate_key 1

@@ -42,7 +42,7 @@ function createResourceReward(name: string, item: Item, count: number): Reward {
   const displayName = `${count} ${name}`;
 
   return new Reward(
-    `§f${displayName}`,
+    `§d${displayName}`,
     undefined,
     () => give('@p', item, count),
     {
@@ -105,9 +105,9 @@ export function loadResourceRewards(filePath: string): ResourceRewardData {
 
 // Définit les récompenses utilisées par les niveaux et les achievements.
 export function setDefaultRewards(resources: ResourceRewardData): void {
-  const createRewards = (tier: ResourceTier) => () => {
+  const createRewards = (tier: Exclude<ResourceTier, 'mythic'>) => () => {
     const config = rewardTiers[tier];
-    const crate = Crate.crates[config.crate];
+    const crate = Crate.crates[config.crate as keyof typeof Crate.crates];
     if (!crate) {
       throw new Error(
         `Reward tier "${tier}" references unknown crate "${config.crate}". Known crates: ${Object.keys(Crate.crates).join(", ")}.`

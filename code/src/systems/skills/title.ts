@@ -99,7 +99,7 @@ export class Title extends Reward {
     MCFunction('title/setup_teams', () => {
       for (const title of Title.allTitles) {
         team.add(title.team);
-        team.modify(title.team, 'prefix', `§8[${title.rawName}§8] > §r`);
+        team.modify(title.team, 'prefix', `§8[${title.rawName}§8] §r`);
       }
     }, { runOnLoad: true });
   }

@@ -1,19 +1,23 @@
 export class Text {
-	public static wrap(input: string, debut = '§7', wordsPerLine = 5) {
-		const words = input.split(' ');
+	public static wrap(input: string, debut = '§7', maxCharsPerLine = 40) {
+		const words = input.trim().split(/\s+/).filter(Boolean);
 		const result: string[] = [];
-		let currentLine: string[] = [];
+		let currentLine = '';
+		const visibleLength = (text: string) => Array.from(text.replace(/§./g, '')).length;
+		const prefixLength = visibleLength(debut);
 
-		words.forEach(word => {
-			currentLine.push(word);
-			if (currentLine.length == wordsPerLine) {
-				result.push(debut + currentLine.join(' '));
-				currentLine = [];
+		for (const word of words) {
+			const nextLine = currentLine ? `${currentLine} ${word}` : word;
+			if (currentLine && prefixLength + visibleLength(nextLine) > maxCharsPerLine) {
+				result.push(debut + currentLine);
+				currentLine = word;
+			} else {
+				currentLine = nextLine;
 			}
-		});
+		}
 
-		if (currentLine.length > 0) {
-			result.push(debut + currentLine.join(' '));
+		if (currentLine) {
+			result.push(debut + currentLine);
 		}
 
 		return result;
