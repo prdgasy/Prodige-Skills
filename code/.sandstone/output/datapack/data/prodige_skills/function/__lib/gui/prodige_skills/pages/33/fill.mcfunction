@@ -66,15 +66,15 @@ item replace entity @s container.15 with gold_ingot[custom_name={text: "§6§l3x
 item replace entity @s container.12 with experience_bottle[custom_name={text: "§b§l4x Xp Booster", italic: false, color: "white"},lore=[{text: "§b§l┃ Xp Boost", italic: false, color: "white"},{text: "§b┃ §7Earn 4 times more skill", italic: false, color: "white"},{text: "§b┃ §7XP from your actions.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§8• §7Duration: §d60 minutes", italic: false, color: "white"},{text: "§8• §7Price: §62000 Points", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to purchase!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::boosters::fill -> §6§l4x Pts Booster(16)
 item replace entity @s container.16 with gold_ingot[custom_name={text: "§6§l4x Pts Booster", italic: false, color: "white"},lore=[{text: "§6§l┃ Pts Boost", italic: false, color: "white"},{text: "§6┃ §7Earn 4 times more skill", italic: false, color: "white"},{text: "§6┃ §7points from your actions.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§8• §7Duration: §d60 minutes", italic: false, color: "white"},{text: "§8• §7Price: §62000 Points", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to purchase!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1902 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1766 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1904 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_1768 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/if2
-# prodige_skills::boosters::fill -> §aShop §8• §e$(macro_arg_3548) Pts(19)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.boosters.macro_arg_3548 int 1 run scoreboard players get @p prodige_skills.player.pts
-data modify storage prodige_skills:prodigelib gui.prodige_skills.boosters.macro_arg_3549 set from storage __sandstone:variable anon_cnoL-r-9_1902
-data modify storage prodige_skills:prodigelib gui.prodige_skills.boosters.macro_arg_3550 set from storage __sandstone:variable anon_cnoL-r-9_1904
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.boosters.macro_arg_3551 int 1 run scoreboard players get @p prodige_skills.player.pts
+# prodige_skills::boosters::fill -> §aShop §8• §e$(macro_arg_3272) Pts(19)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.boosters.macro_arg_3272 int 1 run scoreboard players get @p prodige_skills.player.pts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.boosters.macro_arg_3273 set from storage __sandstone:variable anon_cnoL-r-9_1766
+data modify storage prodige_skills:prodigelib gui.prodige_skills.boosters.macro_arg_3274 set from storage __sandstone:variable anon_cnoL-r-9_1768
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.boosters.macro_arg_3275 int 1 run scoreboard players get @p prodige_skills.player.pts
 function prodige_skills:__lib/gui/prodige_skills/pages/33/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.boosters
 # prodige_skills::boosters::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

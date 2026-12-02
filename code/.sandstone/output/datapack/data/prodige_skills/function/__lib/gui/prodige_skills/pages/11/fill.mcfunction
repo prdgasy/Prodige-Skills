@@ -76,30 +76,30 @@ execute if score @s prodige_skills.menu.achievements.index matches 1 run functio
 execute if score @s prodige_skills.menu.achievements.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/if22
 execute if score @s prodige_skills.menu.achievements.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/if23
 execute if score @s prodige_skills.menu.achievements.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/if24
-execute store result storage __sandstone:variable anon_cnoL-r-9_1382.param_0 int 1 run scoreboard players get @p prodige_skills.mining.level
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1382
+execute store result storage __sandstone:variable anon_cnoL-r-9_1254.param_0 int 1 run scoreboard players get @p prodige_skills.mining.level
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1254
 data modify storage prodige_skills:prodigelib RomanNumbers.out_20 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_5793 __sandstone = @p prodige_skills.mining.totalXp
+scoreboard players operation anon_cnoL-r-9_5226 __sandstone = @p prodige_skills.mining.totalXp
 function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/if25
-scoreboard players operation anon_cnoL-r-9_5794 __sandstone = anon_cnoL-r-9_5793 __sandstone
-scoreboard players operation anon_cnoL-r-9_5794 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_5794 __sandstone
-scoreboard players operation anon_cnoL-r-9_5795 __sandstone = anon_cnoL-r-9_5793 __sandstone
-scoreboard players operation anon_cnoL-r-9_5795 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_5795 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_1383.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_1383.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_1383.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1383
+scoreboard players operation anon_cnoL-r-9_5227 __sandstone = anon_cnoL-r-9_5226 __sandstone
+scoreboard players operation anon_cnoL-r-9_5227 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_5227 __sandstone
+scoreboard players operation anon_cnoL-r-9_5228 __sandstone = anon_cnoL-r-9_5226 __sandstone
+scoreboard players operation anon_cnoL-r-9_5228 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_5228 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_1255.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_1255.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_1255.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1255
 data modify storage prodige_skills:prodigelib Float.mining.totalXp.out set from storage prodige_skills:prodigelib Float.temp
 # prodige_skills::achievementsmining::fill -> §aProgress(21)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2622 set from storage prodige_skills:prodigelib RomanNumbers.out_20
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2366 set from storage prodige_skills:prodigelib RomanNumbers.out_20
 function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro49 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining
 # prodige_skills::achievementsmining::fill -> §bAbility(22)
 item replace entity @s container.22 with ender_eye[custom_name={text: "§bAbility", italic: false, color: "white"},lore=[{text: "§b§l┃ Skill Ability", italic: false, color: "white"},{text: "§b┃ §7Discover the unique passive ability", italic: false, color: "white"},{text: "§b┃ §7for Mining.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§b§l┃ Tier Progression", italic: false, color: "white"},{text: "§b┃ §8• §7Unlock the ability at skill level §e10§7.", italic: false, color: "white"},{text: "§b┃ §8• §7Upgrade it every §e10 skill levels§7.", italic: false, color: "white"},{text: "§b┃ §8• §7Reach up to §cTier X §7at level §e100§7.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§b§l┃ Perks", italic: false, color: "white"},{text: "§b┃ §7Review the current effect and next tier bonus.", italic: false, color: "white"},{text: "§b┃ §7Check level and point requirements to upgrade.", italic: false, color: "white"},{text: "§b┃ §7Toggle the ability perk on or off on its page.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::achievementsmining::fill -> §6Actions(23)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2623 set from storage prodige_skills:prodigelib Float.mining.totalXp.out
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2624 int 1 run scoreboard players get @p prodige_skills.mining.totalPts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2367 set from storage prodige_skills:prodigelib Float.mining.totalXp.out
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2368 int 1 run scoreboard players get @p prodige_skills.mining.totalPts
 function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro50 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining
 # prodige_skills::achievementsmining::fill -> §dAchievements(24)
 item replace entity @s container.24 with diamond[custom_name={text: "§dAchievements", italic: false, color: "white"},lore=[{text: "§d§l┃ Milestones", italic: false, color: "white"},{text: "§d┃ §7Track milestones earned while mastering", italic: false, color: "white"},{text: "§d┃ §7Mining.", italic: false, color: "white"},{text: "§d┃ §7See each requirement and its current status.", italic: false, color: "white"},{text: "§d┃ §7Locked milestones become available in order.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
@@ -107,17 +107,17 @@ item replace entity @s container.24 with diamond[custom_name={text: "§dAchievem
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::achievementsmining::fill -> §dMining(20)
 item replace entity @s container.20 with diamond_pickaxe[custom_name={text: "§dMining", italic: false, color: "white"},lore=[{text: "§7Mine stone, deepslate, ores, and", italic: false, color: "white"},{text: "§7ancient debris to master the", italic: false, color: "white"},{text: "§7depths.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1384 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1385 set value '§ePrevious'
+data modify storage __sandstone:variable anon_cnoL-r-9_1256 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1257 set value '§ePrevious'
 execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/if26
-# prodige_skills::achievementsmining::fill -> $(macro_arg_2626)(25)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2625 set from storage __sandstone:variable anon_cnoL-r-9_1384
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2626 set from storage __sandstone:variable anon_cnoL-r-9_1385
+# prodige_skills::achievementsmining::fill -> $(macro_arg_2370)(25)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2369 set from storage __sandstone:variable anon_cnoL-r-9_1256
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2370 set from storage __sandstone:variable anon_cnoL-r-9_1257
 function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro51 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining
-data modify storage __sandstone:variable anon_cnoL-r-9_1386 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1387 set value '§eNext'
+data modify storage __sandstone:variable anon_cnoL-r-9_1258 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_1259 set value '§eNext'
 execute if score @s prodige_skills.menu.achievements.index matches 1 run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/if27
-# prodige_skills::achievementsmining::fill -> $(macro_arg_2628)(26)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2627 set from storage __sandstone:variable anon_cnoL-r-9_1386
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2628 set from storage __sandstone:variable anon_cnoL-r-9_1387
+# prodige_skills::achievementsmining::fill -> $(macro_arg_2372)(26)
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2371 set from storage __sandstone:variable anon_cnoL-r-9_1258
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2372 set from storage __sandstone:variable anon_cnoL-r-9_1259
 function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro52 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

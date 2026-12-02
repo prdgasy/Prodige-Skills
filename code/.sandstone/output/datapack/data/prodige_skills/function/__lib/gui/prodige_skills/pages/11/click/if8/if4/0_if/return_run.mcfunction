@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §aIron Age I §8• §a$(macro_arg_2668)§2/§a50(7)
+# prodige_skills::achievementsmining::click -> §aIron Age I §8• §a$(macro_arg_2412)§2/§a50(7)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:7b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if8/if4/0_if/return_run/if/if

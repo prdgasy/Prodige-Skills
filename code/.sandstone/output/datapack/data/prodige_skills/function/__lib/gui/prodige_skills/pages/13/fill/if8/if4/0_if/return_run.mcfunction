@@ -1,3 +1,3 @@
-# prodige_skills::achievementsfarming::fill -> §aMelon Merchant §8• §a$(macro_arg_3049)§2/§a250(7)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_3049 int 1 run scoreboard players get @p prodige_skills.farming.achievement.melon_merchant
+# prodige_skills::achievementsfarming::fill -> §aBerry Picker §8• §a$(macro_arg_2793)§2/§a500(7)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_2793 int 1 run scoreboard players get @p prodige_skills.farming.achievement.farm_berries
 return run function prodige_skills:__lib/gui/prodige_skills/pages/13/fill/with_macro15 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming

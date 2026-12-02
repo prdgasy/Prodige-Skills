@@ -1,0 +1,35 @@
+scoreboard players operation anon_cnoL-r-9_7592 __sandstone = @p prodige_skills.task.progress.deep_dark_warning
+scoreboard players operation anon_cnoL-r-9_7592 __sandstone *= 10 __sandstone
+scoreboard players operation var_1252 prodige_skills.prodigelib.float = anon_cnoL-r-9_7592 __sandstone
+scoreboard players set anon_cnoL-r-9_7593 __sandstone 1000
+scoreboard players operation var_1252 prodige_skills.prodigelib.float *= anon_cnoL-r-9_7593 __sandstone
+scoreboard players operation var_1252 prodige_skills.prodigelib.float /= 10 __sandstone
+scoreboard players set anon_cnoL-r-9_7594 __sandstone 10
+scoreboard players operation var_1252 prodige_skills.prodigelib.float *= 10 __sandstone
+scoreboard players operation var_1252 prodige_skills.prodigelib.float /= anon_cnoL-r-9_7594 __sandstone
+scoreboard players operation anon_cnoL-r-9_7595 __sandstone = var_1252 prodige_skills.prodigelib.float
+scoreboard players operation anon_cnoL-r-9_7595 __sandstone /= 10 __sandstone
+scoreboard players operation anon_cnoL-r-9_7596 __sandstone = anon_cnoL-r-9_7595 __sandstone
+scoreboard players operation anon_cnoL-r-9_7596 __sandstone *= 10 __sandstone
+scoreboard players operation anon_cnoL-r-9_7597 __sandstone = anon_cnoL-r-9_7596 __sandstone
+scoreboard players operation anon_cnoL-r-9_7597 __sandstone /= 100 __sandstone
+execute if score anon_cnoL-r-9_7597 __sandstone matches ..-1 run scoreboard players set anon_cnoL-r-9_7597 __sandstone 0
+execute if score anon_cnoL-r-9_7597 __sandstone matches 11.. run scoreboard players set anon_cnoL-r-9_7597 __sandstone 10
+execute store result storage __sandstone:variable anon_cnoL-r-9_3084.env_0 int 1 run scoreboard players get anon_cnoL-r-9_7597 __sandstone
+function prodige_skills:__lib/bar/get/10 with storage __sandstone:variable anon_cnoL-r-9_3084
+data modify storage prodige_skills:prodigelib bar.out_187 set from storage prodige_skills:prodigelib bar.temp
+scoreboard players operation anon_cnoL-r-9_7598 __sandstone = var_1252 prodige_skills.prodigelib.float
+function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if/if13/if/0_if/return_run/if3
+scoreboard players operation anon_cnoL-r-9_7599 __sandstone = anon_cnoL-r-9_7598 __sandstone
+scoreboard players operation anon_cnoL-r-9_7599 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_7599 __sandstone
+scoreboard players operation anon_cnoL-r-9_7600 __sandstone = anon_cnoL-r-9_7598 __sandstone
+scoreboard players operation anon_cnoL-r-9_7600 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_7600 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_3085.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_3085.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_3085.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3085
+data modify storage prodige_skills:prodigelib Float.var_1252.out set from storage prodige_skills:prodigelib Float.temp
+# prodige_skills::tasks::click -> §9Deep Dark Warning §8• §e$(macro_arg_5120)§6/§e1($(macro_arg_5119))
+execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if/if13/if/0_if/return_run/if4

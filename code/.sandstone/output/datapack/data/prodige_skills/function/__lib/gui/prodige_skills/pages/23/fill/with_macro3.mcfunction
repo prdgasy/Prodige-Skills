@@ -1,2 +1,2 @@
-# prodige_skills::crate_common_rewards::fill::macro -> $(macro_arg_3467)(26)
-$item replace entity @s container.26 with $(macro_arg_3466)[custom_name={text: "$(macro_arg_3467)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_common_rewards::fill::macro -> $(macro_arg_3191)(26)
+$item replace entity @s container.26 with $(macro_arg_3190)[custom_name={text: "$(macro_arg_3191)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

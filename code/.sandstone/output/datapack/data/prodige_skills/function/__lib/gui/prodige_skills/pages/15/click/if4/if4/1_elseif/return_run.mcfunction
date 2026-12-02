@@ -1,2 +1,2 @@
-# prodige_skills::achievementsexcavating::click -> §eClay Collector §8• §e$(macro_arg_3310)§6/§e250(3)
+# prodige_skills::achievementsexcavating::click -> §eClay Collector §8• §e$(macro_arg_3034)§6/§e250(3)
 execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:3b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if4/if4/1_elseif/return_run/if/if

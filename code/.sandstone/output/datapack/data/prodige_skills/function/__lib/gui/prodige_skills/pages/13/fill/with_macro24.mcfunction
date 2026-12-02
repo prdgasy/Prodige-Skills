@@ -1,2 +1,0 @@
-# prodige_skills::achievementsfarming::fill::macro -> $(macro_arg_3066)(26)
-$item replace entity @s container.26 with $(macro_arg_3065)[custom_name={text: "$(macro_arg_3066)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

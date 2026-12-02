@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §8Strata Seeker($(macro_arg_5094))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5094)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro178/execute_unless
+# prodige_skills::titles::click::macro -> §8Strata Seeker($(macro_arg_4818))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4818)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro178/execute_unless

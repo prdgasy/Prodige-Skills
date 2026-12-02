@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::fill::macro -> $(macro_arg_2880)(25)
-$item replace entity @s container.25 with $(macro_arg_2879)[custom_name={text: "$(macro_arg_2880)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::achievementsforaging::fill::macro -> $(macro_arg_2624)(25)
+$item replace entity @s container.25 with $(macro_arg_2623)[custom_name={text: "$(macro_arg_2624)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

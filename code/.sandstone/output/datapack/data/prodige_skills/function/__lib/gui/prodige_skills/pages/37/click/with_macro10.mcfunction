@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§cMythic Crate Key §8× §e$(macro_arg_6006)($(macro_arg_6005))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6005)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro10/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§cMythic Crate Key §8× §e$(macro_arg_5828)($(macro_arg_5827))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5827)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro10/execute_unless

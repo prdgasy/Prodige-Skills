@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §dVein Sovereign($(macro_arg_4482))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4482)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro25/execute_unless
+# prodige_skills::titles::click::macro -> §dVein Sovereign($(macro_arg_4206))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4206)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro25/execute_unless

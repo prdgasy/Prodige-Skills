@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §6x4 Pts Booster §8(120m)§e!"
-give @p warped_fungus_on_a_stick[minecraft:custom_name='§6x4 Pts Booster §8(120m)',minecraft:lore=['§9Prodige Skills','','§74x Pts multiplier','§7Duration: 120 minutes','','§eClick to activate!'],minecraft:item_model='gold_ingot',minecraft:custom_data={prodige_skills:{booster:'pts_4_120'}}]
+scoreboard players add @p prodige_skills.reward.pending.x4_pts_booster_120m 1

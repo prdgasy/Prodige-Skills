@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aNether Miner II §8• §a$(macro_arg_2591)§2/§a25(17)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2591 int 1 run scoreboard players get @p prodige_skills.mining.achievement.nether_miner_ii
+# prodige_skills::achievementsmining::fill -> §aNether Miner II §8• §a$(macro_arg_2335)§2/§a25(17)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2335 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_debris_2
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro35 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

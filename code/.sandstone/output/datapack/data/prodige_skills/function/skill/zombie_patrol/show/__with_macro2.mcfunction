@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.zombie_patrol.$(env_0)

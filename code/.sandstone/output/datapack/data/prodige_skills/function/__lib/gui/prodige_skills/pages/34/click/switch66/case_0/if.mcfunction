@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_7949 __sandstone = anon_cnoL-r-9_7562 __sandstone
-scoreboard players operation anon_cnoL-r-9_7949 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_3115 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_3116 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.dune_walker] run data modify storage __sandstone:variable anon_cnoL-r-9_3115 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_dune_walker] run data modify storage __sandstone:variable anon_cnoL-r-9_3116 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_3117 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.dune_walker] run data modify storage __sandstone:variable anon_cnoL-r-9_3117 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_dune_walker] run data modify storage __sandstone:variable anon_cnoL-r-9_3117 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §eDune Walker($(macro_arg_5154))
+scoreboard players operation anon_cnoL-r-9_7346 __sandstone = anon_cnoL-r-9_6959 __sandstone
+scoreboard players operation anon_cnoL-r-9_7346 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2979 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2980 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.dune_walker] run data modify storage __sandstone:variable anon_cnoL-r-9_2979 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_dune_walker] run data modify storage __sandstone:variable anon_cnoL-r-9_2980 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2981 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.dune_walker] run data modify storage __sandstone:variable anon_cnoL-r-9_2981 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_dune_walker] run data modify storage __sandstone:variable anon_cnoL-r-9_2981 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §eDune Walker($(macro_arg_4878))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch66/case_0/if/if5
-scoreboard players add anon_cnoL-r-9_7563 __sandstone 1
+scoreboard players add anon_cnoL-r-9_6960 __sandstone 1

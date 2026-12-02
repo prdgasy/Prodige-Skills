@@ -22,8 +22,8 @@ export default {
     { name: "§bDiamond Crown", description: "A title for a miner whose fortune shines like diamond.", icon: "diamond_block", price: 75000 },
   ],
   ability: {
-    name: "Ore Rush",
-    description: "Chance to gain Haste I for 8 seconds while mining.",
-    trigger: () => effect.give("@s", "minecraft:haste", 8, 0, true),
+    name: "Miner’s Focus",
+    description: "When you mine a valid block and the ability’s chance succeeds, automatically gain Haste II for 2 minutes (2400 ticks).",
+    trigger: () => effect.give("@s", "minecraft:haste", 120, 1, true),
   },
 } satisfies SkillDefinition;

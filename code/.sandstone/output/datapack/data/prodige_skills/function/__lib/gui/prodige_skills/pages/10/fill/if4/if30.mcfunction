@@ -1,2 +1,0 @@
-execute if score anon_cnoL-r-9_4911 __sandstone matches ..-1 run return run function prodige_skills:__lib/gui/prodige_skills/pages/10/fill/if4/if30/0_if/return_run
-data modify storage prodige_skills:prodigelib Float.sign set value ''

@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Mine Ancient Debris §8• §e$(macro_arg_5298)§6/§e5($(macro_arg_5297))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5297)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro11/execute_unless
+# prodige_skills::tasks::click::macro -> §9Diamond Recovery §8• §e$(macro_arg_5071)§6/§e25($(macro_arg_5070))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5070)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro11/execute_unless

@@ -1,3 +1,3 @@
-# prodige_skills::achievementsforaging::fill -> §aPale Forest Keeper §8• §a$(macro_arg_2855)§2/§a1000(1)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2855 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.pale_forest_keeper
+# prodige_skills::achievementsforaging::fill -> §aPale Forest Keeper §8• §a$(macro_arg_2599)§2/§a1000(1)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2599 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_pale_oak_2
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro39 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

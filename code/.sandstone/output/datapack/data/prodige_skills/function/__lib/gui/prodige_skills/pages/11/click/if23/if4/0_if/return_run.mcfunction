@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §aNether Gold Rush §8• §a$(macro_arg_2743)§2/§a250(4)
+# prodige_skills::achievementsmining::click -> §aNether Gold Rush §8• §a$(macro_arg_2487)§2/§a250(4)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:4b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if23/if4/0_if/return_run/if/if

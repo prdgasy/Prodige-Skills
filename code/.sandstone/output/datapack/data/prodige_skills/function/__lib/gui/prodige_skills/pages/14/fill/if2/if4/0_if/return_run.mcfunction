@@ -1,3 +1,3 @@
-# prodige_skills::achievementshunting::fill -> §aBone Collector §8• §a$(macro_arg_3133)§2/§a100(1)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_3133 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.bone_collector
+# prodige_skills::achievementshunting::fill -> §aBone Collector §8• §a$(macro_arg_2857)§2/§a100(1)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2857 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_skeleton_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

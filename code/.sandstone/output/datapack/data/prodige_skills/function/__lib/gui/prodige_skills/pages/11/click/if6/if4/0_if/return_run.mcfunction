@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §aFuel Finder I §8• §a$(macro_arg_2658)§2/§a100(5)
+# prodige_skills::achievementsmining::click -> §aFuel Finder I §8• §a$(macro_arg_2402)§2/§a100(5)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:5b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if6/if4/0_if/return_run/if/if

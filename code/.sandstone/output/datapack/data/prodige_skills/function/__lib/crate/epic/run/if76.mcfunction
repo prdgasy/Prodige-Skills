@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §f32 Redstone§e!"
-give @p redstone 32
+scoreboard players add @p prodige_skills.reward.pending.32_redstone 1

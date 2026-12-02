@@ -1,3 +1,3 @@
-# prodige_skills::achievementshunting::fill -> §aZombie Slayer §8• §a$(macro_arg_3128)§2/§a100(0)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_3128 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.zombie_slayer
+# prodige_skills::achievementshunting::fill -> §aZombie Slayer §8• §a$(macro_arg_2852)§2/§a100(0)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2852 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_zombie_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

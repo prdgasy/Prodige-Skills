@@ -1,2 +1,2 @@
-execute if entity @p[tag=prodige_skills.Farming.ability.toggle] run return run tellraw @p [{text: "§e[Prodige Skill] \u00A78\u2022 §e\u00A7dBountiful Harvest \u00A7eis now \u00A7aEnabled."}]
-tellraw @p [{text: "§e[Prodige Skill] \u00A78\u2022 §e\u00A7dBountiful Harvest \u00A7eis now \u00A7cDisabled."}]
+execute if entity @p[tag=prodige_skills.Farming.ability.toggle] run return run tellraw @p [{text: "§e[Prodige Skill] \u00A78\u2022 §e\u00A7dHarvest Vitality \u00A7eis now \u00A7aEnabled."}]
+tellraw @p [{text: "§e[Prodige Skill] \u00A78\u2022 §e\u00A7dHarvest Vitality \u00A7eis now \u00A7cDisabled."}]

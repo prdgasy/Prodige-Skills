@@ -1,11 +1,11 @@
 import type { SkillName } from '@src/data/skills';
-import { Achievement } from '@src/skill/achievement';
-import { Action } from '@src/skill/action';
-import { Skill } from '@src/skill';
+import { Achievement } from '@src/systems/skills/achievement';
+import { Action } from '@src/systems/skills/action';
+import { Skill } from '@src/systems/skills';
 import type { Criteria, Item } from '@src/types';
 import * as path from 'path';
 import { readCSV, requiredField } from './csv';
-import { Reward } from '@src/misc/reward';
+import { Reward } from '@src/systems/rewards/reward';
 
 // Récupère une compétence et signale les noms inconnus dans les CSV.
 function getSkill(name: string, filePath: string): Skill {
@@ -18,11 +18,16 @@ function getSkill(name: string, filePath: string): Skill {
 function loadEvents(dirPath: string): void {
   const filePath = path.join(dirPath, 'on_events.csv');
   const criteriaSeen = new Set<string>();
+  const actionIds = new Set<string>();
 
   for (const row of readCSV(filePath)) {
     const skillName = requiredField(row, 'skillName', filePath);
     const skill = getSkill(skillName, filePath);
+    const id = requiredField(row, 'id', filePath);
     const name = requiredField(row, 'name', filePath);
+    if (!/^[-a-z0-9_]+$/.test(id)) throw new Error(`${filePath}: invalid action id "${id}".`);
+    if (actionIds.has(id)) throw new Error(`${filePath}: duplicate action id "${id}".`);
+    actionIds.add(id);
     const xpValue = requiredField(row, 'Xp', filePath);
     const xp = Number(xpValue);
     const points = Number(row.pts);
@@ -34,7 +39,7 @@ function loadEvents(dirPath: string): void {
       throw new Error(`${filePath}: invalid pts value for "${name}".`);
     }
 
-    const criteria = requiredField(row, 'criteria', filePath) as Criteria;
+    const criteria = requiredField(row, 'criteria', filePath) as unknown as Criteria;
     if (criteriaSeen.has(criteria)) {
       throw new Error(`${filePath}: duplicate event criteria "${criteria}".`);
     }
@@ -55,12 +60,17 @@ function loadEvents(dirPath: string): void {
 function loadAchievements(dirPath: string, legendaryResources: Reward[]): void {
   const filePath = path.join(dirPath, 'achievements.csv');
   const nextStepBySkill = new Map<string, number>();
+  const achievementIds = new Set<string>();
 
   for (const row of readCSV(filePath)) {
     const skillName = requiredField(row, 'skillName', filePath);
     const skill = getSkill(skillName, filePath);
+    const id = requiredField(row, 'id', filePath);
     const name = requiredField(row, 'name', filePath);
     const target = Number(row.target);
+    if (!id) throw new Error(`${filePath}: achievement id cannot be empty.`);
+    if (achievementIds.has(id)) throw new Error(`${filePath}: duplicate achievement id "${id}".`);
+    achievementIds.add(id);
 
     if (!Number.isInteger(target) || target <= 0) {
       throw new Error(`${filePath}: invalid target for achievement "${name}".`);
@@ -71,10 +81,11 @@ function loadAchievements(dirPath: string, legendaryResources: Reward[]): void {
 
     skill.achievements.push(new Achievement(
       skill,
+      id,
       name,
       requiredField(row, 'item', filePath) as Item,
       target,
-      requiredField(row, 'criteria', filePath) as Criteria,
+      requiredField(row, 'criteria', filePath) as unknown as Criteria,
       requiredField(row, 'description', filePath),
       step,
       legendaryResources,

@@ -1,2 +1,2 @@
-# prodige_skills::achievementshunting::click -> §eBone Collector §8• §e$(macro_arg_3186)§6/§e100(1)
+# prodige_skills::achievementshunting::click -> §eBone Collector §8• §e$(macro_arg_2910)§6/§e100(1)
 execute if score anon_cnoL-r-9_16 __sandstone matches 0 unless data entity @s Items[{Slot:1b}] run function prodige_skills:__lib/gui/prodige_skills/pages/14/click/if2/if4/1_elseif/return_run/if/if

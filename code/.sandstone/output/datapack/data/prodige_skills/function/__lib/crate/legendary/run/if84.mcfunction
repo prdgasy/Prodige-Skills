@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §f10 Netherite Scrap§e!"
-give @p netherite_scrap 10
+scoreboard players add @p prodige_skills.reward.pending.10_netherite_scrap 1

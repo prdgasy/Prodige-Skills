@@ -53,30 +53,30 @@ item replace entity @s container.25 with black_stained_glass_pane[lore=[],custom
 # prodige_skills::abilitiesforaging::fill -> (26)
 item replace entity @s container.26 with black_stained_glass_pane[lore=[],custom_data={prodige_skills: 1b}] 1
 function prodige_skills:__lib/gui/prodige_skills/pages/17/fill/if
-execute store result storage __sandstone:variable anon_cnoL-r-9_1734.param_0 int 1 run scoreboard players get @p prodige_skills.foraging.level
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1734
+execute store result storage __sandstone:variable anon_cnoL-r-9_1598.param_0 int 1 run scoreboard players get @p prodige_skills.foraging.level
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1598
 data modify storage prodige_skills:prodigelib RomanNumbers.out_41 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_7047 __sandstone = @p prodige_skills.foraging.totalXp
+scoreboard players operation anon_cnoL-r-9_6444 __sandstone = @p prodige_skills.foraging.totalXp
 function prodige_skills:__lib/gui/prodige_skills/pages/17/fill/if6
-scoreboard players operation anon_cnoL-r-9_7048 __sandstone = anon_cnoL-r-9_7047 __sandstone
-scoreboard players operation anon_cnoL-r-9_7048 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_7048 __sandstone
-scoreboard players operation anon_cnoL-r-9_7049 __sandstone = anon_cnoL-r-9_7047 __sandstone
-scoreboard players operation anon_cnoL-r-9_7049 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_7049 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_1735.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_1735.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_1735.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1735
+scoreboard players operation anon_cnoL-r-9_6445 __sandstone = anon_cnoL-r-9_6444 __sandstone
+scoreboard players operation anon_cnoL-r-9_6445 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_6445 __sandstone
+scoreboard players operation anon_cnoL-r-9_6446 __sandstone = anon_cnoL-r-9_6444 __sandstone
+scoreboard players operation anon_cnoL-r-9_6446 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_6446 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_1599.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_1599.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_1599.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1599
 data modify storage prodige_skills:prodigelib Float.foraging.totalXp.out set from storage prodige_skills:prodigelib Float.temp
 # prodige_skills::abilitiesforaging::fill -> §aProgress(21)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.abilitiesforaging.macro_arg_3379 set from storage prodige_skills:prodigelib RomanNumbers.out_41
+data modify storage prodige_skills:prodigelib gui.prodige_skills.abilitiesforaging.macro_arg_3103 set from storage prodige_skills:prodigelib RomanNumbers.out_41
 function prodige_skills:__lib/gui/prodige_skills/pages/17/fill/with_macro2 with storage prodige_skills:prodigelib gui.prodige_skills.abilitiesforaging
 # prodige_skills::abilitiesforaging::fill -> §bAbility(22)
 item replace entity @s container.22 with ender_eye[custom_name={text: "§bAbility", italic: false, color: "white"},lore=[{text: "§b§l┃ Skill Ability", italic: false, color: "white"},{text: "§b┃ §7Discover the unique passive ability", italic: false, color: "white"},{text: "§b┃ §7for Foraging.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§b§l┃ Tier Progression", italic: false, color: "white"},{text: "§b┃ §8• §7Unlock the ability at skill level §e10§7.", italic: false, color: "white"},{text: "§b┃ §8• §7Upgrade it every §e10 skill levels§7.", italic: false, color: "white"},{text: "§b┃ §8• §7Reach up to §cTier X §7at level §e100§7.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§b§l┃ Perks", italic: false, color: "white"},{text: "§b┃ §7Review the current effect and next tier bonus.", italic: false, color: "white"},{text: "§b┃ §7Check level and point requirements to upgrade.", italic: false, color: "white"},{text: "§b┃ §7Toggle the ability perk on or off on its page.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::abilitiesforaging::fill -> §6Actions(23)
-data modify storage prodige_skills:prodigelib gui.prodige_skills.abilitiesforaging.macro_arg_3380 set from storage prodige_skills:prodigelib Float.foraging.totalXp.out
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.abilitiesforaging.macro_arg_3381 int 1 run scoreboard players get @p prodige_skills.foraging.totalPts
+data modify storage prodige_skills:prodigelib gui.prodige_skills.abilitiesforaging.macro_arg_3104 set from storage prodige_skills:prodigelib Float.foraging.totalXp.out
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.abilitiesforaging.macro_arg_3105 int 1 run scoreboard players get @p prodige_skills.foraging.totalPts
 function prodige_skills:__lib/gui/prodige_skills/pages/17/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.abilitiesforaging
 # prodige_skills::abilitiesforaging::fill -> §dAchievements(24)
 item replace entity @s container.24 with diamond[custom_name={text: "§dAchievements", italic: false, color: "white"},lore=[{text: "§d§l┃ Milestones", italic: false, color: "white"},{text: "§d┃ §7Track milestones earned while mastering", italic: false, color: "white"},{text: "§d┃ §7Foraging.", italic: false, color: "white"},{text: "§d┃ §7See each requirement and its current status.", italic: false, color: "white"},{text: "§d┃ §7Locked milestones become available in order.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

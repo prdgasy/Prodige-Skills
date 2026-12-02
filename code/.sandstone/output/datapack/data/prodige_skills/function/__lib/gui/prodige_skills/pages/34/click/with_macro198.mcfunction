@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §6Lord of the Strata($(macro_arg_5174))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5174)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro198/execute_unless
+# prodige_skills::titles::click::macro -> §6Lord of the Strata($(macro_arg_4898))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4898)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro198/execute_unless

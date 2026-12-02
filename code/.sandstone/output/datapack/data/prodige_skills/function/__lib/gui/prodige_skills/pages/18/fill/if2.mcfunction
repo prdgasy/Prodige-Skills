@@ -1,2 +1,2 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_1746 set value '§c§lDISABLED'
-data modify storage __sandstone:variable anon_cnoL-r-9_1747 set value 'small_amethyst_bud'
+data modify storage __sandstone:variable anon_cnoL-r-9_1610 set value '§c§lDISABLED'
+data modify storage __sandstone:variable anon_cnoL-r-9_1611 set value 'small_amethyst_bud'

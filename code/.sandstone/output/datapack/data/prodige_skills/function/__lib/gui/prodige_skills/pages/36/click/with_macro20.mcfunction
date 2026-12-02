@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Creeper Caution §8• §e5§6/§e5 §8• §a§lCLAIM!($(macro_arg_5103))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5103)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro20/execute_unless

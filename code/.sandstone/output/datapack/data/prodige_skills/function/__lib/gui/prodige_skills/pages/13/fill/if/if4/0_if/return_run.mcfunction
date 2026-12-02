@@ -1,3 +1,3 @@
-# prodige_skills::achievementsfarming::fill -> §aFirst Harvest §8• §a$(macro_arg_3014)§2/§a100(0)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_3014 int 1 run scoreboard players get @p prodige_skills.farming.achievement.first_harvest
+# prodige_skills::achievementsfarming::fill -> §aFirst Harvest §8• §a$(macro_arg_2758)§2/§a100(0)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_2758 int 1 run scoreboard players get @p prodige_skills.farming.achievement.farm_wheat_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/13/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming

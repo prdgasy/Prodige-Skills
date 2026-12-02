@@ -1,3 +1,3 @@
-# prodige_skills::achievementsexcavating::fill -> §aMud Mover §8• §a$(macro_arg_3277)§2/§a250(7)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3277 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.mud_mover
+# prodige_skills::achievementsexcavating::fill -> §aMud Mover §8• §a$(macro_arg_3001)§2/§a250(7)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3001 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_mud
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro15 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

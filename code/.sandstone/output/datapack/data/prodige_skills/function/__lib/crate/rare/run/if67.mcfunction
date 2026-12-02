@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §5Epic Crate Key§e!"
-give @p carrot_on_a_stick[minecraft:item_model='minecraft:tripwire_hook',minecraft:custom_name='§5Epic Crate Key',minecraft:lore=['§9Prodige Skills','§7An epic cache with substantial','§7points, powerful boosters, and keys.'],minecraft:custom_data={prodige_skills:{crate_key:'epic'}},minecraft:max_stack_size=64d,!max_damage,enchantment_glint_override=true]
+scoreboard players add @p prodige_skills.reward.pending.epic_crate_key 1

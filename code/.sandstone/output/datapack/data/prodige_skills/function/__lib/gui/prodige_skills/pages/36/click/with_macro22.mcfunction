@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Spider Sweep §8• §e15§6/§e15 §8• §a§lCLAIM!($(macro_arg_5110))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5110)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro22/execute_unless

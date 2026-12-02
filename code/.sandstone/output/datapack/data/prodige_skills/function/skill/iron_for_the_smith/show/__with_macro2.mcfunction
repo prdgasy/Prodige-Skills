@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.iron_for_the_smith.$(env_0)

@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§cMythic Crate Key §8× §e$(macro_arg_6006)($(macro_arg_6005))
+# prodige_skills::vault::click -> §6§l§cMythic Crate Key §8× §e$(macro_arg_5828)($(macro_arg_5827))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if10/if/if/if
-scoreboard players set anon_cnoL-r-9_8524 __sandstone 1
+scoreboard players set anon_cnoL-r-9_8047 __sandstone 1

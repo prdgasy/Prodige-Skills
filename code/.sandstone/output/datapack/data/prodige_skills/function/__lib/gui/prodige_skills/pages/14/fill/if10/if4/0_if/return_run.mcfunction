@@ -1,3 +1,3 @@
-# prodige_skills::achievementshunting::fill -> §aMonument Conqueror §8• §a$(macro_arg_3173)§2/§a10(9)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_3173 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.monument_conqueror
+# prodige_skills::achievementshunting::fill -> §aMonument Conqueror §8• §a$(macro_arg_2897)§2/§a10(9)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2897 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_elder_guardian
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro19 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

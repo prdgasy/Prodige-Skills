@@ -1,13 +1,13 @@
 import { Text } from "@lib/text";
 import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
 import { Menu } from "@src/menu";
-import { Skill } from "@src/skill";
-import { Title } from "@src/skill/title";
+import { Skill } from "@src/systems/skills";
+import { Title } from "@src/systems/skills/title";
 import { _, DataPointClass, DataVariable, Label, Objective, Score, Variable } from "sandstone";
 import { EntityLabel } from "sandstone/variables";
 import { Shop } from ".";
 import { Item } from "@src/types";
-import { Player } from "@src/player";
+import { Player } from "@src/core/player";
 import { Mask } from "../../mask";
 
 const FILTER_ICONS: Item[] = ['chest', 'ender_chest', 'barrel'];

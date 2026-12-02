@@ -1,4 +1,4 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6554 int 1 run scoreboard players get anon_cnoL-r-9_8911 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6555 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_enchanted_golden_apple
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6556 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_enchanted_golden_apple
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6376 int 1 run scoreboard players get anon_cnoL-r-9_8434 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6377 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_enchanted_golden_apple
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6378 int 1 run scoreboard players get @p prodige_skills.reward.pending.2_enchanted_golden_apple
 return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro193 with storage prodige_skills:prodigelib gui.prodige_skills.vault

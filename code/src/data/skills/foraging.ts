@@ -22,8 +22,8 @@ export default {
     { name: "§dElderwood", description: "A venerable guardian whose roots run deep.", icon: "glow_berries", price: 70000 },
   ],
   ability: {
-    name: "Forest Stride",
-    description: "Chance to gain Speed I for 8 seconds while gathering.",
-    trigger: () => effect.give("@s", "minecraft:speed", 8, 0, true),
+    name: "Nature’s Blessing",
+    description: "When you break a valid foraging target and the ability’s chance succeeds, automatically gain Speed II for 2 minutes (2400 ticks).",
+    trigger: () => effect.give("@s", "minecraft:speed", 120, 1, true),
   },
 } satisfies SkillDefinition;

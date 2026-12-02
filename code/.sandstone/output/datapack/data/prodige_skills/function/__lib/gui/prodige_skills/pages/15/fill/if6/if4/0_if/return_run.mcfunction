@@ -1,3 +1,3 @@
-# prodige_skills::achievementsexcavating::fill -> §aSoul Sand Prospector §8• §a$(macro_arg_3267)§2/§a250(5)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3267 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.soul_sand_prospector
+# prodige_skills::achievementsexcavating::fill -> §aSoul Sand Prospector §8• §a$(macro_arg_2991)§2/§a250(5)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2991 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_soul_sand
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro11 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

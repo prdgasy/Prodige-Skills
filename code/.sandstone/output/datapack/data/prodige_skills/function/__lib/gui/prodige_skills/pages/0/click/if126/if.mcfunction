@@ -1,5 +1,4 @@
-scoreboard players operation anon_cnoL-r-9_154 __sandstone = @p prodige_skills.farming.level
-scoreboard players operation anon_cnoL-r-9_154 __sandstone /= 18 __sandstone
-scoreboard players operation @s prodige_skills.progress_page_index = anon_cnoL-r-9_154 __sandstone
-function prodige_skills:__lib/gui/prodige_skills/switch/progressfarming
+scoreboard players set @s prodige_skills.menu.rewards.filter 0
+scoreboard players set @s prodige_skills.menu.rewards.index 0
+function prodige_skills:__lib/gui/prodige_skills/switch/vault
 scoreboard players set anon_cnoL-r-9_2 __sandstone 1

@@ -1,3 +1,3 @@
-# prodige_skills::achievementsexcavating::fill -> §aGravel Gatherer §8• §a$(macro_arg_3252)§2/§a500(2)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3252 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.gravel_gatherer
+# prodige_skills::achievementsexcavating::fill -> §aGravel Gatherer §8• §a$(macro_arg_2976)§2/§a500(2)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2976 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_gravel
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro5 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

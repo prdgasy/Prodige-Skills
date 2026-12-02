@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §5Worldshaper($(macro_arg_5150))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5150)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro192/execute_unless
+# prodige_skills::titles::click::macro -> §5Worldshaper($(macro_arg_4874))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4874)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro192/execute_unless

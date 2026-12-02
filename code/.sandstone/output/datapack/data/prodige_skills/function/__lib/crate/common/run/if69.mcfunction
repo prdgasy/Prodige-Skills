@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §f8 Cooked Porkchop§e!"
-give @p cooked_porkchop 8
+scoreboard players add @p prodige_skills.reward.pending.8_cooked_porkchop 1

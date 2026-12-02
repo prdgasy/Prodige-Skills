@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §aSapling($(macro_arg_4554))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4554)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro43/execute_unless
+# prodige_skills::titles::click::macro -> §aSapling($(macro_arg_4278))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4278)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro43/execute_unless

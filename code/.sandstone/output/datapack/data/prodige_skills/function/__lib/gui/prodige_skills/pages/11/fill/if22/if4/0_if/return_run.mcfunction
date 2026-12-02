@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aNether Prospector §8• §a$(macro_arg_2611)§2/§a500(3)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2611 int 1 run scoreboard players get @p prodige_skills.mining.achievement.nether_prospector
+# prodige_skills::achievementsmining::fill -> §aNether Prospector §8• §a$(macro_arg_2355)§2/§a500(3)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2355 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_quartz
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro43 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

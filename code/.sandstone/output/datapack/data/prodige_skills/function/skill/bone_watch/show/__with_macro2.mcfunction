@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.bone_watch.$(env_0)

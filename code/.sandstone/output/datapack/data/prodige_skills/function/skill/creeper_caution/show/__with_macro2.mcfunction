@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.creeper_caution.$(env_0)

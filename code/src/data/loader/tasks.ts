@@ -1,6 +1,6 @@
-import { Task, TASK_RARITIES } from '@src/misc/task';
-import type { TaskRarity } from '@src/misc/task';
-import { Reward } from '@src/misc/reward';
+import { Task, TASK_RARITIES } from '@src/systems/tasks/task';
+import type { TaskRarity } from '@src/systems/tasks/task';
+import { Reward } from '@src/systems/rewards/reward';
 import type { Item, Criteria } from '@src/types';
 import type { ResourceRewardData } from './rewards';
 import { readCSV, requiredField } from './csv';
@@ -60,12 +60,23 @@ export function loadTasks(
   filePath: string,
   resources: ResourceRewardData
 ): Task[] {
+  const seenIds = new Set<string>();
+
   return readCSV(filePath).map(row => {
+    const id = requiredField(row, 'id', filePath);
     const item = requiredField(row, 'item', filePath) as Item;
     const name = requiredField(row, 'name', filePath);
+    const description = requiredField(row, 'description', filePath);
     const goal = Number(requiredField(row, 'goal', filePath));
-    const criteria = requiredField(row, 'criteria', filePath) as Criteria;
+    const criteria = requiredField(row, 'criteria', filePath) as unknown as Criteria;
     const rawRarity = requiredField(row, 'rarity', filePath).toLowerCase();
+
+    if (seenIds.has(id)) throw new Error(`${filePath}: duplicate task id "${id}".`);
+    seenIds.add(id);
+
+    if (!/^minecraft\.(mined|killed):minecraft\.[a-z0-9_]+$/.test(criteria)) {
+      throw new Error(`${filePath}: task "${name}" must use mine_x or kill_x criteria.`);
+    }
 
     if (!Number.isInteger(goal) || goal <= 0) {
       throw new Error(`${filePath}: invalid goal for task "${name}".`);
@@ -82,6 +93,6 @@ export function loadTasks(
       ...chooseWeightedResources(rarity, resources, 3),
     ];
 
-    return new Task(item, name, goal, criteria, rarity, rewards);
+    return new Task(item, name, goal, criteria, rarity, rewards, description, id);
   });
 }

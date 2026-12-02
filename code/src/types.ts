@@ -1,6 +1,6 @@
 import { Gui, Page } from "@prodigelib/gui";
 import { give, Objective } from "sandstone";
-import { Skill } from "@src/skill";
+import { Skill } from "@src/systems/skills";
 
 /**
  * item that can be given to a player.

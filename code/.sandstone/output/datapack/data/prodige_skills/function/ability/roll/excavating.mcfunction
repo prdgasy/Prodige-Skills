@@ -1,2 +1,4 @@
-execute store result score var_2272 prodige_skills.prodigelib.float run random value 0..1000
-execute if entity @p[tag=prodige_skills.Excavating.ability.toggle] if score var_2272 prodige_skills.prodigelib.float <= @p prodige_skills.Excavating.ability.buff run effect give @s minecraft:haste 8 1 true
+scoreboard players operation anon_cnoL-r-9_12524 __sandstone = @p prodige_skills.Excavating.event.ExcavateDirt
+scoreboard players set anon_cnoL-r-9_12525 __sandstone 0
+execute if entity @p[tag=prodige_skills.Excavating.ability.toggle] if score anon_cnoL-r-9_12525 __sandstone matches 0 if score anon_cnoL-r-9_12524 __sandstone matches 1.. run function prodige_skills:ability/roll/excavating/loop
+execute if score anon_cnoL-r-9_12525 __sandstone matches 1 run effect give @s minecraft:night_vision 120 0 true

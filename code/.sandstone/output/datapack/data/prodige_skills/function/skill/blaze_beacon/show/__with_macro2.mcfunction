@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.blaze_beacon.$(env_0)

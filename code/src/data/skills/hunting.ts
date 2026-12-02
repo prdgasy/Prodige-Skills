@@ -21,8 +21,8 @@ export default {
     { name: "§6Dragon Tracker", description: "A legendary hunter who has faced the Ender Dragon.", icon: "turtle_scute", price: 40000 },
   ],
   ability: {
-    name: "Hunter's Focus",
-    description: "Chance to gain Strength I for 6 seconds after a hunt.",
-    trigger: () => effect.give("@s", "minecraft:strength", 6, 0, true),
+    name: "Predator Instinct",
+    description: "When you kill a valid hunting target and the ability’s chance succeeds, automatically gain Strength I for 2 minutes (2400 ticks).",
+    trigger: () => effect.give("@s", "minecraft:strength", 120, 0, true),
   },
 } satisfies SkillDefinition;

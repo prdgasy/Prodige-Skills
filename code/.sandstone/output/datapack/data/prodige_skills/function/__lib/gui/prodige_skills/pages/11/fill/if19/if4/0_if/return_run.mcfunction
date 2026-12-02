@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aDeep Copper §8• §a$(macro_arg_2596)§2/§a100(0)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2596 int 1 run scoreboard players get @p prodige_skills.mining.achievement.deep_copper
+# prodige_skills::achievementsmining::fill -> §aDeep Copper §8• §a$(macro_arg_2340)§2/§a100(0)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2340 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_deepslate_copper
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro37 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

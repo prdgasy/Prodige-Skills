@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§bx3 Xp Booster §8(30m) §8× §e$(macro_arg_6600)($(macro_arg_6599))
+# prodige_skills::vault::click -> §6§l§bx3 Xp Booster §8(30m) §8× §e$(macro_arg_6422)($(macro_arg_6421))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if208/if/if/if
-scoreboard players set anon_cnoL-r-9_8524 __sandstone 1
+scoreboard players set anon_cnoL-r-9_8047 __sandstone 1

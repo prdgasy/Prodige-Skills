@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_7627 __sandstone = anon_cnoL-r-9_7562 __sandstone
-scoreboard players operation anon_cnoL-r-9_7627 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2632 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2633 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.master_miner] run data modify storage __sandstone:variable anon_cnoL-r-9_2632 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_master_miner] run data modify storage __sandstone:variable anon_cnoL-r-9_2633 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2634 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.master_miner] run data modify storage __sandstone:variable anon_cnoL-r-9_2634 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_master_miner] run data modify storage __sandstone:variable anon_cnoL-r-9_2634 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §cMaster Miner($(macro_arg_4510))
+scoreboard players operation anon_cnoL-r-9_7024 __sandstone = anon_cnoL-r-9_6959 __sandstone
+scoreboard players operation anon_cnoL-r-9_7024 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2496 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2497 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.master_miner] run data modify storage __sandstone:variable anon_cnoL-r-9_2496 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_master_miner] run data modify storage __sandstone:variable anon_cnoL-r-9_2497 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2498 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.master_miner] run data modify storage __sandstone:variable anon_cnoL-r-9_2498 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_master_miner] run data modify storage __sandstone:variable anon_cnoL-r-9_2498 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §cMaster Miner($(macro_arg_4234))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch12/case_1/if/if/if5
-scoreboard players add anon_cnoL-r-9_7563 __sandstone 1
+scoreboard players add anon_cnoL-r-9_6960 __sandstone 1

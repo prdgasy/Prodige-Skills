@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §6Legendary Crate Key§e!"
-give @p carrot_on_a_stick[minecraft:item_model='minecraft:tripwire_hook',minecraft:custom_name='§6Legendary Crate Key',minecraft:lore=['§9Prodige Skills','§7A legendary cache with high-value','§7points, powerful boosters, and keys.'],minecraft:custom_data={prodige_skills:{crate_key:'legendary'}},minecraft:max_stack_size=64d,!max_damage,enchantment_glint_override=true]
+scoreboard players add @p prodige_skills.reward.pending.legendary_crate_key 1

@@ -1,3 +1,3 @@
-# prodige_skills::achievementsforaging::fill -> §aMaster Forester I §8• §a$(macro_arg_2840)§2/§a2500(16)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2840 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.master_forester_i
+# prodige_skills::achievementsforaging::fill -> §aMaster Forester I §8• §a$(macro_arg_2584)§2/§a2500(16)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2584 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_total_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro33 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

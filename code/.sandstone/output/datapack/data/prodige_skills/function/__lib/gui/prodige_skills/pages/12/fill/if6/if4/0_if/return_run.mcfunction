@@ -1,3 +1,3 @@
-# prodige_skills::achievementsforaging::fill -> §aJungle Explorer I §8• §a$(macro_arg_2785)§2/§a100(5)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2785 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.jungle_explorer_i
+# prodige_skills::achievementsforaging::fill -> §aJungle Explorer I §8• §a$(macro_arg_2529)§2/§a100(5)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2529 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_jungle_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro11 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

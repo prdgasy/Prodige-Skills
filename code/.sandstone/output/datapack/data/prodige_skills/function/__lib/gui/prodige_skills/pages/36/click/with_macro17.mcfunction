@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Bone Watch §8• §e$(macro_arg_5092)§6/§e10($(macro_arg_5091))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5091)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro17/execute_unless

@@ -1,2 +1,2 @@
-execute if score anon_cnoL-r-9_2274 __sandstone matches ..-1 run return run function prodige_skills:__lib/gui/prodige_skills/pages/7/click/if5/if/0_if/return_run
-data modify storage prodige_skills:prodigelib Float.sign set value ''
+function prodige_skills:__lib/gui/prodige_skills/switch/progressforaging
+scoreboard players set anon_cnoL-r-9_9 __sandstone 1

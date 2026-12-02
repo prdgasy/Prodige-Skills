@@ -1,3 +1,3 @@
-# prodige_skills::achievementsfarming::fill -> §aBeetroot Bounty §8• §a$(macro_arg_3044)§2/§a500(6)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_3044 int 1 run scoreboard players get @p prodige_skills.farming.achievement.beetroot_bounty
+# prodige_skills::achievementsfarming::fill -> §aNether Cultivator §8• §a$(macro_arg_2788)§2/§a250(6)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_2788 int 1 run scoreboard players get @p prodige_skills.farming.achievement.farm_nether_wart
 return run function prodige_skills:__lib/gui/prodige_skills/pages/13/fill/with_macro13 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming

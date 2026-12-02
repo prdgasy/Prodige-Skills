@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §6Buried Relic Hunter($(macro_arg_5122))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5122)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro185/execute_unless
+# prodige_skills::titles::click::macro -> §6Buried Relic Hunter($(macro_arg_4846))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4846)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro185/execute_unless

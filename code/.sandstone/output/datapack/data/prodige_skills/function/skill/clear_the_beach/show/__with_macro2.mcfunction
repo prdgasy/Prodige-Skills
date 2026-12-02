@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.clear_the_beach.$(env_0)

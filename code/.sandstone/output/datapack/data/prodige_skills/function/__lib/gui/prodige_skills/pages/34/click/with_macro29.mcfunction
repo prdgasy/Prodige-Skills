@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §6Underground Legend($(macro_arg_4498))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4498)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro29/execute_unless
+# prodige_skills::titles::click::macro -> §6Underground Legend($(macro_arg_4222))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4222)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro29/execute_unless

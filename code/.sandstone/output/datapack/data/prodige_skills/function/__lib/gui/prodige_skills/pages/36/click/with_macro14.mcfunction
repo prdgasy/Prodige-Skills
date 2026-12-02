@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Nether Salvage §8• §e5§6/§e5 §8• §a§lCLAIM!($(macro_arg_5082))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5082)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro14/execute_unless

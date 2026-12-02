@@ -5,7 +5,7 @@ import { Boosters } from '@src/menu/shop/boosters';
 import { Crates } from '@src/menu/shop/crates';
 import { Titles } from '@src/menu/shop/titles';
 import { Progress } from '@src/menu/skill/progress';
-import { Skill } from '@src/skill';
+import { Skill } from '@src/systems/skills';
 import { Item, SkillPage, SubSkillPage } from '@src/types';
 import { Actions } from '@src/menu/skill/actions';
 import { Achievements } from '@src/menu/skill/achievements';

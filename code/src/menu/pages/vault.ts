@@ -2,11 +2,11 @@ import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
 import { Text } from "@lib/text";
 import { Menu } from "@src/menu";
 import { Main } from "@src/menu/main";
-import { Reward } from "@src/misc/reward";
-import type { RewardKind } from "@src/misc/reward";
+import { Reward } from "@src/systems/rewards/reward";
+import type { RewardKind } from "@src/systems/rewards/reward";
 import { _, DataVariable, Objective, Score, Variable } from "sandstone";
 import { Mask } from "../mask";
-import { Player } from "@src/player";
+import { Player } from "@src/core/player";
 import { Item } from "@src/types";
 
 const REWARDS_PER_PAGE = 18;

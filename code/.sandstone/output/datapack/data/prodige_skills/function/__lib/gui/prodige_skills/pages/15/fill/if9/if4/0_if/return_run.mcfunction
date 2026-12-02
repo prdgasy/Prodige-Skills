@@ -1,3 +1,3 @@
-# prodige_skills::achievementsexcavating::fill -> §aColorful Digger §8• §a$(macro_arg_3282)§2/§a500(8)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3282 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.colorful_digger
+# prodige_skills::achievementsexcavating::fill -> §aColorful Digger §8• §a$(macro_arg_3006)§2/§a500(8)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3006 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_terracotta
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro17 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

@@ -1,3 +1,3 @@
-# prodige_skills::achievementsforaging::fill -> §aWarped Collector II §8• §a$(macro_arg_2835)§2/§a500(15)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2835 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.warped_collector_ii
+# prodige_skills::achievementsforaging::fill -> §aWarped Collector II §8• §a$(macro_arg_2579)§2/§a500(15)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2579 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_warped_2
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro31 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

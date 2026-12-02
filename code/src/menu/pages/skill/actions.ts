@@ -1,5 +1,5 @@
 import { Button, Gui, Page, GuiMacro as $ } from "@prodigelib/gui";
-import { Skill } from "@src/skill";
+import { Skill } from "@src/systems/skills";
 import { _, Objective } from "sandstone";
 import { Navigation } from "./navigation";
 import { Menu } from "@src/menu";

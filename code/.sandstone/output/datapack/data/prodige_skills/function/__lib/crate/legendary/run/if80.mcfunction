@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §f40 Emerald§e!"
-give @p emerald 40
+scoreboard players add @p prodige_skills.reward.pending.40_emerald 1

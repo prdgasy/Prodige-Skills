@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Zombie Patrol §8• §e$(macro_arg_5085)§6/§e20($(macro_arg_5084))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5084)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro15/execute_unless

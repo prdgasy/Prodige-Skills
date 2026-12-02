@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §f8 Iron Ingot§e!"
-give @p iron_ingot 8
+scoreboard players add @p prodige_skills.reward.pending.8_iron_ingot 1

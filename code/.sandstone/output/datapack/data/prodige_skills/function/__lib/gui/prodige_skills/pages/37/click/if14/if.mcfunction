@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_8552 __sandstone = anon_cnoL-r-9_8525 __sandstone
-scoreboard players operation anon_cnoL-r-9_8552 __sandstone /= 18 __sandstone
-scoreboard players operation anon_cnoL-r-9_8553 __sandstone = anon_cnoL-r-9_8525 __sandstone
-scoreboard players operation anon_cnoL-r-9_8553 __sandstone %= 18 __sandstone
-execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_8552 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if14/if/if
-scoreboard players add anon_cnoL-r-9_8525 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_8075 __sandstone = anon_cnoL-r-9_8048 __sandstone
+scoreboard players operation anon_cnoL-r-9_8075 __sandstone /= 18 __sandstone
+scoreboard players operation anon_cnoL-r-9_8076 __sandstone = anon_cnoL-r-9_8048 __sandstone
+scoreboard players operation anon_cnoL-r-9_8076 __sandstone %= 18 __sandstone
+execute if score @s prodige_skills.menu.rewards.index = anon_cnoL-r-9_8075 __sandstone run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if14/if/if
+scoreboard players add anon_cnoL-r-9_8048 __sandstone 1

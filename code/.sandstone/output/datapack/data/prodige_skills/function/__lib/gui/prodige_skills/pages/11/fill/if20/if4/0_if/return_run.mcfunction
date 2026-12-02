@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aDeep Gold §8• §a$(macro_arg_2601)§2/§a75(1)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2601 int 1 run scoreboard players get @p prodige_skills.mining.achievement.deep_gold
+# prodige_skills::achievementsmining::fill -> §aDeep Gold §8• §a$(macro_arg_2345)§2/§a75(1)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2345 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_deepslate_gold
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro39 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

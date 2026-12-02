@@ -1,0 +1,1 @@
+$bossbar remove prodige_skills.task.nether_salvage.$(env_0)

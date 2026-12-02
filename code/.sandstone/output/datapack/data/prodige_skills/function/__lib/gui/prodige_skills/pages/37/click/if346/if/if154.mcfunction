@@ -1,3 +1,3 @@
 execute store result score @p prodige_skills.player.inventory.slots if slots entity @p inventory.*
 execute if score @p prodige_skills.reward.pending.4_diamond matches 1.. unless score @p prodige_skills.player.inventory.slots matches 36.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if346/if/if154/loop
-execute if score @p prodige_skills.reward.pending.4_diamond matches 1.. run scoreboard players set anon_cnoL-r-9_8970 __sandstone 1
+execute if score @p prodige_skills.reward.pending.4_diamond matches 1.. run scoreboard players set anon_cnoL-r-9_8493 __sandstone 1

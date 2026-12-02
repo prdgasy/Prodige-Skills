@@ -1,0 +1,1 @@
+execute unless entity @p[tag=prodige_skills.misc.task.8.done] run function prodige_skills:misc/task/on_event/8/if

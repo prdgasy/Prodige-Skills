@@ -1,0 +1,2 @@
+# prodige_skills::tasks::click::macro -> §9Deep Dark Warning §8• §e1§6/§e1 §8• §a§lCLAIM!($(macro_arg_5124))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5124)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro26/execute_unless

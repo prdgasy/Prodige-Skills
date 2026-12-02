@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §cMonster Stalker($(macro_arg_4890))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4890)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro127/execute_unless
+# prodige_skills::titles::click::macro -> §cMonster Stalker($(macro_arg_4614))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4614)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro127/execute_unless

@@ -1,2 +1,2 @@
 tellraw @p "§e[Prodige Skill] §8• §eYou won: §bx3 Xp Booster §8(30m)§e!"
-give @p warped_fungus_on_a_stick[minecraft:custom_name='§bx3 Xp Booster §8(30m)',minecraft:lore=['§9Prodige Skills','','§73x Xp multiplier','§7Duration: 30 minutes','','§eClick to activate!'],minecraft:item_model='experience_bottle',minecraft:custom_data={prodige_skills:{booster:'xp_3_30'}}]
+scoreboard players add @p prodige_skills.reward.pending.x3_xp_booster_30m 1

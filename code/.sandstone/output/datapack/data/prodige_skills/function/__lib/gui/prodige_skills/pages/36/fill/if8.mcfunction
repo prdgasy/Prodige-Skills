@@ -1,3 +1,2 @@
-execute if score @p prodige_skills.task.timer matches 1.. run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if8/0_if/return_run
-# prodige_skills::tasks::fill -> §6Get New Tasks(4)
-item replace entity @s container.4 with compass[custom_name={text: "§6Get New Tasks", italic: false, color: "white"},lore=[{text: "", italic: false, color: "white"},{text: "§7Take on fresh challenges and", italic: false, color: "white"},{text: "§7earn rewards as you complete", italic: false, color: "white"},{text: "§7them.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§7Refresh available: §aReady", italic: false, color: "white"},{text: "§8A new set can be rolled every hour.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to roll your tasks!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+function prodige_skills:__lib/gui/prodige_skills/pages/36/fill/if8/if
+scoreboard players add anon_cnoL-r-9_7365 __sandstone 2

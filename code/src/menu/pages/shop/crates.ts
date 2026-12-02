@@ -1,15 +1,15 @@
 
 import { Text } from "@lib/text";
 import { Button, Gui, Page } from "@prodigelib/gui";
-import { Crate } from "@src/misc/crate";
+import { Crate } from "@src/systems/crates/crate";
 import { Menu } from "@src/menu";
-import { Player } from "@src/player";
+import { Player } from "@src/core/player";
 import { Item } from "@src/types";
 import { _, execute, MCFunction, Objective, playsound, rel, Selector, tellraw, Variable } from "sandstone";
 import { Shop } from ".";
 import { Mask } from "../../mask";
-import { Global } from "@src/global";
-import type { Reward } from "@src/misc/reward";
+import { Global } from "@src/core/global";
+import { Reward } from "@src/systems/rewards/reward";
 
 // ───────────────────────── Animation settings ─────────────────────────
 
@@ -291,7 +291,7 @@ export class Crates {
     entries.forEach(([reward], k) => {
       _.if(winner['=='](k), () => {
         Player.send(`You won: ${reward.asRewardName}§e!`, '§e');
-        reward.give();
+        Reward.vaultOrGive(reward);
       });
     });
   }

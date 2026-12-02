@@ -1,12 +1,12 @@
 import { Bar } from "@lib/bar";
 import { Float } from "@prodigelib/floatVar";
 import { Button, Gui, Page, GuiMacro as $ } from "@prodigelib/gui";
-import { Reward } from "@src/misc/reward";
-import { Skill } from "@src/skill";
+import { Reward } from "@src/systems/rewards/reward";
+import { Skill } from "@src/systems/skills";
 import { _ } from "sandstone";
 import { Navigation } from "./navigation";
 import { Text } from "@lib/text";
-import { Player } from "@src/player";
+import { Player } from "@src/core/player";
 import { Objective, Score } from "sandstone";
 import { Menu } from "@src/menu";
 import { Mask } from "../../mask";

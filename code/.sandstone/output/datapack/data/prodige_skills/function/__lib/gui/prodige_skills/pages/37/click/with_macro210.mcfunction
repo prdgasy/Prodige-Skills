@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§bx4 Xp Booster §8(90m) §8× §e$(macro_arg_6606)($(macro_arg_6605))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6605)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro210/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§bx4 Xp Booster §8(90m) §8× §e$(macro_arg_6428)($(macro_arg_6427))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6427)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro210/execute_unless

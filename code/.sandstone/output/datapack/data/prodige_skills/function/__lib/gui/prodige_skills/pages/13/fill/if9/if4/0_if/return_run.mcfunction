@@ -1,3 +1,0 @@
-# prodige_skills::achievementsfarming::fill -> §aNether Cultivator §8• §a$(macro_arg_3054)§2/§a250(8)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_3054 int 1 run scoreboard players get @p prodige_skills.farming.achievement.nether_cultivator
-return run function prodige_skills:__lib/gui/prodige_skills/pages/13/fill/with_macro17 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming

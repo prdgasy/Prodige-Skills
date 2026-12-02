@@ -1,2 +1,2 @@
-execute unless score @s prodige_skills.menu.shop.titles.index = anon_cnoL-r-9_7967 __sandstone run scoreboard players add @s prodige_skills.menu.shop.titles.index 1
+execute unless score @s prodige_skills.menu.shop.titles.index = anon_cnoL-r-9_7364 __sandstone run scoreboard players add @s prodige_skills.menu.shop.titles.index 1
 scoreboard players set anon_cnoL-r-9_36 __sandstone 1
