@@ -2,16 +2,16 @@ import { Bar } from "@lib/bar";
 import { Text } from "@lib/text";
 import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
 import { Shop } from "@src/menu/shop";
-import { Reward } from "@src/misc/reward";
-import { Skill } from "@src/skill";
+import { Reward } from "@src/systems/rewards/reward";
+import { Skill } from "@src/systems/skills";
 import { _, comment, Data, DataVariable, functionCmd, MCFunction, raw, tellraw, Variable, Macro as S } from "sandstone";
 import { Progress } from "@src/menu/skill/progress";
 import { Preferences } from "@src/menu/preferences";
 import { Tasks } from "./tasks";
-import { Player } from "@src/player";
-import { Task } from "@src/misc/task";
+import { Player } from "@src/core/player";
+import { Task } from "@src/systems/tasks/task";
 import { Float } from "@prodigelib/floatVar";
-import { Booster, BOOSTER_TYPE } from "@src/misc/booster";
+import { Booster, BOOSTER_TYPE } from "@src/systems/boosters/booster";
 
 import { Mask } from "../mask";
 import { Vault } from "./vault";
@@ -162,7 +162,7 @@ export class Main {
         g.switch(Progress.getName(skill));
       };
 
-      const set_data = MCFunction(`menu/main/skill/${skill.id}/set_data`, () => {
+      const set_data = MCFunction(`menu/main/systems/skills/${skill.id}/set_data`, () => {
         raw(`$data modify storage ${argsStorage} args.roman set from storage ${rewardStorage} $(skill).$(level).roman`);
         raw(`data modify storage ${argsStorage} args.nextRoman set value ""`);
         raw(`data modify storage ${argsStorage} args.rewardLore set value ""`);
@@ -170,7 +170,7 @@ export class Main {
         raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(skill).$(nextLevel).rewardLore`);
       });
 
-      const render = MCFunction(`menu/main/skill/${skill.id}/render`, () => {
+      const render = MCFunction(`menu/main/systems/skills/${skill.id}/render`, () => {
         const description = Text.wrap(skill.description).map(component);
         const baseLore = [
           component(`§9${skill.name} $(level)`),

@@ -1,7 +1,7 @@
 import { Text } from "@lib/text";
 import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
-import { Player } from "@src/player";
-import { Skill } from "@src/skill";
+import { Player } from "@src/core/player";
+import { Skill } from "@src/systems/skills";
 import { Item } from "@src/types";
 import { _, DataVariable } from "sandstone";
 import { EntityLabel } from "sandstone/variables";

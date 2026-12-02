@@ -1,7 +1,14 @@
-item,name,goal,criteria,rarity
-stone,Mine Stone,100,minecraft.mined:minecraft.stone,common
-dirt,Mine Dirt,1000,minecraft.mined:minecraft.dirt,common
-sand,Mine Sand,10000,minecraft.mined:minecraft.sand,rare
-brick,Mine Bricks,500,minecraft.mined:minecraft.bricks,rare
-diamond_ore,Mine Diamond Ore,25,minecraft.mined:minecraft.diamond_ore,epic
-ancient_debris,Mine Ancient Debris,5,minecraft.mined:minecraft.ancient_debris,legendary
+id,item,name,goal,criteria,rarity,description
+task_mine_coal,coal,Mine Coal,100,minecraft.mined:minecraft.coal_ore,common,"A miner has run out of coal. Help him stock the village furnaces!"
+task_mine_logs,oak_log,Collect Logs,200,minecraft.mined:minecraft.oak_log,common,"A villager needs oak logs for his new workshop. Can you lend a hand?"
+task_mine_iron,iron_ore,Iron for the Smith,50,minecraft.mined:minecraft.iron_ore,rare,"The village smith needs iron ore for stronger tools and armor."
+task_mine_sand,sand,Clear the Beach,150,minecraft.mined:minecraft.sand,common,"A mason wants clean sand for glass. Break 150 sand blocks for him."
+task_mine_wheat,wheat,Harvest Wheat,75,minecraft.mined:minecraft.wheat,common,"A farmer needs help clearing his ripe wheat fields."
+task_mine_diamond,diamond_ore,Diamond Recovery,25,minecraft.mined:minecraft.diamond_ore,epic,"The royal jeweler seeks rare diamonds for a village festival."
+task_mine_ancient_debris,ancient_debris,Nether Salvage,5,minecraft.mined:minecraft.ancient_debris,legendary,"A Nether scout is hunting ancient debris and could use an expert."
+task_kill_zombie,zombie,Zombie Patrol,20,minecraft.killed:minecraft.zombie,common,"The village guards are tired of zombies. Take care of 20 of them!"
+task_kill_skeleton,bow,Bone Watch,10,minecraft.killed:minecraft.skeleton,common,"Skeletons are prowling the ridge. Thin out 10 of their ranks."
+task_kill_creeper,gunpowder,Creeper Caution,5,minecraft.killed:minecraft.creeper,rare,"A creeper wrangler needs help stopping 5 dangerous green intruders."
+task_kill_spider,string,Spider Sweep,15,minecraft.killed:minecraft.spider,common,"A beekeeper's shed is overrun with spiders. Clear out 15."
+task_kill_blaze,blaze_rod,Blaze Beacon,10,minecraft.killed:minecraft.blaze,rare,"A Nether keeper needs 10 blaze rods relit for the beacon."
+task_kill_warden,sculk_catalyst,Deep Dark Warning,1,minecraft.killed:minecraft.warden,legendary,"A scout fears the Warden below. Defeat one before it finds the village."

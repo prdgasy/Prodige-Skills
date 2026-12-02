@@ -1,21 +1,20 @@
 import { Uninstaller } from '@prodigelib/uninstaller';
 import { Loader } from '@src/data/loader';
-import { Global } from '@src/global';
+import { Global } from '@src/core/global';
 import { Menu } from '@src/menu';
-import { Player } from '@src/player';
-import { Skill } from '@src/skill';
-import { Task } from './misc/task';
-import { Booster } from './misc/booster';
-import { Action } from './skill/action';
-import { Crate } from './misc/crate';
-import { Achievement } from './skill/achievement';
-import { Title } from './skill/title';
+import { Player } from '@src/core/player';
+import { Skill } from '@src/systems/skills';
+import { Task } from './systems/tasks/task';
+import { Booster } from './systems/boosters/booster';
+import { Action } from './systems/skills/action';
+import { Crate } from './systems/crates/crate';
+import { Achievement } from './systems/skills/achievement';
+import { Title } from './systems/skills/title';
 import { MCFunction, say, tellraw } from 'sandstone';
-import { Reward } from './misc/reward';
+import { Reward } from './systems/rewards/reward';
 
 MCFunction('load', () => {
   tellraw("@a", "§eProdige Skills Loaded");
-  say("test 3");
 }, { runOnLoad: true })
 
 Loader.init();

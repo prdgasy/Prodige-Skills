@@ -11,9 +11,9 @@ execute as <player> at @s run function prodige_skills:api/v1/points/add
 
 Available functions:
 
-- `prodige_skills:api/v1/points/add` — add a positive whole-number amount.
-- `prodige_skills:api/v1/points/remove` — spend a positive whole-number amount; does nothing and notifies the player if their balance is insufficient.
-- `prodige_skills:api/v1/skills/<skill-id>/grant_xp` — grant positive skill XP and process normal level-ups and rewards. XP accepts one decimal place.
+- `prodige_skills:api/v1/points/add` — add a positive whole-number amount. Decimals, zero, negative values, `NaN`, and infinite values are rejected.
+- `prodige_skills:api/v1/points/remove` — spend a positive whole-number amount. The same validation applies; insufficient balances do not change the balance and notify the player.
+- `prodige_skills:api/v1/skills/<skill-id>/grant_xp` — grant positive skill XP and process normal level-ups and rewards. XP must have at most one decimal place; invalid, zero, negative, `NaN`, and infinite values are rejected without rounding.
 
 Skill IDs are lowercase: `mining`, `foraging`, `farming`, `hunting`, and `excavating`. For example:
 

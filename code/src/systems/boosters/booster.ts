@@ -1,7 +1,7 @@
-import { Player } from "@src/player";
+import { Player } from "@src/core/player";
 import { _, clear, execute, give, ItemPredicate, MCFunction, Objective, say, Score, Variable } from "sandstone";
 import { Item } from "@src/types";
-import { Reward } from "./reward";
+import { Reward } from "@src/systems/rewards/reward";
 
 const PRICES: Record<number, number> = {
   2: 500,
@@ -94,7 +94,6 @@ export class Booster extends Reward {
       execute.as('@a').at('@s').run(() => {
         for (const booster of Booster.boosters) {
           _.if(Booster.used['>'](0), () => {
-            say('used');
             execute.if.items.entity('@s', 'weapon.mainhand', booster.predicate).run(() => {
               _.if(Booster.getTimer(booster.type)['>'](0), () => {
                 Player.throw(`You already have an active ${booster.type} Booster!`);

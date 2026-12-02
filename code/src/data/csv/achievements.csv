@@ -33,8 +33,8 @@ Foraging,chop_crimson_1,Nether Wood I,crimson_stem,50,minecraft.mined:minecraft.
 Foraging,chop_crimson_2,Nether Wood II,crimson_hyphae,500,minecraft.mined:minecraft.crimson_stem,Harvest 500 crimson stems.
 Foraging,chop_warped_1,Warped Collector I,warped_stem,50,minecraft.mined:minecraft.warped_stem,Harvest 50 strange warped stems.
 Foraging,chop_warped_2,Warped Collector II,warped_hyphae,500,minecraft.mined:minecraft.warped_stem,Gather 500 warped stems.
-Foraging,chop_total_1,Master Forester I,diamond_axe,2500,dummy,Chop a total of 2 500 logs of any type.
-Foraging,chop_total_2,Master Forester II,netherite_axe,10000,dummy,Chop a total of 10 000 logs. You are a legendary lumberjack.
+Foraging,chop_total_1,Master Forester I,diamond_axe,2500,minecraft.mined:minecraft.oak_log,Chop a total of 2 500 logs of any type.
+Foraging,chop_total_2,Master Forester II,netherite_axe,10000,minecraft.mined:minecraft.oak_log,Chop a total of 10 000 logs. You are a legendary lumberjack.
 Mining,mine_deepslate_copper,Deep Copper,raw_copper,100,minecraft.mined:minecraft.deepslate_copper_ore,Extract 100 deepslate copper ores.
 Mining,mine_deepslate_gold,Deep Gold,raw_gold,75,minecraft.mined:minecraft.deepslate_gold_ore,Find 75 gold veins beneath the deepslate.
 Mining,mine_emerald,Emerald Expert,emerald,50,minecraft.mined:minecraft.emerald_ore,Mine 50 emerald ores from mountain stone.
@@ -49,9 +49,7 @@ Foraging,chop_mangrove_roots,Mangrove Rooter,mangrove_roots,250,minecraft.mined:
 Foraging,chop_cherry_wood,Cherrywood Collector,cherry_wood,500,minecraft.mined:minecraft.cherry_wood,Gather 500 cherry wood blocks.
 Farming,farm_wheat_1,First Harvest,wheat,100,minecraft.mined:minecraft.wheat,Harvest 100 mature wheat crops.
 Farming,farm_wheat_2,Golden Fields,wheat,1000,minecraft.mined:minecraft.wheat,Harvest 1 000 mature wheat crops.
-Farming,plant_wheat,Wheat Planter,wheat_seeds,250,minecraft.used:minecraft.wheat_seeds,Plant wheat seeds 250 times.
 Farming,farm_carrots,Carrot Crop,carrot,500,minecraft.mined:minecraft.carrots,Harvest 500 carrot crops.
-Farming,plant_carrots,Carrot Planter,carrot,250,minecraft.used:minecraft.carrot,Plant carrots 250 times.
 Farming,farm_potatoes,Potato Patch,potato,500,minecraft.mined:minecraft.potatoes,Harvest 500 potato crops.
 Farming,farm_beetroot,Beetroot Bounty,beetroot,500,minecraft.mined:minecraft.beetroots,Harvest 500 beetroot crops.
 Farming,farm_melon,Melon Merchant,melon,250,minecraft.mined:minecraft.melon,Harvest 250 melons.

@@ -2,12 +2,13 @@ import { Bar } from "@lib/bar";
 import { Text } from "@lib/text";
 import { Float } from "@prodigelib/floatVar";
 import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
-import { Task } from "@src/misc/task";
-import { Player } from "@src/player";
+import { Task } from "@src/systems/tasks/task";
+import { Player } from "@src/core/player";
 import { _, Score, Variable } from "sandstone";
 import { Menu } from "@src/menu";
 import { Main } from "@src/menu/main";
 import { Mask } from "../mask";
+import { Vault } from "./vault";
 
 const SLOTS = [11, 13, 15];
 
@@ -37,7 +38,7 @@ export class Tasks {
           for (const task of Task.tasks) {
             const assigned = _.or(Player.task(task.id, 'progress'), Player.task(task.id, 'done'));
             _.if(assigned, () => {
-              this.btn(p, task, s);
+              this.btn(g, p, task, s);
               s['+='](2);
             });
           }
@@ -79,9 +80,9 @@ export class Tasks {
       })
   }
 
-  private static btn(p: Page, task: Task, s: Score) {
+  private static btn(g: Gui, p: Page, task: Task, s: Score) {
     _.if(Player.task(task.id, "progress"), () => this.progress(p, task, s)).
-      else(() => this.done(p, task, s))
+      else(() => this.done(g, p, task, s))
   }
 
   private static progress(p: Page, task: Task, s: Score) {
@@ -90,6 +91,8 @@ export class Tasks {
     return p.emit(new Button(
       task.item, $(s), $`§9${task.name} §8• §e${task.executed}§6/§e${task.goal}`,
       [
+        '',
+        ...Text.wrap(task.description, '§7'),
         '',
         $`§7Progress: §e${progress.show()}%`,
         $` §8> ${bar} §e${task.executed}§6/§e${task.goal}`,
@@ -105,22 +108,24 @@ export class Tasks {
     ));
   }
 
-  private static done(p: Page, task: Task, s: Score) {
+  private static done(g: Gui, p: Page, task: Task, s: Score) {
     return p.emit(new Button(
       task.item, $(s), `§9${task.name} §8• §e${task.goal}§6/§e${task.goal} §8• §a§lCLAIM!`,
       [
+        '',
+        ...Text.wrap(task.description, '§7'),
         '',
         '§f§lProgress: §e100%',
         $` §8> §a----------- §e${task.executed}§6/§e${task.goal}`,
         '',
         '§a• §lTASK COMPLETE',
-        '§7Your reward is ready to claim.',
+        '§7The reward has already been sent to the Reward Vault.',
         '',
         '§f§lRewards:',
         ...task.rewards.map(r => ` §8• ${r.asRewardName}`),
         '',
-        '§eClick to collect!'
-      ], () => Player.throw('This Task is already complete!'), 1, ['!attribute_modifiers', 'enchantment_glint_override=true']
+        '§eClick to open the Reward Vault!'
+      ], () => g.switch(Vault.getName()), 1, ['!attribute_modifiers', 'enchantment_glint_override=true']
     ))
   }
 }

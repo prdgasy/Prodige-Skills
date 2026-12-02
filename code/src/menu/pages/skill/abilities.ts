@@ -1,11 +1,11 @@
 import { Gui, Page, GuiMacro as $, Button } from "@prodigelib/gui";
-import { Skill } from "@src/skill";
+import { Skill } from "@src/systems/skills";
 import { Navigation } from "./navigation";
 import { Roman } from "@lib/roman";
 import { _, DataPointClass, DataVariable } from "sandstone";
-import { Player } from "@src/player";
+import { Player } from "@src/core/player";
 import { Text } from "@lib/text";
-import { Ability } from "@src/skill/ability";
+import { Ability } from "@src/systems/skills/ability";
 import { Mask } from "../../mask";
 
 export class Abilities {

@@ -1,9 +1,9 @@
 import { Text } from "@lib/text";
 import { smartTellraw } from "@prodigelib/easymacro";
-import { Global } from "@src/global";
-import { Reward } from "@src/misc/reward";
-import { Player } from "@src/player";
-import { Skill } from "@src/skill";
+import { Global } from "@src/core/global";
+import { Reward } from "@src/systems/rewards/reward";
+import { Player } from "@src/core/player";
+import { Skill } from "@src/systems/skills";
 import { Criteria, Item } from "@src/types";
 import { _, execute, MCFunction, Objective, Score } from "sandstone";
 
@@ -16,10 +16,13 @@ export class Achievement {
   public goal: number;
   public criteria: Criteria;
   public progress: Score;
+  public legacyProgress: Score;
+  public id: string;
   public rewards: Reward[] = [];
 
   constructor(
     parent: Skill,
+    id: string,
     name: string,
     item: Item,
     goal: number,
@@ -30,12 +33,14 @@ export class Achievement {
   ) {
     this.parent = parent;
     this.name = name;
-    this.resourceId = Global.toResource(name);
+    this.id = id;
+    this.resourceId = Global.toResource(id);
     this.item = item;
     this.goal = goal;
     this.criteria = criteria;
     this.description = description;
     this.progress = Objective.create(`${this.parent.id}.achievement.${this.resourceId}`, criteria)('@p');
+    this.legacyProgress = Objective.create(`${this.parent.id}.achievement.${Global.toResource(name)}`, criteria)('@p');
 
     this.rewards.push(...Reward.choose(legendaryResources, 2));
 
@@ -54,6 +59,11 @@ export class Achievement {
       execute.as('@a').at('@s').run(() => {
         for (const skill of Object.values(Skill.skills)) {
           skill.achievements.forEach((achievement, index) => {
+            _.if(achievement.progress['=='](0), () => {
+              _.if(achievement.legacyProgress['>'](0), () => {
+                achievement.progress.set(achievement.legacyProgress);
+              });
+            });
             _.if(skill.achievementId['=='](index), () => {
               _.if(achievement.progress['>='](achievement.goal), () => {
                 this.complete(skill, achievement, index);

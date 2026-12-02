@@ -1,6 +1,6 @@
 import { Gui, Page, Button } from "@prodigelib/gui";
 import { _, Data, functionCmd, MCFunction, Objective, raw, scoreboard, Variable } from "sandstone";
-import { Skill } from "@src/skill";
+import { Skill } from "@src/systems/skills";
 import { Bar } from "@lib/bar";
 import { Navigation } from "./navigation";
 import { Menu } from "@src/menu";

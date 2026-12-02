@@ -1,8 +1,8 @@
 import { Roman } from "@lib/roman";
-import { Global } from "@src/global";
-import { Player } from "@src/player";
-import type { Skill } from "@src/skill";
-import type { Ability } from "@src/skill/ability";
+import { Global } from "@src/core/global";
+import { Player } from "@src/core/player";
+import type { Skill } from "@src/systems/skills";
+import type { Ability } from "@src/systems/skills/ability";
 import type { Item } from "@src/types";
 import { Data, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, Score } from "sandstone";
 

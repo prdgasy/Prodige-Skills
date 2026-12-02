@@ -21,8 +21,8 @@ export default {
     { name: "§aOrchard Master", description: "A patient cultivator of the finest fruit and crops.", icon: "potato", price: 30000 },
   ],
   ability: {
-    name: "Bountiful Harvest",
-    description: "Chance to restore hunger with Saturation when harvesting.",
-    trigger: () => effect.give("@s", "minecraft:saturation", 1, 0, true),
+    name: "Harvest Vitality",
+    description: "When you harvest a valid farming crop and the ability’s chance succeeds, automatically gain Regeneration I for 2 minutes (2400 ticks).",
+    trigger: () => effect.give("@s", "minecraft:regeneration", 120, 0, true),
   },
 } satisfies SkillDefinition;

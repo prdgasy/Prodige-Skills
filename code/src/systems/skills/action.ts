@@ -1,6 +1,6 @@
-import { Global } from "@src/global";
-import { Player } from "@src/player";
-import { Skill } from "@src/skill";
+import { Global } from "@src/core/global";
+import { Player } from "@src/core/player";
+import { Skill } from "@src/systems/skills";
 import { Criteria, Item } from "@src/types";
 import { MCFunction, Objective, Score, Variable, _, execute } from "sandstone";
 import { Float } from "@prodigelib/floatVar";
@@ -46,10 +46,28 @@ export class Action {
       this.totalXp['+='](Action.addedXp);
       this.totalExecuted['+='](this.watcher);
       for (const achievement of this.parent.achievements) {
-        if (achievement.criteria === 'dummy') achievement.progress.add(this.watcher);
+        if (
+          achievement.id === 'chop_total_1' ||
+          achievement.id === 'chop_total_2'
+        ) {
+          const logCriteria = [
+            'minecraft.mined:minecraft.oak_log',
+            'minecraft.mined:minecraft.spruce_log',
+            'minecraft.mined:minecraft.birch_log',
+            'minecraft.mined:minecraft.jungle_log',
+            'minecraft.mined:minecraft.acacia_log',
+            'minecraft.mined:minecraft.dark_oak_log',
+            'minecraft.mined:minecraft.mangrove_log',
+            'minecraft.mined:minecraft.cherry_log',
+            'minecraft.mined:minecraft.pale_oak_log',
+            'minecraft.mined:minecraft.crimson_stem',
+            'minecraft.mined:minecraft.warped_stem',
+          ];
+          if (logCriteria.includes(this.criteria ?? '')) achievement.progress.add(this.watcher);
+        }
       }
 
-      this.parent.onEventTriggered(Action.addedXp, Action.addedPts);
+      this.parent.onEventTriggered(Action.addedXp, Action.addedPts, this.watcher);
 
       this.watcher.reset();
     }, { onConflict: 'ignore' });

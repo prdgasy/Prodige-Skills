@@ -21,8 +21,8 @@ export default {
     { name: "§eDune Sovereign", description: "A ruler of the sands and all the lands beneath them.", icon: "clay_ball", price: 30000 },
   ],
   ability: {
-    name: "Deep Digger",
-    description: "Chance to gain Haste II for 8 seconds while excavating.",
-    trigger: () => effect.give("@s", "minecraft:haste", 8, 1, true),
+    name: "Deep Explorer",
+    description: "When you excavate a valid terrain block and the ability’s chance succeeds, automatically gain Night Vision I for 2 minutes (2400 ticks).",
+    trigger: () => effect.give("@s", "minecraft:night_vision", 120, 0, true),
   },
 } satisfies SkillDefinition;

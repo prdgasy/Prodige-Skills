@@ -1,6 +1,6 @@
 import { Text } from "@lib/text";
 import { Button, Gui, Page } from "@prodigelib/gui";
-import { Booster, BOOSTER_TYPE } from "@src/misc/booster";
+import { Booster, BOOSTER_TYPE } from "@src/systems/boosters/booster";
 import { Shop } from ".";
 import { Menu } from "@src/menu";
 import { Mask } from "../../mask";

@@ -5,10 +5,10 @@ import { Crates } from "./crates";
 import { Titles } from "./titles";
 import { Menu } from "@src/menu";
 import { Main } from "@src/menu/main";
-import { Player } from "@src/player";
+import { Player } from "@src/core/player";
 import { Mask } from "../../mask";
 import { _, DataVariable, Macro as S } from "sandstone";
-import { Booster, BOOSTER_TYPE } from "@src/misc/booster";
+import { Booster, BOOSTER_TYPE } from "@src/systems/boosters/booster";
 
 export class Shop {
   public static mask(p: Page) {

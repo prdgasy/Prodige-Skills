@@ -1,13 +1,13 @@
 import { Roman } from "@lib/roman";
 import { Float } from "@prodigelib/floatVar";
 import { Button, Page, Gui, GuiMacro as $, MacroTemplate } from "@prodigelib/gui";
-import { Skill } from "@src/skill";
+import { Skill } from "@src/systems/skills";
 import { _, DataPointClass, DataVariable, Macro as S, raw, say, Score, tellraw, Data, functionCmd, MCFunction } from "sandstone";
 import { Item, SubSkillPage } from '@src/types';
 import { Progress } from "./progress";
 import { Actions } from "./actions";
 import { Bar } from "@lib/bar";
-import { Global } from "@src/global";
+import { Global } from "@src/core/global";
 import { Abilities } from "./abilities";
 import { Achievements } from "./achievements";
 import { Main } from "@src/menu/main";

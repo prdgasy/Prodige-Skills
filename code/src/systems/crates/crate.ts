@@ -1,8 +1,8 @@
 import { Item } from "@src/types";
-import { Global } from "@src/global";
-import { Player } from "@src/player";
+import { Global } from "@src/core/global";
+import { Player } from "@src/core/player";
 import { _, clear, execute, give, ItemPredicate, MCFunction, Objective, Variable } from "sandstone";
-import { Reward } from "./reward";
+import { Reward } from "@src/systems/rewards/reward";
 import type { CrateName } from "@src/data/definitions";
 import { Text } from "@lib/text";
 
@@ -10,7 +10,6 @@ export type CrateOption = {
   name: string;
   description: string;
   item: Item;
-  roll: number;
   keyPrice: number;
   rewards: Map<Reward, number>;
 }
@@ -19,7 +18,6 @@ export class Crate {
   public name: string;
   public description: string;
   public item: Item;
-  public roll: number;
   public key: Reward;
   public rewards!: Map<Reward, { weight: number, chance: number }>;
   public totalRewardWeight!: number;
@@ -30,7 +28,6 @@ export class Crate {
 
   public constructor(opt: CrateOption) {
     this.name = opt.name;
-    this.roll = opt.roll;
     this.description = opt.description;
     this.item = opt.item;
     const keyId = Global.toResource(this.name);

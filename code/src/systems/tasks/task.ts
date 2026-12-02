@@ -1,9 +1,9 @@
 import { smartTellraw, macro as E } from "@prodigelib/easymacro";
-import { Global } from "@src/global";
-import { Player } from "@src/player";
+import { Global } from "@src/core/global";
+import { Player } from "@src/core/player";
 import { Criteria, Item } from "@src/types";
 import { _, execute, MCFunction, Objective, Score, Variable, Macro as S } from "sandstone";
-import { Reward } from "./reward";
+import { Reward } from "@src/systems/rewards/reward";
 import { Float } from "@prodigelib/floatVar";
 
 export const TASK_RARITIES = ['common', 'rare', 'epic', 'legendary'] as const;
@@ -23,6 +23,8 @@ export class Task {
   public id = Task.nextId++;
   public rewards: Reward[];
   public rarity: TaskRarity;
+  public description: string;
+  public stableId: string;
 
   constructor(
     item: Item,
@@ -30,13 +32,17 @@ export class Task {
     goal: number,
     criteria: Criteria,
     rarity: TaskRarity,
-    rewards: Reward[]
+    rewards: Reward[],
+    description: string,
+    stableId: string,
   ) {
     this.item = item;
     this.name = name;
     this.resource = Global.toResource(this.name);
     this.goal = goal;
     this.rarity = rarity;
+    this.description = description;
+    this.stableId = stableId;
 
     this.executed = Objective.create(`task.progress.${this.resource}`)('@p');
     this.watcher = Objective.create(`task.watcher.${this.resource}`, criteria)('@p');
@@ -82,20 +88,22 @@ export class Task {
 
   private onEvent() {
     const fn = MCFunction(`misc/task/on_event/${this.id}`, () => {
-      this.executed['+='](this.watcher);
-      _.if(Player.taskNotif, () => this.display());
-      _.if(this.executed['>='](this.goal), () => {
-        this.finished();
-      })
+      _.if(_.not(Player.task(this.id, 'done')), () => {
+        this.executed['+='](this.watcher);
+        _.if(Player.taskNotif, () => this.display());
+        _.if(this.executed['>='](this.goal), () => {
+          this.finished();
+        });
+      });
     })
 
     return fn();
   }
 
   private finished() {
-    Reward.vaultOrGiveAll(this.rewards);
     Player.task(this.id, 'done').add();
     Player.task(this.id, 'progress').remove();
+    Reward.vaultOrGiveAll(this.rewards);
     Player.playSound('levelup', 2);
     smartTellraw([
       Global.encapsuler + '\n',

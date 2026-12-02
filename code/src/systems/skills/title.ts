@@ -1,10 +1,10 @@
-import { Player } from "@src/player";
+import { Player } from "@src/core/player";
 import { Item } from "@src/types";
 import { _, Label, MCFunction, NonEmptyString, team } from "sandstone";
 import { EntityLabel } from "sandstone/variables";
 import type { Skill } from "./index";
-import { Reward } from "@src/misc/reward";
-import { Global } from "@src/global";
+import { Reward } from "@src/systems/rewards/reward";
+import { Global } from "@src/core/global";
 
 export type TitleOptions = {
   name: string;

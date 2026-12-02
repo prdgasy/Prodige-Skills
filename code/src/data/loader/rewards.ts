@@ -1,10 +1,10 @@
 import { crateDefs } from '@src/data/definitions';
 import type { CrateName } from '@src/data/definitions';
-import { Crate } from '@src/misc/crate';
-import { Reward } from '@src/misc/reward';
-import { Booster } from '@src/misc/booster';
-import { Global } from '@src/global';
-import { Skill } from '@src/skill';
+import { Crate } from '@src/systems/crates/crate';
+import { Reward } from '@src/systems/rewards/reward';
+import { Booster } from '@src/systems/boosters/booster';
+import { Global } from '@src/core/global';
+import { Skill } from '@src/systems/skills';
 import { rewardTierForLevel, rewardTiers, skillMilestones } from '@src/data/reward-config';
 import type { Item } from '@src/types';
 import { give } from 'sandstone';

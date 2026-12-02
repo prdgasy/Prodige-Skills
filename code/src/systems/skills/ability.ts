@@ -3,8 +3,8 @@ import { Roman } from "@lib/roman";
 import { Text } from "@lib/text";
 import { macro as E } from "@prodigelib/easymacro";
 import { Float } from "@prodigelib/floatVar";
-import { Player } from "@src/player";
-import { _, Label, MCFunction, NonEmptyString, Objective, playsound, Score } from "sandstone";
+import { Player } from "@src/core/player";
+import { _, Label, MCFunction, NonEmptyString, Objective, playsound, Score, Variable } from "sandstone";
 import { EntityLabel } from "sandstone/variables";
 import { Skill } from ".";
 
@@ -67,11 +67,26 @@ export class Ability {
     this.enable();
   }
 
-  public roll() {
+  public roll(actionCount: Score) {
     const fn = MCFunction(`ability/roll/${this.skill.id}`, () => {
-      _.if(_.and(this.state, Float.random(1, 0, 100)['<='](this.buff)), () => {
-        this.trigger();
-      });
+      const remaining = Variable(actionCount);
+      const activated = Variable(0);
+
+      _.while(
+        _.and(this.state, activated['=='](0), remaining['>'](0)),
+        () => {
+          _.if(
+            _.and(
+              this.buff['>'](0),
+              Float.random(1, 0, 100)['<='](this.buff),
+            ),
+            () => activated.set(1),
+          );
+          remaining['--'];
+        },
+      );
+
+      _.if(activated['=='](1), () => this.trigger());
     }, { onConflict: 'ignore' });
 
     return fn();

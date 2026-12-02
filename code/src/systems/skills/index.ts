@@ -1,15 +1,15 @@
 import { Bar } from "@lib/bar";
 import type { SkillName } from "@src/data/skills";
-import { Reward } from "@src/misc/reward";
-import { Booster, BOOSTER_TYPE, type BoosterType } from "@src/misc/booster";
-import { Player } from "@src/player";
-import { Achievement } from "@src/skill/achievement";
-import { Action } from '@src/skill/action';
-import { Title } from "@src/skill/title";
+import { Reward } from "@src/systems/rewards/reward";
+import { Booster, BOOSTER_TYPE, type BoosterType } from "@src/systems/boosters/booster";
+import { Player } from "@src/core/player";
+import { Achievement } from "@src/systems/skills/achievement";
+import { Action } from '@src/systems/skills/action';
+import { Title } from "@src/systems/skills/title";
 import { Item } from "@src/types";
 import { _, Data, DataPointClass, defaultNamespace, functionCmd, Label, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
 import { Ability } from "./ability";
-import { Global } from "@src/global";
+import { Global } from "@src/core/global";
 import { Roman } from "@lib/roman";
 import { Float } from "@prodigelib/floatVar";
 import type { TitleOptions } from "./title";
@@ -169,7 +169,7 @@ export class Skill {
     return _.and(this.level['<'](100), this.goal['>'](0), this.xp['>='](this.goal));
   }
 
-  public onEventTriggered(addedXp: Float, addedPoint: Score) {
+  public onEventTriggered(addedXp: Float, addedPoint: Score, actionCount: Score) {
     // x1 si aucun booster n'est actif
     const xpGain = addedXp['*'](Booster.effectiveMultiplier('Xp'));
     const ptsGain = addedPoint['*'](Booster.effectiveMultiplier('Pts'));
@@ -178,7 +178,7 @@ export class Skill {
     Player.pts.add(ptsGain);
     this.totalPts.add(ptsGain);
     this.totalXp.add(xpGain);
-    this.ability?.roll();
+    this.ability?.roll(actionCount);
 
     _.if(this.canLevelUp(), () => this.levelUp());
 
