@@ -45,7 +45,7 @@ export class Achievements {
             ``,
             `§e• IN PROGRESS`
           ], () => {
-            Player.playSound('tick');
+            Player.playsound('tick');
             Player.send('This achievement is still in progress.');
           }, 1, ['!attribute_modifiers', 'enchantment_glint_override=1']
         );

@@ -93,7 +93,7 @@ MCFunction('skill/bossbar/tick', () => {
 const boostTagFns = Object.fromEntries(BOOSTER_TYPE.map(type => [
   type,
   MCFunction(`skill/bossbar/boost_tag/${type.toLowerCase()}`, () => {
-    raw(`$data modify storage ${skillBossbarStorage} args.boost${type} set value " §8[${Booster.getColor(type)}x$(mult)§8]"`);
+    raw(`$data modify storage ${skillBossbarStorage} args.boost${type} set value " §7(x$(mult))"`);
   }, { onConflict: 'ignore' }),
 ])) as Record<BoosterType, MCFunctionClass>;
 

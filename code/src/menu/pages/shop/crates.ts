@@ -218,10 +218,7 @@ export class Crates {
       wait(10);
 
       renderInGui(() => glass(0, 'lime'));
-
-      _.if(Player.sound, () =>
-        playsound('entity.player.levelup', 'master', '@p', rel(0, 0, 0), 1, 1)
-      );
+      Player.playsound('levelup');
 
       Crates.award(entries, winner);
 
@@ -320,6 +317,7 @@ export class Crates {
         '§eClick to view the rewards and open!',
       ],
       () => {
+        Player.playsound('ui.loom.take_result');
         Crates.rewardPageIndex.set(0);
         g.switch(Crates.pageName(crate, 'rewards'));
       },
@@ -334,9 +332,8 @@ export class Crates {
       slot,
       `${crate.name} Crate Key §8• §e${crate.key.price} Pts`,
       [
-        '§e§l┃ Matching Crate Key',
-        `§e┃ §7This key opens: §l${crate.name} Crate§7.`,
-        `§e┃ §7Price: §e${crate.key.price} Pts`,
+        `§8• §7This key opens: §l${crate.name} Crate§7.`,
+        `§8• §7Price: §e${crate.key.price} Pts`,
         '',
         '§eClick to buy!',
       ],
@@ -349,11 +346,7 @@ export class Crates {
       crate.item,
       slot,
       `${crate.name} Crate §8• §e§lOPEN!`,
-      [
-        '§7Uses one matching crate key.',
-        '',
-        '§eClick to open!',
-      ],
+      undefined,
       play, 1, ['enchantment_glint_override=true', '!bundle_contents']
     );
   }

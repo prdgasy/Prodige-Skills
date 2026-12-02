@@ -91,7 +91,7 @@ export class Reward {
   public claim() {
     const runGive = () => {
       this.give();
-      Player.playSound('success', 2);
+      Player.playsound('success', 2);
     }
 
     if (this.category === 'vault') {
@@ -125,7 +125,7 @@ export class Reward {
     const purchase = () => {
       Player.pts['-='](this.price!);
       this.give();
-      Player.playSound('entity.arrow.hit_player', 2);
+      Player.playsound('entity.arrow.hit_player', 2);
       Player.send(`You bought §8[${this.asRewardName}§8] §afor §e${this.price} Pts§a!`, '§a');
     };
 

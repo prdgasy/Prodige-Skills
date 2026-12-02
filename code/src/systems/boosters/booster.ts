@@ -30,12 +30,11 @@ export class Booster extends Reward {
   private predicate: ReturnType<typeof ItemPredicate>;
 
   constructor(type: BoosterType, multiplier: number, duration: number) {
-    const name = `§${type === 'Xp' ? 'b' : '6'}x${multiplier} ${type} Booster §8(${duration}m)`;
-    const description = `${multiplier}x ${type} Booster · ${duration} minutes`;
+    const name = `§${type === 'Xp' ? 'b' : '6'}${multiplier}x ${type} Booster §8(${duration}m)`;
     const icon: Item = type === 'Xp' ? 'experience_bottle' : 'gold_ingot';
 
     super(name, undefined, () => Booster.giveBooster(name, type, icon, duration, multiplier), {
-      icon, category: 'vault', kind: 'booster', price: PRICES[multiplier], description
+      icon, category: 'vault', kind: 'booster', price: PRICES[multiplier]
     });
 
     const customData = { prodige_skills: { booster: `${type.toLowerCase()}_${multiplier}_${duration}` } };
@@ -63,14 +62,15 @@ export class Booster extends Reward {
       'minecraft:custom_name': name,
       'minecraft:lore': [
         '§9Prodige Skills',
-        '',
-        `§7${multiplier}x ${type} multiplier`,
-        `§7Duration: ${duration} minutes`,
+        `§8• §7Effect: ${type === 'Pts' ? '§6' : '§b'}${multiplier}x ${type}`,
+        `§8• §7Duration: §d${duration} minutes`,
         '',
         '§eClick to activate!'
       ],
       'minecraft:item_model': icon,
       'minecraft:custom_data': customData,
+      '!max_damage': {},
+      'max_stack_size': 64
     });
   }
 
@@ -125,17 +125,13 @@ export class Booster extends Reward {
   }
 
   public static getColor(type: BoosterType): string {
-    return type == 'Xp' ? '§b' : '§e';
+    return type == 'Xp' ? '§b' : '§6';
   }
 
   public activate() {
-    _.if(Booster.getTimer(this.type)['>'](0), () => {
-      Player.throw(`You already have an active ${this.type} Booster!`);
-    })
-      .else(() => {
-        Player.send(`${Booster.getColor(this.type)}x${this.multiplier} ${this.type} Booster enabled for §d${this.duration} minutes§a!`, '§a');
-        Booster.getMultiplier(this.type).set(this.multiplier);
-        Booster.getTimer(this.type).set(this.duration);
-      })
+    Player.send(`${Booster.getColor(this.type)}${this.multiplier}x ${this.type} Booster enabled for §d${this.duration} minutes§a!`, '§a');
+    Booster.getMultiplier(this.type).set(this.multiplier);
+    Booster.getTimer(this.type).set(this.duration);
+
   }
 }

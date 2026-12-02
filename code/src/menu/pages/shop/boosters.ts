@@ -41,18 +41,19 @@ export class Boosters {
     return new Button(
       booster.icon!,
       slot,
-      `${color}§l${multiplier}x ${type} Booster`,
+      `${color}${multiplier}x ${type}`,
       [
         `${color}§l┃ ${type} Boost`,
         ...Text.wrap(
           type === 'Xp'
-            ? `Earn ${multiplier} times more skill XP from your actions.`
-            : `Earn ${multiplier} times more skill points from your actions.`,
+            ? `Earn ${multiplier} times more §3Xp§7!`
+            : `Earn ${multiplier} times more §ePts§7!`,
           `${color}┃ §7`
         ),
         '',
+        `§8• §7Effect: ${color}${multiplier}x ${type}`,
         `§8• §7Duration: §d${booster.duration} minutes`,
-        `§8• §7Price: §6${booster.price} Points`,
+        `§8• §7Price: §5${booster.price} Pts`,
         '',
         '§eClick to purchase!'
       ],

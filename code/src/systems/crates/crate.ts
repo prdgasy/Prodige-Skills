@@ -96,7 +96,7 @@ export class Crate {
           for (const crate of Object.values(Crate.crates)) {
             execute.if.items.entity('@s', 'weapon.mainhand', crate.keyPredicate).run(() => {
               Player.send(`Use this Key in the menu!`, '§e');
-              Player.playSound('tick', 2);
+              Player.playsound('tick', 2);
             });
           }
         });

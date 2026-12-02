@@ -15,6 +15,7 @@ import { Tasks } from './pages/tasks';
 import { Vault } from './pages/vault';
 import { ConditionClass, targetParser } from 'sandstone/variables';
 import { Score, DataVariable, _, say } from 'sandstone';
+import { Player } from '@src/core/player';
 
 export class Menu {
   public static init() {
@@ -76,7 +77,13 @@ export class Menu {
 
       p.emit(new Button(
         G(icon), slot, G`${label}`, [],
-        () => _.if(_.not(condition), action)
+        () => _.if(_.not(condition), () => {
+          action();
+          Player.playsound('item.book.page_turn');
+        })
+          .else(() => {
+            Player.playsound('block.stone.break');
+          })
       ));
     };
 

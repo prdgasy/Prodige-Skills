@@ -9,6 +9,7 @@ import { Shop } from ".";
 import { Item } from "@src/types";
 import { Player } from "@src/core/player";
 import { Mask } from "../../mask";
+import { Roman } from "@lib/roman";
 
 const FILTER_ICONS: Item[] = ['chest', 'ender_chest', 'barrel'];
 const FILTER_NAMES = ['All Titles', 'Owned Titles', 'Not Owned Titles'];
@@ -111,7 +112,7 @@ export class Titles {
         () => {
           this.filter['++']['%='](3);
           this.index.set(0);
-          Player.playSound('block.lever.click');
+          Player.playsound('block.lever.click');
         },
         1,
         ['!attribute_modifiers'],
@@ -130,7 +131,7 @@ export class Titles {
     let action: DataPointClass;
     let requirement: string;
     if (title.obtain === 'level') {
-      requirement = `Unlock at §d${title.skill.name} §7level: §d${title.requires}`;
+      requirement = `Unlock at §d${title.skill.name} ${Roman.get(title.requires)} §7(${title.requires})`;
       action = DataVariable('§8You cannot buy this.');
     } else {
       requirement = `Price: §6${title.price} Pts`;

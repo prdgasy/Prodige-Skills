@@ -56,9 +56,10 @@ export class Tasks {
       p.emit(new Button(
         'anvil', 4, $`§cTask Refresh §8• §c${Task.timer}m`,
         [
-          ...Text.wrap('A fresh set of challenges is on its way.', '§7'),
+          '§c§l┃ Refresh Unavailable',
+          ...Text.wrap('A fresh set of challenges is on its way.', '§c┃ §7'),
           '',
-          $`§7Time until refresh: §c${Task.timer}m`,
+          $`§8• §7Time until refresh: §c${Task.timer}m`,
         ], () => {
           Player.throw('You cannot get new Tasks yet!');
         }
@@ -68,11 +69,11 @@ export class Tasks {
         p.emit(new Button(
           'compass', 4, '§6Get New Tasks',
           [
+            '§6§l┃ Refresh Your Challenges',
+            ...Text.wrap('Take on fresh challenges and earn rewards as you complete them.', '§6┃ §7'),
             '',
-            ...Text.wrap('Take on fresh challenges and earn rewards as you complete them.', '§7'),
-            '',
-            '§7Refresh available: §aReady',
-            '§8A new set can be rolled every hour.',
+            '§8• §7Refresh available: §aReady',
+            '§8• §7A new set can be rolled every hour.',
             '',
             '§eClick to roll your tasks!'
           ], () => { Task.roll(); }
@@ -87,14 +88,15 @@ export class Tasks {
 
   private static progress(p: Page, task: Task, s: Score) {
     const progress = Float.variable(task.executed)['*='](100)['/='](task.goal);
-    const bar = new Bar(progress.toScore()).toData({ length: 10 });
+    const bar = new Bar(progress.toScore()).toData();
     return p.emit(new Button(
       task.item, $(s), $`§9${task.name} §8• §e${task.executed}§6/§e${task.goal}`,
       [
         '',
         ...Text.wrap(task.description, '§7'),
         '',
-        $`§7Progress: §e${progress.show()}%`,
+        '§f§lTask Status:',
+        $` §8• §7Progress: §e${progress.show()}%`,
         $` §8> ${bar} §e${task.executed}§6/§e${task.goal}`,
         '',
         '§f§lRewards:',
@@ -103,7 +105,7 @@ export class Tasks {
         '§e• IN PROGRESS',
       ], () => {
         Player.send('This task is still in progress.');
-        Player.playSound('tick');
+        Player.playsound('tick');
       }, 1, ['!attribute_modifiers']
     ));
   }
@@ -112,11 +114,10 @@ export class Tasks {
     return p.emit(new Button(
       task.item, $(s), `§9${task.name} §8• §e${task.goal}§6/§e${task.goal} §8• §a§lCLAIM!`,
       [
-        '',
         ...Text.wrap(task.description, '§7'),
         '',
         '§f§lProgress: §e100%',
-        $` §8> §a----------- §e${task.executed}§6/§e${task.goal}`,
+        $` §8> §a--------------- §e${task.executed}§6/§e${task.goal}`,
         '',
         '§a• §lTASK COMPLETE',
         '§7The reward has already been sent to the Reward Vault.',

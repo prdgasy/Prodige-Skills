@@ -43,7 +43,10 @@ export class Shop {
         '',
         '§eClick to view the boosters!'
       ],
-      () => g.switch(Boosters.getName())
+      () => {
+        Player.playsound('item.bottle.fill');
+        g.switch(Boosters.getName());
+      }
     );
   }
 
@@ -58,7 +61,11 @@ export class Shop {
         '',
         '§eClick to browse the crates!'
       ],
-      () => g.switch(Crates.getName())
+      () => {
+        Player.playsound('block.ender_chest.open');
+        g.switch(Crates.getName());
+
+      }
     );
   }
 
@@ -74,6 +81,7 @@ export class Shop {
         '§eClick to browse the titles.'
       ],
       () => {
+        Player.playsound('block.amethyst_cluster.break');
         Titles.resetFilter();
         Titles.index.set(0);
         g.switch(Titles.getName());
@@ -92,7 +100,7 @@ export class Shop {
       const status = DataVariable(`§7No ${type} Booster active`);
       _.if(timer['>'](0), () => {
         _.with([multiplier, timer], () =>
-          S.data.modify(status).set.value(S`"${color}x${multiplier} ${type} Booster §8• §c${timer}m"`)
+          S.data.modify(status).set.value(S`"${color}x${multiplier} ${type} Booster §8• §d${timer}m"`)
         );
       });
       boosterStatuses.push(status);
@@ -102,7 +110,7 @@ export class Shop {
       new Button('emerald', 19, $`§aShop §8• §e${Player.pts} Pts`,
         [
           '§a§l┃ Skill Shop',
-          '§a┃ §7Browse items, boosters, crates, and titles.',
+          '§a┃ §7Browse boosters, crates, and titles.',
           '§a┃ §7Spend your points on useful rewards.',
           '',
           '§f§lActive Boosters:',
