@@ -1,4 +1,4 @@
-scoreboard players set anon_cnoL-r-9_6538 __sandstone 0
+scoreboard players set anon_cnoL-r-9_6898 __sandstone 0
 execute as @p at @s run function prodige_skills:__lib/gui/prodige_skills/pages/23/click/if5/if/execute_as/if
-execute unless score anon_cnoL-r-9_6538 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/23/click/if5/if/if
+execute unless score anon_cnoL-r-9_6898 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/23/click/if5/if/if
 scoreboard players set anon_cnoL-r-9_25 __sandstone 1

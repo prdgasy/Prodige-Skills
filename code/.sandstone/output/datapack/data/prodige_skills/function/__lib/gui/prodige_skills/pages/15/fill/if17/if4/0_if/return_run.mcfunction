@@ -1,0 +1,3 @@
+# prodige_skills::achievementsexcavating::fill -> §aPowder Snow Scout §8• §a$(macro_arg_3122)§2/§a100(16)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3122 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_powder_snow
+return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro33 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

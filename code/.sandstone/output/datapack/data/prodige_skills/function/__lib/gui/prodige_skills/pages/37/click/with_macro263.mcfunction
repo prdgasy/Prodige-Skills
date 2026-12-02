@@ -1,0 +1,2 @@
+# prodige_skills::vault::click::macro -> §6§l§d160 Experience Bottles §8× §e$(macro_arg_7077)($(macro_arg_7076))
+$execute unless data entity @s Items[{Slot:$(macro_arg_7076)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro263/execute_unless

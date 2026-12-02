@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §f16 Bread(7)
-item replace entity @s container.7 with bread[custom_name={text: "§f16 Bread", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.8%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_rare_rewards::fill -> §d32 Bread(7)
+item replace entity @s container.7 with bread[custom_name={text: "§d32 Bread", italic: false, color: "white"},lore=[{text: "§eReward chance: §73.7%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

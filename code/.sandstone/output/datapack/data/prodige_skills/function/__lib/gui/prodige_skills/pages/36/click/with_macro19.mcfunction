@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Creeper Caution §8• §e$(macro_arg_5099)§6/§e5($(macro_arg_5098))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5098)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro19/execute_unless
+# prodige_skills::tasks::click::macro -> §9Creeper Caution §8• §e$(macro_arg_5247)§6/§e5($(macro_arg_5246))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5246)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro19/execute_unless

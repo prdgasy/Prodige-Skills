@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aIron Age I §8• §a$(macro_arg_2285)§2/§a50(7)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2285 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_iron_1
+# prodige_skills::achievementsmining::fill -> §aIron Age I §8• §a$(macro_arg_2333)§2/§a50(7)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2333 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_iron_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro15 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

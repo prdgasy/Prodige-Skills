@@ -1,3 +1,3 @@
-# prodige_skills::achievementsexcavating::fill -> §aRuin Prospector §8• §a$(macro_arg_3011)§2/§a10(9)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3011 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_sand
+# prodige_skills::achievementsexcavating::fill -> §aRuin Prospector §8• §a$(macro_arg_3087)§2/§a10(9)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3087 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_sand
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro19 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

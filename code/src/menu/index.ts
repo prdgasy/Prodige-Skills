@@ -67,11 +67,11 @@ export class Menu {
       name: string,
       action: () => void
     ) => {
-      const icon = DataVariable('spectral_arrow');
+      const icon = DataVariable('arrow');
       const label = DataVariable('§e' + name);
 
       _.if(condition, () => {
-        icon.set('arrow');
+        icon.set('spectral_arrow');
         label.set('§7' + name);
       });
 

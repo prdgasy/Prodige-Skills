@@ -1,0 +1,3 @@
+# prodige_skills::achievementsexcavating::fill -> §aSoul Soil Seeker §8• §a$(macro_arg_3127)§2/§a250(17)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3127 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_soul_soil
+return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro35 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

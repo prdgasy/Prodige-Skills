@@ -1,18 +1,9 @@
-# prodige_skills::crate_rare_open::fill -> §f16 Cooked Porkchop(9)
-item replace entity @s container.9 with cooked_porkchop[custom_name={text: "§f16 Cooked Porkchop", italic: false, color: "white"},lore=[{text: "§eChance: §71.53%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_rare_open::fill -> §f8 Golden Carrots(10)
-item replace entity @s container.10 with golden_carrot[custom_name={text: "§f8 Golden Carrots", italic: false, color: "white"},lore=[{text: "§eChance: §71.39%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_rare_open::fill -> §f16 Oak Logs(11)
-item replace entity @s container.11 with oak_log[custom_name={text: "§f16 Oak Logs", italic: false, color: "white"},lore=[{text: "§eChance: §71.66%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_rare_open::fill -> §f16 Coal(12)
-item replace entity @s container.12 with coal[custom_name={text: "§f16 Coal", italic: false, color: "white"},lore=[{text: "§eChance: §71.66%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_rare_open::fill -> §f16 Arrows(13)
-item replace entity @s container.13 with arrow[custom_name={text: "§f16 Arrows", italic: false, color: "white"},lore=[{text: "§eChance: §71.39%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_rare_open::fill -> §f8 Iron Ingot(14)
-item replace entity @s container.14 with iron_ingot[custom_name={text: "§f8 Iron Ingot", italic: false, color: "white"},lore=[{text: "§eChance: §71.39%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_rare_open::fill -> §f16 Redstone(15)
-item replace entity @s container.15 with redstone[custom_name={text: "§f16 Redstone", italic: false, color: "white"},lore=[{text: "§eChance: §71.25%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_rare_open::fill -> §f16 Lapis Lazuli(16)
-item replace entity @s container.16 with lapis_lazuli[custom_name={text: "§f16 Lapis Lazuli", italic: false, color: "white"},lore=[{text: "§eChance: §71.11%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_rare_open::fill -> §f16 Experience Bottles(17)
-item replace entity @s container.17 with experience_bottle[custom_name={text: "§f16 Experience Bottles", italic: false, color: "white"},lore=[{text: "§eChance: §71.11%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+function prodige_skills:__lib/crate/rare/reel/if13/if
+function prodige_skills:__lib/crate/rare/reel/if13/if2
+function prodige_skills:__lib/crate/rare/reel/if13/if3
+function prodige_skills:__lib/crate/rare/reel/if13/if4
+function prodige_skills:__lib/crate/rare/reel/if13/if5
+function prodige_skills:__lib/crate/rare/reel/if13/if6
+function prodige_skills:__lib/crate/rare/reel/if13/if7
+function prodige_skills:__lib/crate/rare/reel/if13/if8
+function prodige_skills:__lib/crate/rare/reel/if13/if9

@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Deep Dark Warning §8• §e$(macro_arg_5120)§6/§e1($(macro_arg_5119))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5119)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro25/execute_unless
+# prodige_skills::tasks::click::macro -> §9Deep Dark Warning §8• §e$(macro_arg_5268)§6/§e1($(macro_arg_5267))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5267)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro25/execute_unless

@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §2Wildwood Elder($(macro_arg_4358))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4358)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro63/execute_unless
+# prodige_skills::titles::click::macro -> §2Wildwood Elder($(macro_arg_4506))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4506)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro63/execute_unless

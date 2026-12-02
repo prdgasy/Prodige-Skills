@@ -1,2 +1,2 @@
-# prodige_skills::vault::click::macro -> §6§l§f1 Ender Pearl §8× §e$(macro_arg_6281)($(macro_arg_6280))
-$execute unless data entity @s Items[{Slot:$(macro_arg_6280)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro161/execute_unless
+# prodige_skills::vault::click::macro -> §6§l§d1 Ender Pearl §8× §e$(macro_arg_6771)($(macro_arg_6770))
+$execute unless data entity @s Items[{Slot:$(macro_arg_6770)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro161/execute_unless

@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aEnchanter Assistant I §8• §a$(macro_arg_2310)§2/§a100(12)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2310 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_lapis_1
+# prodige_skills::achievementsmining::fill -> §aEnchanter Assistant I §8• §a$(macro_arg_2358)§2/§a100(12)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2358 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_lapis_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro25 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

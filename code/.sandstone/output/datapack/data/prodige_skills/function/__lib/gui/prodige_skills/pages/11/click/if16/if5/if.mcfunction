@@ -1,2 +1,3 @@
-tellraw @p "§7[Prodige Skill] §8• §7Complete the previous achievement first."
+execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound entity.enderman.teleport master @p ~ ~ ~ 1 1
+tellraw @p "§c[Prodige Skill] §8• §cComplete the previous achievement first."
 scoreboard players set anon_cnoL-r-9_13 __sandstone 1

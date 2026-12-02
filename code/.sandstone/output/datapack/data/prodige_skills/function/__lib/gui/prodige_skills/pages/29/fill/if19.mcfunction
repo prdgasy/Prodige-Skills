@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §f40 Emerald(0)
-item replace entity @s container.0 with emerald[custom_name={text: "§f40 Emerald", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.7%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §d80 Emerald(0)
+item replace entity @s container.0 with emerald[custom_name={text: "§d80 Emerald", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.47%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

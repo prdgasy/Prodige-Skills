@@ -29,15 +29,16 @@ export class Actions {
       _.if(Actions.index['=='](page), () => {
         while (slot < 18 && i < skill.onEvents.length) {
           const event = skill.onEvents[i++];
+          const actionName = event.name.replace(/^(?:Hunt|Farm|Harvest|Excavate|Plant|Mine)\s+/, '');
           const xpGained = event.totalXp;
           const ptsGained = event.totalPts;
           const contribution = xpGained["*"](100)["/"](skill.totalXp);
           p.emit(new Button(
-            event.item, slot++, `§6${event.name} §8| §3${event.xp} Xp §8• §e${event.pts} Pts`,
+            event.item, slot++, `§6${actionName} §8| §3${event.xp} Xp §8• §e${event.pts} Pts`,
             [
               "",
               "§f§lStatistics:",
-              ` §8• §7Skill Action: §b${event.name}`,
+              ` §8• §7Skill Action: §b${actionName}`,
               $` §8• §7Times Executed: §a${event.totalExecuted} §7times`,
               $` §8• §7Total Xp Generated: §3${xpGained.show()} Xp`,
               $` §8• §7Total Points Earned: §e${ptsGained} Pts`,

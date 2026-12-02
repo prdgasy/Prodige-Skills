@@ -1,0 +1,2 @@
+# prodige_skills::crate_epic_open::fill -> §d16 Diamond(17)
+item replace entity @s container.17 with diamond[custom_name={text: "§d16 Diamond", italic: false, color: "white"},lore=[{text: "§eChance: §71.42%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

@@ -1,0 +1,2 @@
+# prodige_skills::crate_legendary_open::fill -> §d80 Obsidian(13)
+item replace entity @s container.13 with obsidian[custom_name={text: "§d80 Obsidian", italic: false, color: "white"},lore=[{text: "§eChance: §71.76%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1

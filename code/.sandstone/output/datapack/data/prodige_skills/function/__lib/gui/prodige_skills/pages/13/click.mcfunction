@@ -7,41 +7,41 @@ execute if score @s prodige_skills.menu.achievements.index matches 0 run functio
 execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if6
 execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if7
 execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if8
-execute store result storage __sandstone:variable anon_cnoL-r-9_1460.param_0 int 1 run scoreboard players get @p prodige_skills.farming.level
-function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1460
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if9
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if10
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if11
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if12
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if13
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if14
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if15
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if16
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if17
+execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if18
+execute store result storage __sandstone:variable anon_cnoL-r-9_1456.param_0 int 1 run scoreboard players get @p prodige_skills.farming.level
+function prodige_skills:__lib/roman/score/get with storage __sandstone:variable anon_cnoL-r-9_1456
 data modify storage prodige_skills:prodigelib RomanNumbers.out_25 set from storage prodige_skills:prodigelib RomanNumbers.temp
-scoreboard players operation anon_cnoL-r-9_6033 __sandstone = @p prodige_skills.farming.totalXp
-function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if9
-scoreboard players operation anon_cnoL-r-9_6034 __sandstone = anon_cnoL-r-9_6033 __sandstone
-scoreboard players operation anon_cnoL-r-9_6034 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_6034 __sandstone
-scoreboard players operation anon_cnoL-r-9_6035 __sandstone = anon_cnoL-r-9_6033 __sandstone
-scoreboard players operation anon_cnoL-r-9_6035 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_6035 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_1461.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_1461.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_1461.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1461
+scoreboard players operation anon_cnoL-r-9_6105 __sandstone = @p prodige_skills.farming.totalXp
+function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if19
+scoreboard players operation anon_cnoL-r-9_6106 __sandstone = anon_cnoL-r-9_6105 __sandstone
+scoreboard players operation anon_cnoL-r-9_6106 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_6106 __sandstone
+scoreboard players operation anon_cnoL-r-9_6107 __sandstone = anon_cnoL-r-9_6105 __sandstone
+scoreboard players operation anon_cnoL-r-9_6107 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_6107 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_1457.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_1457.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_1457.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_1457
 data modify storage prodige_skills:prodigelib Float.farming.totalXp.out set from storage prodige_skills:prodigelib Float.temp
 # prodige_skills::achievementsfarming::click -> §aProgress(21)
-execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:21b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if10/if
+execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:21b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if20/if
 # prodige_skills::achievementsfarming::click -> §bAbility(22)
-execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:22b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if11/if
+execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:22b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if21/if
 # prodige_skills::achievementsfarming::click -> §6Actions(23)
-execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:23b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if12/if
+execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:23b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if22/if
 # prodige_skills::achievementsfarming::click -> §dAchievements(24)
-execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:24b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if13/if
+execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:24b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if23/if
 # prodige_skills::achievementsfarming::click -> §cBack(18)
-execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if14/if
+execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if24/if
 # prodige_skills::achievementsfarming::click -> §dFarming(20)
 execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:20b}] run scoreboard players set anon_cnoL-r-9_15 __sandstone 1
-data modify storage __sandstone:variable anon_cnoL-r-9_1462 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1463 set value '§ePrevious'
-execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if16
-# prodige_skills::achievementsfarming::click -> $(macro_arg_2845)(25)
-execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:25b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if17/if
-data modify storage __sandstone:variable anon_cnoL-r-9_1464 set value 'spectral_arrow'
-data modify storage __sandstone:variable anon_cnoL-r-9_1465 set value '§eNext'
-execute if score @s prodige_skills.menu.achievements.index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if18
-# prodige_skills::achievementsfarming::click -> $(macro_arg_2847)(26)
-execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:26b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if19/if

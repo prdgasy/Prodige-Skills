@@ -1,0 +1,2 @@
+# prodige_skills::vault::click::macro -> §6§l§64x Pts Booster §8(90m) §8× §e$(macro_arg_7266)($(macro_arg_7265))
+$execute unless data entity @s Items[{Slot:$(macro_arg_7265)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro326/execute_unless

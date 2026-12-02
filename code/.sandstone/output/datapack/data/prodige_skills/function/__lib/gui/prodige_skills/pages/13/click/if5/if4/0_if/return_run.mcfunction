@@ -1,2 +1,2 @@
-# prodige_skills::achievementsfarming::click -> §aBeetroot Bounty §8• §a$(macro_arg_2825)§2/§a500(4)
+# prodige_skills::achievementsfarming::click -> §aBeetroot Bounty §8• §a$(macro_arg_2783)§2/§a500(4)
 execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:4b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if5/if4/0_if/return_run/if/if

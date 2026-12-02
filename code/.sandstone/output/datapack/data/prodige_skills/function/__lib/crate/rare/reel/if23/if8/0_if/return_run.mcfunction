@@ -1,0 +1,2 @@
+# prodige_skills::crate_rare_open::fill -> §e250 Pts(16)
+item replace entity @s container.16 with gold_nugget[custom_name={text: "§e250 Pts", italic: false, color: "white"},lore=[{text: "§eChance: §717.09%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

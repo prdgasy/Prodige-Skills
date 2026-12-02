@@ -1,2 +1,2 @@
-# prodige_skills::abilitiesforaging::click -> §c§l🔒 Ability Locked(13)
+# prodige_skills::abilitiesforaging::click -> §c🔒 Ability Locked(13)
 execute if score anon_cnoL-r-9_19 __sandstone matches 0 unless data entity @s Items[{Slot:13b}] run function prodige_skills:__lib/gui/prodige_skills/pages/17/click/if/0_if/return_run/if/if

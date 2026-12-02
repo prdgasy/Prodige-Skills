@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d28 Ender Pearl(17)
+item replace entity @s container.17 with ender_pearl[custom_name={text: "§d28 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eChance: §71.17%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

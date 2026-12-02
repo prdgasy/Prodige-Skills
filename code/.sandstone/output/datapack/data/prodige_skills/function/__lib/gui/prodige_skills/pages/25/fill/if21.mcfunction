@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §f4 Diamond(2)
-item replace entity @s container.2 with diamond[custom_name={text: "§f4 Diamond", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.69%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_rare_rewards::fill -> §d8 Diamond(2)
+item replace entity @s container.2 with diamond[custom_name={text: "§d8 Diamond", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.42%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

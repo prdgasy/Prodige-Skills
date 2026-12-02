@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §f32 Arrows(12)
-item replace entity @s container.12 with arrow[custom_name={text: "§f32 Arrows", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.39%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §d64 Arrows(12)
+item replace entity @s container.12 with arrow[custom_name={text: "§d64 Arrows", italic: false, color: "white"},lore=[{text: "§eReward chance: §72.85%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

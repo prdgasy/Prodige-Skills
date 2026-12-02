@@ -1,0 +1,2 @@
+# prodige_skills::crate_common_open::fill -> §d16 Lapis Lazuli(16)
+item replace entity @s container.16 with lapis_lazuli[custom_name={text: "§d16 Lapis Lazuli", italic: false, color: "white"},lore=[{text: "§eChance: §72.42%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

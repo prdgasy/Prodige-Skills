@@ -1,3 +1,3 @@
-# prodige_skills::achievementshunting::fill -> §aCreeper Tamer §8• §a$(macro_arg_2862)§2/§a50(2)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2862 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_creeper_1
+# prodige_skills::achievementshunting::fill -> §aCreeper Tamer §8• §a$(macro_arg_2866)§2/§a50(2)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2866 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_creeper_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro5 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

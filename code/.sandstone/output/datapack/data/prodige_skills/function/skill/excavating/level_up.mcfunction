@@ -1,6 +1,6 @@
-scoreboard players operation anon_cnoL-r-9_8546 __sandstone = @p prodige_skills.excavating.goal
-scoreboard players operation anon_cnoL-r-9_8546 __sandstone *= 10 __sandstone
-scoreboard players operation @p prodige_skills.excavating.xp -= anon_cnoL-r-9_8546 __sandstone
+scoreboard players operation anon_cnoL-r-9_9363 __sandstone = @p prodige_skills.excavating.goal
+scoreboard players operation anon_cnoL-r-9_9363 __sandstone *= 10 __sandstone
+scoreboard players operation @p prodige_skills.excavating.xp -= anon_cnoL-r-9_9363 __sandstone
 scoreboard players operation @p prodige_skills.excavating.goal *= 13 __sandstone
 scoreboard players operation @p prodige_skills.excavating.goal /= 10 __sandstone
 execute if score @p prodige_skills.excavating.goal matches 5001.. run scoreboard players set @p prodige_skills.excavating.goal 5000
@@ -131,6 +131,6 @@ execute if score @p prodige_skills.excavating.level matches 15000 run tag @p add
 execute if score @p prodige_skills.excavating.level matches 50000 run tag @p add prodige_skills.title.owned.lord_of_the_strata
 execute if score @p prodige_skills.excavating.level matches 30000 run tag @p add prodige_skills.title.owned.dune_sovereign
 function prodige_skills:skill/excavating/level_up/notification
-scoreboard players operation anon_cnoL-r-9_8558 __sandstone = @p prodige_skills.excavating.goal
-scoreboard players operation anon_cnoL-r-9_8558 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.excavating.level matches ..99 if score @p prodige_skills.excavating.goal matches 1.. if score @p prodige_skills.excavating.xp >= anon_cnoL-r-9_8558 __sandstone run function prodige_skills:skill/excavating/level_up
+scoreboard players operation anon_cnoL-r-9_9375 __sandstone = @p prodige_skills.excavating.goal
+scoreboard players operation anon_cnoL-r-9_9375 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.excavating.level matches ..99 if score @p prodige_skills.excavating.goal matches 1.. if score @p prodige_skills.excavating.xp >= anon_cnoL-r-9_9375 __sandstone run function prodige_skills:skill/excavating/level_up

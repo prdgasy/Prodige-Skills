@@ -1,0 +1,2 @@
+# prodige_skills::crate_common_open::fill -> §d16 Arrows(9)
+item replace entity @s container.9 with arrow[custom_name={text: "§d16 Arrows", italic: false, color: "white"},lore=[{text: "§eChance: §73.02%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

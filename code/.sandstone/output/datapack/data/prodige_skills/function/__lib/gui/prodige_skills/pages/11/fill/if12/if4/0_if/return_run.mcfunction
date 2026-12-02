@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aElectrician I §8• §a$(macro_arg_2305)§2/§a100(11)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2305 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_redstone_1
+# prodige_skills::achievementsmining::fill -> §aElectrician I §8• §a$(macro_arg_2353)§2/§a100(11)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2353 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_redstone_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro23 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

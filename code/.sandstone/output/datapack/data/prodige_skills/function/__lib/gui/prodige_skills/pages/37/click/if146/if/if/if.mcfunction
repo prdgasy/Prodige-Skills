@@ -1,4 +1,4 @@
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6235 int 1 run scoreboard players get anon_cnoL-r-9_8340 __sandstone
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6236 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_emerald
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6237 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_emerald
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6725 int 1 run scoreboard players get anon_cnoL-r-9_8928 __sandstone
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6726 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_emerald
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.vault.macro_arg_6727 int 1 run scoreboard players get @p prodige_skills.reward.pending.16_emerald
 return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro146 with storage prodige_skills:prodigelib gui.prodige_skills.vault

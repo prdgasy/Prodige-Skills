@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §f56 Iron Ingot(12)
-item replace entity @s container.12 with iron_ingot[custom_name={text: "§f56 Iron Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.43%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §d112 Iron Ingot(12)
+item replace entity @s container.12 with iron_ingot[custom_name={text: "§d112 Iron Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §72.93%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

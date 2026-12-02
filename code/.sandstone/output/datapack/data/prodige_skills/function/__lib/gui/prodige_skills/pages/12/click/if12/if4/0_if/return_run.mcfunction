@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §aBlossom Gatherer I §8• §a$(macro_arg_2686)§2/§a100(11)
+# prodige_skills::achievementsforaging::click -> §aBlossom Gatherer I §8• §a$(macro_arg_2632)§2/§a100(11)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:11b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if12/if4/0_if/return_run/if/if

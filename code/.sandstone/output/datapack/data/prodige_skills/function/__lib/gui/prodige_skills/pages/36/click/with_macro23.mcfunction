@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Blaze Beacon §8• §e$(macro_arg_5113)§6/§e10($(macro_arg_5112))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5112)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro23/execute_unless
+# prodige_skills::tasks::click::macro -> §9Blaze Beacon §8• §e$(macro_arg_5261)§6/§e10($(macro_arg_5260))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5260)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro23/execute_unless

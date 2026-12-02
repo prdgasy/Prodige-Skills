@@ -1,2 +1,2 @@
-data modify storage __sandstone:variable anon_cnoL-r-9_3019 set value '§c§l[OFF]'
-data modify storage __sandstone:variable anon_cnoL-r-9_3018 set value '§c'
+data modify storage __sandstone:variable anon_cnoL-r-9_3059 set value '§c§l[OFF]'
+data modify storage __sandstone:variable anon_cnoL-r-9_3058 set value '§c'

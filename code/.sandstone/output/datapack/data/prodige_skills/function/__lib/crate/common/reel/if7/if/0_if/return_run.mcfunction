@@ -1,0 +1,2 @@
+# prodige_skills::crate_common_open::fill -> §62x Pts Booster §8(15m)(9)
+item replace entity @s container.9 with gold_ingot[custom_name={text: "§62x Pts Booster §8(15m)", italic: false, color: "white"},lore=[{text: "§eChance: §715.11%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

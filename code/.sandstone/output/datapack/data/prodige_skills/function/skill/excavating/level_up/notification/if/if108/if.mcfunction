@@ -1,2 +1,2 @@
-execute if score anon_cnoL-r-9_12431 __sandstone matches ..-1 run return run function prodige_skills:skill/excavating/level_up/notification/if/if108/if/0_if/return_run
+execute if score anon_cnoL-r-9_13332 __sandstone matches ..-1 run return run function prodige_skills:skill/excavating/level_up/notification/if/if108/if/0_if/return_run
 data modify storage prodige_skills:prodigelib Float.sign set value ''

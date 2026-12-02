@@ -1,0 +1,3 @@
+# prodige_skills::achievementsexcavating::fill -> §aRuins Revealer §8• §a$(macro_arg_3112)§2/§a10(14)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3112 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_gravel
+return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro29 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

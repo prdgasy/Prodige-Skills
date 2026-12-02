@@ -1,2 +1,2 @@
-# prodige_skills::vault::fill::macro -> $(macro_arg_5789)(25)
-$item replace entity @s container.25 with $(macro_arg_5788)[custom_name={text: "$(macro_arg_5789)", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
+# prodige_skills::vault::fill::macro -> §6§l§d80 Golden Carrots §8× §e$(macro_arg_5937)($(macro_arg_5936))
+$item replace entity @s container.$(macro_arg_5936) with golden_carrot[custom_name={text: "§6§l§d80 Golden Carrots §8× §e$(macro_arg_5937)", italic: false, color: "white"},lore=[{text: "§6§l┃ Reward:", italic: false, color: "white"},{text: "§6┃ §7This reward is waiting safely in your", italic: false, color: "white"},{text: "§6┃ §7vault.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§8• §7Available: §e$(macro_arg_5938)", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§aClick to claim one!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

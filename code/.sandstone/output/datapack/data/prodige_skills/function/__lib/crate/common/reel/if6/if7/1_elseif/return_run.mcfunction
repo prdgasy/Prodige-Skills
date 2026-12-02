@@ -1,0 +1,2 @@
+# prodige_skills::crate_common_open::fill -> §d16 Cooked Porkchop(15)
+item replace entity @s container.15 with cooked_porkchop[custom_name={text: "§d16 Cooked Porkchop", italic: false, color: "white"},lore=[{text: "§eChance: §73.32%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

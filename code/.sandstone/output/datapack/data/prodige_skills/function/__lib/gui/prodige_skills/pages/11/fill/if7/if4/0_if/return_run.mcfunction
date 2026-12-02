@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aFuel Finder II §8• §a$(macro_arg_2280)§2/§a1000(6)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2280 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_coal_2
+# prodige_skills::achievementsmining::fill -> §aFuel Finder II §8• §a$(macro_arg_2328)§2/§a1000(6)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2328 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_coal_2
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro13 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

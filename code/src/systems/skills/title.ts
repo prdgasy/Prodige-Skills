@@ -1,6 +1,6 @@
 import { Player } from "@src/core/player";
 import { Item } from "@src/types";
-import { _, Label, MCFunction, NonEmptyString, team } from "sandstone";
+import { _, MCFunction, team } from "sandstone";
 import { EntityLabel } from "sandstone/variables";
 import type { Skill } from "./index";
 import { Reward } from "@src/systems/rewards/reward";
@@ -29,7 +29,7 @@ export class Title extends Reward {
   constructor(skill: Skill, opt: TitleOptions) {
     const obtain = opt.level !== undefined ? 'level' : 'price';
     const requires = opt.level ?? opt.price;
-    const owned = Label(`title.owned.${Global.toResource(opt.name)}` as NonEmptyString)('@p');
+    const owned = Global.label(`title.owned.${Global.toResource(opt.name)}`)('@p');
 
     super(`§aTitle §8- ${opt.name}`, opt.name, () => Title.unlock(obtain, owned, opt.price), {
       icon: opt.icon, category: 'unique', description: opt.description, price: opt.price
@@ -56,7 +56,7 @@ export class Title extends Reward {
     this.requires = requires;
 
     this.owned = owned;
-    this.equipped = Label(`title.equipped.${this.id}` as NonEmptyString)('@p');
+    this.equipped = Global.label(`title.equipped.${this.id}`)('@p');
     this.team = 'titel_' + this.id;
     Title.allTitles.push(this);
   }

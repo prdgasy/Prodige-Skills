@@ -1,0 +1,2 @@
+# prodige_skills::crate_common_open::fill -> §d8 Obsidian(14)
+item replace entity @s container.14 with obsidian[custom_name={text: "§d8 Obsidian", italic: false, color: "white"},lore=[{text: "§eChance: §71.81%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

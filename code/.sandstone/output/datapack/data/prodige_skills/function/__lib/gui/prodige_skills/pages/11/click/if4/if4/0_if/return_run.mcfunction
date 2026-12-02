@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §aInto the Depths I §8• §a$(macro_arg_2392)§2/§a250(3)
+# prodige_skills::achievementsmining::click -> §aInto the Depths I §8• §a$(macro_arg_2406)§2/§a250(3)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:3b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if4/if4/0_if/return_run/if/if

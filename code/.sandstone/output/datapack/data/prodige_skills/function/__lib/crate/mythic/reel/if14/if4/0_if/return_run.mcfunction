@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d112 Iron Ingot(12)
+item replace entity @s container.12 with iron_ingot[custom_name={text: "§d112 Iron Ingot", italic: false, color: "white"},lore=[{text: "§eChance: §72.93%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

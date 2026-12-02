@@ -1,0 +1,2 @@
+# prodige_skills::vault::click -> §cYour Vault Is Empty(13)
+execute if score anon_cnoL-r-9_39 __sandstone matches 0 unless data entity @s Items[{Slot:13b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if340/if/if

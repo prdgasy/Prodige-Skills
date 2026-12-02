@@ -1,0 +1,2 @@
+# prodige_skills::crate_rare_open::fill -> §d32 Redstone(11)
+item replace entity @s container.11 with redstone[custom_name={text: "§d32 Redstone", italic: false, color: "white"},lore=[{text: "§eChance: §72.56%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

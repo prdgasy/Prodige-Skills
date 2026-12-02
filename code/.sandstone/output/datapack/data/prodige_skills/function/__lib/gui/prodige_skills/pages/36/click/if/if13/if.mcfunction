@@ -1,3 +1,3 @@
 execute if entity @p[tag=prodige_skills.misc.task.12.progress] run return run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if/if13/if/0_if/return_run
-# prodige_skills::tasks::click -> §9Deep Dark Warning §8• §e1§6/§e1 §8• §a§lCLAIM!($(macro_arg_5124))
+# prodige_skills::tasks::click -> §9Deep Dark Warning §8• §e1§6/§e1 §8• §a§lCLAIM!($(macro_arg_5272))
 execute if score anon_cnoL-r-9_38 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/if/if13/if/if

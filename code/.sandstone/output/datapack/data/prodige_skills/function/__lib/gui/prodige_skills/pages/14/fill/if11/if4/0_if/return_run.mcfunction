@@ -1,0 +1,3 @@
+# prodige_skills::achievementshunting::fill -> §aBat Tracker §8• §a$(macro_arg_2906)§2/§a100(10)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2906 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_bat
+return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro21 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §f14 Ender Pearl(2)
-item replace entity @s container.2 with ender_pearl[custom_name={text: "§f14 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.57%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §d28 Ender Pearl(2)
+item replace entity @s container.2 with ender_pearl[custom_name={text: "§d28 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.17%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

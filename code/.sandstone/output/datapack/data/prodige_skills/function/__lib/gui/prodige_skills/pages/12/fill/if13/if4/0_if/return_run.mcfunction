@@ -1,3 +1,3 @@
-# prodige_skills::achievementsforaging::fill -> §aNether Wood I §8• §a$(macro_arg_2564)§2/§a50(12)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2564 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_crimson_1
+# prodige_skills::achievementsforaging::fill -> §aNether Wood I §8• §a$(macro_arg_2544)§2/§a50(12)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2544 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_crimson_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro25 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

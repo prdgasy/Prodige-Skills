@@ -23,7 +23,7 @@ export default {
   ],
   ability: {
     name: "Miner’s Focus",
-    description: "When you mine a valid block and the ability’s chance succeeds, automatically gain Haste II for 2 minutes (2400 ticks).",
+    description: "When you mine a §bvalid block§7 and the ability’s §echance§7 succeeds, automatically gain §cHaste II§7 for §d2 minutes§7.",
     trigger: () => effect.give("@s", "minecraft:haste", 120, 1, true),
   },
 } satisfies SkillDefinition;

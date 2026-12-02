@@ -1,0 +1,2 @@
+# prodige_skills::achievementsexcavating::click -> §eMycelium Miner §8• §e$(macro_arg_3191)§6/§e250(12)
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:12b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if13/if4/1_elseif/return_run/if/if

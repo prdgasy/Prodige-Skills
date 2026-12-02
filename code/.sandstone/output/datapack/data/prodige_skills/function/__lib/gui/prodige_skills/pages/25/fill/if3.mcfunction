@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §6x3 Pts Booster §8(30m)(2)
-item replace entity @s container.2 with gold_ingot[custom_name={text: "§6x3 Pts Booster §8(30m)", italic: false, color: "white"},lore=[{text: "§eReward chance: §713.87%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_rare_rewards::fill -> §63x Pts Booster §8(30m)(2)
+item replace entity @s container.2 with gold_ingot[custom_name={text: "§63x Pts Booster §8(30m)", italic: false, color: "white"},lore=[{text: "§eReward chance: §714.25%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

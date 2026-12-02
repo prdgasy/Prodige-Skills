@@ -23,7 +23,7 @@ export default {
   ],
   ability: {
     name: "Nature’s Blessing",
-    description: "When you break a valid foraging target and the ability’s chance succeeds, automatically gain Speed II for 2 minutes (2400 ticks).",
+    description: "When you break a §bvalid foraging target§7 and the ability’s §echance§7 succeeds, automatically gain §cSpeed II§7 for §d2 minutes§7.",
     trigger: () => effect.give("@s", "minecraft:speed", 120, 1, true),
   },
 } satisfies SkillDefinition;

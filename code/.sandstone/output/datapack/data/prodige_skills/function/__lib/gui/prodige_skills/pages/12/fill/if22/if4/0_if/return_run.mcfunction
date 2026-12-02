@@ -1,3 +1,0 @@
-# prodige_skills::achievementsforaging::fill -> §aTimber Finisher §8• §a$(macro_arg_2609)§2/§a500(3)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2609 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_stripped
-return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro43 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

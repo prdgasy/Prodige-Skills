@@ -1,0 +1,2 @@
+# prodige_skills::vault::click::macro -> §6§l§d56 Diamond §8× §e$(macro_arg_7158)($(macro_arg_7157))
+$execute unless data entity @s Items[{Slot:$(macro_arg_7157)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro290/execute_unless

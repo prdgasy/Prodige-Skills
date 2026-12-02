@@ -1,6 +1,6 @@
-# prodige_skills::achievementsexcavating::fill -> §eRuin Prospector §8• §e$(macro_arg_3007)§6/§e10(9)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3007 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_sand
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3008 set from storage prodige_skills:prodigelib Float.var_1206.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3009 set from storage prodige_skills:prodigelib bar.out_151
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3010 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_sand
+# prodige_skills::achievementsexcavating::fill -> §eRuin Prospector §8• §e$(macro_arg_3083)§6/§e10(9)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3083 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_sand
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3084 set from storage prodige_skills:prodigelib Float.var_1242.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3085 set from storage prodige_skills:prodigelib bar.out_163
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3086 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_sand
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro20 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §f40 Obsidian(17)
-item replace entity @s container.17 with obsidian[custom_name={text: "§f40 Obsidian", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.84%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §d80 Obsidian(17)
+item replace entity @s container.17 with obsidian[custom_name={text: "§d80 Obsidian", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.76%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

@@ -1,0 +1,2 @@
+# prodige_skills::crate_rare_open::fill -> §d16 Emerald(13)
+item replace entity @s container.13 with emerald[custom_name={text: "§d16 Emerald", italic: false, color: "white"},lore=[{text: "§eChance: §71.42%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1

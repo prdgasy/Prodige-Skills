@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Collect Logs §8• §e$(macro_arg_5043)§6/§e200($(macro_arg_5042))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5042)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro3/execute_unless
+# prodige_skills::tasks::click::macro -> §9Collect Logs §8• §e$(macro_arg_5191)§6/§e200($(macro_arg_5190))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5190)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro3/execute_unless

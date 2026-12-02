@@ -22,7 +22,7 @@ export default {
   ],
   ability: {
     name: "Predator Instinct",
-    description: "When you kill a valid hunting target and the ability’s chance succeeds, automatically gain Strength I for 2 minutes (2400 ticks).",
+    description: "When you kill a §bvalid hunting target§7 and the ability’s §echance§7 succeeds, automatically gain §cStrength I§7 for §d2 minutes§7.",
     trigger: () => effect.give("@s", "minecraft:strength", 120, 0, true),
   },
 } satisfies SkillDefinition;

@@ -1,0 +1,3 @@
+# prodige_skills::achievementsexcavating::fill -> §aRoot Digger §8• §a$(macro_arg_3117)§2/§a250(15)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3117 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_rooted_dirt
+return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro31 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

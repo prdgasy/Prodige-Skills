@@ -1,1 +1,0 @@
-data modify storage prodige_skills:prodigelib bar.barsByLength.10 set value ['§a§f----------§r','§a-§f---------§r','§a--§f--------§r','§a---§f-------§r','§a----§f------§r','§a-----§f-----§r','§a------§f----§r','§a-------§f---§r','§a--------§f--§r','§a---------§f-§r','§a----------§f§r']

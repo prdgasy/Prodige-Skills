@@ -1,3 +1,3 @@
-# prodige_skills::achievementshunting::fill -> §aEnder Tracker §8• §a$(macro_arg_2867)§2/§a50(3)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2867 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_enderman_1
+# prodige_skills::achievementshunting::fill -> §aEnder Tracker §8• §a$(macro_arg_2871)§2/§a50(3)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2871 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_enderman_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro7 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

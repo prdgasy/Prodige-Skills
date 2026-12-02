@@ -1,0 +1,6 @@
+# prodige_skills::achievementsexcavating::fill -> §eMycelium Miner §8• §e$(macro_arg_3098)§6/§e250(12)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3098 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_mycelium
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3099 set from storage prodige_skills:prodigelib Float.var_1245.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3100 set from storage prodige_skills:prodigelib bar.out_166
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3101 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_mycelium
+return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro26 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

@@ -5,7 +5,7 @@ import { Crate } from "@src/systems/crates/crate";
 import { Menu } from "@src/menu";
 import { Player } from "@src/core/player";
 import { Item } from "@src/types";
-import { _, execute, MCFunction, Objective, playsound, rel, Selector, tellraw, Variable } from "sandstone";
+import { _, Data, execute, MCFunction, Objective, playsound, rel, Selector, tellraw, Variable } from "sandstone";
 import { Shop } from ".";
 import { Mask } from "../../mask";
 import { Global } from "@src/core/global";
@@ -157,9 +157,20 @@ export class Crates {
 
     const glass = (f: number, solid?: string) => {
       for (let c = 0; c < 9; c++) {
-        page.placeItem(new Button(pane(solid ?? col(c + f)), c, ' '));
-        page.placeItem(new Button(pane(solid ?? col(5 - c - f)), 18 + c, ' '));
+        safePlaceItem(new Button(pane(solid ?? col(c + f)), c, ' '), c);
+        safePlaceItem(new Button(pane(solid ?? col(5 - c - f)), 18 + c, ' '), 18 + c);
       }
+    };
+
+    const safePlaceItem = (button: Button, slot: number) => {
+      const currentItem = Data('entity', '@s', `Items[{Slot:${slot}b}]`);
+      const guiItem = Data(
+        'entity',
+        '@s',
+        `Items[{Slot:${slot}b,components:{"minecraft:custom_data":{${g.name}:1b}}}]`,
+      );
+      _.if(_.not(_.data(currentItem)), () => page.placeItem(button))
+        .elseIf(_.data(guiItem), () => page.placeItem(button));
     };
 
     // Middle row, depends on the center score.
@@ -169,7 +180,7 @@ export class Crates {
           for (let j = 0; j < 9; j++) {
             const [reward, values] = entries[(((k + j - 4) % n) + n) % n];
 
-            page.placeItem(new Button(
+            safePlaceItem(new Button(
               reward.icon!,
               9 + j,
               reward.asRewardName,
@@ -179,7 +190,7 @@ export class Crates {
               undefined,
               1,
               j === 4 ? ['enchantment_glint_override=true'] : [],
-            ));
+            ), 9 + j);
           }
         });
       }
@@ -220,7 +231,7 @@ export class Crates {
       renderInGui(() => glass(0, 'lime'));
       Player.playsound('levelup');
 
-      Crates.award(entries, winner);
+      execute.as('@p').at('@s').run(() => Crates.award(entries, winner));
 
       wait(50);
       renderInGui(() => g.switch(Crates.pageName(crate, 'rewards')));

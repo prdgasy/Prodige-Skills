@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §f56 Gold Ingot(16)
-item replace entity @s container.16 with gold_ingot[custom_name={text: "§f56 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.86%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §d112 Gold Ingot(16)
+item replace entity @s container.16 with gold_ingot[custom_name={text: "§d112 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.76%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

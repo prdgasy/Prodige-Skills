@@ -1,16 +1,16 @@
-scoreboard players operation anon_cnoL-r-9_6736 __sandstone = anon_cnoL-r-9_6553 __sandstone
-scoreboard players operation anon_cnoL-r-9_6736 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2053 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2054 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2053 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2054 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2055 set value '§8You cannot buy this.'
-execute if entity @p[tag=prodige_skills.title.owned.crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2055 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2055 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::fill -> §eCrop Keeper($(macro_arg_3649))
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3649 int 1 run scoreboard players get anon_cnoL-r-9_6736 __sandstone
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3650 set from storage __sandstone:variable anon_cnoL-r-9_2053
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3651 set from storage __sandstone:variable anon_cnoL-r-9_2054
-data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3652 set from storage __sandstone:variable anon_cnoL-r-9_2055
+scoreboard players operation anon_cnoL-r-9_7096 __sandstone = anon_cnoL-r-9_6913 __sandstone
+scoreboard players operation anon_cnoL-r-9_7096 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2093 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2094 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2093 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2094 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2095 set value '§8You cannot buy this.'
+execute if entity @p[tag=prodige_skills.title.owned.crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2095 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_crop_keeper] run data modify storage __sandstone:variable anon_cnoL-r-9_2095 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::fill -> §eCrop Keeper($(macro_arg_3797))
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3797 int 1 run scoreboard players get anon_cnoL-r-9_7096 __sandstone
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3798 set from storage __sandstone:variable anon_cnoL-r-9_2093
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3799 set from storage __sandstone:variable anon_cnoL-r-9_2094
+data modify storage prodige_skills:prodigelib gui.prodige_skills.titles.macro_arg_3800 set from storage __sandstone:variable anon_cnoL-r-9_2095
 function prodige_skills:__lib/gui/prodige_skills/pages/34/fill/with_macro94 with storage prodige_skills:prodigelib gui.prodige_skills.titles
-scoreboard players add anon_cnoL-r-9_6554 __sandstone 1
+scoreboard players add anon_cnoL-r-9_6914 __sandstone 1

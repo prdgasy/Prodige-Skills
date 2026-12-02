@@ -1,2 +1,2 @@
-# prodige_skills::achievementsfarming::click -> §eNether Cultivator §8• §e$(macro_arg_2831)§6/§e250(6)
+# prodige_skills::achievementsfarming::click -> §eNether Cultivator §8• §e$(macro_arg_2789)§6/§e250(6)
 execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:6b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if7/if4/1_elseif/return_run/if/if

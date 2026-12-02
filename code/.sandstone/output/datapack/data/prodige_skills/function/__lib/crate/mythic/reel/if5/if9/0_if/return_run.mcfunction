@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d112 Golden Carrots(17)
+item replace entity @s container.17 with golden_carrot[custom_name={text: "§d112 Golden Carrots", italic: false, color: "white"},lore=[{text: "§eChance: §72.93%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

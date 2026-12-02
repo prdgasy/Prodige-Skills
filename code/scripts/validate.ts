@@ -17,7 +17,6 @@ function rows(file: string): Record<string, string>[] {
     if (values.length !== headers.length) {
       throw new Error(`${file}: row ${index + 2} has ${values.length} columns; expected ${headers.length}.`);
     }
-
     return Object.fromEntries(headers.map((header, column) => [header, values[column].trim()]));
   });
 }
@@ -31,8 +30,9 @@ function unique(values: string[], label: string, file: string) {
   }
 }
 
-function validateCriteria(criteria: string, file: string) {
-  if (!/^minecraft\.(mined|killed):minecraft\.[a-z0-9_]+$/.test(criteria)) {
+function validateCriteria(criteria: string, file: string, allowUsed = false) {
+  const statistics = allowUsed ? "mined|killed|used" : "mined|killed";
+  if (!new RegExp(`^minecraft\\.(${statistics}):minecraft\\.[a-z0-9_]+$`).test(criteria)) {
     throw new Error(`${file}: invalid action/task criteria "${criteria}".`);
   }
 }
@@ -43,14 +43,24 @@ const tasks = rows(join(csvDir, "tasks.csv"));
 const achievements = rows(join(csvDir, "achievements.csv"));
 
 unique(actions.map(row => row.id), "action id", join(csvDir, "on_events.csv"));
+unique(actions.map(row => row.item), "action icon", join(csvDir, "on_events.csv"));
 unique(tasks.map(row => row.id), "task id", join(csvDir, "tasks.csv"));
 unique(achievements.map(row => row.id), "achievement id", join(csvDir, "achievements.csv"));
+
+const itemsRegistry = readFileSync(
+  join(import.meta.dir, "..", "node_modules", "sandstone", "src", "arguments", "generated", "_registry", "items.ts"),
+  "utf8",
+);
+const validItems = new Set([...itemsRegistry.matchAll(/^\s*'([^']+)',?$/gm)].map(match => match[1]));
+for (const row of actions) {
+  if (!validItems.has(row.item)) throw new Error(`on_events.csv: invalid action icon "${row.item}".`);
+}
 
 for (const row of actions) {
   for (const field of ["skillName", "name", "item", "criteria", "Xp", "pts"]) {
     if (!row[field]) throw new Error(`on_events.csv: missing ${field} for action "${row.name}".`);
   }
-  validateCriteria(row.criteria, "on_events.csv");
+  validateCriteria(row.criteria, "on_events.csv", true);
   if (!Number.isFinite(Number(row.Xp)) || Number(row.Xp) <= 0) {
     throw new Error(`on_events.csv: invalid XP for "${row.name}".`);
   }
@@ -70,9 +80,29 @@ for (const row of achievements) {
     throw new Error(`achievements.csv: invalid target for "${row.name}".`);
   }
 }
+const achievementCounts = new Map<string, number>();
+for (const row of achievements) {
+  achievementCounts.set(row.skillName, (achievementCounts.get(row.skillName) ?? 0) + 1);
+}
+for (const skill of ["Mining", "Foraging", "Farming", "Hunting", "Excavating"]) {
+  if (achievementCounts.get(skill) !== 18) {
+    throw new Error(`achievements.csv: ${skill} must have exactly 18 achievements.`);
+  }
+}
 
-if (actions.some(row => row.criteria.includes("minecraft.used:"))) {
-  throw new Error("on_events.csv: generic item-use tracking is not allowed.");
+const plantableSeeds = new Set([
+  "minecraft.wheat_seeds",
+  "minecraft.beetroot_seeds",
+  "minecraft.pumpkin_seeds",
+  "minecraft.melon_seeds",
+  "minecraft.torchflower_seeds",
+  "minecraft.pitcher_pod",
+]);
+const seedActions = actions.filter(row => row.criteria.startsWith("minecraft.used:"));
+if (seedActions.length !== plantableSeeds.size || seedActions.some(row =>
+  row.skillName !== "Farming" || !plantableSeeds.has(row.criteria.slice("minecraft.used:".length))
+)) {
+  throw new Error("on_events.csv: Farming must track planting each seed exactly once.");
 }
 if (actions.some(row => ["Harvest Honey Bottle", "Shear Beehive"].includes(row.name))) {
   throw new Error("on_events.csv: invalid Farming action remains.");
@@ -105,7 +135,8 @@ const abilities = readFileSync(join(import.meta.dir, "..", "src", "data", "skill
 for (const required of ["Miner’s Focus", "Nature’s Blessing", "Deep Explorer", "Harvest Vitality", "Predator Instinct"]) {
   if (!abilities.includes(required)) throw new Error(`Missing ability definition: ${required}.`);
 }
-for (const required of ["2400 ticks", "minecraft:haste", "minecraft:speed", "minecraft:night_vision", "minecraft:regeneration", "minecraft:strength"]) {
+if (abilities.includes("2400 ticks")) throw new Error("Ability descriptions must not mention tick durations.");
+for (const required of ["minecraft:haste", "minecraft:speed", "minecraft:night_vision", "minecraft:regeneration", "minecraft:strength"]) {
   if (!abilities.includes(required)) throw new Error(`Missing ability configuration: ${required}.`);
 }
 

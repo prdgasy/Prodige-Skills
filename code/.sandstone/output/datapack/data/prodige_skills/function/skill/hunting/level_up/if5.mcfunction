@@ -1,3 +1,3 @@
 scoreboard players add @p prodige_skills.Hunting.ability.tier 1
-scoreboard players set anon_cnoL-r-9_8537 __sandstone 25
-scoreboard players operation @p prodige_skills.Hunting.ability.buff += anon_cnoL-r-9_8537 __sandstone
+scoreboard players set anon_cnoL-r-9_9354 __sandstone 25
+scoreboard players operation @p prodige_skills.Hunting.ability.buff += anon_cnoL-r-9_9354 __sandstone

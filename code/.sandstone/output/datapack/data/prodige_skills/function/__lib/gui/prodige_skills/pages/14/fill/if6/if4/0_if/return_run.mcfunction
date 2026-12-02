@@ -1,3 +1,3 @@
-# prodige_skills::achievementshunting::fill -> §aDeep Dark Champion §8• §a$(macro_arg_2877)§2/§a1(5)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2877 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_warden
+# prodige_skills::achievementshunting::fill -> §aDeep Dark Champion §8• §a$(macro_arg_2881)§2/§a1(5)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2881 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_warden
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro11 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

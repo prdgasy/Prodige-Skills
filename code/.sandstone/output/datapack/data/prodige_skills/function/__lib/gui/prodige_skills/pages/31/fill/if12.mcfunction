@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §f112 Arrows(11)
-item replace entity @s container.11 with arrow[custom_name={text: "§f112 Arrows", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.43%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §d224 Arrows(11)
+item replace entity @s container.11 with arrow[custom_name={text: "§d224 Arrows", italic: false, color: "white"},lore=[{text: "§eReward chance: §72.93%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

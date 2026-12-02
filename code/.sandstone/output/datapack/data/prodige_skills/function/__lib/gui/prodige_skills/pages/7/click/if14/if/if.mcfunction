@@ -1,0 +1,2 @@
+execute unless score @s prodige_skills.menu.actions.index matches 2 run return run function prodige_skills:__lib/gui/prodige_skills/pages/7/click/if14/if/if/0_if/return_run
+execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound block.stone.break master @p ~ ~ ~ 1 1

@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §f2 Netherite Scrap(5)
-item replace entity @s container.5 with netherite_scrap[custom_name={text: "§f2 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.28%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_rare_rewards::fill -> §d4 Netherite Scrap(5)
+item replace entity @s container.5 with netherite_scrap[custom_name={text: "§d4 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.57%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

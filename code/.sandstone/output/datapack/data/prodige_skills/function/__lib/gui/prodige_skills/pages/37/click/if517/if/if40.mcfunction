@@ -1,0 +1,3 @@
+execute store result score @p prodige_skills.player.inventory.slots if slots entity @p inventory.*
+execute if score @p prodige_skills.reward.pending.112_cooked_porkchop matches 1.. unless score @p prodige_skills.player.inventory.slots matches 36.. run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if517/if/if40/loop
+execute if score @p prodige_skills.reward.pending.112_cooked_porkchop matches 1.. run scoreboard players set anon_cnoL-r-9_9309 __sandstone 1

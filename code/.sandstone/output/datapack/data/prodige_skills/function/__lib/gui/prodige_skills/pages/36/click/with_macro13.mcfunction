@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Nether Salvage §8• §e$(macro_arg_5078)§6/§e5($(macro_arg_5077))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5077)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro13/execute_unless
+# prodige_skills::tasks::click::macro -> §9Nether Salvage §8• §e$(macro_arg_5226)§6/§e5($(macro_arg_5225))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5225)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro13/execute_unless

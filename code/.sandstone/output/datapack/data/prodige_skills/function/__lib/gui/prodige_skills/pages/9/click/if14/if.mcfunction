@@ -1,2 +1,2 @@
-execute unless score @s prodige_skills.menu.actions.index matches 0 run scoreboard players remove @s prodige_skills.menu.actions.index 1
+function prodige_skills:__lib/gui/prodige_skills/pages/9/click/if14/if/if
 scoreboard players set anon_cnoL-r-9_11 __sandstone 1

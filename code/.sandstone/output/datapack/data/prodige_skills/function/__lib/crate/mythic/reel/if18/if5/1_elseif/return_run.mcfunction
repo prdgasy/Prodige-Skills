@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d112 Obsidian(13)
+item replace entity @s container.13 with obsidian[custom_name={text: "§d112 Obsidian", italic: false, color: "white"},lore=[{text: "§eChance: §71.76%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1

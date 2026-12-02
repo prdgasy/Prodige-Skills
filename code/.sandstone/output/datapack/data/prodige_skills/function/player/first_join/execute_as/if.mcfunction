@@ -28,12 +28,6 @@ scoreboard players set @p prodige_skills.mining.achievement.mine_diamond_2 0
 scoreboard players set @p prodige_skills.mining.achievement.mine_diamond_3 0
 scoreboard players set @p prodige_skills.mining.achievement.mine_debris_1 0
 scoreboard players set @p prodige_skills.mining.achievement.mine_debris_2 0
-scoreboard players set @p prodige_skills.mining.achievement.mine_deepslate_copper 0
-scoreboard players set @p prodige_skills.mining.achievement.mine_deepslate_gold 0
-scoreboard players set @p prodige_skills.mining.achievement.mine_emerald 0
-scoreboard players set @p prodige_skills.mining.achievement.mine_quartz 0
-scoreboard players set @p prodige_skills.mining.achievement.mine_nether_gold 0
-scoreboard players set @p prodige_skills.mining.achievement.mine_amethyst 0
 scoreboard players set @p prodige_skills.foraging.level 0
 scoreboard players set anon_cnoL-r-9_75 __sandstone 0
 scoreboard players operation @p prodige_skills.foraging.xp = anon_cnoL-r-9_75 __sandstone
@@ -64,12 +58,6 @@ scoreboard players set @p prodige_skills.foraging.achievement.chop_warped_1 0
 scoreboard players set @p prodige_skills.foraging.achievement.chop_warped_2 0
 scoreboard players set @p prodige_skills.foraging.achievement.chop_total_1 0
 scoreboard players set @p prodige_skills.foraging.achievement.chop_total_2 0
-scoreboard players set @p prodige_skills.foraging.achievement.chop_pale_oak_1 0
-scoreboard players set @p prodige_skills.foraging.achievement.chop_pale_oak_2 0
-scoreboard players set @p prodige_skills.foraging.achievement.chop_bamboo 0
-scoreboard players set @p prodige_skills.foraging.achievement.chop_stripped 0
-scoreboard players set @p prodige_skills.foraging.achievement.chop_mangrove_roots 0
-scoreboard players set @p prodige_skills.foraging.achievement.chop_cherry_wood 0
 scoreboard players set @p prodige_skills.farming.level 0
 scoreboard players set anon_cnoL-r-9_78 __sandstone 0
 scoreboard players operation @p prodige_skills.farming.xp = anon_cnoL-r-9_78 __sandstone
@@ -90,6 +78,16 @@ scoreboard players set @p prodige_skills.farming.achievement.farm_beetroot 0
 scoreboard players set @p prodige_skills.farming.achievement.farm_melon 0
 scoreboard players set @p prodige_skills.farming.achievement.farm_nether_wart 0
 scoreboard players set @p prodige_skills.farming.achievement.farm_berries 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_sugar_cane 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_cactus 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_pumpkin 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_cocoa 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_chorus 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_red_mushroom 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_brown_mushroom 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_pitcher 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_torchflower 0
+scoreboard players set @p prodige_skills.farming.achievement.farm_bamboo 0
 scoreboard players set @p prodige_skills.hunting.level 0
 scoreboard players set anon_cnoL-r-9_81 __sandstone 0
 scoreboard players operation @p prodige_skills.hunting.xp = anon_cnoL-r-9_81 __sandstone
@@ -112,6 +110,14 @@ scoreboard players set @p prodige_skills.hunting.achievement.hunt_wither 0
 scoreboard players set @p prodige_skills.hunting.achievement.hunt_dragon 0
 scoreboard players set @p prodige_skills.hunting.achievement.hunt_ravager 0
 scoreboard players set @p prodige_skills.hunting.achievement.hunt_elder_guardian 0
+scoreboard players set @p prodige_skills.hunting.achievement.hunt_bat 0
+scoreboard players set @p prodige_skills.hunting.achievement.hunt_cow 0
+scoreboard players set @p prodige_skills.hunting.achievement.hunt_pig 0
+scoreboard players set @p prodige_skills.hunting.achievement.hunt_sheep 0
+scoreboard players set @p prodige_skills.hunting.achievement.hunt_chicken 0
+scoreboard players set @p prodige_skills.hunting.achievement.hunt_spider 0
+scoreboard players set @p prodige_skills.hunting.achievement.hunt_enderman 0
+scoreboard players set @p prodige_skills.hunting.achievement.hunt_ghast 0
 scoreboard players set @p prodige_skills.excavating.level 0
 scoreboard players set anon_cnoL-r-9_84 __sandstone 0
 scoreboard players operation @p prodige_skills.excavating.xp = anon_cnoL-r-9_84 __sandstone
@@ -134,6 +140,14 @@ scoreboard players set @p prodige_skills.excavating.achievement.excavate_snow 0
 scoreboard players set @p prodige_skills.excavating.achievement.excavate_mud 0
 scoreboard players set @p prodige_skills.excavating.achievement.excavate_terracotta 0
 scoreboard players set @p prodige_skills.excavating.achievement.excavate_suspicious_sand 0
+scoreboard players set @p prodige_skills.excavating.achievement.excavate_coarse_dirt 0
+scoreboard players set @p prodige_skills.excavating.achievement.excavate_podzol 0
+scoreboard players set @p prodige_skills.excavating.achievement.excavate_mycelium 0
+scoreboard players set @p prodige_skills.excavating.achievement.excavate_packed_mud 0
+scoreboard players set @p prodige_skills.excavating.achievement.excavate_suspicious_gravel 0
+scoreboard players set @p prodige_skills.excavating.achievement.excavate_rooted_dirt 0
+scoreboard players set @p prodige_skills.excavating.achievement.excavate_powder_snow 0
+scoreboard players set @p prodige_skills.excavating.achievement.excavate_soul_soil 0
 scoreboard players reset @p prodige_skills.task.progress.mine_coal
 tag @p remove prodige_skills.misc.task.0.progress
 tag @p remove prodige_skills.misc.task.0.done

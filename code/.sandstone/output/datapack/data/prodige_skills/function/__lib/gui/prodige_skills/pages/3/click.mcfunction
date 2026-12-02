@@ -27,12 +27,12 @@ execute if score anon_cnoL-r-9_5 __sandstone matches 0 unless data entity @s Ite
 execute if score anon_cnoL-r-9_5 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/3/click/if6/if
 # prodige_skills::progressfarming::click -> §dFarming(20)
 execute if score anon_cnoL-r-9_5 __sandstone matches 0 unless data entity @s Items[{Slot:20b}] run scoreboard players set anon_cnoL-r-9_5 __sandstone 1
-data modify storage __sandstone:variable anon_cnoL-r-9_68 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_68 set value 'arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_69 set value '§ePrevious'
 execute if score @s prodige_skills.progress_page_index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/3/click/if8
 # prodige_skills::progressfarming::click -> $(macro_arg_57)(25)
 execute if score anon_cnoL-r-9_5 __sandstone matches 0 unless data entity @s Items[{Slot:25b}] run function prodige_skills:__lib/gui/prodige_skills/pages/3/click/if9/if
-data modify storage __sandstone:variable anon_cnoL-r-9_70 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_70 set value 'arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_71 set value '§eNext'
 execute if score @s prodige_skills.progress_page_index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/3/click/if10
 # prodige_skills::progressfarming::click -> $(macro_arg_59)(26)

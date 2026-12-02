@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§6x4 Pts Booster §8(60m) §8× §e$(macro_arg_6458)($(macro_arg_6457))
+# prodige_skills::vault::click -> §6§l§d32 Golden Carrots §8× §e$(macro_arg_6948)($(macro_arg_6947))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if220/if/if/if
-scoreboard players set anon_cnoL-r-9_8047 __sandstone 1
+scoreboard players set anon_cnoL-r-9_8635 __sandstone 1

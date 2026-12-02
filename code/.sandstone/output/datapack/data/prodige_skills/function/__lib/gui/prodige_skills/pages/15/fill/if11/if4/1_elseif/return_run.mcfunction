@@ -1,0 +1,6 @@
+# prodige_skills::achievementsexcavating::fill -> §eCoarse Digger §8• §e$(macro_arg_3088)§6/§e500(10)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3088 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_coarse_dirt
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3089 set from storage prodige_skills:prodigelib Float.var_1243.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3090 set from storage prodige_skills:prodigelib bar.out_164
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3091 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_coarse_dirt
+return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro22 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

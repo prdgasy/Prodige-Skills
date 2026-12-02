@@ -4,9 +4,10 @@ import { Text } from "@lib/text";
 import { macro as E } from "@prodigelib/easymacro";
 import { Float } from "@prodigelib/floatVar";
 import { Player } from "@src/core/player";
-import { _, Label, MCFunction, NonEmptyString, Objective, playsound, Score, Variable } from "sandstone";
+import { _, MCFunction, Objective, playsound, Score, Variable } from "sandstone";
 import { EntityLabel } from "sandstone/variables";
 import { Skill } from ".";
+import { Global } from "@src/core/global";
 
 export class Ability {
   public skill: Skill;
@@ -23,7 +24,7 @@ export class Ability {
     this.description = description;
     this.tier = Objective.create(`${this.skill.name}.ability.tier`)('@p');
     this.buff = Float.objective(`${this.skill.name}.ability.buff`)('@p');
-    this.state = Label(`${this.skill.name}.ability.toggle` as NonEmptyString)('@p');
+    this.state = Global.label(`${this.skill.name}.ability.toggle`)('@p');
     this.trigger = trigger;
   }
 

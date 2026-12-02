@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d224 Oak Logs(14)
+item replace entity @s container.14 with oak_log[custom_name={text: "§d224 Oak Logs", italic: false, color: "white"},lore=[{text: "§eChance: §73.52%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

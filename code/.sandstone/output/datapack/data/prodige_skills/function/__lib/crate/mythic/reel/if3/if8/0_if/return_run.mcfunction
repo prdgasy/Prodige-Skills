@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d224 Cooked Beef(16)
+item replace entity @s container.16 with cooked_beef[custom_name={text: "§d224 Cooked Beef", italic: false, color: "white"},lore=[{text: "§eChance: §74.4%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

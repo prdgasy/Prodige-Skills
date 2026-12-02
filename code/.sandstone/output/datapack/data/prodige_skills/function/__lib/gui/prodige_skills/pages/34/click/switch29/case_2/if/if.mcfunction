@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_7128 __sandstone = anon_cnoL-r-9_6959 __sandstone
-scoreboard players operation anon_cnoL-r-9_7128 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2652 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2653 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.elderwood] run data modify storage __sandstone:variable anon_cnoL-r-9_2652 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_elderwood] run data modify storage __sandstone:variable anon_cnoL-r-9_2653 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2654 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.elderwood] run data modify storage __sandstone:variable anon_cnoL-r-9_2654 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_elderwood] run data modify storage __sandstone:variable anon_cnoL-r-9_2654 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §dElderwood($(macro_arg_4442))
+scoreboard players operation anon_cnoL-r-9_7488 __sandstone = anon_cnoL-r-9_7319 __sandstone
+scoreboard players operation anon_cnoL-r-9_7488 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2692 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2693 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.elderwood] run data modify storage __sandstone:variable anon_cnoL-r-9_2692 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_elderwood] run data modify storage __sandstone:variable anon_cnoL-r-9_2693 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2694 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.elderwood] run data modify storage __sandstone:variable anon_cnoL-r-9_2694 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_elderwood] run data modify storage __sandstone:variable anon_cnoL-r-9_2694 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §dElderwood($(macro_arg_4590))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch29/case_2/if/if/if5
-scoreboard players add anon_cnoL-r-9_6960 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7320 __sandstone 1

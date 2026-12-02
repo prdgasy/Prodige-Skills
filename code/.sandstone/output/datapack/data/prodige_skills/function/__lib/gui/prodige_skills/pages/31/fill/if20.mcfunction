@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §f28 Diamond(1)
-item replace entity @s container.1 with diamond[custom_name={text: "§f28 Diamond", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.71%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §d56 Diamond(1)
+item replace entity @s container.1 with diamond[custom_name={text: "§d56 Diamond", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.47%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

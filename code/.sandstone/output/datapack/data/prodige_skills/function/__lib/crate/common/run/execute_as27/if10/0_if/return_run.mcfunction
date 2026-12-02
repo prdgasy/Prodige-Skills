@@ -1,0 +1,2 @@
+# prodige_skills::crate_common_open::fill ->  (22)
+item replace entity @s container.22 with pink_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

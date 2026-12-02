@@ -1,0 +1,2 @@
+# prodige_skills::crate_rare_open::fill -> §d32 Experience Bottles(16)
+item replace entity @s container.16 with experience_bottle[custom_name={text: "§d32 Experience Bottles", italic: false, color: "white"},lore=[{text: "§eChance: §72.28%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

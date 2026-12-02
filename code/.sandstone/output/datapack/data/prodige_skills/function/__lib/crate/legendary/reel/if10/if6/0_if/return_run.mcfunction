@@ -1,0 +1,2 @@
+# prodige_skills::crate_legendary_open::fill -> §d160 Coal(14)
+item replace entity @s container.14 with coal[custom_name={text: "§d160 Coal", italic: false, color: "white"},lore=[{text: "§eChance: §73.52%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

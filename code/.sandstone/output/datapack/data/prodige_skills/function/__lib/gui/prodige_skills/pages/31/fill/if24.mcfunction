@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §f14 Enchanted Golden Apple(5)
-item replace entity @s container.5 with enchanted_golden_apple[custom_name={text: "§f14 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.14%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §d28 Enchanted Golden Apple(5)
+item replace entity @s container.5 with enchanted_golden_apple[custom_name={text: "§d28 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eReward chance: §70.29%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

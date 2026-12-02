@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §eDune Sovereign($(macro_arg_4902))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4902)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro199/execute_unless
+# prodige_skills::titles::click::macro -> §eDune Sovereign($(macro_arg_5050))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5050)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro199/execute_unless

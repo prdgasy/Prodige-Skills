@@ -1,54 +1,54 @@
-scoreboard players set anon_cnoL-r-9_10365 __sandstone 5
-scoreboard players operation var_1640 prodige_skills.prodigelib.float = anon_cnoL-r-9_10365 __sandstone
-scoreboard players operation anon_cnoL-r-9_10366 __sandstone = var_1640 prodige_skills.prodigelib.float
-scoreboard players operation anon_cnoL-r-9_10367 __sandstone = @p prodige_skills.Foraging.event.BambooBlock
-scoreboard players operation anon_cnoL-r-9_10367 __sandstone *= 10 __sandstone
-scoreboard players operation anon_cnoL-r-9_10366 __sandstone *= anon_cnoL-r-9_10367 __sandstone
-scoreboard players operation anon_cnoL-r-9_10366 __sandstone /= 10 __sandstone
-scoreboard players operation var_1641 prodige_skills.prodigelib.float = anon_cnoL-r-9_10366 __sandstone
-scoreboard players operation var_0 prodige_skills.prodigelib.float = var_1641 prodige_skills.prodigelib.float
-scoreboard players set anon_cnoL-r-9_10368 __sandstone 1
-scoreboard players operation anon_cnoL-r-9_10369 __sandstone = anon_cnoL-r-9_10368 __sandstone
-scoreboard players operation anon_cnoL-r-9_10369 __sandstone *= @p prodige_skills.Foraging.event.BambooBlock
-scoreboard players operation anon_cnoL-r-9_1 __sandstone = anon_cnoL-r-9_10369 __sandstone
+scoreboard players set anon_cnoL-r-9_11182 __sandstone 5
+scoreboard players operation var_1692 prodige_skills.prodigelib.float = anon_cnoL-r-9_11182 __sandstone
+scoreboard players operation anon_cnoL-r-9_11183 __sandstone = var_1692 prodige_skills.prodigelib.float
+scoreboard players operation anon_cnoL-r-9_11184 __sandstone = @p prodige_skills.Foraging.event.BambooBlock
+scoreboard players operation anon_cnoL-r-9_11184 __sandstone *= 10 __sandstone
+scoreboard players operation anon_cnoL-r-9_11183 __sandstone *= anon_cnoL-r-9_11184 __sandstone
+scoreboard players operation anon_cnoL-r-9_11183 __sandstone /= 10 __sandstone
+scoreboard players operation var_1693 prodige_skills.prodigelib.float = anon_cnoL-r-9_11183 __sandstone
+scoreboard players operation var_0 prodige_skills.prodigelib.float = var_1693 prodige_skills.prodigelib.float
+scoreboard players set anon_cnoL-r-9_11185 __sandstone 1
+scoreboard players operation anon_cnoL-r-9_11186 __sandstone = anon_cnoL-r-9_11185 __sandstone
+scoreboard players operation anon_cnoL-r-9_11186 __sandstone *= @p prodige_skills.Foraging.event.BambooBlock
+scoreboard players operation anon_cnoL-r-9_1 __sandstone = anon_cnoL-r-9_11186 __sandstone
 scoreboard players operation @p prodige_skills.Foraging.total_event.BambooBlock.pts += anon_cnoL-r-9_1 __sandstone
 scoreboard players operation @p prodige_skills.Foraging.total_event.BambooBlock.xp += var_0 prodige_skills.prodigelib.float
 scoreboard players operation @p prodige_skills.Foraging.total_event.BambooBlock += @p prodige_skills.Foraging.event.BambooBlock
-scoreboard players set anon_cnoL-r-9_10370 __sandstone 1
-execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run scoreboard players operation anon_cnoL-r-9_10370 __sandstone = @p prodige_skills.misc.booster.Xp.multiplier
-scoreboard players operation anon_cnoL-r-9_10371 __sandstone = var_0 prodige_skills.prodigelib.float
-scoreboard players operation anon_cnoL-r-9_10372 __sandstone = anon_cnoL-r-9_10370 __sandstone
-scoreboard players operation anon_cnoL-r-9_10372 __sandstone *= 10 __sandstone
-scoreboard players operation anon_cnoL-r-9_10371 __sandstone *= anon_cnoL-r-9_10372 __sandstone
-scoreboard players operation anon_cnoL-r-9_10371 __sandstone /= 10 __sandstone
-scoreboard players operation var_1642 prodige_skills.prodigelib.float = anon_cnoL-r-9_10371 __sandstone
-scoreboard players set anon_cnoL-r-9_10373 __sandstone 1
-execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run scoreboard players operation anon_cnoL-r-9_10373 __sandstone = @p prodige_skills.misc.booster.Pts.multiplier
-scoreboard players operation anon_cnoL-r-9_10374 __sandstone = anon_cnoL-r-9_1 __sandstone
-scoreboard players operation anon_cnoL-r-9_10374 __sandstone *= anon_cnoL-r-9_10373 __sandstone
-execute if score @p prodige_skills.foraging.level matches ..99 run scoreboard players operation @p prodige_skills.foraging.xp += var_1642 prodige_skills.prodigelib.float
-scoreboard players operation @p prodige_skills.player.pts += anon_cnoL-r-9_10374 __sandstone
-scoreboard players operation @p prodige_skills.foraging.totalPts += anon_cnoL-r-9_10374 __sandstone
-scoreboard players operation @p prodige_skills.foraging.totalXp += var_1642 prodige_skills.prodigelib.float
+scoreboard players set anon_cnoL-r-9_11187 __sandstone 1
+execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run scoreboard players operation anon_cnoL-r-9_11187 __sandstone = @p prodige_skills.misc.booster.Xp.multiplier
+scoreboard players operation anon_cnoL-r-9_11188 __sandstone = var_0 prodige_skills.prodigelib.float
+scoreboard players operation anon_cnoL-r-9_11189 __sandstone = anon_cnoL-r-9_11187 __sandstone
+scoreboard players operation anon_cnoL-r-9_11189 __sandstone *= 10 __sandstone
+scoreboard players operation anon_cnoL-r-9_11188 __sandstone *= anon_cnoL-r-9_11189 __sandstone
+scoreboard players operation anon_cnoL-r-9_11188 __sandstone /= 10 __sandstone
+scoreboard players operation var_1694 prodige_skills.prodigelib.float = anon_cnoL-r-9_11188 __sandstone
+scoreboard players set anon_cnoL-r-9_11190 __sandstone 1
+execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run scoreboard players operation anon_cnoL-r-9_11190 __sandstone = @p prodige_skills.misc.booster.Pts.multiplier
+scoreboard players operation anon_cnoL-r-9_11191 __sandstone = anon_cnoL-r-9_1 __sandstone
+scoreboard players operation anon_cnoL-r-9_11191 __sandstone *= anon_cnoL-r-9_11190 __sandstone
+execute if score @p prodige_skills.foraging.level matches ..99 run scoreboard players operation @p prodige_skills.foraging.xp += var_1694 prodige_skills.prodigelib.float
+scoreboard players operation @p prodige_skills.player.pts += anon_cnoL-r-9_11191 __sandstone
+scoreboard players operation @p prodige_skills.foraging.totalPts += anon_cnoL-r-9_11191 __sandstone
+scoreboard players operation @p prodige_skills.foraging.totalXp += var_1694 prodige_skills.prodigelib.float
 function prodige_skills:ability/roll/foraging
-scoreboard players operation anon_cnoL-r-9_10375 __sandstone = @p prodige_skills.foraging.goal
-scoreboard players operation anon_cnoL-r-9_10375 __sandstone *= 10 __sandstone
-execute if score @p prodige_skills.foraging.level matches ..99 if score @p prodige_skills.foraging.goal matches 1.. if score @p prodige_skills.foraging.xp >= anon_cnoL-r-9_10375 __sandstone run function prodige_skills:skill/foraging/level_up
-scoreboard players operation anon_cnoL-r-9_10376 __sandstone = var_1642 prodige_skills.prodigelib.float
+scoreboard players operation anon_cnoL-r-9_11192 __sandstone = @p prodige_skills.foraging.goal
+scoreboard players operation anon_cnoL-r-9_11192 __sandstone *= 10 __sandstone
+execute if score @p prodige_skills.foraging.level matches ..99 if score @p prodige_skills.foraging.goal matches 1.. if score @p prodige_skills.foraging.xp >= anon_cnoL-r-9_11192 __sandstone run function prodige_skills:skill/foraging/level_up
+scoreboard players operation anon_cnoL-r-9_11193 __sandstone = var_1694 prodige_skills.prodigelib.float
 function prodige_skills:on_event/trigger/bamboo_block/if5
-scoreboard players operation anon_cnoL-r-9_10377 __sandstone = anon_cnoL-r-9_10376 __sandstone
-scoreboard players operation anon_cnoL-r-9_10377 __sandstone /= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_10377 __sandstone
-scoreboard players operation anon_cnoL-r-9_10378 __sandstone = anon_cnoL-r-9_10376 __sandstone
-scoreboard players operation anon_cnoL-r-9_10378 __sandstone %= 10 __sandstone
-execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_10378 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_3235.env_0 set from storage prodige_skills:prodigelib Float.sign
-data modify storage __sandstone:variable anon_cnoL-r-9_3235.env_1 set from storage prodige_skills:prodigelib Float.unit
-data modify storage __sandstone:variable anon_cnoL-r-9_3235.env_2 set from storage prodige_skills:prodigelib Float.d0
-function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3235
-data modify storage prodige_skills:prodigelib Float.var_1642.out set from storage prodige_skills:prodigelib Float.temp
-data modify storage prodige_skills:skill_bossbar args.added set from storage prodige_skills:prodigelib Float.var_1642.out
-execute store result storage prodige_skills:skill_bossbar args.points int 1 run scoreboard players get anon_cnoL-r-9_10374 __sandstone
+scoreboard players operation anon_cnoL-r-9_11194 __sandstone = anon_cnoL-r-9_11193 __sandstone
+scoreboard players operation anon_cnoL-r-9_11194 __sandstone /= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.unit int 1 run scoreboard players get anon_cnoL-r-9_11194 __sandstone
+scoreboard players operation anon_cnoL-r-9_11195 __sandstone = anon_cnoL-r-9_11193 __sandstone
+scoreboard players operation anon_cnoL-r-9_11195 __sandstone %= 10 __sandstone
+execute store result storage prodige_skills:prodigelib Float.d0 int 1 run scoreboard players get anon_cnoL-r-9_11195 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_3275.env_0 set from storage prodige_skills:prodigelib Float.sign
+data modify storage __sandstone:variable anon_cnoL-r-9_3275.env_1 set from storage prodige_skills:prodigelib Float.unit
+data modify storage __sandstone:variable anon_cnoL-r-9_3275.env_2 set from storage prodige_skills:prodigelib Float.d0
+function prodige_skills:__lib/floatvar/set_value_1 with storage __sandstone:variable anon_cnoL-r-9_3275
+data modify storage prodige_skills:prodigelib Float.var_1694.out set from storage prodige_skills:prodigelib Float.temp
+data modify storage prodige_skills:skill_bossbar args.added set from storage prodige_skills:prodigelib Float.var_1694.out
+execute store result storage prodige_skills:skill_bossbar args.points int 1 run scoreboard players get anon_cnoL-r-9_11191 __sandstone
 data modify storage prodige_skills:skill_bossbar args.boostXp set value ''
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:on_event/trigger/bamboo_block/if6
 data modify storage prodige_skills:skill_bossbar args.boostPts set value ''

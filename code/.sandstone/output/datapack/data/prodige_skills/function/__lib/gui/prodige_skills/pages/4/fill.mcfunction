@@ -135,19 +135,19 @@ data modify storage prodige_skills:prodigelib gui.prodige_skills.progresshunting
 execute store result storage prodige_skills:prodigelib gui.prodige_skills.progresshunting.macro_arg_62 int 1 run scoreboard players get @p prodige_skills.hunting.totalPts
 function prodige_skills:__lib/gui/prodige_skills/pages/4/fill/with_macro2 with storage prodige_skills:prodigelib gui.prodige_skills.progresshunting
 # prodige_skills::progresshunting::fill -> §dAchievements(24)
-item replace entity @s container.24 with diamond[custom_name={text: "§dAchievements", italic: false, color: "white"},lore=[{text: "§d§l┃ Milestones", italic: false, color: "white"},{text: "§d┃ §7Track milestones earned while mastering", italic: false, color: "white"},{text: "§d┃ §7Hunting.", italic: false, color: "white"},{text: "§d┃ §7See each requirement and its current status.", italic: false, color: "white"},{text: "§d┃ §7Locked milestones become available in order.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.24 with diamond[custom_name={text: "§dAchievements", italic: false, color: "white"},lore=[{text: "§d§l┃ Milestones", italic: false, color: "white"},{text: "§d┃ §7Track milestones earned while", italic: false, color: "white"},{text: "§d┃ §7mastering Hunting.", italic: false, color: "white"},{text: "§d┃ §7See each requirement and its current status.", italic: false, color: "white"},{text: "§d┃ §7Locked milestones become available in order.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::progresshunting::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::progresshunting::fill -> §dHunting(20)
-item replace entity @s container.20 with bow[custom_name={text: "§dHunting", italic: false, color: "white"},lore=[{text: "§7Track and hunt creatures across", italic: false, color: "white"},{text: "§7the Overworld and beyond.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_77 set value 'spectral_arrow'
+item replace entity @s container.20 with bow[custom_name={text: "§dHunting", italic: false, color: "white"},lore=[{text: "§7Track and hunt creatures across the", italic: false, color: "white"},{text: "§7Overworld and beyond.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+data modify storage __sandstone:variable anon_cnoL-r-9_77 set value 'arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_78 set value '§ePrevious'
 execute if score @s prodige_skills.progress_page_index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/4/fill/if6
 # prodige_skills::progresshunting::fill -> $(macro_arg_64)(25)
 data modify storage prodige_skills:prodigelib gui.prodige_skills.progresshunting.macro_arg_63 set from storage __sandstone:variable anon_cnoL-r-9_77
 data modify storage prodige_skills:prodigelib gui.prodige_skills.progresshunting.macro_arg_64 set from storage __sandstone:variable anon_cnoL-r-9_78
 function prodige_skills:__lib/gui/prodige_skills/pages/4/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.progresshunting
-data modify storage __sandstone:variable anon_cnoL-r-9_79 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_79 set value 'arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_80 set value '§eNext'
 execute if score @s prodige_skills.progress_page_index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/4/fill/if7
 # prodige_skills::progresshunting::fill -> $(macro_arg_66)(26)

@@ -7,7 +7,7 @@ import { Achievement } from "@src/systems/skills/achievement";
 import { Action } from '@src/systems/skills/action';
 import { Title } from "@src/systems/skills/title";
 import { Item } from "@src/types";
-import { _, Data, DataPointClass, defaultNamespace, functionCmd, Label, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
+import { _, Data, DataPointClass, defaultNamespace, functionCmd, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
 import { Ability } from "./ability";
 import { Global } from "@src/core/global";
 import { Roman } from "@lib/roman";
@@ -115,7 +115,7 @@ export type SkillOptions = {
 
 export class Skill {
   static skills: Record<SkillName, Skill>;
-  static levelUpNotifState = Label('level_up_notif')('@p');
+  static levelUpNotifState = Global.label('level_up_notif')('@p');
 
   public name: string;
   public id: string;

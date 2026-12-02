@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §eEnchanter Assistant I §8• §e$(macro_arg_2433)§6/§e100(12)
+# prodige_skills::achievementsmining::click -> §eEnchanter Assistant I §8• §e$(macro_arg_2447)§6/§e100(12)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:12b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if13/if4/1_elseif/return_run/if/if

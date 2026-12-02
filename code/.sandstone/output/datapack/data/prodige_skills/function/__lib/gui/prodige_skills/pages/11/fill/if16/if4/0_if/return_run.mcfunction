@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aDiamond Hoarder §8• §a$(macro_arg_2325)§2/§a500(15)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2325 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_diamond_3
+# prodige_skills::achievementsmining::fill -> §aDiamond Hoarder §8• §a$(macro_arg_2373)§2/§a500(15)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2373 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_diamond_3
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro31 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

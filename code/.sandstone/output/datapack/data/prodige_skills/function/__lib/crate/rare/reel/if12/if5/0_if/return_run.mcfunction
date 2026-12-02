@@ -1,0 +1,2 @@
+# prodige_skills::crate_rare_open::fill -> §d32 Coal(13)
+item replace entity @s container.13 with coal[custom_name={text: "§d32 Coal", italic: false, color: "white"},lore=[{text: "§eChance: §73.42%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1

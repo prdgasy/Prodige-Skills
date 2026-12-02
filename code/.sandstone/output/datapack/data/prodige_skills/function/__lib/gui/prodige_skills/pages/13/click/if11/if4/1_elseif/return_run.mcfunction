@@ -1,0 +1,2 @@
+# prodige_skills::achievementsfarming::click -> §ePumpkin Planter §8• §e$(macro_arg_2809)§6/§e250(10)
+execute if score anon_cnoL-r-9_15 __sandstone matches 0 unless data entity @s Items[{Slot:10b}] run function prodige_skills:__lib/gui/prodige_skills/pages/13/click/if11/if4/1_elseif/return_run/if/if

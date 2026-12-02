@@ -1,0 +1,2 @@
+execute unless data entity @s Items[{Slot:4b}] run return run function prodige_skills:__lib/crate/mythic/run/execute_as27/if9/0_if/return_run
+execute if data entity @s Items[{Slot:4b,components:{"minecraft:custom_data":{prodige_skills:1b}}}] run return run function prodige_skills:__lib/crate/mythic/run/execute_as27/if9/1_elseif/return_run

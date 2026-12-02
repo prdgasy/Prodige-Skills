@@ -1,0 +1,2 @@
+# prodige_skills::crate_rare_open::fill -> §d4 Golden Apple(13)
+item replace entity @s container.13 with golden_apple[custom_name={text: "§d4 Golden Apple", italic: false, color: "white"},lore=[{text: "§eChance: §71.14%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1

@@ -1,2 +1,2 @@
-# prodige_skills::crate_mythic_rewards::fill -> §f56 Golden Carrots(8)
-item replace entity @s container.8 with golden_carrot[custom_name={text: "§f56 Golden Carrots", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.43%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_mythic_rewards::fill -> §d112 Golden Carrots(8)
+item replace entity @s container.8 with golden_carrot[custom_name={text: "§d112 Golden Carrots", italic: false, color: "white"},lore=[{text: "§eReward chance: §72.93%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

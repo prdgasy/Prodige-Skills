@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d224 Experience Bottles(11)
+item replace entity @s container.11 with experience_bottle[custom_name={text: "§d224 Experience Bottles", italic: false, color: "white"},lore=[{text: "§eChance: §72.35%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

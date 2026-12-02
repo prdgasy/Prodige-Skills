@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d112 Gold Ingot(17)
+item replace entity @s container.17 with gold_ingot[custom_name={text: "§d112 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eChance: §71.76%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

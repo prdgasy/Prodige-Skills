@@ -15,6 +15,7 @@ export type ResourceTier = typeof RESOURCE_TIERS[number];
 
 export type ResourceRewardData = {
   byTier: Record<ResourceTier, Reward[]>;
+  crateByTier: Record<ResourceTier, Reward[]>;
   weights: Map<Reward, number>;
 };
 
@@ -58,10 +59,12 @@ function createResourceReward(name: string, item: Item, count: number): Reward {
 export function loadResourceRewards(filePath: string): ResourceRewardData {
   const data: ResourceRewardData = {
     byTier: { common: [], rare: [], epic: [], legendary: [], mythic: [] },
+    crateByTier: { common: [], rare: [], epic: [], legendary: [], mythic: [] },
     weights: new Map(),
   };
 
   const usedIds = new Set<string>();
+  const definitions: { name: string; item: Item; count: number; weight: number }[] = [];
 
   for (const row of readCSV(filePath)) {
     const name = requiredField(row, 'name', filePath);
@@ -77,6 +80,10 @@ export function loadResourceRewards(filePath: string): ResourceRewardData {
       throw new Error(`${filePath}: "${name}" has an invalid weight (${row.weight}).`);
     }
 
+    definitions.push({ name, item, count, weight });
+  }
+
+  for (const { name, item, count, weight } of definitions) {
     for (const tier of RESOURCE_TIERS) {
       const tierCount = count * RESOURCE_MULTIPLIERS[tier];
       const rewardId = Global.toResource(`§f${tierCount} ${name}`);
@@ -91,6 +98,16 @@ export function loadResourceRewards(filePath: string): ResourceRewardData {
 
       data.byTier[tier].push(reward);
       data.weights.set(reward, weight);
+    }
+  }
+
+  for (const { name, item, count, weight } of definitions) {
+    for (const tier of RESOURCE_TIERS) {
+      const crateCount = count * RESOURCE_MULTIPLIERS[tier] * 2;
+      const crateRewardId = Global.toResource(`§d${crateCount} ${name}`);
+      const reward = Reward.toVaultReg.get(crateRewardId) ?? createResourceReward(name, item, crateCount);
+      data.weights.set(reward, weight);
+      data.crateByTier[tier].push(reward);
     }
   }
 
@@ -146,7 +163,7 @@ export function setCrateRewards(resources: ResourceRewardData): void {
     const raw = definition.rewards({ keys });
 
     // Uniquement le tier du coffre : une seule version de chaque ressource.
-    for (const reward of resources.byTier[maxTier]) {
+    for (const reward of resources.crateByTier[maxTier]) {
       const weight = resources.weights.get(reward);
       if (weight === undefined) {
         throw new Error(`Missing weight for resource reward "${reward.asRewardName}".`);

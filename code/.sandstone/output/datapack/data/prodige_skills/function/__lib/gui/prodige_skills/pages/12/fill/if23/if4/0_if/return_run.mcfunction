@@ -1,3 +1,0 @@
-# prodige_skills::achievementsforaging::fill -> §aMangrove Rooter §8• §a$(macro_arg_2614)§2/§a250(4)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2614 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_mangrove_roots
-return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro45 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

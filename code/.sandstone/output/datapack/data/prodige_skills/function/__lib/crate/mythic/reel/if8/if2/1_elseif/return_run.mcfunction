@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §cMythic Crate Key(10)
+item replace entity @s container.10 with tripwire_hook[custom_name={text: "§cMythic Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §72.93%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

@@ -1,0 +1,3 @@
+# prodige_skills::achievementshunting::fill -> §aGhast Buster §8• §a$(macro_arg_2941)§2/§a25(17)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2941 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_ghast
+return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro35 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

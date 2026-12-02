@@ -1,0 +1,2 @@
+# prodige_skills::crate_common_open::fill -> §aCommon Crate Key(13)
+item replace entity @s container.13 with tripwire_hook[custom_name={text: "§aCommon Crate Key", italic: false, color: "white"},lore=[{text: "§eChance: §73.02%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1

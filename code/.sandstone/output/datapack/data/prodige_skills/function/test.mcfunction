@@ -1,0 +1,1 @@
+execute as @p at @s run function prodige_skills:test/execute_as

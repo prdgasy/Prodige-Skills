@@ -1,2 +1,2 @@
-# prodige_skills::titles::click::macro -> §6Canopy Keeper($(macro_arg_4330))
-$execute unless data entity @s Items[{Slot:$(macro_arg_4330)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro56/execute_unless
+# prodige_skills::titles::click::macro -> §6Canopy Keeper($(macro_arg_4478))
+$execute unless data entity @s Items[{Slot:$(macro_arg_4478)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/with_macro56/execute_unless

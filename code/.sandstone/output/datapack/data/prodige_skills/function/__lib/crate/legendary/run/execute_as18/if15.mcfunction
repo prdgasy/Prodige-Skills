@@ -1,0 +1,2 @@
+execute unless data entity @s Items[{Slot:7b}] run return run function prodige_skills:__lib/crate/legendary/run/execute_as18/if15/0_if/return_run
+execute if data entity @s Items[{Slot:7b,components:{"minecraft:custom_data":{prodige_skills:1b}}}] run return run function prodige_skills:__lib/crate/legendary/run/execute_as18/if15/1_elseif/return_run

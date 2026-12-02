@@ -1,6 +1,6 @@
-# prodige_skills::achievementsexcavating::fill -> §eRed Dune Digger §8• §e$(macro_arg_2982)§6/§e250(4)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2982 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_red_sand
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2983 set from storage prodige_skills:prodigelib Float.var_1201.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2984 set from storage prodige_skills:prodigelib bar.out_146
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2985 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_red_sand
+# prodige_skills::achievementsexcavating::fill -> §eRed Dune Digger §8• §e$(macro_arg_3058)§6/§e250(4)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3058 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_red_sand
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3059 set from storage prodige_skills:prodigelib Float.var_1237.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3060 set from storage prodige_skills:prodigelib bar.out_158
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3061 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_red_sand
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro10 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

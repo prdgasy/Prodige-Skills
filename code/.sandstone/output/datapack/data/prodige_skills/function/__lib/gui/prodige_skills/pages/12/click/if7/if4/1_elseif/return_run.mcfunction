@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §eJungle Explorer II §8• §e$(macro_arg_2657)§6/§e1000(6)
+# prodige_skills::achievementsforaging::click -> §eJungle Explorer II §8• §e$(macro_arg_2603)§6/§e1000(6)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:6b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if7/if4/1_elseif/return_run/if/if

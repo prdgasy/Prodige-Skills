@@ -1,0 +1,2 @@
+# prodige_skills::crate_common_open::fill -> §d2 Netherite Scrap(17)
+item replace entity @s container.17 with netherite_scrap[custom_name={text: "§d2 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eChance: §70.6%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

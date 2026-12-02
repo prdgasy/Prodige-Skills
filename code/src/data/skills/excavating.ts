@@ -22,7 +22,7 @@ export default {
   ],
   ability: {
     name: "Deep Explorer",
-    description: "When you excavate a valid terrain block and the ability’s chance succeeds, automatically gain Night Vision I for 2 minutes (2400 ticks).",
+    description: "When you excavate a §bvalid terrain block§7 and the ability’s §echance§7 succeeds, automatically gain §cNight Vision I§7 for §d2 minutes§7.",
     trigger: () => effect.give("@s", "minecraft:night_vision", 120, 0, true),
   },
 } satisfies SkillDefinition;

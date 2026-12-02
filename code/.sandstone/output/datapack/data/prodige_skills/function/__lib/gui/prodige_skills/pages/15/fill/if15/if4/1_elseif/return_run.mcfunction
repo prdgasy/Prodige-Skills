@@ -1,0 +1,6 @@
+# prodige_skills::achievementsexcavating::fill -> §eRuins Revealer §8• §e$(macro_arg_3108)§6/§e10(14)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3108 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_gravel
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3109 set from storage prodige_skills:prodigelib Float.var_1247.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3110 set from storage prodige_skills:prodigelib bar.out_168
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3111 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_suspicious_gravel
+return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro30 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

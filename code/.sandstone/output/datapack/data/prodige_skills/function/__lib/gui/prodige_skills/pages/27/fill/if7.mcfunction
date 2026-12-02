@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §f32 Cooked Beef(6)
-item replace entity @s container.6 with cooked_beef[custom_name={text: "§f32 Cooked Beef", italic: false, color: "white"},lore=[{text: "§eReward chance: §72.08%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §d64 Cooked Beef(6)
+item replace entity @s container.6 with cooked_beef[custom_name={text: "§d64 Cooked Beef", italic: false, color: "white"},lore=[{text: "§eReward chance: §74.27%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

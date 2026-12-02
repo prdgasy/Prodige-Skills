@@ -1,0 +1,3 @@
+# prodige_skills::achievementsfarming::fill -> §aPitcher Plant Keeper §8• §a$(macro_arg_2745)§2/§a100(15)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_2745 int 1 run scoreboard players get @p prodige_skills.farming.achievement.farm_pitcher
+return run function prodige_skills:__lib/gui/prodige_skills/pages/13/fill/with_macro31 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming

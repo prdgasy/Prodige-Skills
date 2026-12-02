@@ -1,3 +1,3 @@
-# prodige_skills::achievementshunting::fill -> §aWither Vanquisher §8• §a$(macro_arg_2882)§2/§a1(6)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2882 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_wither
+# prodige_skills::achievementshunting::fill -> §aWither Vanquisher §8• §a$(macro_arg_2886)§2/§a1(6)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2886 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_wither
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro13 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

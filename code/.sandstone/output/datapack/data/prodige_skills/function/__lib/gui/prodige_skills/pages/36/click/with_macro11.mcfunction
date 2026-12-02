@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Diamond Recovery §8• §e$(macro_arg_5071)§6/§e25($(macro_arg_5070))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5070)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro11/execute_unless
+# prodige_skills::tasks::click::macro -> §9Diamond Recovery §8• §e$(macro_arg_5219)§6/§e25($(macro_arg_5218))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5218)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro11/execute_unless

@@ -1,12 +1,12 @@
-scoreboard players operation anon_cnoL-r-9_7190 __sandstone = anon_cnoL-r-9_6959 __sandstone
-scoreboard players operation anon_cnoL-r-9_7190 __sandstone %= 18 __sandstone
-data modify storage __sandstone:variable anon_cnoL-r-9_2745 set value '§c§lLOCKED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2746 set value '§7NOT DISPLAYED'
-execute if entity @p[tag=prodige_skills.title.owned.green_thumb] run data modify storage __sandstone:variable anon_cnoL-r-9_2745 set value '§a§lOWNED'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_green_thumb] run data modify storage __sandstone:variable anon_cnoL-r-9_2746 set value '§b§lCURRENTLY DISPLAYED'
-data modify storage __sandstone:variable anon_cnoL-r-9_2747 set value '§eClick to buy!'
-execute if entity @p[tag=prodige_skills.title.owned.green_thumb] run data modify storage __sandstone:variable anon_cnoL-r-9_2747 set value '§bClick to equip this title.'
-execute if entity @p[tag=prodige_skills.title.equipped.title_-_green_thumb] run data modify storage __sandstone:variable anon_cnoL-r-9_2747 set value '§bClick to stop displaying this title.'
-# prodige_skills::titles::click -> §aGreen Thumb($(macro_arg_4566))
+scoreboard players operation anon_cnoL-r-9_7550 __sandstone = anon_cnoL-r-9_7319 __sandstone
+scoreboard players operation anon_cnoL-r-9_7550 __sandstone %= 18 __sandstone
+data modify storage __sandstone:variable anon_cnoL-r-9_2785 set value '§c§lLOCKED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2786 set value '§7NOT DISPLAYED'
+execute if entity @p[tag=prodige_skills.title.owned.green_thumb] run data modify storage __sandstone:variable anon_cnoL-r-9_2785 set value '§a§lOWNED'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_green_thumb] run data modify storage __sandstone:variable anon_cnoL-r-9_2786 set value '§b§lCURRENTLY DISPLAYED'
+data modify storage __sandstone:variable anon_cnoL-r-9_2787 set value '§eClick to buy!'
+execute if entity @p[tag=prodige_skills.title.owned.green_thumb] run data modify storage __sandstone:variable anon_cnoL-r-9_2787 set value '§bClick to equip this title.'
+execute if entity @p[tag=prodige_skills.title.equipped.title_-_green_thumb] run data modify storage __sandstone:variable anon_cnoL-r-9_2787 set value '§bClick to stop displaying this title.'
+# prodige_skills::titles::click -> §aGreen Thumb($(macro_arg_4714))
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch40/case_0/if/if5
-scoreboard players add anon_cnoL-r-9_6960 __sandstone 1
+scoreboard players add anon_cnoL-r-9_7320 __sandstone 1

@@ -38,6 +38,7 @@ Title.init();
 Reward.init(Object.values(Skill.skills));
 
 Global.generateCleanFn();
+Global.test();
 
 Uninstaller.generate(Global);
 

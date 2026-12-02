@@ -1,0 +1,2 @@
+# prodige_skills::crate_epic_open::fill -> §b3x Xp Booster §8(30m)(15)
+item replace entity @s container.15 with experience_bottle[custom_name={text: "§b3x Xp Booster §8(30m)", italic: false, color: "white"},lore=[{text: "§eChance: §714.25%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

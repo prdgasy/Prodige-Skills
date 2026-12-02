@@ -1,2 +1,2 @@
-# prodige_skills::crate_rare_rewards::fill -> §f16 Oak Logs(10)
-item replace entity @s container.10 with oak_log[custom_name={text: "§f16 Oak Logs", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.66%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_rare_rewards::fill -> §d32 Oak Logs(10)
+item replace entity @s container.10 with oak_log[custom_name={text: "§d32 Oak Logs", italic: false, color: "white"},lore=[{text: "§eReward chance: §73.42%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

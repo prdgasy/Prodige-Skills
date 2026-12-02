@@ -1,2 +1,2 @@
-# prodige_skills::achievementsforaging::click -> §eWarped Collector I §8• §e$(macro_arg_2697)§6/§e50(14)
+# prodige_skills::achievementsforaging::click -> §eWarped Collector I §8• §e$(macro_arg_2643)§6/§e50(14)
 execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:14b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if15/if4/1_elseif/return_run/if/if

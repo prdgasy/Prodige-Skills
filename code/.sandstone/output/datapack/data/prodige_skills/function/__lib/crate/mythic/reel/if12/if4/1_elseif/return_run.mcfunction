@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d224 Coal(12)
+item replace entity @s container.12 with coal[custom_name={text: "§d224 Coal", italic: false, color: "white"},lore=[{text: "§eChance: §73.52%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

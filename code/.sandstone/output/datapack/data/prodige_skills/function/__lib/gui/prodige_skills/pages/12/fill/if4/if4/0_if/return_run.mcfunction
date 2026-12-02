@@ -1,3 +1,3 @@
-# prodige_skills::achievementsforaging::fill -> §aTaiga Worker II §8• §a$(macro_arg_2519)§2/§a1000(3)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2519 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_spruce_2
+# prodige_skills::achievementsforaging::fill -> §aTaiga Worker II §8• §a$(macro_arg_2499)§2/§a1000(3)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2499 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_spruce_2
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro7 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

@@ -1,2 +1,2 @@
-# prodige_skills::crate_legendary_rewards::fill -> §f80 Arrows(11)
-item replace entity @s container.11 with arrow[custom_name={text: "§f80 Arrows", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.41%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_legendary_rewards::fill -> §d160 Arrows(11)
+item replace entity @s container.11 with arrow[custom_name={text: "§d160 Arrows", italic: false, color: "white"},lore=[{text: "§eReward chance: §72.93%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1

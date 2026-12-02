@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill ->  (1)
+item replace entity @s container.1 with gray_stained_glass_pane[custom_name={text: " ", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1

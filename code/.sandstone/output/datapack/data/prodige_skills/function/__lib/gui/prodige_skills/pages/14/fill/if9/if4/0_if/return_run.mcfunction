@@ -1,3 +1,3 @@
-# prodige_skills::achievementshunting::fill -> §aRavager Breaker §8• §a$(macro_arg_2892)§2/§a25(8)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2892 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_ravager
+# prodige_skills::achievementshunting::fill -> §aRavager Breaker §8• §a$(macro_arg_2896)§2/§a25(8)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting.macro_arg_2896 int 1 run scoreboard players get @p prodige_skills.hunting.achievement.hunt_ravager
 return run function prodige_skills:__lib/gui/prodige_skills/pages/14/fill/with_macro17 with storage prodige_skills:prodigelib gui.prodige_skills.achievementshunting

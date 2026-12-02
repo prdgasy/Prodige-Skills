@@ -1,0 +1,2 @@
+# prodige_skills::achievementsexcavating::click -> §aPowder Snow Scout §8• §a$(macro_arg_3215)§2/§a100(16)
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:16b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if17/if4/0_if/return_run/if/if

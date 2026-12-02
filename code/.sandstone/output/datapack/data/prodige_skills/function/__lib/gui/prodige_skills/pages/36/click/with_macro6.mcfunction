@@ -1,2 +1,2 @@
-# prodige_skills::tasks::click::macro -> §9Iron for the Smith §8• §e50§6/§e50 §8• §a§lCLAIM!($(macro_arg_5054))
-$execute unless data entity @s Items[{Slot:$(macro_arg_5054)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro6/execute_unless
+# prodige_skills::tasks::click::macro -> §9Iron for the Smith §8• §e50§6/§e50 §8• §a§lCLAIM!($(macro_arg_5202))
+$execute unless data entity @s Items[{Slot:$(macro_arg_5202)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/36/click/with_macro6/execute_unless

@@ -145,6 +145,12 @@ execute if score @p prodige_skills.Farming.event.FarmPumpkin matches 1.. run fun
 execute if score @p prodige_skills.Farming.event.FarmSweetBerries matches 1.. run function prodige_skills:on_event/trigger/farm_sweet_berries
 execute if score @p prodige_skills.Farming.event.FarmChorusFruit matches 1.. run function prodige_skills:on_event/trigger/farm_chorus_fruit
 execute if score @p prodige_skills.Farming.event.FarmNetherWart matches 1.. run function prodige_skills:on_event/trigger/farm_nether_wart
+execute if score @p prodige_skills.Farming.event.PlantWheatSeeds matches 1.. run function prodige_skills:on_event/trigger/plant_wheat_seeds
+execute if score @p prodige_skills.Farming.event.PlantBeetrootSeeds matches 1.. run function prodige_skills:on_event/trigger/plant_beetroot_seeds
+execute if score @p prodige_skills.Farming.event.PlantPumpkinSeeds matches 1.. run function prodige_skills:on_event/trigger/plant_pumpkin_seeds
+execute if score @p prodige_skills.Farming.event.PlantMelonSeeds matches 1.. run function prodige_skills:on_event/trigger/plant_melon_seeds
+execute if score @p prodige_skills.Farming.event.PlantTorchflowerSeeds matches 1.. run function prodige_skills:on_event/trigger/plant_torchflower_seeds
+execute if score @p prodige_skills.Farming.event.PlantPitcherPod matches 1.. run function prodige_skills:on_event/trigger/plant_pitcher_pod
 execute if score @p prodige_skills.Hunting.event.HuntBat matches 1.. run function prodige_skills:on_event/trigger/hunt_bat
 execute if score @p prodige_skills.Hunting.event.HuntTadpole matches 1.. run function prodige_skills:on_event/trigger/hunt_tadpole
 execute if score @p prodige_skills.Hunting.event.HuntChicken matches 1.. run function prodige_skills:on_event/trigger/hunt_chicken

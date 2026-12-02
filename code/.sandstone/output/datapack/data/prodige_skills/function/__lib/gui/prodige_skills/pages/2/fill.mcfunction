@@ -135,19 +135,19 @@ data modify storage prodige_skills:prodigelib gui.prodige_skills.progressforagin
 execute store result storage prodige_skills:prodigelib gui.prodige_skills.progressforaging.macro_arg_34 int 1 run scoreboard players get @p prodige_skills.foraging.totalPts
 function prodige_skills:__lib/gui/prodige_skills/pages/2/fill/with_macro2 with storage prodige_skills:prodigelib gui.prodige_skills.progressforaging
 # prodige_skills::progressforaging::fill -> §dAchievements(24)
-item replace entity @s container.24 with diamond[custom_name={text: "§dAchievements", italic: false, color: "white"},lore=[{text: "§d§l┃ Milestones", italic: false, color: "white"},{text: "§d┃ §7Track milestones earned while mastering", italic: false, color: "white"},{text: "§d┃ §7Foraging.", italic: false, color: "white"},{text: "§d┃ §7See each requirement and its current status.", italic: false, color: "white"},{text: "§d┃ §7Locked milestones become available in order.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+item replace entity @s container.24 with diamond[custom_name={text: "§dAchievements", italic: false, color: "white"},lore=[{text: "§d§l┃ Milestones", italic: false, color: "white"},{text: "§d┃ §7Track milestones earned while", italic: false, color: "white"},{text: "§d┃ §7mastering Foraging.", italic: false, color: "white"},{text: "§d┃ §7See each requirement and its current status.", italic: false, color: "white"},{text: "§d┃ §7Locked milestones become available in order.", italic: false, color: "white"},{text: "", italic: false, color: "white"},{text: "§eClick to view!", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::progressforaging::fill -> §cBack(18)
 item replace entity @s container.18 with arrow[custom_name={text: "§cBack", italic: false, color: "white"},lore=[],custom_data={prodige_skills: 1b}] 1
 # prodige_skills::progressforaging::fill -> §dForaging(20)
-item replace entity @s container.20 with oak_sapling[custom_name={text: "§dForaging", italic: false, color: "white"},lore=[{text: "§7Chop trees, gather wood, and", italic: false, color: "white"},{text: "§7master the art of forestry.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
-data modify storage __sandstone:variable anon_cnoL-r-9_47 set value 'spectral_arrow'
+item replace entity @s container.20 with oak_sapling[custom_name={text: "§dForaging", italic: false, color: "white"},lore=[{text: "§7Chop trees, gather wood, and master the", italic: false, color: "white"},{text: "§7art of forestry.", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+data modify storage __sandstone:variable anon_cnoL-r-9_47 set value 'arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_48 set value '§ePrevious'
 execute if score @s prodige_skills.progress_page_index matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/2/fill/if6
 # prodige_skills::progressforaging::fill -> $(macro_arg_36)(25)
 data modify storage prodige_skills:prodigelib gui.prodige_skills.progressforaging.macro_arg_35 set from storage __sandstone:variable anon_cnoL-r-9_47
 data modify storage prodige_skills:prodigelib gui.prodige_skills.progressforaging.macro_arg_36 set from storage __sandstone:variable anon_cnoL-r-9_48
 function prodige_skills:__lib/gui/prodige_skills/pages/2/fill/with_macro3 with storage prodige_skills:prodigelib gui.prodige_skills.progressforaging
-data modify storage __sandstone:variable anon_cnoL-r-9_49 set value 'spectral_arrow'
+data modify storage __sandstone:variable anon_cnoL-r-9_49 set value 'arrow'
 data modify storage __sandstone:variable anon_cnoL-r-9_50 set value '§eNext'
 execute if score @s prodige_skills.progress_page_index matches 5 run function prodige_skills:__lib/gui/prodige_skills/pages/2/fill/if7
 # prodige_skills::progressforaging::fill -> $(macro_arg_38)(26)

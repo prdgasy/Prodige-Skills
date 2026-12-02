@@ -1,1 +1,1 @@
-$data modify storage prodige_skills:skill_bossbar args.boostPts set value " §8[§ex$(mult)§8]"
+$data modify storage prodige_skills:skill_bossbar args.boostPts set value " §7(x$(mult))"

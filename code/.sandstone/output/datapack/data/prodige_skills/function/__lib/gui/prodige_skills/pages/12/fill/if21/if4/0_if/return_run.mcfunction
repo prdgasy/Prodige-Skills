@@ -1,3 +1,0 @@
-# prodige_skills::achievementsforaging::fill -> §aBamboo Gatherer §8• §a$(macro_arg_2604)§2/§a250(2)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2604 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_bamboo
-return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro41 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

@@ -1,0 +1,2 @@
+# prodige_skills::vault::click::macro -> §6§l§d224 Redstone §8× §e$(macro_arg_7047)($(macro_arg_7046))
+$execute unless data entity @s Items[{Slot:$(macro_arg_7046)b}] run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/with_macro253/execute_unless

@@ -1,0 +1,6 @@
+# prodige_skills::achievementsexcavating::fill -> §ePacked Mud Mason §8• §e$(macro_arg_3103)§6/§e250(13)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3103 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_packed_mud
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3104 set from storage prodige_skills:prodigelib Float.var_1246.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3105 set from storage prodige_skills:prodigelib bar.out_167
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3106 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_packed_mud
+return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro28 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

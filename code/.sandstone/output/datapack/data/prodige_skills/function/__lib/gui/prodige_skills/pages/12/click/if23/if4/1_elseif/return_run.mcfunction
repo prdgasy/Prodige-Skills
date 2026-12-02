@@ -1,2 +1,0 @@
-# prodige_skills::achievementsforaging::click -> §eMangrove Rooter §8• §e$(macro_arg_2737)§6/§e250(4)
-execute if score anon_cnoL-r-9_14 __sandstone matches 0 unless data entity @s Items[{Slot:4b}] run function prodige_skills:__lib/gui/prodige_skills/pages/12/click/if23/if4/1_elseif/return_run/if/if

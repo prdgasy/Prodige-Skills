@@ -1,6 +1,6 @@
-# prodige_skills::achievementsexcavating::fill -> §eSoul Sand Prospector §8• §e$(macro_arg_2987)§6/§e250(5)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2987 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_soul_sand
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2988 set from storage prodige_skills:prodigelib Float.var_1202.out
-data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2989 set from storage prodige_skills:prodigelib bar.out_147
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_2990 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_soul_sand
+# prodige_skills::achievementsexcavating::fill -> §eSoul Sand Prospector §8• §e$(macro_arg_3063)§6/§e250(5)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3063 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_soul_sand
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3064 set from storage prodige_skills:prodigelib Float.var_1238.out
+data modify storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3065 set from storage prodige_skills:prodigelib bar.out_159
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating.macro_arg_3066 int 1 run scoreboard players get @p prodige_skills.excavating.achievement.excavate_soul_sand
 return run function prodige_skills:__lib/gui/prodige_skills/pages/15/fill/with_macro12 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsexcavating

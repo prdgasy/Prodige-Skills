@@ -1,3 +1,3 @@
-# prodige_skills::vault::click -> §6§l§f8 Arrows §8× §e$(macro_arg_6014)($(macro_arg_6013))
+# prodige_skills::vault::click -> §6§l§d8 Arrows §8× §e$(macro_arg_6504)($(macro_arg_6503))
 execute if score anon_cnoL-r-9_39 __sandstone matches 0 run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if72/if/if/if
-scoreboard players set anon_cnoL-r-9_8047 __sandstone 1
+scoreboard players set anon_cnoL-r-9_8635 __sandstone 1

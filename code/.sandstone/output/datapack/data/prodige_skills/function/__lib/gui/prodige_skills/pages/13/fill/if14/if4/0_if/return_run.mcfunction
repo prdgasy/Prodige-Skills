@@ -1,0 +1,3 @@
+# prodige_skills::achievementsfarming::fill -> §aRedcap Forager §8• §a$(macro_arg_2735)§2/§a250(13)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming.macro_arg_2735 int 1 run scoreboard players get @p prodige_skills.farming.achievement.farm_red_mushroom
+return run function prodige_skills:__lib/gui/prodige_skills/pages/13/fill/with_macro27 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsfarming

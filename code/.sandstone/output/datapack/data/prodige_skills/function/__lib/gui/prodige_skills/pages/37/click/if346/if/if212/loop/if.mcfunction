@@ -1,4 +1,0 @@
-execute if score @p prodige_skills.player.inventory.slots matches 36.. run return run function prodige_skills:__lib/gui/prodige_skills/pages/37/click/if346/if/if212/loop/if/0_if/return_run
-scoreboard players remove @p prodige_skills.reward.pending.x4_pts_booster_90m 1
-give @p warped_fungus_on_a_stick[minecraft:custom_name='§6x4 Pts Booster §8(90m)',minecraft:lore=['§9Prodige Skills','','§74x Pts multiplier','§7Duration: 90 minutes','','§eClick to activate!'],minecraft:item_model='gold_ingot',minecraft:custom_data={prodige_skills:{booster:'pts_4_90'}}]
-execute if entity @p[tag=prodige_skills.player.sound] at @p run playsound block.note_block.pling master @p ~ ~ ~ 1 2

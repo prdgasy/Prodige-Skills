@@ -1,0 +1,2 @@
+# prodige_skills::achievementsexcavating::click -> §eRuins Revealer §8• §e$(macro_arg_3201)§6/§e10(14)
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:14b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if15/if4/1_elseif/return_run/if/if

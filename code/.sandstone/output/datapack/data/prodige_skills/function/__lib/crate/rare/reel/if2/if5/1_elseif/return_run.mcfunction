@@ -1,0 +1,2 @@
+# prodige_skills::crate_rare_open::fill -> §b2x Xp Booster §8(15m)(13)
+item replace entity @s container.13 with experience_bottle[custom_name={text: "§b2x Xp Booster §8(15m)", italic: false, color: "white"},lore=[{text: "§eChance: §714.25%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1

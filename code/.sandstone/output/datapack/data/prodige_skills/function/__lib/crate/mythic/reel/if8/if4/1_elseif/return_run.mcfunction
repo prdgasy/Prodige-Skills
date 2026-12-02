@@ -1,0 +1,2 @@
+# prodige_skills::crate_mythic_open::fill -> §d224 Bread(12)
+item replace entity @s container.12 with bread[custom_name={text: "§d224 Bread", italic: false, color: "white"},lore=[{text: "§eChance: §73.81%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1

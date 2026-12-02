@@ -3,12 +3,10 @@ import { Float } from "@prodigelib/floatVar";
 import { Button, Gui, Page, GuiMacro as $ } from "@prodigelib/gui";
 import { Reward } from "@src/systems/rewards/reward";
 import { Skill } from "@src/systems/skills";
-import { _ } from "sandstone";
+import { _, Objective, Score } from "sandstone";
 import { Navigation } from "./navigation";
 import { Text } from "@lib/text";
 import { Player } from "@src/core/player";
-import { Objective, Score } from "sandstone";
-import { Menu } from "@src/menu";
 import { Mask } from "../../mask";
 
 export class Achievements {
@@ -22,7 +20,6 @@ export class Achievements {
     Mask.mainLayered(p);
     p.add(() => this.render(p, skill, this.index));
     p.add(() => Navigation.render(g, p, skill));
-    p.add(() => Menu.sliders(p, this.index, Math.max(0, Math.ceil(skill.achievements.length / 18) - 1)));
     return p;
   }
 

@@ -1,0 +1,2 @@
+# prodige_skills::achievementsexcavating::click -> §eCoarse Digger §8• §e$(macro_arg_3181)§6/§e500(10)
+execute if score anon_cnoL-r-9_17 __sandstone matches 0 unless data entity @s Items[{Slot:10b}] run function prodige_skills:__lib/gui/prodige_skills/pages/15/click/if11/if4/1_elseif/return_run/if/if

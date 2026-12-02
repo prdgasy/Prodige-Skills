@@ -1,3 +1,3 @@
-# prodige_skills::achievementsforaging::fill -> §aSavanna Harvester I §8• §a$(macro_arg_2539)§2/§a100(7)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2539 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_acacia_1
+# prodige_skills::achievementsforaging::fill -> §aSavanna Harvester I §8• §a$(macro_arg_2519)§2/§a100(7)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging.macro_arg_2519 int 1 run scoreboard players get @p prodige_skills.foraging.achievement.chop_acacia_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/12/fill/with_macro15 with storage prodige_skills:prodigelib gui.prodige_skills.achievementsforaging

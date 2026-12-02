@@ -1,18 +1,9 @@
-# prodige_skills::crate_mythic_open::fill -> §f56 Gold Ingot(9)
-item replace entity @s container.9 with gold_ingot[custom_name={text: "§f56 Gold Ingot", italic: false, color: "white"},lore=[{text: "§eChance: §70.86%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §f56 Obsidian(10)
-item replace entity @s container.10 with obsidian[custom_name={text: "§f56 Obsidian", italic: false, color: "white"},lore=[{text: "§eChance: §70.86%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §f56 Emerald(11)
-item replace entity @s container.11 with emerald[custom_name={text: "§f56 Emerald", italic: false, color: "white"},lore=[{text: "§eChance: §70.71%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §f28 Diamond(12)
-item replace entity @s container.12 with diamond[custom_name={text: "§f28 Diamond", italic: false, color: "white"},lore=[{text: "§eChance: §70.71%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §f14 Ender Pearl(13)
-item replace entity @s container.13 with ender_pearl[custom_name={text: "§f14 Ender Pearl", italic: false, color: "white"},lore=[{text: "§eChance: §70.57%", italic: false, color: "white"}],enchantment_glint_override=true,custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §f14 Golden Apple(14)
-item replace entity @s container.14 with golden_apple[custom_name={text: "§f14 Golden Apple", italic: false, color: "white"},lore=[{text: "§eChance: §70.57%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §f14 Netherite Scrap(15)
-item replace entity @s container.15 with netherite_scrap[custom_name={text: "§f14 Netherite Scrap", italic: false, color: "white"},lore=[{text: "§eChance: §70.29%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §f14 Enchanted Golden Apple(16)
-item replace entity @s container.16 with enchanted_golden_apple[custom_name={text: "§f14 Enchanted Golden Apple", italic: false, color: "white"},lore=[{text: "§eChance: §70.14%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
-# prodige_skills::crate_mythic_open::fill -> §e3000 Pts(17)
-item replace entity @s container.17 with gold_nugget[custom_name={text: "§e3000 Pts", italic: false, color: "white"},lore=[{text: "§eChance: §728.53%", italic: false, color: "white"}],custom_data={prodige_skills: 1b}] 1
+function prodige_skills:__lib/crate/mythic/reel/if21/if
+function prodige_skills:__lib/crate/mythic/reel/if21/if2
+function prodige_skills:__lib/crate/mythic/reel/if21/if3
+function prodige_skills:__lib/crate/mythic/reel/if21/if4
+function prodige_skills:__lib/crate/mythic/reel/if21/if5
+function prodige_skills:__lib/crate/mythic/reel/if21/if6
+function prodige_skills:__lib/crate/mythic/reel/if21/if7
+function prodige_skills:__lib/crate/mythic/reel/if21/if8
+function prodige_skills:__lib/crate/mythic/reel/if21/if9

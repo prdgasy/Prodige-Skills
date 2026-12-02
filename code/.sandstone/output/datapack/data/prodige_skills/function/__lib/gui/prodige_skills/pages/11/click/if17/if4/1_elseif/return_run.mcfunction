@@ -1,2 +1,2 @@
-# prodige_skills::achievementsmining::click -> §eNether Miner I §8• §e$(macro_arg_2453)§6/§e5(16)
+# prodige_skills::achievementsmining::click -> §eNether Miner I §8• §e$(macro_arg_2467)§6/§e5(16)
 execute if score anon_cnoL-r-9_13 __sandstone matches 0 unless data entity @s Items[{Slot:16b}] run function prodige_skills:__lib/gui/prodige_skills/pages/11/click/if17/if4/1_elseif/return_run/if/if

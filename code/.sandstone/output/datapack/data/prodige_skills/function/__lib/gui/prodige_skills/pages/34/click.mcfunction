@@ -1,7 +1,7 @@
 scoreboard players set anon_cnoL-r-9_36 __sandstone 0
 function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch
-scoreboard players set anon_cnoL-r-9_6959 __sandstone 0
-scoreboard players set anon_cnoL-r-9_6960 __sandstone 0
+scoreboard players set anon_cnoL-r-9_7319 __sandstone 0
+scoreboard players set anon_cnoL-r-9_7320 __sandstone 0
 function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch2
 function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch3
 function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch4
@@ -70,9 +70,9 @@ function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch66
 function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch67
 function prodige_skills:__lib/gui/prodige_skills/pages/34/click/switch68
 function prodige_skills:__lib/gui/prodige_skills/pages/34/click/if
-data modify storage __sandstone:variable anon_cnoL-r-9_3010 set value '§7No Xp Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_3050 set value '§7No Xp Booster active'
 execute if score @p prodige_skills.misc.booster.Xp.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/if7
-data modify storage __sandstone:variable anon_cnoL-r-9_3012 set value '§7No Pts Booster active'
+data modify storage __sandstone:variable anon_cnoL-r-9_3052 set value '§7No Pts Booster active'
 execute if score @p prodige_skills.misc.booster.Pts.timer matches 1.. run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/if8
 # prodige_skills::titles::click -> §cBack(18)
 execute if score anon_cnoL-r-9_36 __sandstone matches 0 unless data entity @s Items[{Slot:18b}] run function prodige_skills:__lib/gui/prodige_skills/pages/34/click/if9/if

@@ -1,3 +1,3 @@
-# prodige_skills::achievementsmining::fill -> §aStone Cutter I §8• §a$(macro_arg_2250)§2/§a100(0)
-execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2250 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_stone_1
+# prodige_skills::achievementsmining::fill -> §aStone Cutter I §8• §a$(macro_arg_2298)§2/§a100(0)
+execute store result storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining.macro_arg_2298 int 1 run scoreboard players get @p prodige_skills.mining.achievement.mine_stone_1
 return run function prodige_skills:__lib/gui/prodige_skills/pages/11/fill/with_macro with storage prodige_skills:prodigelib gui.prodige_skills.achievementsmining

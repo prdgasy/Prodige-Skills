@@ -1,2 +1,2 @@
-# prodige_skills::crate_epic_rewards::fill -> §f16 Iron Ingot(13)
-item replace entity @s container.13 with iron_ingot[custom_name={text: "§f16 Iron Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §71.39%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
+# prodige_skills::crate_epic_rewards::fill -> §d32 Iron Ingot(13)
+item replace entity @s container.13 with iron_ingot[custom_name={text: "§d32 Iron Ingot", italic: false, color: "white"},lore=[{text: "§eReward chance: §72.85%", italic: false, color: "white"}],!attribute_modifiers,custom_data={prodige_skills: 1b}] 1
