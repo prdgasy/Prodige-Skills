@@ -1,8 +1,8 @@
-scoreboard players add @p prodige_skills.reward.pending.40_emerald 1
-scoreboard players add @p prodige_skills.reward.pending.80_arrows 1
+scoreboard players add @p prodige_skills.reward.pending.10_netherite_scrap 1
+scoreboard players add @p prodige_skills.reward.pending.80_bread 1
 scoreboard players add @p prodige_skills.player.pts 500
-scoreboard players add @p prodige_skills.reward.pending.8_coal 1
-scoreboard players add @p prodige_skills.reward.pending.4_emerald 1
+scoreboard players add @p prodige_skills.reward.pending.1_ender_pearl 1
+scoreboard players add @p prodige_skills.reward.pending.8_bread 1
 scoreboard players add @p prodige_skills.reward.pending.2x_pts_booster_15m 1
 scoreboard players add @p prodige_skills.farming.achievement 1
 scoreboard players reset @p prodige_skills.farming.achievement.farm_beetroot

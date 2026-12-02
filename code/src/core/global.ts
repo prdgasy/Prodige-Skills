@@ -1,5 +1,5 @@
 import { Gui } from "@prodigelib/gui";
-import { Data, defaultNamespace, execute, Label, MCFunction, NonEmptyString, Objective, sandstonePack, scoreboard, tellraw, _ } from "sandstone";
+import { Data, defaultNamespace, execute, Label, MCFunction, NonEmptyString, Objective, sandstonePack, scoreboard, tellraw, _, say } from "sandstone";
 import { Item } from "@src/types";
 
 export class Global {
@@ -44,6 +44,7 @@ export class Global {
 
     for (const objective of sandstonePack.objectives) {
       if (objective.name.startsWith('__sandstone')) continue;
+      say('agg');
       scoreboard.objectives.remove(objective);
     }
   };

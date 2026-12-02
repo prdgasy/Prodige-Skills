@@ -1,4 +1,4 @@
 scoreboard players add @p prodige_skills.player.pts 800
-scoreboard players add @p prodige_skills.reward.pending.8_obsidian 1
-scoreboard players add @p prodige_skills.reward.pending.4_diamond 1
-scoreboard players add @p prodige_skills.reward.pending.3x_xp_booster_30m 1
+scoreboard players add @p prodige_skills.reward.pending.16_bread 1
+scoreboard players add @p prodige_skills.reward.pending.2_netherite_scrap 1
+scoreboard players add @p prodige_skills.reward.pending.3x_pts_booster_30m 1
