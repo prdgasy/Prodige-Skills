@@ -1,5 +1,5 @@
 import { Button, Gui } from "@prodigelib/gui";
-import { data, Data, defaultNamespace, MCFunction } from "sandstone";
+import { Data, defaultNamespace, MCFunction, sandstonePack, scoreboard } from "sandstone";
 import { Item } from "@src/types";
 
 export class Global {
@@ -10,7 +10,34 @@ export class Global {
 
   public static uninstall() {
     Gui.uninstall();
-    this.storage.remove();
+    for (const [storageId, path] of [
+      [`${this.ns}:${this.ns}`, 'data'],
+      [`${this.ns}:prodigelib`, 'Float'],
+      [`${this.ns}:prodigelib`, 'bar'],
+      [`${this.ns}:prodigelib`, 'RomanNumbers'],
+      ['prodigelib:prodigelib', 'tellraw'],
+      [`${this.ns}:gui`, 'refresh'],
+      [`${this.ns}:gui`, 'on_click'],
+      [`${this.ns}:api`, 'amount'],
+      [`${this.ns}:reward_display`, 'mining'],
+      [`${this.ns}:reward_display`, 'foraging'],
+      [`${this.ns}:reward_display`, 'farming'],
+      [`${this.ns}:reward_display`, 'hunting'],
+      [`${this.ns}:reward_display`, 'excavating'],
+      [`${this.ns}:level_up_args`, 'args'],
+      [`${this.ns}:skill_bossbar`, 'queue'],
+      [`${this.ns}:skill_bossbar`, 'args'],
+      [`${this.ns}:skill_bossbar`, 'entry'],
+      [`${this.ns}:main_skill_args`, 'args'],
+      [`${this.ns}:progress_args`, 'args'],
+    ]) {
+      Data('storage', storageId, path).remove();
+    }
+
+    for (const objective of sandstonePack.objectives) {
+      if (objective.name.startsWith('__sandstone')) continue;
+      scoreboard.objectives.remove(objective);
+    }
   };
 
   public static toResource(s: string): string {

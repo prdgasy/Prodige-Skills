@@ -73,7 +73,7 @@ export class Achievements {
             `§7achievement step yet!`,
             ``,
             `§c🔒 LOCKED`
-          ], () => Player.send("Complete the previous achievement first.", "§7")
+          ], () => Player.throw("Complete the previous achievement first.")
         );
 
         _.if(skill.achievementId[">"](i), () => p.emit(done))
