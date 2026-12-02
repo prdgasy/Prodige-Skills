@@ -104,7 +104,7 @@ export class Task {
     Player.task(this.id, 'done').add();
     Player.task(this.id, 'progress').remove();
     Reward.vaultOrGiveAll(this.rewards);
-    Player.playSound('levelup', 2);
+    Player.playsound('levelup', 2);
     smartTellraw([
       Global.encapsuler + '\n',
       ` §e§lTASK COMPLETE!\n\n`,
@@ -129,7 +129,7 @@ export class Task {
   public static roll() {
     const fn = MCFunction('misc/task/roll', () => {
       Player.gotFirstTask.add();
-      Player.playSound('success', 2);
+      Player.playsound('success', 2);
       this.reset();
       const assigned: Score[] = [];
       const taskCount = Task.tasks.length;

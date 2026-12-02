@@ -80,7 +80,7 @@ export class Preferences {
           ],
           () => {
             preference.label.toggle();
-            Player.playSound('tick', 2);
+            Player.playsound('tick', 2);
           }
         ));
       }

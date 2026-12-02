@@ -50,10 +50,9 @@ export class Vault {
         }
 
         p.emit(new Button('barrier', 13, '§cYour Vault Is Empty', [
-          '',
-          '§6§l┃ No matching rewards',
+          '§c§l┃ No matching rewards',
           ...Text.wrap('Try another filter or earn rewards through skills, tasks, and crates.', '§6┃ §7'),
-        ], () => Player.send('No rewards match this filter.', '§7'), 1, ['!attribute_modifiers']));
+        ], () => Player.throw('No rewards match this filter.'), 1, ['!attribute_modifiers']));
       })
     });
 
@@ -134,7 +133,7 @@ export class Vault {
       () => {
         this.filter['++']['%='](FILTERS.length);
         this.index.set(0);
-        Player.playSound('block.lever.click');
+        Player.playsound('block.lever.click');
       },
       1,
       ['!attribute_modifiers'],
@@ -158,12 +157,15 @@ export class Vault {
 
   private static claimAvailable(rewards: Reward[]) {
     const remaining = Variable(0);
-
+    const hasReward = Variable(0);
     for (const reward of rewards) {
       const claim = () => {
         _.while(
           _.and(reward.pending!['>'](0), _.not(Player.isInvFull())),
-          () => reward.claim(),
+          () => {
+            reward.claim();
+            hasReward.set(1);
+          },
         );
         _.if(reward.pending!['>'](0), () => remaining.set(1));
       };
@@ -176,6 +178,8 @@ export class Vault {
     _.if(remaining['>'](0), () => {
       Player.send('Your inventory is full. Remaining rewards are safe in your vault.', '§7');
     });
+
+    _.if(_.not(hasReward), () => Player.throw('No rewards match this filter.'));
     this.index.set(0);
   }
 
@@ -187,11 +191,10 @@ export class Vault {
       $(slot),
       $`§6§l${reward.asRewardName} §8× §e${reward.pending}`,
       [
-        '',
         `§6§l┃ Reward:`,
         ...Text.wrap('This reward is waiting safely in your vault.', '§6┃ §7'),
         '',
-        $`§6┃ §7Available: §e${reward.pending}`,
+        $`§8• §7Available: §e${reward.pending}`,
         '',
         '§aClick to claim one!',
       ],

@@ -38,7 +38,7 @@ export class Ability {
   public toggle() {
     this.state.toggle();
 
-    Player.playSound('tick', 2);
+    Player.playsound('tick', 2);
 
     _.if(this.state, () => {
       Player.smartSend(E`§d${this.name} §eis now §aEnabled.`);

@@ -83,20 +83,19 @@ export class Achievement {
     next?.progress.reset();
 
     _.if(Player.achievementNotif, () => {
-      Player.playSound('levelup', 2);
+      Player.playsound('ui.toast.challenge_complete');
       smartTellraw([
-        `${Global.encapsuler}\n\n`,
+        `${Global.encapsuler}\n`,
         ` §e§lACHIEVEMENT COMPLETE! §7(${skill.name})\n\n`,
-        ` §a${achievement.name} §e${achievement.goal}§6/§e${achievement.goal}\n`,
-        ...Text.wrap(achievement.description, ' §7'),
+        `  §a${achievement.name}§7: §e${achievement.goal}§6/§e${achievement.goal}\n`,
+        ...Text.wrap('§8• ' + achievement.description, '  §7'),
         '\n\n',
-        ' §a§lRewards:\n',
+        ' §f§lRewards: §8(View the Reward Vault)\n',
         ...achievement.rewards.map(reward => `  §8• ${reward.asRewardName}\n`),
-        '\n §8All rewards are waiting in your Reward Vault.\n',
         ...(next ? [
-          '\n §b§lUP NEXT\n',
-          ` §e${next.name} §e0§6/§e${next.goal}\n`,
-          ...Text.wrap(next.description, ' §7'), '\n'
+          '\n §f§lNext Step:\n',
+          `  §e${next.name}§7: §e0§6/§e${next.goal}\n`,
+          ...Text.wrap('§8• ' + next.description, '  §7'), '\n\n'
         ] : [
           '\n §6§lALL MILESTONES COMPLETE!\n',
           ' §eYou have mastered every achievement for this skill!\n\n',

@@ -73,18 +73,17 @@ export class Abilities {
   private static locked(p: Page, s: Skill, a: Ability) {
     p.emit(new Button(
       'charcoal', 13,
-      '§c§l🔒 Ability Locked',
+      '§c🔒 Ability Locked',
       [
-        '§8┃ §7This ability is not unlocked yet.',
+        '§7This ability is not unlocked yet.',
         '',
-        '§6§l┃ UNLOCK REQUIREMENT',
+        '§6§l┃ Unlock Requirement',
         $`§6┃ §7Reach §dLevel X §7in ${s.name}`,
         '',
-        '§5§l┃ PERKS',
+        '§5§l┃ Perks',
         ...Text.wrap(a.description, '§5┃ §7'),
         '',
-        '§8┃ §7The ability will unlock automatically.',
-        '§8┃ §7No points required!'
+        '§8The ability will unlock automatically.',
       ],
       () => Player.throw(`Reach level 10 in ${s.name} to unlock this ability!`)
     ));
@@ -107,7 +106,7 @@ export class Abilities {
         '§8┃ §7Stay tuned for future updates!'
       ],
       () => {
-        Player.playSound('error');
+        Player.playsound('error');
         Player.throw(`Ability for ${s.name} coming soon!`);
       }
     ));

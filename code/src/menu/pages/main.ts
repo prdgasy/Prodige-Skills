@@ -58,6 +58,7 @@ export class Main {
         '§eClick to filter or claim rewards!'
       ],
       () => {
+        Player.playsound('block.chest.open');
         Vault.resetFilter();
         Vault.index.set(0);
         g.switch(Vault.getName());
@@ -85,7 +86,7 @@ export class Main {
       const status = DataVariable(`§7No ${type} Booster active`);
       _.if(timer['>'](0), () => {
         _.with([multiplier, timer], () =>
-          S.data.modify(status).set.value(S`"${color}x${multiplier} ${type} Booster §8• §c${timer}m"`)
+          S.data.modify(status).set.value(S`"${color}x${multiplier} ${type} Booster §8• §d${timer}m"`)
         );
       });
       boosterStatuses.push(status);
@@ -95,7 +96,7 @@ export class Main {
       new Button('emerald', 21, $`§aShop §8• §e${Player.pts} Pts`,
         [
           '§a§l┃ Skill Shop',
-          '§a┃ §7Browse items, boosters, crates, and titles.',
+          '§a┃ §7Browse boosters, crates, and titles.',
           '§a┃ §7Spend your points on useful rewards.',
           '',
           '§f§lActive Boosters:',
@@ -106,8 +107,8 @@ export class Main {
           '§eClick to explore the shop!'
         ], () => {
           g.switch(Shop.getName());
-          Player.playSound('block.amethyst_block.break')
-          Player.playSound('block.amethyst_block.chime');
+          Player.playsound('block.amethyst_block.break')
+          Player.playsound('block.amethyst_block.chime');
         }
       )
     );
@@ -140,7 +141,7 @@ export class Main {
           '',
           '§eClick to view your tasks!'
         ], () => {
-          Player.playSound('block.chest.open', 0);
+          Player.playsound('block.chest.open', 0);
           g.switch(Tasks.getName());
         })
     );
