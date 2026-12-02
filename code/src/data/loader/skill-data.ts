@@ -19,15 +19,19 @@ function loadEvents(dirPath: string): void {
   const filePath = path.join(dirPath, 'on_events.csv');
   const criteriaSeen = new Set<string>();
   const actionIds = new Set<string>();
+  const actionIcons = new Set<string>();
 
   for (const row of readCSV(filePath)) {
     const skillName = requiredField(row, 'skillName', filePath);
     const skill = getSkill(skillName, filePath);
     const id = requiredField(row, 'id', filePath);
     const name = requiredField(row, 'name', filePath);
+    const item = requiredField(row, 'item', filePath);
     if (!/^[-a-z0-9_]+$/.test(id)) throw new Error(`${filePath}: invalid action id "${id}".`);
     if (actionIds.has(id)) throw new Error(`${filePath}: duplicate action id "${id}".`);
     actionIds.add(id);
+    if (actionIcons.has(item)) throw new Error(`${filePath}: action icon "${item}" is used more than once.`);
+    actionIcons.add(item);
     const xpValue = requiredField(row, 'Xp', filePath);
     const xp = Number(xpValue);
     const points = Number(row.pts);
@@ -48,7 +52,7 @@ function loadEvents(dirPath: string): void {
     skill.onEvents.push(new Action(
       skill,
       name,
-      requiredField(row, 'item', filePath) as Item,
+      item as Item,
       xp,
       points,
       criteria,
@@ -90,6 +94,12 @@ function loadAchievements(dirPath: string, legendaryResources: Reward[]): void {
       step,
       legendaryResources,
     ));
+  }
+
+  for (const skill of Object.values(Skill.skills)) {
+    if (skill.achievements.length !== 18) {
+      throw new Error(`${filePath}: skill "${skill.name}" must define exactly 18 achievements (got ${skill.achievements.length}).`);
+    }
   }
 }
 

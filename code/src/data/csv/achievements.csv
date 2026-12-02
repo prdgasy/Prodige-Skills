@@ -35,18 +35,6 @@ Foraging,chop_warped_1,Warped Collector I,warped_stem,50,minecraft.mined:minecra
 Foraging,chop_warped_2,Warped Collector II,warped_hyphae,500,minecraft.mined:minecraft.warped_stem,Gather 500 warped stems.
 Foraging,chop_total_1,Master Forester I,diamond_axe,2500,minecraft.mined:minecraft.oak_log,Chop a total of 2 500 logs of any type.
 Foraging,chop_total_2,Master Forester II,netherite_axe,10000,minecraft.mined:minecraft.oak_log,Chop a total of 10 000 logs. You are a legendary lumberjack.
-Mining,mine_deepslate_copper,Deep Copper,raw_copper,100,minecraft.mined:minecraft.deepslate_copper_ore,Extract 100 deepslate copper ores.
-Mining,mine_deepslate_gold,Deep Gold,raw_gold,75,minecraft.mined:minecraft.deepslate_gold_ore,Find 75 gold veins beneath the deepslate.
-Mining,mine_emerald,Emerald Expert,emerald,50,minecraft.mined:minecraft.emerald_ore,Mine 50 emerald ores from mountain stone.
-Mining,mine_quartz,Nether Prospector,quartz,500,minecraft.mined:minecraft.nether_quartz_ore,Gather 500 quartz ores from the Nether.
-Mining,mine_nether_gold,Nether Gold Rush,gold_nugget,250,minecraft.mined:minecraft.nether_gold_ore,Extract 250 gold ores from the Nether.
-Mining,mine_amethyst,Amethyst Collector,amethyst_shard,250,minecraft.mined:minecraft.amethyst_cluster,Harvest 250 amethyst clusters.
-Foraging,chop_pale_oak_1,Pale Forest Forager,pale_oak_log,100,minecraft.mined:minecraft.pale_oak_log,Harvest 100 pale oak logs.
-Foraging,chop_pale_oak_2,Pale Forest Keeper,pale_oak_wood,1000,minecraft.mined:minecraft.pale_oak_log,Gather 1 000 pale oak logs.
-Foraging,chop_bamboo,Bamboo Gatherer,bamboo_block,250,minecraft.mined:minecraft.bamboo_block,Harvest 250 bamboo blocks.
-Foraging,chop_stripped,Timber Finisher,stripped_oak_log,500,minecraft.mined:minecraft.stripped_oak_log,Harvest 500 stripped oak logs.
-Foraging,chop_mangrove_roots,Mangrove Rooter,mangrove_roots,250,minecraft.mined:minecraft.mangrove_roots,Clear 250 mangrove roots.
-Foraging,chop_cherry_wood,Cherrywood Collector,cherry_wood,500,minecraft.mined:minecraft.cherry_wood,Gather 500 cherry wood blocks.
 Farming,farm_wheat_1,First Harvest,wheat,100,minecraft.mined:minecraft.wheat,Harvest 100 mature wheat crops.
 Farming,farm_wheat_2,Golden Fields,wheat,1000,minecraft.mined:minecraft.wheat,Harvest 1 000 mature wheat crops.
 Farming,farm_carrots,Carrot Crop,carrot,500,minecraft.mined:minecraft.carrots,Harvest 500 carrot crops.
@@ -55,6 +43,16 @@ Farming,farm_beetroot,Beetroot Bounty,beetroot,500,minecraft.mined:minecraft.bee
 Farming,farm_melon,Melon Merchant,melon,250,minecraft.mined:minecraft.melon,Harvest 250 melons.
 Farming,farm_nether_wart,Nether Cultivator,nether_wart,250,minecraft.mined:minecraft.nether_wart,Harvest 250 nether wart.
 Farming,farm_berries,Berry Picker,sweet_berries,500,minecraft.mined:minecraft.sweet_berry_bush,Harvest 500 sweet berry bushes.
+Farming,farm_sugar_cane,Sugar Cane Grower,sugar_cane,500,minecraft.mined:minecraft.sugar_cane,Harvest 500 sugar cane.
+Farming,farm_cactus,Desert Gardener,cactus,250,minecraft.mined:minecraft.cactus,Grow and harvest 250 cactus.
+Farming,farm_pumpkin,Pumpkin Planter,pumpkin,250,minecraft.mined:minecraft.pumpkin,Harvest 250 pumpkins.
+Farming,farm_cocoa,Cocoa Cultivator,cocoa_beans,250,minecraft.mined:minecraft.cocoa,Harvest 250 cocoa pods.
+Farming,farm_chorus,Chorus Harvester,chorus_fruit,250,minecraft.mined:minecraft.chorus_plant,Harvest 250 chorus plants.
+Farming,farm_red_mushroom,Redcap Forager,red_mushroom,250,minecraft.mined:minecraft.red_mushroom,Harvest 250 red mushrooms.
+Farming,farm_brown_mushroom,Browncap Forager,brown_mushroom,250,minecraft.mined:minecraft.brown_mushroom,Harvest 250 brown mushrooms.
+Farming,farm_pitcher,Pitcher Plant Keeper,pitcher_pod,100,minecraft.mined:minecraft.pitcher_crop,Harvest 100 pitcher plants.
+Farming,farm_torchflower,Torchflower Tender,torchflower_seeds,100,minecraft.mined:minecraft.torchflower_crop,Harvest 100 torchflowers.
+Farming,farm_bamboo,Bamboo Cultivator,bamboo,250,minecraft.mined:minecraft.bamboo,Harvest 250 bamboo.
 Hunting,hunt_zombie_1,Zombie Slayer,zombie_head,100,minecraft.killed:minecraft.zombie,Defeat 100 zombies.
 Hunting,hunt_skeleton_1,Bone Collector,skeleton_skull,100,minecraft.killed:minecraft.skeleton,Defeat 100 skeletons.
 Hunting,hunt_creeper_1,Creeper Tamer,gunpowder,50,minecraft.killed:minecraft.creeper,Defeat 50 creepers.
@@ -65,6 +63,14 @@ Hunting,hunt_wither,Wither Vanquisher,nether_star,1,minecraft.killed:minecraft.w
 Hunting,hunt_dragon,Dragon Conqueror,dragon_head,1,minecraft.killed:minecraft.ender_dragon,Defeat the Ender Dragon.
 Hunting,hunt_ravager,Ravager Breaker,saddle,25,minecraft.killed:minecraft.ravager,Defeat 25 ravagers.
 Hunting,hunt_elder_guardian,Monument Conqueror,prismarine_shard,10,minecraft.killed:minecraft.elder_guardian,Defeat 10 elder guardians.
+Hunting,hunt_bat,Bat Tracker,bat_spawn_egg,100,minecraft.killed:minecraft.bat,Defeat 100 bats.
+Hunting,hunt_cow,Cattle Hunter,cooked_beef,100,minecraft.killed:minecraft.cow,Defeat 100 cows.
+Hunting,hunt_pig,Porkchop Pursuer,cooked_porkchop,100,minecraft.killed:minecraft.pig,Defeat 100 pigs.
+Hunting,hunt_sheep,Flock Guardian,mutton,100,minecraft.killed:minecraft.sheep,Defeat 100 sheep.
+Hunting,hunt_chicken,Chicken Chaser,cooked_chicken,100,minecraft.killed:minecraft.chicken,Defeat 100 chickens.
+Hunting,hunt_spider,Web Breaker,spider_eye,100,minecraft.killed:minecraft.spider,Defeat 100 spiders.
+Hunting,hunt_enderman,Ender Hunter,ender_pearl,50,minecraft.killed:minecraft.enderman,Defeat 50 endermen.
+Hunting,hunt_ghast,Ghast Buster,ghast_tear,25,minecraft.killed:minecraft.ghast,Defeat 25 ghasts.
 Excavating,excavate_dirt_1,Groundbreaker,dirt,500,minecraft.mined:minecraft.dirt,Dig up 500 dirt blocks.
 Excavating,excavate_sand_1,Desert Digger,sand,500,minecraft.mined:minecraft.sand,Dig up 500 sand blocks.
 Excavating,excavate_gravel,Gravel Gatherer,gravel,500,minecraft.mined:minecraft.gravel,Dig up 500 gravel blocks.
@@ -75,3 +81,11 @@ Excavating,excavate_snow,Snow Shoveler,snow_block,250,minecraft.mined:minecraft.
 Excavating,excavate_mud,Mud Mover,mud,250,minecraft.mined:minecraft.mud,Dig up 250 mud blocks.
 Excavating,excavate_terracotta,Colorful Digger,terracotta,500,minecraft.mined:minecraft.terracotta,Excavate 500 terracotta blocks.
 Excavating,excavate_suspicious_sand,Ruin Prospector,brush,10,minecraft.mined:minecraft.suspicious_sand,Uncover 10 suspicious sand blocks.
+Excavating,excavate_coarse_dirt,Coarse Digger,coarse_dirt,500,minecraft.mined:minecraft.coarse_dirt,Dig up 500 coarse dirt blocks.
+Excavating,excavate_podzol,Podzol Prospector,podzol,250,minecraft.mined:minecraft.podzol,Dig up 250 podzol blocks.
+Excavating,excavate_mycelium,Mycelium Miner,mycelium,250,minecraft.mined:minecraft.mycelium,Dig up 250 mycelium blocks.
+Excavating,excavate_packed_mud,Packed Mud Mason,packed_mud,250,minecraft.mined:minecraft.packed_mud,Dig up 250 packed mud blocks.
+Excavating,excavate_suspicious_gravel,Ruins Revealer,brush,10,minecraft.mined:minecraft.suspicious_gravel,Uncover 10 suspicious gravel blocks.
+Excavating,excavate_rooted_dirt,Root Digger,rooted_dirt,250,minecraft.mined:minecraft.rooted_dirt,Dig up 250 rooted dirt blocks.
+Excavating,excavate_powder_snow,Powder Snow Scout,powder_snow_bucket,100,minecraft.mined:minecraft.powder_snow,Collect 100 powder snow blocks.
+Excavating,excavate_soul_soil,Soul Soil Seeker,soul_soil,250,minecraft.mined:minecraft.soul_soil,Dig up 250 soul soil blocks.

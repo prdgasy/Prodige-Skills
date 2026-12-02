@@ -1,8 +1,9 @@
-import { Button, Gui } from "@prodigelib/gui";
-import { Data, defaultNamespace, MCFunction, sandstonePack, scoreboard } from "sandstone";
+import { Gui } from "@prodigelib/gui";
+import { Data, defaultNamespace, execute, Label, MCFunction, NonEmptyString, Objective, sandstonePack, scoreboard, tellraw, _ } from "sandstone";
 import { Item } from "@src/types";
 
 export class Global {
+  private static labels = new Set<string>();
   public static ns = defaultNamespace.toString();
   public static storage = Data('storage', `${this.ns}:${this.ns}`, 'data');
   public static name = 'Prodige Skills';
@@ -10,6 +11,13 @@ export class Global {
 
   public static uninstall() {
     Gui.uninstall();
+    for (const name of this.labels) {
+      Label(name as NonEmptyString)('@e').remove();
+    }
+    for (const gui of Gui.instances) {
+      gui.tag('@e').remove();
+    }
+
     for (const [storageId, path] of [
       [`${this.ns}:${this.ns}`, 'data'],
       [`${this.ns}:prodigelib`, 'Float'],
@@ -39,6 +47,36 @@ export class Global {
       scoreboard.objectives.remove(objective);
     }
   };
+
+  public static label(name: string) {
+    this.labels.add(name);
+    return Label(name as NonEmptyString);
+  }
+
+  public static test() {
+    return MCFunction('test', () => execute.as('@p').at('@s').run(() => {
+      const score = Objective.create('global.test')('@s');
+      const label = Global.label('global.test')('@s');
+
+      tellraw('@s', '§eProdige Skills in-game diagnostics starting...');
+      score.set(42);
+      _.if(score['=='](42), () => {
+        tellraw('@s', '§aPASS §7Scoreboard operations');
+      }).else(() => {
+        tellraw('@s', '§cFAIL §7Scoreboard operations');
+      });
+      score.reset();
+
+      label.add();
+      _.if(label, () => {
+        tellraw('@s', '§aPASS §7Entity labels');
+      }).else(() => {
+        tellraw('@s', '§cFAIL §7Entity labels');
+      });
+      label.remove();
+      tellraw('@s', '§eDiagnostics finished. System-specific behavior still requires in-game playtesting.');
+    }), { onConflict: 'ignore' });
+  }
 
   public static toResource(s: string): string {
     return s

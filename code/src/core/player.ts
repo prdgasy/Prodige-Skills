@@ -1,16 +1,17 @@
-import { _, execute, Label, MCFunction, NonEmptyString, Objective, playsound, rel, tellraw, Macro as $, Score } from "sandstone";
+import { _, execute, MCFunction, Objective, playsound, rel, tellraw, Macro as $, Score } from "sandstone";
 import type { ConditionClass } from "sandstone/variables";
 import { macro as E, smartTellraw } from "@prodigelib/easymacro";
+import { Global } from "@src/core/global";
 
 type SoundType = Parameters<typeof playsound>[0];
 export class Player {
-  static hasJoined = Label('player.joined')('@p');
+  static hasJoined = Global.label('player.joined')('@p');
   static pts = Objective.create('player.pts')('@p');
-  static sound = Label('player.sound')('@p');
-  static onEventNotif = Label('player.on_event_notif')('@p');
-  static achievementNotif = Label('player.achievement_notif')('@p');
-  public static taskNotif = Label('player.task_notif')('@p');
-  public static gotFirstTask = Label('player.gotFirstTask')('@p');
+  static sound = Global.label('player.sound')('@p');
+  static onEventNotif = Global.label('player.on_event_notif')('@p');
+  static achievementNotif = Global.label('player.achievement_notif')('@p');
+  public static taskNotif = Global.label('player.task_notif')('@p');
+  public static gotFirstTask = Global.label('player.gotFirstTask')('@p');
   private static inventorySlots = Objective.create('player.inventory.slots')('@p');
 
   public static init(setup: () => void) {
@@ -75,6 +76,6 @@ export class Player {
   }
 
   public static task(id: number, type: 'progress' | 'done') {
-    return Label(`misc.task.${id}.${type}` as NonEmptyString)('@p');
+    return Global.label(`misc.task.${id}.${type}`)('@p');
   }
 }
