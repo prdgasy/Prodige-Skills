@@ -1,12 +1,30 @@
 import { Player } from "@src/core/player";
-import { _, clear, execute, give, ItemPredicate, MCFunction, Objective, say, Score, Variable } from "sandstone";
+import { _, clear, Data, defaultNamespace, execute, functionCmd, give, ItemPredicate, MCFunction, Objective, raw, Score, Variable } from "sandstone";
 import { Item } from "@src/types";
 import { Reward } from "@src/systems/rewards/reward";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
+import { langField, syncLang } from "@src/lang/runtime";
+
+const boosterMsgArgs = Data('storage', `${defaultNamespace.toString()}:booster_msg`, 'args');
+
+const boosterExpiredMsg = MCFunction('misc/booster/msg/expired', () => {
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§c[Prodige Skill] §8• §c${t['system.booster.expired']('$(typeName)')}`)}`));
+}, { onConflict: 'ignore' });
+
+const boosterAlreadyActiveMsg = MCFunction('misc/booster/msg/already_active', () => {
+  Player.playsound('error');
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§c[Prodige Skill] §8• §c${t['system.booster.alreadyActive']('$(typeName)')}`)}`));
+}, { onConflict: 'ignore' });
+
+const boosterEnabledMsg = MCFunction('misc/booster/msg/enabled', () => {
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§a[Prodige Skill] §8• §a$(color)${t['system.booster.enabled']('$(multiplier)' as unknown as number, '$(typeName)', '$(duration)' as unknown as number)}`)}`));
+}, { onConflict: 'ignore' });
 
 const PRICES: Record<number, number> = {
-  2: 500,
-  3: 1000,
-  4: 2000
+  2: 250,
+  3: 500,
+  4: 1000
 };
 
 const DEFAULT_DURATIONS: Record<number, number> = {
@@ -33,7 +51,7 @@ export class Booster extends Reward {
     const name = `§${type === 'Xp' ? 'b' : '6'}${multiplier}x ${type} Booster §8(${duration}m)`;
     const icon: Item = type === 'Xp' ? 'experience_bottle' : 'gold_ingot';
 
-    super(name, undefined, () => Booster.giveBooster(name, type, icon, duration, multiplier), {
+    super(name, undefined, () => Booster.giveBooster(type, icon, duration, multiplier), {
       icon, category: 'vault', kind: 'booster', price: PRICES[multiplier]
     });
 
@@ -56,22 +74,22 @@ export class Booster extends Reward {
     return booster;
   }
 
-  private static giveBooster(name: string, type: BoosterType, icon: Item, duration: number, multiplier: number) {
+  private static giveBooster(type: BoosterType, icon: Item, duration: number, multiplier: number) {
     const customData = { prodige_skills: { booster: `${type.toLowerCase()}_${multiplier}_${duration}` } };
-    return give('@p', 'warped_fungus_on_a_stick', {
-      'minecraft:custom_name': name,
+    Lang.emit<L>(t => give('@p', 'warped_fungus_on_a_stick', {
+      'minecraft:custom_name': `${multiplier}x ${type === 'Pts' ? t['gui.boosters.points'] : t['gui.boosters.xp']} ${t['gui.main.shop.boosterLabel']} (${duration}${t['gui.main.tasks.minutes']})`,
       'minecraft:lore': [
         '§9Prodige Skills',
-        `§8• §7Effect: ${type === 'Pts' ? '§6' : '§b'}${multiplier}x ${type}`,
-        `§8• §7Duration: §d${duration} minutes`,
+        `§8• §7${t['gui.boosters.effect'](multiplier, `${type === 'Pts' ? '§6' : '§b'}${type === 'Pts' ? t['gui.boosters.points'] : t['gui.boosters.xp']}`)}`,
+        `§8• §7${t['gui.boosters.duration'](duration)}`,
         '',
-        '§eClick to activate!'
+        `§e${t['gui.boosters.clickToPurchase']}`
       ],
       'minecraft:item_model': icon,
       'minecraft:custom_data': customData,
       '!max_damage': {},
       'max_stack_size': 64
-    });
+    }));
   }
 
   public static init() {
@@ -83,7 +101,9 @@ export class Booster extends Reward {
             t['--'];
             _.if(t['=='](0), () => {
               Booster.getMultiplier(type).set(1);
-              Player.send(`Your ${type} Booster has expired.`, '§c');
+              syncLang();
+              boosterMsgArgs.select('typeName').set(langField(type === 'Pts' ? 'gui.boosters.points' : 'gui.boosters.xp'));
+              functionCmd(boosterExpiredMsg, 'with', boosterMsgArgs);
             });
           });
         }
@@ -96,7 +116,9 @@ export class Booster extends Reward {
           _.if(Booster.used['>'](0), () => {
             execute.if.items.entity('@s', 'weapon.mainhand', booster.predicate).run(() => {
               _.if(Booster.getTimer(booster.type)['>'](0), () => {
-                Player.throw(`You already have an active ${booster.type} Booster!`);
+                syncLang();
+                boosterMsgArgs.select('typeName').set(langField(booster.type === 'Pts' ? 'gui.boosters.points' : 'gui.boosters.xp'));
+                functionCmd(boosterAlreadyActiveMsg, 'with', boosterMsgArgs);
               }).else(() => {
                 clear('@s', booster.predicate, 1);
                 booster.activate();
@@ -129,9 +151,13 @@ export class Booster extends Reward {
   }
 
   public activate() {
-    Player.send(`${Booster.getColor(this.type)}${this.multiplier}x ${this.type} Booster enabled for §d${this.duration} minutes§a!`, '§a');
+    syncLang();
+    boosterMsgArgs.select('color').set(Booster.getColor(this.type));
+    boosterMsgArgs.select('multiplier').set(this.multiplier);
+    boosterMsgArgs.select('typeName').set(langField(this.type === 'Pts' ? 'gui.boosters.points' : 'gui.boosters.xp'));
+    boosterMsgArgs.select('duration').set(this.duration);
+    functionCmd(boosterEnabledMsg, 'with', boosterMsgArgs);
     Booster.getMultiplier(this.type).set(this.multiplier);
     Booster.getTimer(this.type).set(this.duration);
-
   }
 }

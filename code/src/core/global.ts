@@ -38,6 +38,14 @@ export class Global {
       [`${this.ns}:skill_bossbar`, 'entry'],
       [`${this.ns}:main_skill_args`, 'args'],
       [`${this.ns}:progress_args`, 'args'],
+      [`${this.ns}:actions_args`, 'args'],
+      [`${this.ns}:vault_args`, 'args'],
+      [`${this.ns}:crate_args`, 'args'],
+      [`${this.ns}:reward_msg`, 'args'],
+      [`${this.ns}:title_msg`, 'args'],
+      [`${this.ns}:booster_msg`, 'args'],
+      [`${this.ns}:lang`, 'dict'],
+      [`${this.ns}:lang`, 'current'],
     ]) {
       Data('storage', storageId, path).remove();
     }
@@ -52,31 +60,6 @@ export class Global {
   public static label(name: string) {
     this.labels.add(name);
     return Label(name as NonEmptyString);
-  }
-
-  public static test() {
-    return MCFunction('test', () => execute.as('@p').at('@s').run(() => {
-      const score = Objective.create('global.test')('@s');
-      const label = Global.label('global.test')('@s');
-
-      tellraw('@s', '§eProdige Skills in-game diagnostics starting...');
-      score.set(42);
-      _.if(score['=='](42), () => {
-        tellraw('@s', '§aPASS §7Scoreboard operations');
-      }).else(() => {
-        tellraw('@s', '§cFAIL §7Scoreboard operations');
-      });
-      score.reset();
-
-      label.add();
-      _.if(label, () => {
-        tellraw('@s', '§aPASS §7Entity labels');
-      }).else(() => {
-        tellraw('@s', '§cFAIL §7Entity labels');
-      });
-      label.remove();
-      tellraw('@s', '§eDiagnostics finished. System-specific behavior still requires in-game playtesting.');
-    }), { onConflict: 'ignore' });
   }
 
   public static toResource(s: string): string {

@@ -1,5 +1,4 @@
 import { Button, Gui, Page, GuiMacro as $ } from "@prodigelib/gui";
-import { Text } from "@lib/text";
 import { Boosters } from "./boosters";
 import { Crates } from "./crates";
 import { Titles } from "./titles";
@@ -9,118 +8,132 @@ import { Player } from "@src/core/player";
 import { Mask } from "../../mask";
 import { _, DataVariable, Macro as S } from "sandstone";
 import { Booster, BOOSTER_TYPE } from "@src/systems/boosters/booster";
+import { langField, langLore, syncLang } from "@src/lang/runtime";
 
 export class Shop {
   public static mask(p: Page) {
-    p.add(() => Mask.layered(p, "purple_stained_glass_pane", "magenta_stained_glass_pane"));
+    p.add({ fill: () => Mask.layered(p, "purple_stained_glass_pane", "magenta_stained_glass_pane") });
   }
+
   public static getName() {
     return this.name;
   }
 
   public static init(g: Gui, p: Page) {
     Mask.mainLayered(p);
-    p.add(
-      this.boosters(g),
-      this.crates(g),
-      this.titles(g)
-    );
 
-    p.add(Menu.back(g, Main), () => this.balance(p));
+    p.add({
+      fill: () => {
+        syncLang();
+        p.emit(this.boostersFill());
+        p.emit(this.cratesFill());
+        p.emit(this.titlesFill());
+        this.balance(p);
+      },
+      click: () => {
+        p.emit(new Button("experience_bottle", 11, undefined, undefined, () => {
+          Player.playsound('item.bottle.fill');
+          g.switch(Boosters.getName());
+        }));
+        p.emit(new Button("ender_chest", 13, undefined, undefined, () => {
+          Player.playsound('block.ender_chest.open');
+          g.switch(Crates.getName());
+        }));
+        p.emit(new Button("name_tag", 15, undefined, undefined, () => {
+          Player.playsound('block.amethyst_cluster.break');
+          Titles.resetFilter();
+          Titles.index.set(0);
+          g.switch(Titles.getName());
+        }));
+      },
+    });
+
+    p.add(Menu.back(g, p, Main));
+
     return p;
   }
 
-
-
-  private static boosters(g: Gui) {
+  private static boostersFill() {
     return new Button(
       "experience_bottle",
       11,
-      "§bBoosters",
+      $`§b${langField('gui.shop.boosters.title')}`,
       [
-        '§b§l┃ Accelerate Progress',
-        ...Text.wrap('Temporarily multiply XP or points from skill actions.', '§b┃ §7'),
+        $`§b§l┃ ${langField('gui.shop.boosters.heading')}`,
+        $(langLore('gui.shop.boosters.description', '§b┃ §7')),
         '',
-        '§eClick to view the boosters!'
+        $`§e${langField('gui.shop.boosters.action')}`
       ],
-      () => {
-        Player.playsound('item.bottle.fill');
-        g.switch(Boosters.getName());
-      }
     );
   }
 
-  private static crates(g: Gui) {
+  private static cratesFill() {
     return new Button(
       "ender_chest",
       13,
-      "§5Crates",
+      $`§5${langField('gui.shop.crates.title')}`,
       [
-        '§5§l┃ Rewards & Surprises',
-        ...Text.wrap('Open crates for points, boosters, keys, and resources.', '§5┃ §7'),
+        $`§5§l┃ ${langField('gui.shop.crates.heading')}`,
+        $(langLore('gui.shop.crates.description', '§5┃ §7')),
         '',
-        '§eClick to browse the crates!'
+        $`§e${langField('gui.shop.crates.action')}`
       ],
-      () => {
-        Player.playsound('block.ender_chest.open');
-        g.switch(Crates.getName());
-
-      }
     );
   }
 
-  private static titles(g: Gui) {
+  private static titlesFill() {
     return new Button(
       "name_tag",
       15,
-      "§aTitles",
+      $`§a${langField('gui.shop.titles.title')}`,
       [
-        '§a§l┃ Make Your Mark',
-        ...Text.wrap('Unlock titles through skill milestones or purchase them here.', '§a┃ §7'),
+        $`§a§l┃ ${langField('gui.shop.titles.heading')}`,
+        $(langLore('gui.shop.titles.description', '§a┃ §7')),
         '',
-        '§eClick to browse the titles.'
+        $`§e${langField('gui.shop.titles.action')}`
       ],
-      () => {
-        Player.playsound('block.amethyst_cluster.break');
-        Titles.resetFilter();
-        Titles.index.set(0);
-        g.switch(Titles.getName());
-      }
     );
   }
 
-
   public static balance(p: Page) {
     const boosterStatuses: ReturnType<typeof DataVariable>[] = [];
+    const noBooster = langField('gui.main.shop.noBooster');
+    const boosterLabel = langField('gui.main.shop.boosterLabel');
+    const minutes = langField('gui.main.tasks.minutes');
 
     for (const type of BOOSTER_TYPE) {
       const color = Booster.getColor(type);
       const multiplier = Booster.getMultiplier(type);
       const timer = Booster.getTimer(type);
-      const status = DataVariable(`§7No ${type} Booster active`);
+      const typeName = langField(type === 'Xp' ? 'gui.boosters.xp' : 'gui.boosters.points');
+      const status = DataVariable('');
+      _.with([noBooster, typeName, boosterLabel], () => {
+        S.data.modify(status).set.value(S`"§7${noBooster} ${typeName} ${boosterLabel}"`);
+      });
       _.if(timer['>'](0), () => {
-        _.with([multiplier, timer], () =>
-          S.data.modify(status).set.value(S`"${color}x${multiplier} ${type} Booster §8• §d${timer}m"`)
+        _.with([multiplier, timer, typeName, boosterLabel, minutes], () =>
+          S.data.modify(status).set.value(S`"${color}x${multiplier} ${typeName} ${boosterLabel} §8• §d${timer}${minutes}"`)
         );
       });
       boosterStatuses.push(status);
     }
 
-    return p.emit(
-      new Button('emerald', 19, $`§aShop §8• §e${Player.pts} Pts`,
+    p.emit(
+      new Button(
+        'emerald',
+        19,
+        $`§a${langField('gui.main.shop.title')} §8• §e${Player.pts} ${langField('gui.main.shop.pointsUnit')}`,
         [
-          '§a§l┃ Skill Shop',
-          '§a┃ §7Browse boosters, crates, and titles.',
-          '§a┃ §7Spend your points on useful rewards.',
+          $`§a§l┃ ${langField('gui.main.shop.heading')}`,
+          $`§a┃ §7${langField('gui.main.shop.lineOne')}`,
+          $`§a┃ §7${langField('gui.main.shop.lineTwo')}`,
           '',
-          '§f§lActive Boosters:',
+          $`§f§l${langField('gui.main.shop.activeBoosters')}`,
           ...boosterStatuses.map(status => $` §8• ${status}`),
           '',
-          $` §8• §7Your balance: §e${Player.pts} Pts`,
-
-        ]
+          $` §8• §7${langField('gui.main.shop.balance')} §e${Player.pts} ${langField('gui.main.shop.pointsUnit')}`,
+        ],
       )
     );
-
   }
 }

@@ -27,12 +27,8 @@ export class Player {
     }, { runEvery: '5s' });
   }
 
-  private static load() {
-    return
-  }
-
   public static isInvFull(): ConditionClass {
-    execute.store.result(this.inventorySlots).if.slots.entity('@p', 'inventory.*');
+    execute.store.result(this.inventorySlots).if.data.entity('@p', 'Inventory[]');
     return this.inventorySlots['>='](36);
   }
 

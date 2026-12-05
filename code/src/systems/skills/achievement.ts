@@ -6,6 +6,8 @@ import { Player } from "@src/core/player";
 import { Skill } from "@src/systems/skills";
 import { Criteria, Item } from "@src/types";
 import { _, execute, MCFunction, Objective, Score } from "sandstone";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
 
 export class Achievement {
   public parent: Skill;
@@ -84,24 +86,16 @@ export class Achievement {
 
     _.if(Player.achievementNotif, () => {
       Player.playsound('ui.toast.challenge_complete');
-      smartTellraw([
+      Lang.emit<L>(t => smartTellraw([
         `${Global.encapsuler}\n`,
-        ` §e§lACHIEVEMENT COMPLETE! §7(${skill.name})\n\n`,
+        ` §e§l${t['gui.achievements.completed']} §7(${t['gui.skills.name'](skill.id)})\n\n`,
         `  §a${achievement.name}§7: §e${achievement.goal}§6/§e${achievement.goal}\n`,
         ...Text.wrap('§8• ' + achievement.description, '  §7'),
         '\n\n',
-        ' §f§lRewards: §8(View the Reward Vault)\n',
+        ` §f§l${t['gui.common.rewards']}: §8(${t['gui.main.vault.title']})\n`,
         ...achievement.rewards.map(reward => `  §8• ${reward.asRewardName}\n`),
-        ...(next ? [
-          '\n §f§lNext Step:\n',
-          `  §e${next.name}§7: §e0§6/§e${next.goal}\n`,
-          ...Text.wrap('§8• ' + next.description, '  §7'), '\n\n'
-        ] : [
-          '\n §6§lALL MILESTONES COMPLETE!\n',
-          ' §eYou have mastered every achievement for this skill!\n\n',
-        ]),
         `${Global.encapsuler}`,
-      ], '@s');
+      ], '@s'));
     });
   }
 }

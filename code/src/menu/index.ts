@@ -6,16 +6,18 @@ import { Crates } from '@src/menu/shop/crates';
 import { Titles } from '@src/menu/shop/titles';
 import { Progress } from '@src/menu/skill/progress';
 import { Skill } from '@src/systems/skills';
-import { Item, SkillPage, SubSkillPage } from '@src/types';
+import { SkillPage, SubSkillPage } from '@src/types';
 import { Actions } from '@src/menu/skill/actions';
 import { Achievements } from '@src/menu/skill/achievements';
 import { Abilities } from '@src/menu/skill/abilities';
 import { Preferences } from './pages/preferences';
 import { Tasks } from './pages/tasks';
 import { Vault } from './pages/vault';
-import { ConditionClass, targetParser } from 'sandstone/variables';
-import { Score, DataVariable, _, say } from 'sandstone';
+import { ConditionClass } from 'sandstone/variables';
+import { Score, DataVariable, _ } from 'sandstone';
 import { Player } from '@src/core/player';
+import { langField } from '@src/lang/runtime';
+
 
 export class Menu {
   public static init() {
@@ -25,58 +27,74 @@ export class Menu {
       Main, Progress, Actions, Achievements, Abilities, Shop, Crates, Boosters, Titles, Preferences, Tasks, Vault
     ];
 
-
     for (const p of pages) {
-      if (p.getName.length > 0) {
-        for (const skill of Object.values(Skill.skills)) {
-          const name = p.getName(skill);
-          const toRegister = p.init(M, M.createPage(name), skill);
+      const skills = p.getName.length > 0
+        ? Object.values(Skill.skills)
+        : [undefined];
 
-          M.registerPage(toRegister);
+      for (const skill of skills) {
+        const sub = (p as SubSkillPage);
+        const normal = (p as SkillPage);
+
+        const name = skill ?
+          sub.getName(skill)
+          : normal.getName();
+
+        const page = skill
+          ? sub.init(M, M.createPage(name), skill)
+          : normal.init(M, M.createPage(name));
+
+        if (!skill && name === Crates.getName()) {
+          Crates.registerDetails(M);
         }
-      } else {
-        const normalP = p as SkillPage;
-        const name = normalP.getName();
-        if (name === Crates.getName()) Crates.registerDetails(M);
-        const toRegister = normalP.init(M, M.createPage(name));
 
-        M.registerPage(toRegister);
+        M.registerPage(page);
       }
     }
   }
 
-
-
-  public static back(g: Gui, target: { getName: () => string }, callback?: () => void) {
-    return new Button(
-      'arrow', 18, '§cBack', [],
-      () => {
-        g.switch(target.getName());
-        callback?.();
-      }
-    );
+  public static back(g: Gui, p: Page, target: { getName: () => string }, callback?: () => void) {
+    return {
+      fill: () => p.emit(new Button('arrow', 18, G`§c${langField('gui.common.back')}`, [])),
+      click: () => p.emit(new Button(
+        'arrow', 18, undefined, undefined,
+        () => {
+          g.switch(target.getName());
+          callback?.();
+        }
+      )),
+    };
   }
 
   public static sliders(p: Page, slider: Score, max: number | Score) {
     const bottom = slider['=='](0);
     const top = slider['=='](max);
 
-    const createButton = (
+    const renderButton = (
       condition: ConditionClass,
       slot: number,
-      name: string,
-      action: () => void
+      labelKey: 'gui.common.previous' | 'gui.common.next',
     ) => {
-      const icon = DataVariable('arrow');
-      const label = DataVariable('§e' + name);
+      const icon = DataVariable('spectral_arrow');
+      const color = DataVariable('§e');
 
       _.if(condition, () => {
-        icon.set('spectral_arrow');
-        label.set('§7' + name);
+        icon.set('arrow');
+        color.set('§7');
       });
 
       p.emit(new Button(
-        G(icon), slot, G`${label}`, [],
+        G(icon), slot, G`${color}${langField(labelKey)}`, []
+      ));
+    };
+
+    const clickButton = (
+      condition: ConditionClass,
+      slot: number,
+      action: () => void,
+    ) => {
+      p.emit(new Button(
+        'arrow', slot, undefined, undefined,
         () => _.if(_.not(condition), () => {
           action();
           Player.playsound('item.book.page_turn');
@@ -87,7 +105,15 @@ export class Menu {
       ));
     };
 
-    createButton(bottom, 25, 'Previous', () => slider['--']);
-    createButton(top, 26, 'Next', () => slider['++']);
+    return {
+      fill: () => {
+        renderButton(bottom, 25, 'gui.common.previous');
+        renderButton(top, 26, 'gui.common.next');
+      },
+      click: () => {
+        clickButton(bottom, 25, () => slider['--']);
+        clickButton(top, 26, () => slider['++']);
+      },
+    };
   }
 }

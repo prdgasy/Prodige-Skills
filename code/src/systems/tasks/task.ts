@@ -5,6 +5,9 @@ import { Criteria, Item } from "@src/types";
 import { _, execute, MCFunction, Objective, Score, Variable, Macro as S } from "sandstone";
 import { Reward } from "@src/systems/rewards/reward";
 import { Float } from "@prodigelib/floatVar";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
+import { langDynamic, langField, syncLang } from "@src/lang/runtime";
 
 export const TASK_RARITIES = ['common', 'rare', 'epic', 'legendary'] as const;
 export type TaskRarity = typeof TASK_RARITIES[number];
@@ -62,10 +65,14 @@ export class Task {
       const key = Variable(Task.bossbar);
       const progress = Float.variable(this.executed)['*='](100)['/='](this.goal).show();
 
-      _.with([key, progress, this.executed], () => {
+      syncLang();
+      const tasksTitle = langField('gui.main.tasks.title');
+      const taskName = langDynamic(`task_name_${this.stableId}`, t => t['gui.tasks.name'](this.stableId));
+
+      _.with([key, progress, this.executed, tasksTitle, taskName], () => {
         const id = S`prodige_skills.task.${this.resource}.${key}`;
 
-        S.bossbar.add(id, S`"§6§lTASK §8| §9${this.name} §8• §e${this.executed}§6/§e${this.goal} §8• §7${progress}%"`);
+        S.bossbar.add(id, S`"§6§l${tasksTitle} §8| §9${taskName} §8• §e${this.executed}§6/§e${this.goal} §8• §7${progress}%"`);
 
         S.bossbar.set(id).max(this.goal);
         S.bossbar.set(id).value(S`${this.executed}`);
@@ -105,17 +112,15 @@ export class Task {
     Player.task(this.id, 'progress').remove();
     Reward.vaultOrGiveAll(this.rewards);
     Player.playsound('levelup', 2);
-    smartTellraw([
+    Lang.emit<L>(t => smartTellraw([
       Global.encapsuler + '\n',
-      ` §e§lTASK COMPLETE!\n\n`,
-      ` §f§lTask:\n`,
-      `  §8• §9${this.name}§7: §e${this.goal}§6/§e${this.goal}\n\n`,
-      ' §f§lRewards Collected: §7(See the Reward Vault)\n',
+      ` §e§l${t['gui.tasks.complete']}\n\n`,
+      ` §f§l${t['gui.tasks.status']}:\n`,
+      `  §8• §9${t['gui.tasks.name'](this.stableId)}§7: §e${this.goal}§6/§e${this.goal}\n\n`,
+      ` §f§l${t['gui.common.rewards']}: §7${t['gui.tasks.vaultNotice']}\n`,
       ...this.rewards.map(r => `  §8• ${r.asRewardName}\n`),
-      '\n',
-      ' §8Keep going and take on your next challenge!\n',
       Global.encapsuler
-    ], '@p');
+    ], '@p'));
   }
 
   public static manageTimer() {

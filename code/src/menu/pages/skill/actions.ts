@@ -1,9 +1,16 @@
-import { Button, Gui, Page, GuiMacro as $ } from "@prodigelib/gui";
+import { Gui, Page } from "@prodigelib/gui";
 import { Skill } from "@src/systems/skills";
-import { _, Objective } from "sandstone";
+import { _, Data, DataPointClass, functionCmd, MCFunction, Objective, raw } from "sandstone";
 import { Navigation } from "./navigation";
 import { Menu } from "@src/menu";
 import { Mask } from "../../mask";
+import { langField, syncLang } from "@src/lang/runtime";
+
+const actionsArgsStorage = `${Gui.ns}:actions_args`;
+
+const renderActionItem = MCFunction('menu/actions/render_item', () => {
+  raw(`$item replace entity @s container.$(slot) with $(item)[custom_name={text:"§6$(name) §8| §3$(xp) Xp §8• §e$(pts) Pts",italic:false,color:"white"},lore=[{text:"§f§l$(status):",italic:false,color:"white"},{text:" §8• §7$(action): §b$(name)",italic:false,color:"white"},{text:" §8• §7$(executed): §a$(totalExecuted) §7$(times)",italic:false,color:"white"},{text:" §8• §7$(totalXp): §3$(xpGained) Xp",italic:false,color:"white"},{text:" §8• §7$(totalPoints): §e$(ptsGained) $(pointsUnit)",italic:false,color:"white"},{text:" §8• §7$(skillImpact): §d$(contribution)% §7$(allXp)",italic:false,color:"white"}],custom_data={${Gui.ns}:1b}] 1`);
+}, { onConflict: 'ignore' });
 
 export class Actions {
   public static index = Objective.create('menu.actions.index')('@s');
@@ -14,14 +21,35 @@ export class Actions {
 
   public static init(g: Gui, p: Page, skill: Skill) {
     Mask.mainLayered(p);
-    p.add(() => this.renderActions(p, skill));
-    p.add(() => Navigation.render(g, p, skill));
-    p.add(() => Menu.sliders(p, Actions.index, Math.max(0, Math.ceil(skill.onEvents.length / 18) - 1)));
+
+    const args = Data('storage', actionsArgsStorage, 'args');
+
+    p.add({
+      fill: () => {
+        syncLang();
+
+        args.set({});
+        args.select('status').set(langField('gui.common.status'));
+        args.select('action').set(langField('gui.actions.action'));
+        args.select('executed').set(langField('gui.actions.executed'));
+        args.select('times').set(langField('gui.actions.times'));
+        args.select('totalXp').set(langField('gui.actions.totalXp'));
+        args.select('totalPoints').set(langField('gui.actions.totalPoints'));
+        args.select('skillImpact').set(langField('gui.actions.skillImpact'));
+        args.select('allXp').set(langField('gui.actions.allXp'));
+        args.select('pointsUnit').set(langField('gui.main.shop.pointsUnit'));
+
+        this.renderActions(skill, args);
+      },
+    });
+
+    p.add(Navigation.render(g, p, skill));
+    p.add(Menu.sliders(p, Actions.index, Math.max(0, Math.ceil(skill.onEvents.length / 18) - 1)));
 
     return p;
   }
 
-  private static renderActions(p: Page, skill: Skill) {
+  private static renderActions(skill: Skill, args: DataPointClass<'storage'>) {
     let page = 0;
     let slot = 0;
     let i = 0;
@@ -29,22 +57,22 @@ export class Actions {
       _.if(Actions.index['=='](page), () => {
         while (slot < 18 && i < skill.onEvents.length) {
           const event = skill.onEvents[i++];
-          const actionName = event.name.replace(/^(?:Hunt|Farm|Harvest|Excavate|Plant|Mine)\s+/, '');
+
           const xpGained = event.totalXp;
           const ptsGained = event.totalPts;
           const contribution = xpGained["*"](100)["/"](skill.totalXp);
-          p.emit(new Button(
-            event.item, slot++, `§6${actionName} §8| §3${event.xp} Xp §8• §e${event.pts} Pts`,
-            [
-              "",
-              "§f§lStatistics:",
-              ` §8• §7Skill Action: §b${actionName}`,
-              $` §8• §7Times Executed: §a${event.totalExecuted} §7times`,
-              $` §8• §7Total Xp Generated: §3${xpGained.show()} Xp`,
-              $` §8• §7Total Points Earned: §e${ptsGained} Pts`,
-              $` §8• §7Skill Impact: §d${contribution.show()}% §7of all Xp`
-            ],
-          ))
+
+          args.select('slot').set(slot++);
+          args.select('item').set(event.item);
+          args.select('name').set(event.name);
+          args.select('xp').set(event.xp);
+          args.select('pts').set(event.pts);
+          args.select('totalExecuted').set(event.totalExecuted);
+          args.select('xpGained').set(xpGained.show());
+          args.select('ptsGained').set(ptsGained);
+          args.select('contribution').set(contribution.show());
+
+          functionCmd(renderActionItem, 'with', args);
         }
         slot = 0;
       });

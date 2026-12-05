@@ -1,10 +1,32 @@
 import { Player } from "@src/core/player";
 import { Item } from "@src/types";
-import { _, MCFunction, team } from "sandstone";
+import { _, Data, defaultNamespace, functionCmd, MCFunction, raw, team } from "sandstone";
 import { EntityLabel } from "sandstone/variables";
 import type { Skill } from "./index";
 import { Reward } from "@src/systems/rewards/reward";
 import { Global } from "@src/core/global";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
+import { langDynamic, syncLang } from "@src/lang/runtime";
+
+const titleMsgArgs = Data('storage', `${defaultNamespace.toString()}:title_msg`, 'args');
+
+const titleAlreadyOwnedMsg = MCFunction('title/msg/already_owned', () => {
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§d[Prodige Skill] §8• §d${t['system.title.alreadyOwned']('$(title)', '$(points)' as unknown as number)}`)}`));
+}, { onConflict: 'ignore' });
+
+const titleReachLevelMsg = MCFunction('title/msg/reach_level', () => {
+  Player.playsound('error');
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§c[Prodige Skill] §8• §c${t['system.title.reachLevel']('$(skillName)', '$(level)' as unknown as number)}`)}`));
+}, { onConflict: 'ignore' });
+
+const titleUnequippedMsg = MCFunction('title/msg/unequipped', () => {
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§e[Prodige Skill] §8• §e${t['system.title.unequipped']('$(title)')}`)}`));
+}, { onConflict: 'ignore' });
+
+const titleEquippedMsg = MCFunction('title/msg/equipped', () => {
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§e[Prodige Skill] §8• §e${t['system.title.equipped']('$(title)')}`)}`));
+}, { onConflict: 'ignore' });
 
 export type TitleOptions = {
   name: string;
@@ -31,7 +53,7 @@ export class Title extends Reward {
     const requires = opt.level ?? opt.price;
     const owned = Global.label(`title.owned.${Global.toResource(opt.name)}`)('@p');
 
-    super(`§aTitle §8- ${opt.name}`, opt.name, () => Title.unlock(obtain, owned, opt.price), {
+    super(`§aTitle §8- ${opt.name}`, opt.name, () => Title.unlock(obtain, owned, opt.name, opt.price), {
       icon: opt.icon, category: 'unique', description: opt.description, price: opt.price
     });
 
@@ -61,10 +83,12 @@ export class Title extends Reward {
     Title.allTitles.push(this);
   }
 
-  private static unlock(obtain: 'level' | 'price', owned: EntityLabel, price?: number) {
+  private static unlock(obtain: 'level' | 'price', owned: EntityLabel, title: string, price?: number) {
     if (obtain === 'price') {
       _.if(owned, () => {
-        Player.send(`§dYou already have the title §8[${this.name}§8], so you got §e${price! / 2} Pts §dinstead`);
+        titleMsgArgs.select('title').set(title);
+        titleMsgArgs.select('points').set(price! / 2);
+        functionCmd(titleAlreadyOwnedMsg, 'with', titleMsgArgs);
         Player.pts.add(price! / 2);
       })
         .else(() => owned.add());
@@ -74,20 +98,27 @@ export class Title extends Reward {
   public buyOrToggle() {
     const fn = MCFunction(`title/interact/${this.id}`, () => {
       _.if(_.not(this.owned), () => {
-        if (this.obtain === 'level')
-          Player.throw(`Reach level §d${this.requires} in §d${this.skill.name} to unlock this title.`);
-        else this.buy();
+        if (this.obtain === 'level') {
+          syncLang();
+          titleMsgArgs.select('skillName').set(langDynamic(`skill_name_${this.skill.id}`, t => t['gui.skills.name'](this.skill.id)));
+          titleMsgArgs.select('level').set(this.requires);
+          functionCmd(titleReachLevelMsg, 'with', titleMsgArgs);
+        } else {
+          this.buy();
+        }
       })
         .else(() => {
           _.if(this.equipped, () => {
             team.leave('@p');
             this.equipped.remove();
-            Player.send(`The title ${this.rawName} §eis no longer displayed.`);
+            titleMsgArgs.select('title').set(this.rawName!);
+            functionCmd(titleUnequippedMsg, 'with', titleMsgArgs);
           }).else(() => {
             for (const title of Title.allTitles) title.equipped.remove();
             team.join(this.team, '@p');
             this.equipped.add();
-            Player.send(`You are now displaying ${this.rawName}§e.`);
+            titleMsgArgs.select('title').set(this.rawName!);
+            functionCmd(titleEquippedMsg, 'with', titleMsgArgs);
           })
         })
     });

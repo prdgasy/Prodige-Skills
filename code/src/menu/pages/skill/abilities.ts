@@ -2,11 +2,13 @@ import { Gui, Page, GuiMacro as $, Button } from "@prodigelib/gui";
 import { Skill } from "@src/systems/skills";
 import { Navigation } from "./navigation";
 import { Roman } from "@lib/roman";
-import { _, DataPointClass, DataVariable } from "sandstone";
+import { _, DataVariable } from "sandstone";
 import { Player } from "@src/core/player";
-import { Text } from "@lib/text";
 import { Ability } from "@src/systems/skills/ability";
 import { Mask } from "../../mask";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
+import { langDynamic, langDynamicLore, langField, syncLang } from "@src/lang/runtime";
 
 export class Abilities {
   public static getName(skill: Skill) {
@@ -15,100 +17,127 @@ export class Abilities {
 
   public static init(g: Gui, p: Page, s: Skill) {
     Mask.mainLayered(p);
-    p.add(() => {
-      const a = s.ability;
-      if (a) {
-        _.if(a.tier['=='](0), () => this.locked(p, s, a))
-          .else(() => this.unlocked(p, s, a));
-      }
-      else this.comingSoon(p, s);
+
+    p.add({
+      fill: () => {
+        syncLang();
+        const a = s.ability;
+        if (a) {
+          _.if(a.tier['=='](0), () => this.lockedFill(p, s))
+            .else(() => this.unlockedFill(p, s, a));
+        } else {
+          this.comingSoonFill(p);
+        }
+      },
+      click: () => {
+        const a = s.ability;
+        if (a) {
+          p.emit(new Button('amethyst_cluster', 13, undefined, undefined, () => {
+            _.if(a.tier['=='](0), () => {
+              Lang.emit<L>(t => Player.throw(t['gui.abilities.reachLevel'](t['gui.skills.name'](s.id), 10)));
+            }).else(() => a.toggle());
+          }));
+        } else {
+          p.emit(new Button('anvil', 13, undefined, undefined, () => {
+            Player.playsound('error');
+            Lang.emit<L>(t => Player.throw(t['gui.abilities.comingSoonError'](t['gui.skills.name'](s.id))));
+          }));
+        }
+      },
     });
 
-    p.add(() => Navigation.render(g, p, s));
+    p.add(Navigation.render(g, p, s));
+
     return p;
   }
 
+  private static unlockedFill(p: Page, s: Skill, a: Ability) {
+    const abilityName = langDynamic(`skill_ability_name_${s.id}`, t => t['gui.skills.abilityName'](s.id));
+    const abilityDescLore = langDynamicLore(
+      `skill_ability_desc_${s.id}`,
+      t => t['gui.skills.abilityDescription'](s.id),
+      '§4┃ §7',
+    );
 
-  private static perk(a: Ability) {
-    const buff = a.buff.show();
-    const nextbuff = a.buff['+'](2.5).show();
-    return $`§4§l${a.name} §8[${Roman.get(a.tier)}»§4§l${Roman.get(a.tier['+'](1))}§8] • ${buff}%»§4§l${nextbuff}%`;
-  }
-
-  private static unlocked(p: Page, s: Skill, a: Ability) {
-    const status = DataVariable('§a§lENABLED');
+    const statusColor = DataVariable('§a§l');
+    const statusText = DataVariable(langField('gui.abilities.enabled'));
     const icon = DataVariable('amethyst_cluster');
 
     _.if(_.not(a.state), () => {
-      status.set('§c§lDISABLED');
+      statusColor.set('§c§l');
+      statusText.set(langField('gui.abilities.disabled'));
       icon.set('small_amethyst_bud');
     });
 
     const tier = Roman.get(a.tier);
-    const nextLevel = a.tier['+'](1)['*'](10);
-
-    const nextTier = DataVariable('§dMAX TIER REACHED');
-    _.if(a.tier['<'](10), () => {
-      nextTier.set(`§7Next upgrade: Level ${nextLevel}`);
-    });
+    const nextTierRoman = Roman.get(a.tier['+'](1));
+    const buff = a.buff.show();
+    const nextBuff = a.buff['+'](2.5).show();
 
     p.emit(new Button(
-      $(icon), 13,
-      $`§4§l${a.name} §8[§4§l${tier}§8] §8• ${status}`,
+      $(icon),
+      13,
+      $`§4§l${abilityName} §8[§4§l${tier}§8] §8• ${statusColor}${statusText}`,
       [
-        '§4§l┃ Description',
-        ...Text.wrap(a.description, '§4┃ §7'),
+        $`§4§l┃ ${langField('gui.abilities.description')}`,
+        $(abilityDescLore),
         '',
-        '§f§lNext Tier:',
-        $` §8• ${this.perk(a)}`,
+        $`§f§l${langField('gui.abilities.nextTier')}:`,
+        $` §8• §4§l${abilityName} §8[${tier}»§4§l${nextTierRoman}§8] • ${buff}%»§4§l${nextBuff}%`,
         '',
-        '§eClick to toggle!'
+        $`§e${langField('gui.common.clickToToggle')}`
       ],
-      () => a.toggle(),
+      undefined,
       1,
       ['enchantment_glint_override=1']
     ));
   }
 
-  private static locked(p: Page, s: Skill, a: Ability) {
+  private static lockedFill(p: Page, s: Skill) {
+    const reachLevel = langDynamic(
+      `abilities_reach_10_${s.id}`,
+      t => t['gui.abilities.reachLevel'](t['gui.skills.name'](s.id), 10),
+    );
+    const abilityDescLore = langDynamicLore(
+      `skill_ability_desc_${s.id}`,
+      t => t['gui.skills.abilityDescription'](s.id),
+      '§5┃ §7',
+    );
+
     p.emit(new Button(
-      'charcoal', 13,
-      '§c🔒 Ability Locked',
+      'charcoal',
+      13,
+      $`§c🔒 ${langField('gui.abilities.locked')}`,
       [
-        '§7This ability is not unlocked yet.',
+        $`§7${langField('gui.abilities.notUnlocked')}`,
         '',
-        '§6§l┃ Unlock Requirement',
-        $`§6┃ §7Reach §dLevel X §7in ${s.name}`,
+        $`§6§l┃ ${langField('gui.abilities.unlockRequirement')}`,
+        $`§6┃ §7${reachLevel}`,
         '',
-        '§5§l┃ Perks',
-        ...Text.wrap(a.description, '§5┃ §7'),
+        $`§5§l┃ ${langField('gui.abilities.perks')}`,
+        $(abilityDescLore),
         '',
-        '§8The ability will unlock automatically.',
+        $`§8${langField('gui.abilities.unlockNotice')}`,
       ],
-      () => Player.throw(`Reach level 10 in ${s.name} to unlock this ability!`)
     ));
   }
 
-
-  private static comingSoon(p: Page, s: Skill) {
-
-    return p.emit(new Button(
-      'anvil', 13, '§c§lComing Soon!',
+  private static comingSoonFill(p: Page) {
+    p.emit(new Button(
+      'anvil',
+      13,
+      $`§c§l${langField('gui.abilities.comingSoon')}`,
       [
-        '§8┃ §7This skill does not have an',
-        '§8┃ §7ability available yet.',
+        $`§8┃ §7${langField('gui.abilities.noAbilityLineOne')}`,
+        $`§8┃ §7${langField('gui.abilities.noAbilityLineTwo')}`,
         '',
-        '§6§l┃ What to expect',
-        '§6┃ §7A unique passive effect',
-        '§6┃ §7Progression through skill tiers',
-        '§6┃ §7Bonuses that improve your gameplay',
+        $`§6§l┃ ${langField('gui.abilities.whatToExpect')}`,
+        $`§6┃ §7${langField('gui.abilities.passiveEffect')}`,
+        $`§6┃ §7${langField('gui.abilities.tierProgression')}`,
+        $`§6┃ §7${langField('gui.abilities.gameplayBonuses')}`,
         '',
-        '§8┃ §7Stay tuned for future updates!'
+        $`§8┃ §7${langField('gui.abilities.futureUpdates')}`
       ],
-      () => {
-        Player.playsound('error');
-        Player.throw(`Ability for ${s.name} coming soon!`);
-      }
     ));
   }
 }

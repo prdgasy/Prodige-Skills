@@ -1,6 +1,8 @@
 import { defaultNamespace, Data, execute, MCFunction, Variable, _ } from "sandstone";
 import { Player } from "@src/core/player";
 import type { Skill } from "@src/systems/skills";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
 
 const API_STORAGE = `${defaultNamespace.toString()}:api`;
 const amountData = Data("storage", API_STORAGE, "amount");
@@ -13,7 +15,7 @@ export function registerApi(skills: Skill[]): void {
     _.if(_.and(scaled[">"](0), scaled["%"](10)["=="](0)), () => {
       Player.pts.add(amount);
     }).else(() => {
-      Player.throw("Points must be a positive whole number (not NaN or infinite).");
+      Lang.emit<L>(t => Player.throw(t['system.api.positivePoints']));
     });
   }, { onConflict: "ignore" });
 
@@ -23,9 +25,9 @@ export function registerApi(skills: Skill[]): void {
     execute.store.result(scaled).run.data.get(amountData, 10);
     _.if(_.and(scaled[">"](0), scaled["%"](10)["=="](0)), () => {
       _.if(Player.pts[">="](amount), () => Player.pts["-="](amount))
-        .else(() => Player.throw("You don't have enough points."));
+        .else(() => Lang.emit<L>(t => Player.throw(t['system.api.insufficientPoints'])));
     }).else(() => {
-      Player.throw("Points must be a positive whole number (not NaN or infinite).");
+      Lang.emit<L>(t => Player.throw(t['system.api.positivePoints']));
     });
   }, { onConflict: "ignore" });
 
@@ -37,7 +39,7 @@ export function registerApi(skills: Skill[]): void {
       _.if(_.and(scaled[">"](0), scaled["%"](10)["=="](0)), () => {
         skill.grantRewardXp(amount);
       }).else(() => {
-        Player.throw("XP must be positive and have at most one decimal place.");
+        Lang.emit<L>(t => Player.throw(t['system.api.positiveXp']));
       });
     }, { onConflict: "ignore" });
   }

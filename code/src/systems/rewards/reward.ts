@@ -4,7 +4,28 @@ import { Player } from "@src/core/player";
 import type { Skill } from "@src/systems/skills";
 import type { Ability } from "@src/systems/skills/ability";
 import type { Item } from "@src/types";
-import { Data, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, Score } from "sandstone";
+import { Data, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, raw, Score } from "sandstone";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
+
+const rewardMsgArgs = Data('storage', `${defaultNamespace.toString()}:reward_msg`, 'args');
+
+const inventorySpaceMessage = MCFunction('reward/inventory_space', () => {
+  Lang.emit<L>(t => Player.throw(t['system.reward.inventorySpace']));
+}, { onConflict: 'ignore' });
+
+const inventoryFullMessage = MCFunction('reward/inventory_full', () => {
+  Lang.emit<L>(t => Player.throw(t['system.reward.inventoryFull']));
+}, { onConflict: 'ignore' });
+
+const boughtMessage = MCFunction('reward/bought', () => {
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§a[Prodige Skill] §8• §a${t['system.reward.bought']('$(reward)', '$(price)' as unknown as number)}`)}`));
+}, { onConflict: 'ignore' });
+
+const notEnoughPointsMessage = MCFunction('reward/not_enough_points', () => {
+  Player.playsound('error');
+  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§c[Prodige Skill] §8• §c${t['system.reward.notEnoughPoints']('$(reward)')}`)}`));
+}, { onConflict: 'ignore' });
 
 export type RewardKind = 'booster' | 'key' | 'resource' | 'other';
 
@@ -104,9 +125,8 @@ export class Reward {
   }
 
   public static tryGive(callback: () => void) {
-    return _.if(Player.isInvFull(), () => {
-      Player.throw("You don't have enough space in your inventory!");
-    }).else(() => callback());
+    return _.if(Player.isInvFull(), () => inventorySpaceMessage())
+      .else(() => callback());
   }
 
   public static ability(ability: Ability, tier: number): Reward {
@@ -126,20 +146,23 @@ export class Reward {
       Player.pts['-='](this.price!);
       this.give();
       Player.playsound('entity.arrow.hit_player', 2);
-      Player.send(`You bought §8[${this.asRewardName}§8] §afor §e${this.price} Pts§a!`, '§a');
+      rewardMsgArgs.select('reward').set(this.asRewardName);
+      rewardMsgArgs.select('price').set(this.price!);
+      functionCmd(boughtMessage, 'with', rewardMsgArgs);
     };
 
     execute.as('@p').at('@s').run(() => {
       _.if(Player.pts['>='](this.price!), () => {
         if (this.category === 'vault') { // if takes place
           _.if(Player.isInvFull(), () => {
-            Player.throw("Your inventory is full!");
+            inventoryFullMessage();
           }).else(purchase);
         } else {
           purchase();
         }
       }).else(() => {
-        Player.throw(`You don't have enough points to buy §8[${this.asRewardName}§8]!`);
+        rewardMsgArgs.select('reward').set(this.asRewardName);
+        functionCmd(notEnoughPointsMessage, 'with', rewardMsgArgs);
       });
     });
   }

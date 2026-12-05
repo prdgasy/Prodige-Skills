@@ -3,20 +3,25 @@ import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
 import { Menu } from "@src/menu";
 import { Skill } from "@src/systems/skills";
 import { Title } from "@src/systems/skills/title";
-import { _, DataPointClass, DataVariable, Label, Objective, Score, Variable } from "sandstone";
-import { EntityLabel } from "sandstone/variables";
+import { _, DataVariable, Objective, Score, Variable } from "sandstone";
 import { Shop } from ".";
 import { Item } from "@src/types";
 import { Player } from "@src/core/player";
 import { Mask } from "../../mask";
 import { Roman } from "@lib/roman";
+import { langDynamic, langField, langLore, syncLang } from "@src/lang/runtime";
 
 const FILTER_ICONS: Item[] = ['chest', 'ender_chest', 'barrel'];
-const FILTER_NAMES = ['All Titles', 'Owned Titles', 'Not Owned Titles'];
+const FILTER_KEYS = [
+  'gui.titles.filter.all',
+  'gui.titles.filter.owned',
+  'gui.titles.filter.notOwned',
+] as const;
 
 export class Titles {
   public static index = Objective.create('menu.shop.titles.index')('@s');
   private static filter = Objective.create('title.filter')('@s');
+  private static maxPage = Objective.create('menu.shop.titles.max_page')('@s');
 
   public static getName() {
     return this.name;
@@ -28,134 +33,174 @@ export class Titles {
 
   public static init(g: Gui, p: Page) {
     Mask.mainLayered(p);
-    p.add(this.title());
     const titles = Object.values(Skill.skills).flatMap(skill => skill.titles);
 
-    p.add(() => {
-      _.switch(this.filter, _
-        .case(0, this.setFilter(p, 0))
-        .case(1, this.setFilter(p, 1))
-        .case(2, this.setFilter(p, 2))
-      );
-
-      const matchCount = Variable(0);
-      const pageCount = Variable(0);
-
-      for (const title of titles) {
-        const render = () => {
-          _.if(this.index['=='](matchCount['/'](18)), () => {
-            this.renderTitle(p, title, matchCount['%'](18));
-            pageCount['++'];
-          });
-          matchCount['++'];
-        }
+    p.add({
+      fill: () => {
+        syncLang();
+        p.emit(this.titleFill());
 
         _.switch(this.filter, _
-          .case(0, render)
-          .case(1, () => _.if(title.owned, render))
-          .case(2, () => _.if(_.not(title.owned), render))
-        )
-      }
+          .case(0, this.setFilterFill(p, 0))
+          .case(1, this.setFilterFill(p, 1))
+          .case(2, this.setFilterFill(p, 2))
+        );
 
-      _.if(matchCount['=='](0), () => {
-        p.emit(new Button('barrier', 13, '§cNo Titles Here', [
-          '',
-          ...Text.wrap('No titles match this filter.', '§7'),
-        ], () => { }));
-      })
-        .else(() => {
-          _.if(pageCount['=='](0), () => {
-            p.emit(new Button('barrier', 13, '§cNo Titles Here', [
-              '',
-              ...Text.wrap('There are no titles on this page.', '§7'),
-            ], () => { }));
+        const matchCount = Variable(0);
+        const pageCount = Variable(0);
+
+        for (const title of titles) {
+          const matches = Variable(0);
+          _.if(this.filter['=='](0), () => matches.set(1));
+          _.if(_.and(this.filter['=='](1), title.owned), () => matches.set(1));
+          _.if(_.and(this.filter['=='](2), _.not(title.owned)), () => matches.set(1));
+
+          _.if(matches, () => {
+            _.if(this.index['=='](matchCount['/'](18)), () => {
+              this.renderTitleFill(p, title, matchCount['%'](18));
+              pageCount['++'];
+            });
+            matchCount['++'];
           });
-          Menu.sliders(p, this.index, matchCount['-'](1)['/'](18));
+        }
+
+        _.if(matchCount['=='](0), () => {
+          p.emit(new Button('barrier', 13, $`§c${langField('gui.titles.noTitles')}`, [
+            '',
+            $`§7${langField('gui.titles.noMatches')}`,
+          ]));
+        }).else(() => {
+          _.if(pageCount['=='](0), () => {
+            p.emit(new Button('barrier', 13, $`§c${langField('gui.titles.noTitles')}`, [
+              '',
+              $`§7${langField('gui.titles.noPageTitles')}`,
+            ]));
+          });
         });
+
+        this.maxPage.set(0);
+        _.if(matchCount['>'](0), () => {
+          this.maxPage.set(matchCount['-'](1)['/'](18));
+        });
+
+        Shop.balance(p);
+      },
+      click: () => {
+        p.emit(new Button('chest', 22, undefined, undefined, () => {
+          this.filter['++']['%='](3);
+          this.index.set(0);
+          Player.playsound('block.lever.click');
+        }));
+
+        const matchCount = Variable(0);
+        for (const title of titles) {
+          const matches = Variable(0);
+          _.if(this.filter['=='](0), () => matches.set(1));
+          _.if(_.and(this.filter['=='](1), title.owned), () => matches.set(1));
+          _.if(_.and(this.filter['=='](2), _.not(title.owned)), () => matches.set(1));
+
+          _.if(matches, () => {
+            _.if(this.index['=='](matchCount['/'](18)), () => {
+              p.emit(new Button(title.icon!, $(matchCount['%'](18)), undefined, undefined, () => title.buyOrToggle()));
+            });
+            matchCount['++'];
+          });
+        }
+      },
     });
 
+    p.add(Menu.sliders(p, this.index, this.maxPage));
+    p.add(Menu.back(g, p, Shop));
 
-    p.add(() => Shop.balance(p), Menu.back(g, Shop));
     return p;
   }
 
-  public static title() {
+  public static titleFill() {
     return new Button(
       "name_tag",
       20,
-      "§aTitles",
+      $`§a${langField('gui.titles.title')}`,
       [
-        '§a§l┃ Make Your Mark',
-        ...Text.wrap('Unlock titles through skill milestones or purchase them here.', '§a┃ §7')
-      ]
+        $`§a§l┃ ${langField('gui.titles.heading')}`,
+        $(langLore('gui.titles.description', '§a┃ §7')),
+      ],
     );
   }
 
-  private static setFilter(p: Page, selectedIndex: number) {
+  private static setFilterFill(p: Page, selectedIndex: number) {
     return () => {
-      const filterLore = FILTER_NAMES.map((name, index) => {
+      const filterLore = FILTER_KEYS.map((key, index) => {
         const color = DataVariable('§7');
         _.if(this.filter['=='](index), () => color.set('§b'));
-        return $`§6┃ ${color}${name}`;
+        return $`§6┃ ${color}${langField(key)}`;
       });
 
       p.emit(new Button(
         FILTER_ICONS[selectedIndex],
         22,
-        `§eFilter: §f${FILTER_NAMES[selectedIndex]}`,
+        $`§e${langField('gui.titles.filter.title')}: §f${langField(FILTER_KEYS[selectedIndex])}`,
         [
-          '§6§l┃ Title Categories',
+          $`§6§l┃ ${langField('gui.titles.filter.heading')}`,
           ...filterLore,
           '',
-          '§eClick to change filter!',
+          $`§e${langField('gui.titles.filter.action')}`,
         ],
-        () => {
-          this.filter['++']['%='](3);
-          this.index.set(0);
-          Player.playsound('block.lever.click');
-        },
+        undefined,
         1,
         ['!attribute_modifiers'],
       ));
     };
   }
 
-  private static renderTitle(p: Page, title: Title, slot: Score) {
-    const ownership = DataVariable('§c§lLOCKED');
-    const displayStatus = DataVariable('§7NOT DISPLAYED');
-    _.if(title.owned, () => {
-      ownership.set('§a§lOWNED');
-    });
-    _.if(title.equipped, () => displayStatus.set('§b§lCURRENTLY DISPLAYED'));
+  private static renderTitleFill(p: Page, title: Title, slot: Score) {
+    const ownershipColor = DataVariable('§c§l');
+    const ownership = DataVariable(langField('gui.titles.locked'));
+    const displayColor = DataVariable('§7');
+    const displayStatus = DataVariable(langField('gui.titles.notDisplayed'));
 
-    let action: DataPointClass;
-    let requirement: string;
-    if (title.obtain === 'level') {
-      requirement = `Unlock at §d${title.skill.name} ${Roman.get(title.requires)} §7(${title.requires})`;
-      action = DataVariable('§8You cannot buy this.');
-    } else {
-      requirement = `Price: §6${title.price} Pts`;
-      action = DataVariable('§eClick to buy!');
-    }
-    _.if(title.owned, () => action.set('§bClick to equip this title.'));
-    _.if(title.equipped, () => action.set('§bClick to stop displaying this title.'));
+    _.if(title.owned, () => {
+      ownershipColor.set('§a§l');
+      ownership.set(langField('gui.titles.owned'));
+    });
+    _.if(title.equipped, () => {
+      displayColor.set('§b§l');
+      displayStatus.set(langField('gui.titles.displayed'));
+    });
+
+    const requirement = langDynamic(`title_req_${title.id}`, t => title.obtain === 'level'
+      ? `§d${t['gui.titles.unlockAt'](t['gui.skills.name'](title.skill.id), Roman.get(title.requires), title.requires)}`
+      : `§6${t['gui.titles.price'](title.price!)}`
+    );
+
+    const actionColor = DataVariable(title.obtain === 'level' ? '§8' : '§e');
+    const action = DataVariable(langField(title.obtain === 'level' ? 'gui.titles.cannotBuy' : 'gui.titles.clickToBuy'));
+    _.if(title.owned, () => {
+      actionColor.set('§b');
+      action.set(langField('gui.titles.clickToEquip'));
+    });
+    _.if(title.equipped, () => {
+      actionColor.set('§b');
+      action.set(langField('gui.titles.clickToUnequip'));
+    });
 
     p.emit(new Button(
       title.icon!,
       $(slot),
       title.rawName,
       [
-        $`§8• Ownership: ${ownership}`,
-        $`§8• Display: ${displayStatus}`,
+        $`§8• ${langField('gui.titles.ownership')}: ${ownershipColor}${ownership}`,
+        $`§8• ${langField('gui.titles.display')}: ${displayColor}${displayStatus}`,
         '',
-        '§d§l┃ Title',
+        $`§d§l┃ ${langField('gui.titles.section')}`,
         ...Text.wrap(title.description!, '§d┃ §7'),
         '§d┃',
         $`§d┃ §8• §7${requirement}`,
         '',
-        $`${action}`,
+        $`${actionColor}${action}`,
       ],
-      () => title.buyOrToggle(), 1, ['!attribute_modifiers']
+      undefined,
+      1,
+      ['!attribute_modifiers']
     ));
   }
 }

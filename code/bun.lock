@@ -5,6 +5,7 @@
     "": {
       "name": "sandstone-template",
       "dependencies": {
+        "@prodigelib/LangLib": "github:prdgasy/LangLib",
         "@prodigelib/cjmap": "github:prdgasy/cjmap",
         "@prodigelib/easymacro": "github.com:prdgasy/easy-macro",
         "@prodigelib/floatVar": "github.com:prdgasy/floatVar",
@@ -81,6 +82,8 @@
     "@parcel/watcher-win32-arm64": ["@parcel/watcher-win32-arm64@2.6.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-gIZAP23jaHjGWasY/TY6yL7NHFClf0Ga7FN+iINvk+KN94rhm94lYZhFsbYFNcA04/onvGD9kKmiJLJB2HbNwQ=="],
 
     "@parcel/watcher-win32-x64": ["@parcel/watcher-win32-x64@2.6.0", "", { "os": "win32", "cpu": "x64" }, "sha512-cA+/pXV2YkfxlIcXOQ5fSWqAzzPyD78/x5qbK/I0vUkrlYHA8TIz+MXjAbGouguKVSI4bOmkTSJ1/poVSsgt+A=="],
+
+    "@prodigelib/LangLib": ["@prodigelib/LangLib@github:prdgasy/LangLib#535e38a", { "dependencies": { "sandstone": "~1.2.36" } }, "prdgasy-LangLib-535e38a", "sha512-HD1Y9NhKvowSdhTjmMCBNa9ceu6Or13DpkfDJ2ucJ1Rf+PBXox4Uej9LN8PSC9AQJaHzmByezP3q1QcxGWTShg=="],
 
     "@prodigelib/cjmap": ["@prodigelib/cjmap@github:prdgasy/cjmap#3db7b16", { "dependencies": { "sandstone": "~1.2.36" } }, "prdgasy-cjmap-3db7b16", "sha512-2PJrRzH6FgSjZW8WLMaum+0CAyWfWmhQ/YH+mrEBnSHW9/flHkW6z2B+SZ8OiYqnwA4QPHbpwuJNHqyYCXQXXA=="],
 

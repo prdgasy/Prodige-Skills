@@ -20,6 +20,7 @@
     "sandstone-cli": "^2.6.9"
   },
   "dependencies": {
+    "@prodigelib/LangLib": "github:prdgasy/LangLib",
     "@prodigelib/cjmap": "github:prdgasy/cjmap",
     "@prodigelib/easymacro": "github.com:prdgasy/easy-macro",
     "@prodigelib/floatVar": "github.com:prdgasy/floatVar",

@@ -10,12 +10,19 @@ import { Action } from './systems/skills/action';
 import { Crate } from './systems/crates/crate';
 import { Achievement } from './systems/skills/achievement';
 import { Title } from './systems/skills/title';
-import { MCFunction, say, tellraw } from 'sandstone';
+import { MCFunction, tellraw } from 'sandstone';
 import { Reward } from './systems/rewards/reward';
+import { Lang } from '@prodigelib/LangLib';
+import { LANGUAGES, Schema as L } from './lang/schema';
+import { LangRuntime } from './lang/runtime';
+
+await Lang.load(import.meta.url, 'lang', LANGUAGES);
 
 MCFunction('load', () => {
-  tellraw("@a", "§eProdige Skills Loaded");
-}, { runOnLoad: true })
+  Lang.emit<L>(t => {
+    tellraw("@a", `§e${t['core.load']}`);
+  });
+}, { runOnLoad: true });
 
 Loader.init();
 Player.init(() => {
@@ -37,8 +44,9 @@ Achievement.init();
 Title.init();
 Reward.init(Object.values(Skill.skills));
 
+LangRuntime.init();
+
 Global.generateCleanFn();
-Global.test();
 
 Uninstaller.generate(Global);
 

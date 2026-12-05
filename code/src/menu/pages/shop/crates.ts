@@ -1,15 +1,16 @@
-
-import { Text } from "@lib/text";
-import { Button, Gui, Page } from "@prodigelib/gui";
+import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
 import { Crate } from "@src/systems/crates/crate";
 import { Menu } from "@src/menu";
 import { Player } from "@src/core/player";
 import { Item } from "@src/types";
-import { _, Data, execute, MCFunction, Objective, playsound, rel, Selector, tellraw, Variable } from "sandstone";
+import { _, Data, execute, functionCmd, MCFunction, Objective, playsound, raw, rel, Selector, tellraw, Variable } from "sandstone";
 import { Shop } from ".";
 import { Mask } from "../../mask";
 import { Global } from "@src/core/global";
 import { Reward } from "@src/systems/rewards/reward";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
+import { langDynamic, langDynamicLore, langField, langLore, syncLang } from "@src/lang/runtime";
 
 // ───────────────────────── Animation settings ─────────────────────────
 
@@ -30,7 +31,31 @@ const wait = (ticks: number) => _.await.sleep(`${ticks}t`);
 const pane = (color: string) => `${color}_stained_glass_pane` as Item;
 const col = (i: number) => COLORS[((i % 16) + 16) % 16];
 
-type CrateRewardEntry = [Reward, { weight: number; chance: number }];
+const CRATE_IDS: Record<string, string> = {
+  '§aCommon': 'common',
+  '§9Rare': 'rare',
+  '§5Epic': 'epic',
+  '§6Legendary': 'legendary',
+  '§cMythic': 'mythic',
+};
+
+const crateId = (crate: Crate) => {
+  const id = CRATE_IDS[crate.name];
+  if (!id) throw new Error(`Missing translation id for crate "${crate.name}".`);
+  return id;
+};
+
+const crateArgsStorage = `${Gui.ns}:crate_args`;
+const alreadyOpeningMsg = MCFunction('__lib/crate/already_opening', () => {
+  Lang.emit<L>(t => Player.send(t['gui.crates.alreadyOpening'], '§c'));
+}, { onConflict: 'ignore' });
+
+const wonRewardMsg = MCFunction('__lib/crate/won_reward', () => {
+  Lang.emit<L>(t => {
+    Player.playsound('levelup');
+    raw(`$tellraw @p ${JSON.stringify(`§e[Prodige Skill] §8• §e${t['gui.crates.won']('$(reward)')}`)}`);
+  });
+}, { onConflict: 'ignore' });
 
 export class Crates {
   private static rewardPageIndex = Objective.create('menu.shop.crates.index')('@s');
@@ -56,27 +81,44 @@ export class Crates {
     if (crates.length > 7) throw new Error(`Crates page supports 7 crates max (got ${crates.length}).`);
 
     Mask.mainLayered(p);
-    p.add(Crates.crates());
 
-    crates.forEach((crate, i) => {
-      p.add(
-        Crates.crateButton(g, crate, 2 + i),
-        Crates.keyButton(crate, 11 + i),
-      );
+    p.add({
+      fill: () => {
+        syncLang();
+        p.emit(Crates.cratesFill());
+
+        crates.forEach((crate, i) => {
+          p.emit(Crates.crateButtonFill(crate, 2 + i));
+          p.emit(Crates.keyButtonFill(crate, 11 + i));
+        });
+
+        Shop.balance(p);
+      },
+      click: () => {
+        crates.forEach((crate, i) => {
+          p.emit(new Button(crate.item, 2 + i, undefined, undefined, () => {
+            Player.playsound('ui.loom.take_result');
+            Crates.rewardPageIndex.set(0);
+            g.switch(Crates.pageName(crate, 'rewards'));
+          }));
+          p.emit(new Button('tripwire_hook', 11 + i, undefined, undefined, () => crate.key.buy()));
+        });
+      },
     });
 
-    p.add(() => Shop.balance(p), Menu.back(g, Shop));
+    p.add(Menu.back(g, p, Shop));
+
     return p;
   }
 
-  private static crates() {
+  private static cratesFill() {
     return new Button(
       "ender_chest",
       20,
-      "§5Crates",
+      $`§5${langField('gui.crates.title')}`,
       [
-        '§5§l┃ Rewards',
-        ...Text.wrap('Buy a matching key to open a crate and win points, boosters, keys, or resources.', '§5┃ §7'),
+        $`§5§l┃ ${langField('gui.crates.heading')}`,
+        $(langLore('gui.crates.description', '§5┃ §7')),
       ],
     );
   }
@@ -90,11 +132,14 @@ export class Crates {
     for (const crate of Object.values(Crate.crates)) {
       const play = Crates.registerOpening(g, crate);
       const p = g.createPage(Crates.pageName(crate, 'rewards'));
+      const maxRewardPage = Math.max(0, Math.ceil(crate.rewards.size / 18) - 1);
 
       Mask.mainLayered(p);
 
       p.add({
         fill: () => {
+          syncLang();
+          const rewardChance = langField('gui.crates.rewardChance');
           for (const [i, [reward, values]] of [...crate.rewards].entries()) {
             _.if(Crates.rewardPageIndex['=='](Math.floor(i / 18)), () => {
               p.emit(new Button(
@@ -102,24 +147,29 @@ export class Crates {
                 i % 18,
                 reward.asRewardName,
                 [
-                  `§eReward chance: §7${values.chance}%`,
-                ], undefined, 1, ['!attribute_modifiers']
+                  $`§e${rewardChance} §7${values.chance}%`,
+                ],
+                undefined,
+                1,
+                ['!attribute_modifiers']
               ));
             });
           }
+
+          Shop.balance(p);
+          p.emit(Crates.cratesFill());
+          p.emit(Crates.keyButtonFill(crate, 23));
+          p.emit(Crates.openButtonFill(crate, 22));
+        },
+        click: () => {
+          p.emit(new Button('tripwire_hook', 23, undefined, undefined, () => crate.key.buy()));
+          p.emit(new Button(crate.item, 22, undefined, undefined, play));
         },
       });
 
-      p.add(() => Shop.balance(p));
+      p.add(Menu.sliders(p, Crates.rewardPageIndex, maxRewardPage));
+      p.add(Menu.back(g, p, Crates));
 
-      p.add(
-        Menu.back(g, Crates),
-        Crates.crates(),
-        Crates.keyButton(crate, 23),
-        Crates.openButton(crate, 22, play),
-      );
-
-      p.add(() => Menu.sliders(p, Crates.rewardPageIndex, Math.max(0, Math.ceil(crate.rewards.size / 18) - 1)));
       g.registerPage(p);
     }
   }
@@ -129,24 +179,19 @@ export class Crates {
   private static registerOpening(g: Gui, crate: Crate): () => void {
     const entries = [...crate.rewards];
     const n = entries.length;
+    const base = `__lib/crate/${Global.toResource(crate.name)}`;
 
-    if (n === 0) return () => { tellraw('@p', '§cThis crate is empty.'); };
+    if (n === 0) {
+      const empty = MCFunction(`${base}/empty`, () =>
+        Lang.emit<L>(t => tellraw('@p', `§c${t['gui.crates.empty']}`))
+        , { onConflict: 'ignore' });
+      return () => empty();
+    }
 
     const { winner, center } = Crates;
-    const base = `__lib/crate/${Global.toResource(crate.name)}`;
     const page = g.createPage(Crates.pageName(crate, 'open'));
     const K = (n - (FRAMES % n)) % n;
 
-    /**
-     * IMPORTANT:
-     * Rendering commands must execute in the GUI container context,
-     * not in the player's inventory context.
-     *
-     * Keep player actions (scores, rewards, sounds) outside this wrapper.
-     *
-     * Replace the selector/tag below with the actual GUI container selector
-     * used by your @prodigelib/gui implementation if different.
-     */
     const renderInGui = (fn: () => void) => execute.as(Selector('@e', {
       type: 'chest_minecart',
       tag: [g.tag],
@@ -163,14 +208,12 @@ export class Crates {
     };
 
     const safePlaceItem = (button: Button, slot: number) => {
-      const currentItem = Data('entity', '@s', `Items[{Slot:${slot}b}]`);
-      const guiItem = Data(
-        'entity',
-        '@s',
-        `Items[{Slot:${slot}b,components:{"minecraft:custom_data":{${g.name}:1b}}}]`,
-      );
-      _.if(_.not(_.data(currentItem)), () => page.placeItem(button))
-        .elseIf(_.data(guiItem), () => page.placeItem(button));
+      button.parentGui = g;
+      button.components.push(`custom_data={${g.name}: 1b}`);
+
+      const item = `item replace entity @s container.${slot} with ${button}`;
+      raw(`execute unless data entity @s Items[{Slot:${slot}b}] run ${item}`);
+      raw(`execute if data entity @s Items[{Slot:${slot}b,components:{"minecraft:custom_data":{${g.name}:1b}}}] run ${item}`);
     };
 
     // Middle row, depends on the center score.
@@ -184,9 +227,7 @@ export class Crates {
               reward.icon!,
               9 + j,
               reward.asRewardName,
-              [
-                `§eChance: §7${values.chance}%`,
-              ],
+              [`§e${values.chance}%`],
               undefined,
               1,
               j === 4 ? ['enchantment_glint_override=true'] : [],
@@ -241,12 +282,12 @@ export class Crates {
       Crates.opening.reset();
     }, { asyncContext: true, onConflict: 'ignore' });
 
-    return () => {
+    const click = MCFunction(`${base}/click`, () => {
       const startOpening = Variable(0);
 
       execute.as('@p').at('@s').run(() => {
         _.if(Crates.opening['>'](0), () => {
-          Player.send('You are already opening a crate.', '§c');
+          alreadyOpeningMsg();
         }).else(() => {
           const removed = crate.consumeKey();
 
@@ -260,7 +301,7 @@ export class Crates {
 
             startOpening.set(1);
           }).else(() => {
-            Player.throw(`You need a §8[${crate.name} Crate Key§8] §cto open this crate.`);
+            Lang.emit<L>(t => Player.throw(`§8[${t['gui.crates.name'](crateId(crate))} ${t['gui.crates.key']}§8] §c${t['gui.crates.needKey'](t['gui.crates.name'](crateId(crate)))}`));
           });
         });
       });
@@ -269,7 +310,9 @@ export class Crates {
         g.switch(Crates.pageName(crate, 'open'));
         execute.as('@p').at('@s').run(() => run());
       });
-    };
+    }, { onConflict: 'ignore' });
+
+    return () => click();
   }
 
   /** Weighted draw → winner = index in the crate's reward list. */
@@ -296,20 +339,25 @@ export class Crates {
   }
 
   private static award(entries: [Crate['rewards'] extends Map<infer R, any> ? R : never, any][], winner: typeof Crates.winner) {
+    const args = Data('storage', crateArgsStorage, 'args');
     entries.forEach(([reward], k) => {
       _.if(winner['=='](k), () => {
-        Player.send(`You won: ${reward.asRewardName}§e!`, '§e');
+        args.select('reward').set(reward.asRewardName);
         Reward.vaultOrGive(reward);
       });
     });
+    functionCmd(wonRewardMsg, 'with', args);
   }
 
   // ───────────────────────── Buttons ─────────────────────────
 
-  private static crateButton(g: Gui, crate: Crate, slot: number) {
-    const lines = [...crate.rewards].map(([r, v]) => {
-      return `§e┃ §8• §7${r.asRewardName} §8• §e${v.chance}%`;
-    });
+  private static crateButtonFill(crate: Crate, slot: number) {
+    const id = crateId(crate);
+    const name = langDynamic(`crate_name_${id}`, t => t['gui.crates.name'](id));
+    const descLore = langDynamicLore(`crate_desc_${id}`, t => t['gui.crates.descriptionById'](id), '§7');
+    const lines = [...crate.rewards].map(([r, v]) =>
+      `§e┃ §8• §7${r.asRewardName} §8• §e${v.chance}%`
+    );
 
     const rewards = lines.length > 8
       ? [...lines.slice(0, 8), `§e┃ §8• §7... and ${lines.length - 8} more`]
@@ -318,47 +366,51 @@ export class Crates {
     return new Button(
       crate.item,
       slot,
-      `${crate.name} Crate`,
+      $`${name} ${langField('gui.crates.title')}`,
       [
-        ...Text.wrap(crate.description, '§7'),
+        $(descLore),
         '',
-        '§e§l┃ Crate Rewards',
+        $`§e§l┃ ${langField('gui.crates.rewardsHeading')}`,
         ...rewards,
         '',
-        '§eClick to view the rewards and open!',
+        $`§e${langField('gui.crates.detailsAction')}`,
       ],
-      () => {
-        Player.playsound('ui.loom.take_result');
-        Crates.rewardPageIndex.set(0);
-        g.switch(Crates.pageName(crate, 'rewards'));
-      },
+      undefined,
       1,
       ['enchantment_glint_override=true', '!bundle_contents'],
     );
   }
 
-  private static keyButton(crate: Crate, slot: number) {
+  private static keyButtonFill(crate: Crate, slot: number) {
+    const id = crateId(crate);
+    const name = langDynamic(`crate_name_${id}`, t => t['gui.crates.name'](id));
+    const keyOpens = langDynamic(`crate_key_opens_${id}`, t => t['gui.crates.keyOpens'](t['gui.crates.name'](id)));
+    const pointsUnit = langField('gui.main.shop.pointsUnit');
+
     return new Button(
       'tripwire_hook',
       slot,
-      `${crate.name} Crate Key §8• §e${crate.key.price} Pts`,
+      $`${name} ${langField('gui.crates.key')} §8• §e${crate.key.price} ${pointsUnit}`,
       [
-        `§8• §7This key opens: §l${crate.name} Crate§7.`,
-        `§8• §7Price: §e${crate.key.price} Pts`,
+        $`§8• §7${keyOpens}`,
+        $`§8• §7${langField('gui.crates.price')} §e${crate.key.price} ${pointsUnit}`,
         '',
-        '§eClick to buy!',
+        $`§e${langField('gui.crates.openAction')}`,
       ],
-      () => crate.key.buy(),
     );
   }
 
-  private static openButton(crate: Crate, slot: number, play: () => void) {
+  private static openButtonFill(crate: Crate, slot: number) {
+    const id = crateId(crate);
+    const name = langDynamic(`crate_name_${id}`, t => t['gui.crates.name'](id));
     return new Button(
       crate.item,
       slot,
-      `${crate.name} Crate §8• §e§lOPEN!`,
+      $`${name} ${langField('gui.crates.title')} §8• §e§l${langField('gui.crates.open')}`,
       undefined,
-      play, 1, ['enchantment_glint_override=true', '!bundle_contents']
+      undefined,
+      1,
+      ['enchantment_glint_override=true', '!bundle_contents']
     );
   }
 }

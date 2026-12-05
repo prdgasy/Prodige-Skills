@@ -5,6 +5,8 @@ import { _, clear, execute, give, ItemPredicate, MCFunction, Objective, Variable
 import { Reward } from "@src/systems/rewards/reward";
 import type { CrateName } from "@src/data/definitions";
 import { Text } from "@lib/text";
+import { Lang } from "@prodigelib/LangLib";
+import { Schema as L } from "@src/lang/schema";
 
 export type CrateOption = {
   name: string;
@@ -90,13 +92,17 @@ export class Crate {
   }
 
   private static keyHint() {
+    const sendKeyHint = MCFunction('misc/crate/key_hint_msg', () => {
+      Lang.emit<L>(t => Player.send(t['system.crate.useKey'], '§e'));
+      Player.playsound('tick', 2);
+    }, { onConflict: 'ignore' });
+
     return MCFunction('misc/crate/key_hint', () => {
       execute.as('@a').at('@s').run(() => {
         _.if(Crate.usedKey['>'](0), () => {
           for (const crate of Object.values(Crate.crates)) {
             execute.if.items.entity('@s', 'weapon.mainhand', crate.keyPredicate).run(() => {
-              Player.send(`Use this Key in the menu!`, '§e');
-              Player.playsound('tick', 2);
+              sendKeyHint();
             });
           }
         });
