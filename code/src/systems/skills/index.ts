@@ -26,49 +26,47 @@ const textComponent = (text: string) => JSON.stringify({ text });
 //  Notifications de level up
 // ════════════════════════════════════════════════════════════════════
 
-const levelUpNotificationRenderStart = MCFunction('skill/level_up/notification/start', () => {
-  Lang.emit<L>(t => {
-    raw(`title @s title {"text":${JSON.stringify(`§e${t['gui.progress.levelUp']}`)},"bold":true}`);
-    raw(`$title @s subtitle {"text":"§d$(skillName) §7$(previousRoman)➜§d§l$(roman)"}`);
-    _.if(Player.sound, () => playsound('entity.player.levelup', 'master', '@p', '~ ~ ~', 1, 0));
+const levelUpNotificationRenderStart = (t: L) => MCFunction(`skill/level_up/notification/start/${t["core.current"]}`, () => {
+  raw(`title @s title {"text":${JSON.stringify(`§e${t['gui.progress.levelUp']}`)},"bold":true}`);
+  raw(`$title @s subtitle {"text":"§d$(skillName) §7$(previousRoman)➜§d§l$(roman)"}`);
+  _.if(Player.sound, () => playsound('entity.player.levelup', 'master', '@p', '~ ~ ~', 1, 0));
 
-    const rewardsMessage = [
-      textComponent(`${Global.encapsuler}\n`),
-      textComponent(` §e§l$(skillUpper) ${t['gui.progress.levelUp']} §7$(previousRoman)➜§d§l$(roman) §7§o($(level))\n\n`),
-      textComponent(` §f§l${t['gui.common.rewards']}: §8(${t['gui.main.vault.title']})\n`),
-      '$(rewardNotice)',
-      '$(abilityNotice)',
-    ].join(',');
-    raw(`$tellraw @p [${rewardsMessage}]`);
-  });
+  const rewardsMessage = [
+    textComponent(`${Global.encapsuler}\n`),
+    textComponent(` §e§l$(skillUpper) ${t['gui.progress.levelUp']} §7$(previousRoman)➜§d§l$(roman) §7§o($(level))\n\n`),
+    textComponent(` §f§l${t['gui.common.rewards']}: §8(${t['gui.main.vault.title']})\n`),
+    '$(rewardNotice)',
+    '$(abilityNotice)',
+  ].join(',');
+  raw(`$tellraw @p [${rewardsMessage}]`);
 }, { onConflict: 'ignore' });
 
-const titleUnlockedMsg = MCFunction('skill/level_up/title_unlocked', () => {
-  Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§a[Prodige Skill] §8• §a${t['system.title.unlocked']} $(unlockedTitle)\n`)}`));
+const titleUnlockedMsg = (t: L) => MCFunction(`skill/level_up/title_unlocked/${t["core.current"]}`, () => {
+  raw(`$tellraw @p ${JSON.stringify(`§a[Prodige Skill] §8• §a${t['system.title.unlocked']} $(unlockedTitle)\n`)}`);
 }, { onConflict: 'ignore' });
 
 const setLevelUpRewardNotice = MCFunction('skill/level_up/set_reward_notice', () => {
   raw(`$execute if data storage ${ns}:reward_display $(lang).$(skill).$(level).rewardNotice run data modify storage ${levelUpArgsStorage} args.rewardNotice set from storage ${ns}:reward_display $(lang).$(skill).$(level).rewardNotice`);
 }, { onConflict: 'ignore' });
 
-const levelUpNotificationRenderProgress = MCFunction('skill/level_up/notification/progress', () => {
-  Lang.emit<L>(t => {
-    const maxProgressMessage = [
-      textComponent(
-        ` §f§l${t['gui.common.progress']}:\n  §8• §a${t['gui.progress.maximumLevel']}\n  §8• §7${t['gui.progress.masteredSkill']}\n`
-      )
-    ].join(',');
-    raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${maxProgressMessage}]`);
+const levelUpNotificationRenderProgress = (t: L) => MCFunction('skill/level_up/notification/progress', () => {
 
-    const progressMessage = [
-      textComponent(` §f§l${t['gui.common.progress']}:\n`),
-      textComponent(`  §8• §7${t['gui.common.next']}: §d$(skillName) $(nextRoman) §7($(nextLevel))\n`),
-      textComponent(`  §8• §7${t['gui.common.progress']}: §e$(progress)%\n`),
-      textComponent(`  §8> $(bar) §e$(xp)§6/§e$(goal) XP\n`),
-    ].join(',');
-    raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${progressMessage}]`);
-    tellraw('@p', `${Global.encapsuler}`);
-  });
+  const maxProgressMessage = [
+    textComponent(
+      ` §f§l${t['gui.common.progress']}:\n  §8• §a${t['gui.progress.maximumLevel']}\n  §8• §7${t['gui.progress.masteredSkill']}\n`
+    )
+  ].join(',');
+  raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${maxProgressMessage}]`);
+
+  const progressMessage = [
+    textComponent(` §f§l${t['gui.common.progress']}:\n`),
+    textComponent(`  §8• §7${t['gui.common.next']}: §d$(skillName) $(nextRoman) §7($(nextLevel))\n`),
+    textComponent(`  §8• §7${t['gui.common.progress']}: §e$(progress)%\n`),
+    textComponent(`  §8> $(bar) §e$(xp)§6/§e$(goal) XP\n`),
+  ].join(',');
+  raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${progressMessage}]`);
+  tellraw('@p', `${Global.encapsuler}`);
+
 }, { onConflict: 'ignore' });
 
 // ════════════════════════════════════════════════════════════════════
@@ -287,19 +285,20 @@ export class Skill {
         args.select('xp').set(this.xp.show());
         args.select('goal').set(this.goal);
 
-        // All fields required by the two macro functions now exist before either is called.
-        functionCmd(levelUpNotificationRenderStart, 'with', args);
+        Lang.emit<L>(t => {
+          functionCmd(levelUpNotificationRenderStart(t), 'with', args);
 
-        for (const unlockedTitle of this.titles) {
-          if (unlockedTitle.obtain === 'level') {
-            _.if(this.level['=='](unlockedTitle.requires), () => {
-              args.select('unlockedTitle').set(unlockedTitle.displayName ?? unlockedTitle.asRewardName);
-              functionCmd(titleUnlockedMsg, 'with', args);
-            });
+          for (const unlockedTitle of this.titles) {
+            if (unlockedTitle.obtain === 'level') {
+              _.if(this.level['=='](unlockedTitle.requires), () => {
+                args.select('unlockedTitle').set(unlockedTitle.displayName ?? unlockedTitle.asRewardName);
+                functionCmd(titleUnlockedMsg(t), 'with', args);
+              });
+            }
           }
-        }
 
-        functionCmd(levelUpNotificationRenderProgress, 'with', args);
+          functionCmd(levelUpNotificationRenderProgress(t), 'with', args);
+        });
       });
     }, { onConflict: 'ignore' });
 
