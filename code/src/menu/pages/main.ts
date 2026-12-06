@@ -4,7 +4,7 @@ import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
 import { Shop } from "@src/menu/shop";
 import { Reward } from "@src/systems/rewards/reward";
 import { Skill } from "@src/systems/skills";
-import { _, Data, DataVariable, functionCmd, MCFunction, raw, tellraw, Variable, Macro as S } from "sandstone";
+import { _, Data, DataVariable, functionCmd, MCFunction, raw, tellraw, Variable, Macro as S, comment } from "sandstone";
 import { Progress } from "@src/menu/skill/progress";
 import { Preferences } from "@src/menu/preferences";
 import { Tasks } from "./tasks";
@@ -32,20 +32,28 @@ export class Main {
       `{text:${JSON.stringify(text)},italic:false,color:"white"}`;
 
     const setSkillData = MCFunction('menu/main/systems/skills/set_data', () => {
-      raw(`$data modify storage ${argsStorage} args.roman set from storage ${rewardStorage} $(skill).$(level).roman`);
+      // Défaut obligatoire : en macro, un argument référencé mais absent fait échouer
+      // toute la fonction appelante (render), même dans une branche non exécutée.
+      raw(`data modify storage ${argsStorage} args.roman set value ""`);
+      raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman run data modify storage ${argsStorage} args.roman set from storage ${rewardStorage} $(skill).$(level).roman`);
       raw(`data modify storage ${argsStorage} args.nextRoman set value ""`);
       raw(`data modify storage ${argsStorage} args.rewardLore set value ""`);
       raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.nextRoman set from storage ${rewardStorage} $(skill).$(nextLevel).roman`);
       raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(lang).$(skill).$(nextLevel).rewardLore`);
     }, { onConflict: 'ignore' });
 
-    const renderSkill = MCFunction('menu/main/systems/skills/render', () => {
-      const baseLore = [
-        component(`§9$(skillName) $(level)`),
-        component(''),
-        '$(skillDescLore)',
-        component(''),
-      ];
+    // Une macro-fonction par branche : les substitutions étant globales au fichier,
+    // la branche niveau 100 ne doit pas exiger les arguments de la branche progression
+    // (nextRoman, rewardLore, progress, bar, xp, goal…) et inversement. Le dispatcher
+    // ne référence que $(skill) et délègue à la bonne branche.
+    const baseLore = [
+      component(`§9$(skillName) $(level)`),
+      component(''),
+      '$(skillDescLore)',
+      component(''),
+    ];
+
+    const renderMax = MCFunction('menu/main/systems/skills/render/max', () => {
       const maxLore = [
         ...baseLore,
         component(`§f§l$(progressLabel):`),
@@ -53,6 +61,11 @@ export class Main {
         component(''),
         component(`§e$(clickToViewLabel)`),
       ].join(',');
+
+      raw(`$item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${maxLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
+    }, { onConflict: 'ignore' });
+
+    const renderProgress = MCFunction('menu/main/systems/skills/render/progress', () => {
       const progressLore = [
         ...baseLore,
         component(`§f§l$(progressLabel):`),
@@ -66,9 +79,15 @@ export class Main {
         component(`§e$(clickToViewLabel)`),
       ].join(',');
 
-      raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${maxLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
-      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${progressLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
+      raw(`$item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${progressLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
     }, { onConflict: 'ignore' });
+
+    const renderSkill = MCFunction('menu/main/systems/skills/render', () => {
+      raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run function prodige_skills:menu/main/systems/skills/render/max with storage ${argsStorage} args`);
+      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run function prodige_skills:menu/main/systems/skills/render/progress with storage ${argsStorage} args`);
+    }, { onConflict: 'ignore' });
+    void renderMax;
+    void renderProgress;
 
     p.add(() => {
       syncLang();
@@ -91,10 +110,13 @@ export class Main {
       0,
       $`§9${langField('gui.main.discord.title')} §8• §e§l${langField('gui.crates.open')}`,
       undefined,
-      () => Lang.emit<L>(t => tellraw('@p', {
-        text: '§9[Prodige Skills] §8• §9§n' + t['gui.main.discord.linkMessage'],
-        click_event: { action: 'open_url', url: 'https://discord.gg/b2hkD4Fn43' },
-      })), 1, ['profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJjYTI3Y2FiODc3MjI4OTZkYzY2OGM3YjliNzZlNmZjM2UyZGNlNzcwNTgzYWRmYmUxNjJhZGM5NGU5ZDgyZCJ9fX0="}]}']
+      () => {
+        Lang.emit<L>(t => tellraw('@p', {
+          text: '§9[Prodige Skills] §8• §9§n' + t['gui.main.discord.linkMessage'],
+          click_event: { action: 'open_url', url: 'https://discord.gg/b2hkD4Fn43' },
+        }));
+        Player.playsound('block.lever.click', 2);
+      }, 1, ['profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJjYTI3Y2FiODc3MjI4OTZkYzY2OGM3YjliNzZlNmZjM2UyZGNlNzcwNTgzYWRmYmUxNjJhZGM5NGU5ZDgyZCJ9fX0="}]}']
     ));
   }
 
@@ -104,10 +126,13 @@ export class Main {
       1,
       $`§a${langField('gui.main.modrinth.title')} §8• §e§l${langField('gui.crates.open')}`,
       undefined,
-      () => Lang.emit<L>(t => tellraw('@p', {
-        text: '§a[Prodige Skills] §8• §a§n' + t['gui.main.modrinth.linkMessage'],
-        click_event: { action: 'open_url', url: 'https://modrinth.com/user/ProdigeGasy' },
-      })), 1, ['profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTE4YjdkYmRjZjRlZjliMzY1NzcwYzlmZDEwY2JiYTFiMGU4MWU1NjdmN2Q4ZTg3ODFiN2YyMTUwNzk4MTE4MyJ9fX0="}]}']
+      () => {
+        Lang.emit<L>(t => tellraw('@p', {
+          text: '§a[Prodige Skills] §8• §a§n' + t['gui.main.modrinth.linkMessage'],
+          click_event: { action: 'open_url', url: 'https://modrinth.com/user/ProdigeGasy' },
+        }));
+        Player.playsound('block.lever.click', 2);
+      }, 1, ['profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTE4YjdkYmRjZjRlZjliMzY1NzcwYzlmZDEwY2JiYTFiMGU4MWU1NjdmN2Q4ZTg3ODFiN2YyMTUwNzk4MTE4MyJ9fX0="}]}']
     ));
   }
 
@@ -285,6 +310,13 @@ export class Main {
       const skillDescLore = langDynamicLore(`skill.desc.${skill.id}`, t => t['gui.skills.description'](skill.id));
 
       args.set({});
+      // Valeurs par défaut pour chaque argument copié ensuite depuis un datapoint :
+      // si une copie échoue (source absente), l'argument reste présent (vide)
+      // au lieu de faire échouer la macro render.
+      for (const key of ['skillName', 'skillDescLore', 'progressLabel', 'maxLevelLabel', 'clickToViewLabel', 'targetLabel', 'rewardsLabel', 'progress', 'bar', 'xp'] as const) {
+        args.select(key).set('');
+      }
+      args.select('goal').set(0);
       args.select('lang').set(langField('core.current'));
       args.select('skill').set(skill.id);
       args.select('item').set(skill.item);
@@ -310,6 +342,7 @@ export class Main {
         Progress.index.set(skill.level["/"](18));
         g.switch(Progress.getName(skill));
       }, 1, ["!attribute_modifiers"]));
+      comment("Render skill button with dynamic data");
       functionCmd(renderSkill, 'with', args);
     }
   }

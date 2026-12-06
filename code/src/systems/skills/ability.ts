@@ -58,16 +58,6 @@ export class Ability {
     this.buff.add(2.5);
   }
 
-  public levelUpNotice(t: L, tier: number): string {
-    const name = t['gui.skills.abilityName'](this.skill.id);
-    const roman = Roman.get(tier);
-    const buff = (tier * 2.5).toFixed(1);
-
-    return tier === 1
-      ? t['system.ability.unlocked'](name, roman, buff)
-      : t['system.ability.upgraded'](name, roman, buff);
-  }
-
   public firstJoin() {
     this.tier.set(0);
     this.buff.set(0);

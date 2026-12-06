@@ -62,45 +62,45 @@ export class Vault {
     Mask.mainLayered(p);
 
     p.add(() => {
-        syncLang();
+      syncLang();
 
-        vaultArgs.set({});
-        vaultArgs.select('title').set(langField('gui.vault.reward.title'));
-        vaultArgs.select('descLore').set(langLore('gui.vault.reward.description', '§6┃ §7'));
-        vaultArgs.select('available').set(langField('gui.vault.reward.available'));
-        vaultArgs.select('action').set(langField('gui.vault.reward.action'));
+      vaultArgs.set({});
+      vaultArgs.select('title').set(langField('gui.vault.reward.title'));
+      vaultArgs.select('descLore').set(langLore('gui.vault.reward.description', '§6┃ §7'));
+      vaultArgs.select('available').set(langField('gui.vault.reward.available'));
+      vaultArgs.select('action').set(langField('gui.vault.reward.action'));
 
-        const hasRewardOnPage = Variable(0);
-        const rewardCount = this.displayAllFill(p, rewards, hasRewardOnPage, vaultArgs, renderReward);
-        this.maxPage.set(0);
-        _.if(rewardCount['>'](REWARDS_PER_PAGE), () => {
-          this.maxPage.set(rewardCount['-'](1)['/'](REWARDS_PER_PAGE));
-        });
+      const hasRewardOnPage = Variable(0);
+      const rewardCount = this.displayAllFill(p, rewards, hasRewardOnPage, vaultArgs, renderReward);
+      this.maxPage.set(0);
+      _.if(rewardCount['>'](REWARDS_PER_PAGE), () => {
+        this.maxPage.set(rewardCount['-'](1)['/'](REWARDS_PER_PAGE));
+      });
 
-        _.if(_.not(hasRewardOnPage), () => {
-          for (let slot = 0; slot < 26; slot++) {
-            p.emit(new Button('red_stained_glass_pane', slot, ''));
-          }
-
-          p.emit(new Button(
-            'barrier',
-            13,
-            $`§c${langField('gui.vault.empty.title')}`,
-            [
-              $`§c§l┃ ${langField('gui.vault.empty.heading')}`,
-              $(langLore('gui.vault.empty.description', '§6┃ §7')),
-            ],
-            () => emptyError(),
-            1,
-            ['!attribute_modifiers']
-          ));
-        });
-
-        const pending = Variable(0);
-        for (const reward of rewards) {
-          _.if(reward.pending!['>'](0), () => pending['+='](reward.pending!));
+      _.if(_.not(hasRewardOnPage), () => {
+        for (let slot = 0; slot < 26; slot++) {
+          p.emit(new Button('red_stained_glass_pane', slot, ''));
         }
-        this.controls(p, pending, () => claimAvailable());
+
+        p.emit(new Button(
+          'barrier',
+          13,
+          $`§c${langField('gui.vault.empty.title')}`,
+          [
+            $`§c§l┃ ${langField('gui.vault.empty.heading')}`,
+            $(langLore('gui.vault.empty.description', '§6┃ §7')),
+          ],
+          () => emptyError(),
+          1,
+          ['!attribute_modifiers']
+        ));
+      });
+
+      const pending = Variable(0);
+      for (const reward of rewards) {
+        _.if(reward.pending!['>'](0), () => pending['+='](reward.pending!));
+      }
+      this.controls(p, pending, () => claimAvailable());
     });
 
     p.add(Menu.sliders(p, this.index, this.maxPage));
@@ -231,8 +231,8 @@ export class Vault {
       });
     }
 
-    _.if(remaining['>'](0), () => inventoryFullMsg());
-    _.if(_.not(hasReward), () => emptyError());
+    _.if(remaining['>'](0), () => inventoryFullMsg())
+      .elseIf(_.not(hasReward), () => emptyError());
     this.index.set(0);
   }
 }

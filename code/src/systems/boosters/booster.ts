@@ -48,12 +48,12 @@ export class Booster extends Reward {
   private predicate: ReturnType<typeof ItemPredicate>;
 
   constructor(type: BoosterType, multiplier: number, duration: number) {
-    const name = `§${type === 'Xp' ? 'b' : '6'}${multiplier}x ${type} Booster §8(${duration}m)`;
+    const name = `§${type === 'Xp' ? 'b' : '6'}${multiplier}x ${type} Booster §7(${duration}m)`;
     const icon: Item = type === 'Xp' ? 'experience_bottle' : 'gold_ingot';
 
     const color = Booster.getColor(type);
     const boostKey = type === 'Xp' ? 'gui.boosters.xpBoost' : 'gui.boosters.pointsBoost';
-    const formatName = (t: L) => `${color}${multiplier}x ${t[boostKey]} §8(${duration}${t['gui.main.tasks.minutes']})`;
+    const formatName = (t: L) => `${color}${multiplier}x ${t[boostKey]} §7(${duration}${t['gui.main.tasks.minutes']})`;
 
     super(name, undefined, () => Booster.giveBooster(type, icon, duration, multiplier), {
       icon,
@@ -85,11 +85,12 @@ export class Booster extends Reward {
 
   private static giveBooster(type: BoosterType, icon: Item, duration: number, multiplier: number) {
     const customData = { prodige_skills: { booster: `${type.toLowerCase()}_${multiplier}_${duration}` } };
+    const c = type === 'Pts' ? '§6' : '§b';
     Lang.emit<L>(t => give('@p', 'warped_fungus_on_a_stick', {
-      'minecraft:custom_name': `${multiplier}x ${type === 'Pts' ? t['gui.boosters.points'] : t['gui.boosters.xp']} ${t['gui.main.shop.boosterLabel']} (${duration}${t['gui.main.tasks.minutes']})`,
+      'minecraft:custom_name': `${c}${multiplier}x ${type === 'Pts' ? t['gui.boosters.points'] : t['gui.boosters.xp']} ${t['gui.main.shop.boosterLabel']} (${duration}${t['gui.main.tasks.minutes']})`,
       'minecraft:lore': [
         '§9Prodige Skills',
-        `§8• §7${t['gui.boosters.effect'](multiplier, `${type === 'Pts' ? '§6' : '§b'}${type === 'Pts' ? t['gui.boosters.points'] : t['gui.boosters.xp']}`)}`,
+        `§8• §7${t['gui.boosters.effect'](multiplier, `${type === 'Pts' ? t['gui.boosters.points'] : t['gui.boosters.xp']}`, c)}`,
         `§8• §7${t['gui.boosters.duration'](duration)}`,
         '',
         `§e${t['gui.boosters.clickToPurchase']}`

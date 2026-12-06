@@ -55,7 +55,7 @@ export class Boosters {
     );
     const effect = langDynamic(
       `booster.effect.${id}`,
-      t => t['gui.boosters.effect'](multiplier, `${color}${t[typeKey]}`),
+      t => t['gui.boosters.effect'](multiplier, `${t[typeKey]}`, color),
     );
     const duration = langDynamic(
       `booster.duration.${id}`,

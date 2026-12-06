@@ -50,7 +50,7 @@ const levelUpNotificationRenderProgress = (t: L) => MCFunction('skill/level_up/n
 
   const maxProgressMessage = [
     textComponent(
-      ` §f§l${t['gui.common.progress']}:\n  §8• §a§l${t['gui.progress.maximumLevel']}\n`
+      ` §f§l${t['gui.common.progress']}:\n  §8• §a${t['gui.progress.maximumLevel']}\n`
     )
   ].join(',');
   raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${maxProgressMessage}]`);
@@ -265,18 +265,7 @@ export class Skill {
 
         functionCmd(setLevelUpRewardNotice, 'with', args);
 
-        if (this.ability) {
-          for (let tier = 1; tier <= 10; tier++) {
-            _.if(this.level['=='](tier * 10), () => {
-              Lang.emit<L>(t => {
-                args.select('abilityNotice').set(JSON.stringify({
-                  text: `\n ${this.ability!.levelUpNotice(t, tier)}\n`,
-                  italic: false,
-                }));
-              });
-            });
-          }
-        }
+
 
         const progress = this.xp['*'](100)['/'](this.goal);
         args.select('progress').set(progress.show());

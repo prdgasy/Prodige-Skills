@@ -26,7 +26,7 @@ export const schema = {
   'gui.boosters.pointsBoost': LangString,
   'gui.boosters.earnXp': LangLiteral<[multiplier: number], string>(),
   'gui.boosters.earnPoints': LangLiteral<[multiplier: number], string>(),
-  'gui.boosters.effect': LangLiteral<[multiplier: number, type: string], string>(),
+  'gui.boosters.effect': LangLiteral<[multiplier: number, type: string, color: string], string>(),
   'gui.boosters.duration': LangLiteral<[duration: number], string>(),
   'gui.boosters.price': LangLiteral<[price: number], string>(),
   'gui.boosters.clickToPurchase': LangString,
