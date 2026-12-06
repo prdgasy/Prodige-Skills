@@ -1,14 +1,401 @@
 id,item,name,goal,criteria,rarity,description
-task_mine_coal,coal,Mine Coal,100,minecraft.mined:minecraft.coal_ore,common,"A miner has run out of coal. Help him stock the village furnaces!"
-task_mine_logs,oak_log,Collect Logs,200,minecraft.mined:minecraft.oak_log,common,"A villager needs oak logs for his new workshop. Can you lend a hand?"
-task_mine_iron,iron_ore,Iron for the Smith,50,minecraft.mined:minecraft.iron_ore,rare,"The village smith needs iron ore for stronger tools and armor."
-task_mine_sand,sand,Clear the Beach,150,minecraft.mined:minecraft.sand,common,"A mason wants clean sand for glass. Break 150 sand blocks for him."
-task_mine_wheat,wheat,Harvest Wheat,75,minecraft.mined:minecraft.wheat,common,"A farmer needs help clearing his ripe wheat fields."
-task_mine_diamond,diamond_ore,Diamond Recovery,25,minecraft.mined:minecraft.diamond_ore,epic,"The royal jeweler seeks rare diamonds for a village festival."
-task_mine_ancient_debris,ancient_debris,Nether Salvage,5,minecraft.mined:minecraft.ancient_debris,legendary,"A Nether scout is hunting ancient debris and could use an expert."
-task_kill_zombie,zombie,Zombie Patrol,20,minecraft.killed:minecraft.zombie,common,"The village guards are tired of zombies. Take care of 20 of them!"
-task_kill_skeleton,bow,Bone Watch,10,minecraft.killed:minecraft.skeleton,common,"Skeletons are prowling the ridge. Thin out 10 of their ranks."
-task_kill_creeper,gunpowder,Creeper Caution,5,minecraft.killed:minecraft.creeper,rare,"A creeper wrangler needs help stopping 5 dangerous green intruders."
-task_kill_spider,string,Spider Sweep,15,minecraft.killed:minecraft.spider,common,"A beekeeper's shed is overrun with spiders. Clear out 15."
-task_kill_blaze,blaze_rod,Blaze Beacon,10,minecraft.killed:minecraft.blaze,rare,"A Nether keeper needs 10 blaze rods relit for the beacon."
-task_kill_warden,sculk_catalyst,Deep Dark Warning,1,minecraft.killed:minecraft.warden,legendary,"A scout fears the Warden below. Defeat one before it finds the village."
+task_mine_coal,coal,Deep Coal Reserves,320,minecraft.mined:minecraft.coal_ore,common,The village foundry is burning through fuel fast. Mine 320 coal ore to keep the smelters roaring.
+task_mine_logs,oak_log,Timber Harvest,512,minecraft.mined:minecraft.oak_log,common,A massive village expansion requires lumber. Chop down 512 oak logs for the carpenters.
+task_mine_sand,sand,Dune Excavation,450,minecraft.mined:minecraft.sand,common,The glassblowers are building a grand conservatory. Excavate 450 blocks of sand.
+task_mine_wheat,wheat,Bumper Harvest,250,minecraft.mined:minecraft.wheat,common,Winter is approaching and the granaries are low. Harvest 250 ripe wheat crops.
+task_kill_zombie,rotten_flesh,Undead Siege,60,minecraft.killed:minecraft.zombie,common,Hordes of zombies are gathering outside the walls. Eliminate 60 of them before nightfall.
+task_kill_skeleton,bow,Archer Suppression,45,minecraft.killed:minecraft.skeleton,common,Skeleton sharpshooters control the hills. Take down 45 skeletons to secure the roads.
+task_kill_spider,string,Arachnid Infestation,50,minecraft.killed:minecraft.spider,common,Giant spiders have nested in the nearby woods. Clear out 50 of them.
+task_mine_cobblestone,cobblestone,Quarry Duty,1000,minecraft.mined:minecraft.stone,common,"The masons need stone for a new outer wall. Mine 1,000 stone blocks."
+task_mine_deepslate,cobbled_deepslate,Deep Quarry,640,minecraft.mined:minecraft.deepslate,common,Dark stone is prized for fortresses. Mine 640 deepslate blocks from below.
+task_mine_granite,granite,Granite Order,320,minecraft.mined:minecraft.granite,common,An architect wants polished red stone for the town hall. Mine 320 granite.
+task_mine_diorite,diorite,White Stone,320,minecraft.mined:minecraft.diorite,common,Sculptors are requesting pale stone for statues. Mine 320 diorite blocks.
+task_mine_andesite,andesite,Paving the Roads,320,minecraft.mined:minecraft.andesite,common,The trade routes need durable cobblestones. Mine 320 andesite.
+task_mine_dirt,dirt,Land Leveling,640,minecraft.mined:minecraft.dirt,common,Farmers are expanding the terraced fields. Dig up 640 blocks of dirt.
+task_mine_gravel,gravel,Flint Sifting,350,minecraft.mined:minecraft.gravel,common,Fletchers need flint for arrows and concrete mix. Excavate 350 gravel blocks.
+task_mine_clay,clay_ball,Riverbed Clay,250,minecraft.mined:minecraft.clay,common,Potters are running low on raw clay. Dig up 250 clay blocks along the rivers.
+task_mine_birch_logs,birch_log,Pale Timber,450,minecraft.mined:minecraft.birch_log,common,Interior builders love bright wood paneling. Chop 450 birch logs.
+task_mine_spruce_logs,spruce_log,Taiga Lumber,512,minecraft.mined:minecraft.spruce_log,common,Heavy beams are needed for the watchtowers. Fell 512 spruce logs.
+task_mine_jungle_logs,jungle_log,Exotic Wood,384,minecraft.mined:minecraft.jungle_log,common,A shipwright wants dense tropical timber. Harvest 384 jungle logs.
+task_mine_acacia_logs,acacia_log,Savanna Timber,384,minecraft.mined:minecraft.acacia_log,common,Artisans are crafting warm orange furniture. Chop 384 acacia logs.
+task_mine_dark_oak_logs,dark_oak_log,Shadow Wood,450,minecraft.mined:minecraft.dark_oak_log,common,The guild hall needs sturdy dark rafters. Gather 450 dark oak logs.
+task_mine_mangrove_logs,mangrove_log,Swamp Harvest,320,minecraft.mined:minecraft.mangrove_log,common,Water-resistant wood is needed for the docks. Cut 320 mangrove logs.
+task_mine_cherry_logs,cherry_log,Blossom Timber,256,minecraft.mined:minecraft.cherry_log,common,A noble wants pink wood for a pavilion. Gather 256 cherry logs.
+task_mine_copper,copper_ore,Copper Rush,240,minecraft.mined:minecraft.copper_ore,common,Lightning rods and roofs are in high demand. Mine 240 copper ore.
+task_mine_deepslate_coal,coal,Abyssal Coal,180,minecraft.mined:minecraft.deepslate_coal_ore,common,Deep coal burns hotter than surface seams. Mine 180 deepslate coal ore.
+task_mine_netherrack,netherrack,Hellstone Clearing,1200,minecraft.mined:minecraft.netherrack,common,"Engineers are clearing a tunnel in the Nether. Break 1,200 netherrack."
+task_mine_soul_sand,soul_sand,Whispering Sands,256,minecraft.mined:minecraft.soul_sand,common,Alchemists need Nether soil for wart farms. Dig up 256 soul sand.
+task_mine_basalt,basalt,Volcanic Pillars,320,minecraft.mined:minecraft.basalt,common,Builders want dark pillars for the gatehouse. Mine 320 basalt blocks.
+task_mine_blackstone,blackstone,Nether Masonry,384,minecraft.mined:minecraft.blackstone,common,The blacksmith wants heat-proof stone. Mine 384 blackstone blocks.
+task_mine_sandstone,sandstone,Desert Quarry,320,minecraft.mined:minecraft.sandstone,common,Carved yellow stone is needed for a monument. Mine 320 sandstone.
+task_mine_red_sand,red_sand,Badlands Excavation,300,minecraft.mined:minecraft.red_sand,common,Glassmakers want tinted sand from the mesas. Dig 300 red sand blocks.
+task_mine_snow,snow_block,Avalanche Control,400,minecraft.mined:minecraft.snow_block,common,Mountain passes are blocked by drifts. Clear 400 snow blocks.
+task_mine_terracotta,terracotta,Mesa Clay,320,minecraft.mined:minecraft.terracotta,common,Roofers need hardened clay tiles. Mine 320 terracotta blocks.
+task_mine_tuff,tuff,Volcanic Ash Stone,320,minecraft.mined:minecraft.tuff,common,Stonemasons are carving intricate reliefs. Mine 320 tuff blocks.
+task_mine_calcite,calcite,Marble Substitute,180,minecraft.mined:minecraft.calcite,common,The temple needs gleaming white stone. Mine 180 calcite blocks.
+task_mine_carrots,carrot,Carrot Surplus,250,minecraft.mined:minecraft.carrots,common,The stables need feed for the cavalry horses. Harvest 250 carrot crops.
+task_mine_potatoes,potato,Ration Stockpile,250,minecraft.mined:minecraft.potatoes,common,Baked potatoes keep miners fueled all day. Harvest 250 potato crops.
+task_mine_beetroots,beetroot,Crimson Harvest,200,minecraft.mined:minecraft.beetroots,common,Cooks are preparing hearty winter stews. Harvest 200 beetroot crops.
+task_mine_sugar_cane,sugar_cane,Paper Mill Supply,350,minecraft.mined:minecraft.sugar_cane,common,Librarians need paper for new scrolls and maps. Cut 350 sugar cane.
+task_mine_bamboo,bamboo,Scaffolding Supply,500,minecraft.mined:minecraft.bamboo,common,Builders need lightweight poles for scaffolding. Harvest 500 bamboo.
+task_mine_pumpkins,pumpkin,Lantern Festival,128,minecraft.mined:minecraft.pumpkin,common,The town square needs carved lanterns for autumn. Harvest 128 pumpkins.
+task_mine_melons,melon_slice,Summer Refreshment,160,minecraft.mined:minecraft.melon,common,Caravan guards need hydrating fruit for the desert. Break 160 melons.
+task_mine_sweet_berries,sweet_berries,Berry Picking,180,minecraft.mined:minecraft.sweet_berry_bush,common,Bakers are making tarts for the harvest fair. Gather from 180 berry bushes.
+task_mine_cocoa,cocoa_beans,Confectionery Order,120,minecraft.mined:minecraft.cocoa,common,The baker wants to make cookies for the guards. Harvest 120 cocoa pods.
+task_mine_nether_wart,nether_wart,Brewery Base,180,minecraft.mined:minecraft.nether_wart,common,Every potion begins with Nether wart. Harvest 180 mature Nether wart crops.
+task_mine_oak_leaves,oak_sapling,Reforestation,300,minecraft.mined:minecraft.oak_leaves,common,Druids need saplings and apples to replant the woods. Clear 300 oak leaves.
+task_kill_drowned,copper_ingot,River Watch,45,minecraft.killed:minecraft.drowned,common,Drowned raiders are ambushing fishing boats. Defeat 45 drowned.
+task_kill_husk,rotten_flesh,Desert Patrol,45,minecraft.killed:minecraft.husk,common,Husks are stalking trade caravans in the dunes. Slay 45 husks.
+task_kill_stray,tipped_arrow,Frostbite Ridge,35,minecraft.killed:minecraft.stray,common,Strays with slowing arrows guard the tundra. Eliminate 35 strays.
+task_kill_cave_spider,spider_eye,Mineshaft Purge,35,minecraft.killed:minecraft.cave_spider,common,Venomous spiders have overrun the old mine. Exterminate 35 cave spiders.
+task_kill_slime,slime_ball,Swamp Cleanup,50,minecraft.killed:minecraft.slime,common,Slimes are bouncing into the lower farms. Squash 50 slimes.
+task_kill_silverfish,stone_bricks,Infested Ruins,40,minecraft.killed:minecraft.silverfish,common,Silverfish are eating through the fortress walls. Crush 40 silverfish.
+task_kill_zombie_villager,golden_apple,Mercy Strike,15,minecraft.killed:minecraft.zombie_villager,common,Fallen travelers roam the dark woods. Put down 15 zombie villagers.
+task_kill_zombified_piglin,gold_nugget,Nether Border Skirmish,45,minecraft.killed:minecraft.zombified_piglin,common,Zombified piglins are crowding the portal gate. Defeat 45 of them.
+task_kill_hoglin,porkchop,Crimson Hunt,25,minecraft.killed:minecraft.hoglin,common,Aggressive hoglins are charging Nether scouts. Hunt 25 hoglins.
+task_kill_piglin,gold_ingot,Bastion Raider,30,minecraft.killed:minecraft.piglin,common,Hostile piglins are blocking the Nether road. Defeat 30 piglins.
+task_kill_magma_cube,magma_cream,Basalt Menace,35,minecraft.killed:minecraft.magma_cube,common,Magma cubes are threatening the lava bridges. Destroy 35 magma cubes.
+task_mine_cobblestone_common,cobblestone,Cobblestone Supply,512,minecraft.mined:minecraft.cobblestone,common,The village masons are stockpiling materials. Mine 512 cobblestone blocks.
+task_mine_pointed_dripstone_common,pointed_dripstone,Pointed Dripstone Supply,512,minecraft.mined:minecraft.pointed_dripstone,common,The village masons are stockpiling materials. Mine 512 pointed dripstone blocks.
+task_mine_cobbled_deepslate_common,cobbled_deepslate,Cobbled Deepslate Supply,384,minecraft.mined:minecraft.cobbled_deepslate,common,The village masons are stockpiling materials. Mine 384 cobbled deepslate blocks.
+task_mine_smooth_basalt_common,smooth_basalt,Smooth Basalt Supply,384,minecraft.mined:minecraft.smooth_basalt,common,The village masons are stockpiling materials. Mine 384 smooth basalt blocks.
+task_mine_dripstone_block_common,dripstone_block,Dripstone Block Supply,384,minecraft.mined:minecraft.dripstone_block,common,The village masons are stockpiling materials. Mine 384 dripstone block blocks.
+task_mine_polished_andesite_common,polished_andesite,Polished Andesite Supply,384,minecraft.mined:minecraft.polished_andesite,common,The village masons are stockpiling materials. Mine 384 polished andesite blocks.
+task_mine_polished_diorite_common,polished_diorite,Polished Diorite Supply,384,minecraft.mined:minecraft.polished_diorite,common,The village masons are stockpiling materials. Mine 384 polished diorite blocks.
+task_mine_polished_granite_common,polished_granite,Polished Granite Supply,384,minecraft.mined:minecraft.polished_granite,common,The village masons are stockpiling materials. Mine 384 polished granite blocks.
+task_mine_polished_tuff_common,polished_tuff,Polished Tuff Supply,384,minecraft.mined:minecraft.polished_tuff,common,The village masons are stockpiling materials. Mine 384 polished tuff blocks.
+task_mine_smooth_stone_common,smooth_stone,Smooth Stone Supply,384,minecraft.mined:minecraft.smooth_stone,common,The village masons are stockpiling materials. Mine 384 smooth stone blocks.
+task_mine_sculk_vein_common,sculk_vein,Sculk Vein Supply,384,minecraft.mined:minecraft.sculk_vein,common,The village masons are stockpiling materials. Mine 384 sculk vein blocks.
+task_mine_polished_deepslate_common,polished_deepslate,Polished Deepslate Supply,320,minecraft.mined:minecraft.polished_deepslate,common,The village masons are stockpiling materials. Mine 320 polished deepslate blocks.
+task_mine_deepslate_bricks_common,deepslate_bricks,Deepslate Bricks Supply,320,minecraft.mined:minecraft.deepslate_bricks,common,The village masons are stockpiling materials. Mine 320 deepslate bricks blocks.
+task_mine_deepslate_tiles_common,deepslate_tiles,Deepslate Tiles Supply,320,minecraft.mined:minecraft.deepslate_tiles,common,The village masons are stockpiling materials. Mine 320 deepslate tiles blocks.
+task_mine_chiseled_deepslate_common,chiseled_deepslate,Chiseled Deepslate Supply,320,minecraft.mined:minecraft.chiseled_deepslate,common,The village masons are stockpiling materials. Mine 320 chiseled deepslate blocks.
+task_mine_tuff_bricks_common,tuff_bricks,Tuff Bricks Supply,320,minecraft.mined:minecraft.tuff_bricks,common,The village masons are stockpiling materials. Mine 320 tuff bricks blocks.
+task_mine_polished_basalt_common,polished_basalt,Polished Basalt Supply,320,minecraft.mined:minecraft.polished_basalt,common,The village masons are stockpiling materials. Mine 320 polished basalt blocks.
+task_mine_polished_blackstone_common,polished_blackstone,Polished Blackstone Supply,320,minecraft.mined:minecraft.polished_blackstone,common,The village masons are stockpiling materials. Mine 320 polished blackstone blocks.
+task_mine_end_stone_common,end_stone,End Stone Supply,320,minecraft.mined:minecraft.end_stone,common,The village masons are stockpiling materials. Mine 320 end stone blocks.
+task_mine_magma_block_common,magma_block,Magma Block Supply,320,minecraft.mined:minecraft.magma_block,common,The village masons are stockpiling materials. Mine 320 magma block blocks.
+task_mine_stone_bricks_common,stone_bricks,Stone Bricks Supply,320,minecraft.mined:minecraft.stone_bricks,common,The village masons are stockpiling materials. Mine 320 stone bricks blocks.
+task_mine_mossy_cobblestone_common,mossy_cobblestone,Mossy Cobblestone Supply,320,minecraft.mined:minecraft.mossy_cobblestone,common,The village masons are stockpiling materials. Mine 320 mossy cobblestone blocks.
+task_mine_amethyst_block_common,amethyst_block,Amethyst Block Supply,320,minecraft.mined:minecraft.amethyst_block,common,The village masons are stockpiling materials. Mine 320 amethyst block blocks.
+task_mine_glowstone_common,glowstone,Glowstone Supply,320,minecraft.mined:minecraft.glowstone,common,The village masons are stockpiling materials. Mine 320 glowstone blocks.
+task_mine_polished_blackstone_bricks_common,polished_blackstone_bricks,Polished Blackstone Bricks Supply,320,minecraft.mined:minecraft.polished_blackstone_bricks,common,The village masons are stockpiling materials. Mine 320 polished blackstone bricks blocks.
+task_mine_chiseled_tuff_common,chiseled_tuff,Chiseled Tuff Supply,320,minecraft.mined:minecraft.chiseled_tuff,common,The village masons are stockpiling materials. Mine 320 chiseled tuff blocks.
+task_mine_chiseled_tuff_bricks_common,chiseled_tuff_bricks,Chiseled Tuff Bricks Supply,320,minecraft.mined:minecraft.chiseled_tuff_bricks,common,The village masons are stockpiling materials. Mine 320 chiseled tuff bricks blocks.
+task_mine_mossy_stone_bricks_common,mossy_stone_bricks,Mossy Stone Bricks Supply,320,minecraft.mined:minecraft.mossy_stone_bricks,common,The village masons are stockpiling materials. Mine 320 mossy stone bricks blocks.
+task_mine_cracked_stone_bricks_common,cracked_stone_bricks,Cracked Stone Bricks Supply,320,minecraft.mined:minecraft.cracked_stone_bricks,common,The village masons are stockpiling materials. Mine 320 cracked stone bricks blocks.
+task_mine_chiseled_stone_bricks_common,chiseled_stone_bricks,Chiseled Stone Bricks Supply,320,minecraft.mined:minecraft.chiseled_stone_bricks,common,The village masons are stockpiling materials. Mine 320 chiseled stone bricks blocks.
+task_mine_prismarine_common,prismarine,Prismarine Supply,320,minecraft.mined:minecraft.prismarine,common,The village masons are stockpiling materials. Mine 320 prismarine blocks.
+task_mine_end_stone_bricks_common,end_stone_bricks,End Stone Bricks Supply,320,minecraft.mined:minecraft.end_stone_bricks,common,The village masons are stockpiling materials. Mine 320 end stone bricks blocks.
+task_mine_purpur_block_common,purpur_block,Purpur Block Supply,320,minecraft.mined:minecraft.purpur_block,common,The village masons are stockpiling materials. Mine 320 purpur block blocks.
+task_mine_cracked_deepslate_bricks_common,cracked_deepslate_bricks,Cracked Deepslate Bricks Supply,256,minecraft.mined:minecraft.cracked_deepslate_bricks,common,The village masons are stockpiling materials. Mine 256 cracked deepslate bricks blocks.
+task_mine_cracked_deepslate_tiles_common,cracked_deepslate_tiles,Cracked Deepslate Tiles Supply,256,minecraft.mined:minecraft.cracked_deepslate_tiles,common,The village masons are stockpiling materials. Mine 256 cracked deepslate tiles blocks.
+task_mine_cracked_polished_blackstone_bricks_common,cracked_polished_blackstone_bricks,Cracked Polished Blackstone Bricks Supply,256,minecraft.mined:minecraft.cracked_polished_blackstone_bricks,common,The village masons are stockpiling materials. Mine 256 cracked polished blackstone bricks blocks.
+task_mine_chiseled_polished_blackstone_common,chiseled_polished_blackstone,Chiseled Polished Blackstone Supply,256,minecraft.mined:minecraft.chiseled_polished_blackstone,common,The village masons are stockpiling materials. Mine 256 chiseled polished blackstone blocks.
+task_mine_prismarine_bricks_common,prismarine_bricks,Prismarine Bricks Supply,256,minecraft.mined:minecraft.prismarine_bricks,common,The village masons are stockpiling materials. Mine 256 prismarine bricks blocks.
+task_mine_dark_prismarine_common,dark_prismarine,Dark Prismarine Supply,256,minecraft.mined:minecraft.dark_prismarine,common,The village masons are stockpiling materials. Mine 256 dark prismarine blocks.
+task_mine_sea_lantern_common,sea_lantern,Sea Lantern Supply,256,minecraft.mined:minecraft.sea_lantern,common,The village masons are stockpiling materials. Mine 256 sea lantern blocks.
+task_mine_purpur_pillar_common,purpur_pillar,Purpur Pillar Supply,256,minecraft.mined:minecraft.purpur_pillar,common,The village masons are stockpiling materials. Mine 256 purpur pillar blocks.
+task_mine_budding_amethyst_common,amethyst_shard,Budding Amethyst Supply,256,minecraft.mined:minecraft.budding_amethyst,common,The village masons are stockpiling materials. Mine 256 budding amethyst blocks.
+task_mine_sculk_common,sculk,Sculk Supply,256,minecraft.mined:minecraft.sculk,common,The village masons are stockpiling materials. Mine 256 sculk blocks.
+task_mine_spruce_leaves_common,spruce_leaves,Spruce Leaves Supply,512,minecraft.mined:minecraft.spruce_leaves,common,Woodcutters and botanists need raw timber and foliage. Gather 512 spruce leaves.
+task_mine_iron,iron_ore,Iron Monopoly,160,minecraft.mined:minecraft.iron_ore,rare,The royal armory is outfitting a new battalion. Extract 160 iron ore from the caves.
+task_kill_creeper,gunpowder,Demolition Squad,25,minecraft.killed:minecraft.creeper,rare,Creepers are threatening the village defenses. Hunt down and slay 25 of them.
+task_kill_blaze,blaze_rod,Infernal Core,35,minecraft.killed:minecraft.blaze,rare,The alchemists need intense Nether heat. Defeat 35 blazes in the fortresses.
+task_mine_deepslate_iron,raw_iron,Deep Iron Seam,120,minecraft.mined:minecraft.deepslate_iron_ore,rare,Dense iron veins lie deep beneath the slate. Mine 120 deepslate iron ore.
+task_mine_gold,gold_ore,Gold Fever,110,minecraft.mined:minecraft.gold_ore,rare,The royal mint requires raw bullion. Extract 110 gold ore blocks.
+task_mine_deepslate_gold,raw_gold,Abyssal Gold,90,minecraft.mined:minecraft.deepslate_gold_ore,rare,Rich gold deposits hide in the deep caverns. Mine 90 deepslate gold ore.
+task_mine_nether_gold,gold_nugget,Nether Bullion,220,minecraft.mined:minecraft.nether_gold_ore,rare,Mine the glittering veins embedded in netherrack. Break 220 Nether gold ore.
+task_mine_redstone,redstone,Circuit Supply,180,minecraft.mined:minecraft.redstone_ore,rare,Engineers are automating the fortress gates. Mine 180 redstone ore.
+task_mine_deepslate_redstone,redstone,Deep Power,150,minecraft.mined:minecraft.deepslate_redstone_ore,rare,High-grade redstone lies near bedrock. Mine 150 deepslate redstone ore.
+task_mine_lapis,lapis_lazuli,Enchanter's Blue,110,minecraft.mined:minecraft.lapis_ore,rare,The mage tower needs blue pigment for enchanting. Mine 110 lapis lazuli ore.
+task_mine_deepslate_lapis,lapis_lazuli,Deep Azure,90,minecraft.mined:minecraft.deepslate_lapis_ore,rare,Extract 90 deepslate lapis lazuli ore from the lower caves.
+task_mine_nether_quartz,quartz,Quartz Crystal,320,minecraft.mined:minecraft.nether_quartz_ore,rare,Architects want white marble-like pillars. Mine 320 Nether quartz ore.
+task_mine_obsidian,obsidian,Volcanic Glass,96,minecraft.mined:minecraft.obsidian,rare,Fortress vaults require blast-proof walls. Mine 96 blocks of obsidian.
+task_mine_crying_obsidian,crying_obsidian,Weeping Stone,24,minecraft.mined:minecraft.crying_obsidian,rare,Dimension scholars are studying portal remnants. Gather 24 crying obsidian.
+task_mine_glowstone,glowstone_dust,Nether Luminescence,180,minecraft.mined:minecraft.glowstone,rare,Harvest hanging light clusters from the Nether ceiling. Break 180 glowstone.
+task_mine_amethyst,amethyst_shard,Geode Harvester,128,minecraft.mined:minecraft.amethyst_cluster,rare,Opticians need pure crystals for spyglasses. Harvest 128 amethyst clusters.
+task_mine_prismarine,prismarine_shard,Monument Salvage,180,minecraft.mined:minecraft.prismarine,rare,Divers are recovering ancient sea stone. Mine 180 prismarine blocks.
+task_mine_sea_lantern,sea_lantern,Oceanic Lights,48,minecraft.mined:minecraft.sea_lantern,rare,Illuminate the harbor with sunken lanterns. Harvest 48 sea lanterns.
+task_mine_dripstone,pointed_dripstone,Cavern Spikes,160,minecraft.mined:minecraft.pointed_dripstone,rare,Trapmakers need sharp stalactites. Collect 160 pointed dripstone.
+task_mine_magma,magma_block,Thermal Blocks,180,minecraft.mined:minecraft.magma_block,rare,Alchemists need radiant heat blocks. Mine 180 magma blocks.
+task_mine_crimson_stem,crimson_stem,Crimson Timber,256,minecraft.mined:minecraft.crimson_stem,rare,Fireproof wood is prized in the forge. Chop 256 crimson stems.
+task_mine_warped_stem,warped_stem,Warped Timber,256,minecraft.mined:minecraft.warped_stem,rare,Shipbuilders want eerie blue Nether wood. Chop 256 warped stems.
+task_mine_sculk,sculk,Deep Growth,256,minecraft.mined:minecraft.sculk,rare,Scholars are researching the spread of the Deep Dark. Harvest 256 sculk blocks.
+task_mine_end_stone,end_stone,Void Stone,512,minecraft.mined:minecraft.end_stone,rare,Bring back pale stone from the outer islands. Mine 512 end stone.
+task_mine_purpur,purpur_block,Chorus Masonry,192,minecraft.mined:minecraft.purpur_block,rare,Dismantle ancient End towers for rare purple blocks. Mine 192 purpur blocks.
+task_mine_deepslate_copper,raw_copper,Deep Copper Veins,180,minecraft.mined:minecraft.deepslate_copper_ore,rare,Extract rich copper veins embedded in deep slate. Mine 180 deepslate copper ore.
+task_kill_enderman,ender_pearl,Void Stalkers,40,minecraft.killed:minecraft.enderman,rare,Endermen are stealing blocks from the walls. Slay 40 endermen.
+task_kill_witch,glowstone_dust,Coven Hunter,20,minecraft.killed:minecraft.witch,rare,Witches are poisoning the swamp waters. Eliminate 20 witches.
+task_kill_phantom,phantom_membrane,Night Skies,30,minecraft.killed:minecraft.phantom,rare,Winged terrors are swooping down on insomniacs. Shoot down 30 phantoms.
+task_kill_pillager,crossbow,Outpost Raid,45,minecraft.killed:minecraft.pillager,rare,Pillager scouting parties are approaching the valley. Defeat 45 pillagers.
+task_kill_vindicator,iron_axe,Axe Breakers,25,minecraft.killed:minecraft.vindicator,rare,Frenzied vindicators are leading an assault. Slay 25 vindicators.
+task_kill_guardian,prismarine_crystals,Reef Assault,40,minecraft.killed:minecraft.guardian,rare,Laser-firing guardians protect the ocean ruins. Destroy 40 guardians.
+task_kill_wither_skeleton,wither_skeleton_skull,Charred Legion,45,minecraft.killed:minecraft.wither_skeleton,rare,Patrol the dark fortress bridges and slay 45 wither skeletons.
+task_kill_ghast,ghast_tear,Skies of Fire,20,minecraft.killed:minecraft.ghast,rare,Ghasts are bombarding the Nether bridge. Shoot down 20 ghasts.
+task_kill_piglin_brute,golden_axe,Bastion Champions,15,minecraft.killed:minecraft.piglin_brute,rare,Unforgiving brutes guard the bastion gold. Defeat 15 piglin brutes.
+task_kill_zoglin,rotten_flesh,Berserk Beasts,15,minecraft.killed:minecraft.zoglin,rare,Zombified hoglins are attacking everything in sight. Put down 15 zoglins.
+task_kill_shulker,shulker_shell,Levitation Siege,30,minecraft.killed:minecraft.shulker,rare,Clear the End City walls of living turrets. Defeat 30 shulkers.
+task_kill_breeze,breeze_rod,Gale Force,25,minecraft.killed:minecraft.breeze,rare,Agile wind elementals guard the trial chambers. Defeat 25 breezes.
+task_kill_bogged,arrow,Mire Archers,35,minecraft.killed:minecraft.bogged,rare,Moss-covered skeletons fire poison arrows in the swamp. Slay 35 bogged.
+task_kill_vex,iron_sword,Spectral Swarm,25,minecraft.killed:minecraft.vex,rare,Flying spirits are phasing through the walls. Banish 25 vexes.
+task_mine_polished_deepslate_rare,polished_deepslate,Stockpile: Polished Deepslate,640,minecraft.mined:minecraft.polished_deepslate,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 polished deepslate.
+task_mine_deepslate_bricks_rare,deepslate_bricks,Stockpile: Deepslate Bricks,640,minecraft.mined:minecraft.deepslate_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 deepslate bricks.
+task_mine_deepslate_tiles_rare,deepslate_tiles,Stockpile: Deepslate Tiles,640,minecraft.mined:minecraft.deepslate_tiles,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 deepslate tiles.
+task_mine_chiseled_deepslate_rare,chiseled_deepslate,Stockpile: Chiseled Deepslate,640,minecraft.mined:minecraft.chiseled_deepslate,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 chiseled deepslate.
+task_mine_tuff_bricks_rare,tuff_bricks,Stockpile: Tuff Bricks,640,minecraft.mined:minecraft.tuff_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 tuff bricks.
+task_mine_polished_basalt_rare,polished_basalt,Stockpile: Polished Basalt,640,minecraft.mined:minecraft.polished_basalt,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 polished basalt.
+task_mine_polished_blackstone_rare,polished_blackstone,Stockpile: Polished Blackstone,640,minecraft.mined:minecraft.polished_blackstone,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 polished blackstone.
+task_mine_stone_bricks_rare,stone_bricks,Stockpile: Stone Bricks,640,minecraft.mined:minecraft.stone_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 stone bricks.
+task_mine_mossy_cobblestone_rare,mossy_cobblestone,Stockpile: Mossy Cobblestone,640,minecraft.mined:minecraft.mossy_cobblestone,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 mossy cobblestone.
+task_mine_amethyst_block_rare,amethyst_block,Stockpile: Amethyst Block,640,minecraft.mined:minecraft.amethyst_block,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 amethyst block.
+task_mine_polished_blackstone_bricks_rare,polished_blackstone_bricks,Stockpile: Polished Blackstone Bricks,640,minecraft.mined:minecraft.polished_blackstone_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 polished blackstone bricks.
+task_mine_chiseled_tuff_rare,chiseled_tuff,Stockpile: Chiseled Tuff,640,minecraft.mined:minecraft.chiseled_tuff,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 chiseled tuff.
+task_mine_chiseled_tuff_bricks_rare,chiseled_tuff_bricks,Stockpile: Chiseled Tuff Bricks,640,minecraft.mined:minecraft.chiseled_tuff_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 chiseled tuff bricks.
+task_mine_mossy_stone_bricks_rare,mossy_stone_bricks,Stockpile: Mossy Stone Bricks,640,minecraft.mined:minecraft.mossy_stone_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 mossy stone bricks.
+task_mine_cracked_stone_bricks_rare,cracked_stone_bricks,Stockpile: Cracked Stone Bricks,640,minecraft.mined:minecraft.cracked_stone_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 cracked stone bricks.
+task_mine_chiseled_stone_bricks_rare,chiseled_stone_bricks,Stockpile: Chiseled Stone Bricks,640,minecraft.mined:minecraft.chiseled_stone_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 chiseled stone bricks.
+task_mine_end_stone_bricks_rare,end_stone_bricks,Stockpile: End Stone Bricks,640,minecraft.mined:minecraft.end_stone_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 end stone bricks.
+task_mine_cracked_deepslate_bricks_rare,cracked_deepslate_bricks,Stockpile: Cracked Deepslate Bricks,640,minecraft.mined:minecraft.cracked_deepslate_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 cracked deepslate bricks.
+task_mine_cracked_deepslate_tiles_rare,cracked_deepslate_tiles,Stockpile: Cracked Deepslate Tiles,640,minecraft.mined:minecraft.cracked_deepslate_tiles,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 cracked deepslate tiles.
+task_mine_cracked_polished_blackstone_bricks_rare,cracked_polished_blackstone_bricks,Stockpile: Cracked Polished Blackstone Bricks,640,minecraft.mined:minecraft.cracked_polished_blackstone_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 cracked polished blackstone bricks.
+task_mine_chiseled_polished_blackstone_rare,chiseled_polished_blackstone,Stockpile: Chiseled Polished Blackstone,640,minecraft.mined:minecraft.chiseled_polished_blackstone,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 chiseled polished blackstone.
+task_mine_prismarine_bricks_rare,prismarine_bricks,Stockpile: Prismarine Bricks,640,minecraft.mined:minecraft.prismarine_bricks,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 prismarine bricks.
+task_mine_dark_prismarine_rare,dark_prismarine,Stockpile: Dark Prismarine,640,minecraft.mined:minecraft.dark_prismarine,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 dark prismarine.
+task_mine_purpur_pillar_rare,purpur_pillar,Stockpile: Purpur Pillar,640,minecraft.mined:minecraft.purpur_pillar,rare,Artisans and smiths demand high-grade stone and ores. Extract 640 purpur pillar.
+task_mine_budding_amethyst_rare,amethyst_shard,Stockpile: Budding Amethyst,320,minecraft.mined:minecraft.budding_amethyst,rare,Artisans and smiths demand high-grade stone and ores. Extract 320 budding amethyst.
+task_mine_coal_ore_rare,coal_ore,Stockpile: Coal Ore,320,minecraft.mined:minecraft.coal_ore,rare,Artisans and smiths demand high-grade stone and ores. Extract 320 coal ore.
+task_mine_sculk_sensor_rare,sculk_sensor,Stockpile: Sculk Sensor,320,minecraft.mined:minecraft.sculk_sensor,rare,Artisans and smiths demand high-grade stone and ores. Extract 320 sculk sensor.
+task_mine_copper_ore_rare,copper_ore,Stockpile: Copper Ore,320,minecraft.mined:minecraft.copper_ore,rare,Artisans and smiths demand high-grade stone and ores. Extract 320 copper ore.
+task_mine_deepslate_coal_ore_rare,deepslate_coal_ore,Stockpile: Deepslate Coal Ore,320,minecraft.mined:minecraft.deepslate_coal_ore,rare,Artisans and smiths demand high-grade stone and ores. Extract 320 deepslate coal ore.
+task_mine_gilded_blackstone_rare,gilded_blackstone,Stockpile: Gilded Blackstone,320,minecraft.mined:minecraft.gilded_blackstone,rare,Artisans and smiths demand high-grade stone and ores. Extract 320 gilded blackstone.
+task_mine_sculk_catalyst_rare,sculk_catalyst,Stockpile: Sculk Catalyst,192,minecraft.mined:minecraft.sculk_catalyst,rare,Artisans and smiths demand high-grade stone and ores. Extract 192 sculk catalyst.
+task_mine_sculk_shrieker_rare,sculk_shrieker,Stockpile: Sculk Shrieker,192,minecraft.mined:minecraft.sculk_shrieker,rare,Artisans and smiths demand high-grade stone and ores. Extract 192 sculk shrieker.
+task_mine_raw_copper_block_rare,raw_copper_block,Stockpile: Raw Copper Block,192,minecraft.mined:minecraft.raw_copper_block,rare,Artisans and smiths demand high-grade stone and ores. Extract 192 raw copper block.
+task_mine_raw_iron_block_rare,raw_iron_block,Stockpile: Raw Iron Block,128,minecraft.mined:minecraft.raw_iron_block,rare,Artisans and smiths demand high-grade stone and ores. Extract 128 raw iron block.
+task_mine_cherry_leaves_rare,cherry_leaves,Stockpile: Cherry Leaves,640,minecraft.mined:minecraft.cherry_leaves,rare,Exotic woods and rare flora are needed by the guild. Harvest 640 cherry leaves.
+task_mine_mangrove_leaves_rare,mangrove_leaves,Stockpile: Mangrove Leaves,640,minecraft.mined:minecraft.mangrove_leaves,rare,Exotic woods and rare flora are needed by the guild. Harvest 640 mangrove leaves.
+task_mine_birch_log_rare,birch_log,Stockpile: Birch Log,640,minecraft.mined:minecraft.birch_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 640 birch log.
+task_mine_spruce_log_rare,spruce_log,Stockpile: Spruce Log,640,minecraft.mined:minecraft.spruce_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 640 spruce log.
+task_mine_mangrove_roots_rare,mangrove_roots,Stockpile: Mangrove Roots,640,minecraft.mined:minecraft.mangrove_roots,rare,Exotic woods and rare flora are needed by the guild. Harvest 640 mangrove roots.
+task_mine_oak_log_rare,oak_log,Stockpile: Oak Log,640,minecraft.mined:minecraft.oak_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 640 oak log.
+task_mine_acacia_log_rare,acacia_log,Stockpile: Acacia Log,320,minecraft.mined:minecraft.acacia_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 320 acacia log.
+task_mine_dark_oak_log_rare,dark_oak_log,Stockpile: Dark Oak Log,320,minecraft.mined:minecraft.dark_oak_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 320 dark oak log.
+task_mine_jungle_log_rare,jungle_log,Stockpile: Jungle Log,320,minecraft.mined:minecraft.jungle_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 320 jungle log.
+task_mine_cherry_log_rare,cherry_log,Stockpile: Cherry Log,320,minecraft.mined:minecraft.cherry_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 320 cherry log.
+task_mine_mangrove_log_rare,mangrove_log,Stockpile: Mangrove Log,320,minecraft.mined:minecraft.mangrove_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 320 mangrove log.
+task_mine_pale_oak_log_rare,pale_oak_log,Stockpile: Pale Oak Log,192,minecraft.mined:minecraft.pale_oak_log,rare,Exotic woods and rare flora are needed by the guild. Harvest 192 pale oak log.
+task_mine_bamboo_rare,bamboo,Stockpile: Bamboo,640,minecraft.mined:minecraft.bamboo,rare,Alchemists and chefs placed a massive agricultural order. Harvest 640 bamboo.
+task_mine_beetroots_rare,beetroot,Stockpile: Beetroot,640,minecraft.mined:minecraft.beetroots,rare,Alchemists and chefs placed a massive agricultural order. Harvest 640 beetroot.
+task_mine_cactus_rare,cactus,Stockpile: Cactus,640,minecraft.mined:minecraft.cactus,rare,Alchemists and chefs placed a massive agricultural order. Harvest 640 cactus.
+task_mine_carrots_rare,carrot,Stockpile: Carrots,640,minecraft.mined:minecraft.carrots,rare,Alchemists and chefs placed a massive agricultural order. Harvest 640 carrots.
+task_mine_potatoes_rare,potato,Stockpile: Potatoes,640,minecraft.mined:minecraft.potatoes,rare,Alchemists and chefs placed a massive agricultural order. Harvest 640 potatoes.
+task_mine_sugar_cane_rare,sugar_cane,Stockpile: Sugar Cane,640,minecraft.mined:minecraft.sugar_cane,rare,Alchemists and chefs placed a massive agricultural order. Harvest 640 sugar cane.
+task_mine_wheat_rare,wheat,Stockpile: Wheat,640,minecraft.mined:minecraft.wheat,rare,Alchemists and chefs placed a massive agricultural order. Harvest 640 wheat.
+task_mine_pitcher_crop_rare,pitcher_plant,Stockpile: Harvest Pitcher Plant,320,minecraft.mined:minecraft.pitcher_crop,rare,Alchemists and chefs placed a massive agricultural order. Harvest 320 harvest pitcher plant.
+task_mine_torchflower_crop_rare,torchflower,Stockpile: Harvest Torchflower,320,minecraft.mined:minecraft.torchflower_crop,rare,Alchemists and chefs placed a massive agricultural order. Harvest 320 harvest torchflower.
+task_mine_cocoa_rare,cocoa_beans,Stockpile: Cocoa,320,minecraft.mined:minecraft.cocoa,rare,Alchemists and chefs placed a massive agricultural order. Harvest 320 cocoa.
+task_mine_melon_rare,melon,Stockpile: Melon,320,minecraft.mined:minecraft.melon,rare,Alchemists and chefs placed a massive agricultural order. Harvest 320 melon.
+task_mine_pumpkin_rare,pumpkin,Stockpile: Pumpkin,320,minecraft.mined:minecraft.pumpkin,rare,Alchemists and chefs placed a massive agricultural order. Harvest 320 pumpkin.
+task_mine_sweet_berry_bush_rare,sweet_berries,Stockpile: Sweet Berries,320,minecraft.mined:minecraft.sweet_berry_bush,rare,Alchemists and chefs placed a massive agricultural order. Harvest 320 sweet berries.
+task_mine_chorus_plant_rare,chorus_fruit,Stockpile: Chorus Fruit,320,minecraft.mined:minecraft.chorus_plant,rare,Alchemists and chefs placed a massive agricultural order. Harvest 320 chorus fruit.
+task_mine_diamond,diamond_ore,Diamond Vein,75,minecraft.mined:minecraft.diamond_ore,epic,The crown jeweler demands flawless gems. Unearth 75 diamond ore blocks from the depths.
+task_mine_deepslate_diamond,diamond,Abyssal Diamonds,64,minecraft.mined:minecraft.deepslate_diamond_ore,epic,Mine 64 deepslate diamond ore from the lowest depths of the world.
+task_mine_emerald,emerald_ore,Mountain Gems,45,minecraft.mined:minecraft.emerald_ore,epic,Scale the jagged peaks to unearth 45 rare emerald ore blocks.
+task_mine_deepslate_emerald,emerald,Deep Emerald Myth,12,minecraft.mined:minecraft.deepslate_emerald_ore,epic,Hunt down the rarest overworld ore: mine 12 deepslate emerald ore.
+task_mine_ancient_debris_epic,ancient_debris,Nether Core Excavation,12,minecraft.mined:minecraft.ancient_debris,epic,Blast through the Nether depths to recover 12 ancient debris.
+task_mine_obsidian_epic,obsidian,Obsidian Fortress,256,minecraft.mined:minecraft.obsidian,epic,Harvest 256 blocks of obsidian for an impenetrable citadel.
+task_mine_crying_obsidian_epic,crying_obsidian,Tears of the Ruin,64,minecraft.mined:minecraft.crying_obsidian,epic,Scour ruined portals and bastions for 64 crying obsidian.
+task_mine_gilded_blackstone,gilded_blackstone,Bastion Gold Veins,48,minecraft.mined:minecraft.gilded_blackstone,epic,Extract 48 gilded blackstone blocks from piglin strongholds.
+task_mine_sculk_shrieker,sculk_shrieker,Silencing the Dark,16,minecraft.mined:minecraft.sculk_shrieker,epic,Destroy 16 sculk shriekers before they summon the Warden.
+task_mine_sculk_catalyst,sculk_catalyst,Root of Corruption,12,minecraft.mined:minecraft.sculk_catalyst,epic,Harvest 12 sculk catalysts from the Deep Dark.
+task_mine_amethyst_epic,amethyst_block,Crystal Cavern,300,minecraft.mined:minecraft.amethyst_cluster,epic,Harvest 300 fully grown amethyst clusters.
+task_mine_end_stone_epic,end_stone,Outer Island Quarry,2000,minecraft.mined:minecraft.end_stone,epic,"Mine 2,000 blocks of end stone in the void dimension."
+task_mine_netherrack_epic,netherrack,Perimeter Trench,5000,minecraft.mined:minecraft.netherrack,epic,"Excavate a massive Nether perimeter by mining 5,000 netherrack."
+task_mine_deepslate_epic,cobbled_deepslate,Subterranean Hall,2500,minecraft.mined:minecraft.deepslate,epic,"Carve out a grand hall by mining 2,500 deepslate."
+task_kill_wither_skeleton_epic,wither_skeleton_skull,Skull Collector,120,minecraft.killed:minecraft.wither_skeleton,epic,Hunt down 120 wither skeletons in the Nether fortresses.
+task_kill_enderman_epic,ender_pearl,Ender Genocide,150,minecraft.killed:minecraft.enderman,epic,Slay 150 endermen across the End and Overworld.
+task_kill_blaze_epic,blaze_rod,Inferno Extinguisher,100,minecraft.killed:minecraft.blaze,epic,Extinguish 100 blazes in the fiery fortresses.
+task_kill_ghast_epic,ghast_tear,Nether Air Superiority,50,minecraft.killed:minecraft.ghast,epic,Shoot down 50 weeping ghasts over the lava oceans.
+task_kill_shulker_epic,shulker_shell,End City Purge,80,minecraft.killed:minecraft.shulker,epic,Conquer multiple End Cities by defeating 80 shulkers.
+task_kill_piglin_brute_epic,golden_axe,Bastion Crusher,40,minecraft.killed:minecraft.piglin_brute,epic,Wipe out the elite guards of the bastions: slay 40 piglin brutes.
+task_kill_ravager,saddle,Beast Tamer,12,minecraft.killed:minecraft.ravager,epic,Stand your ground and slay 12 charging ravagers during raids.
+task_kill_evoker,totem_of_undying,Arcane Nemesis,15,minecraft.killed:minecraft.evoker,epic,Defeat 15 evokers before their fangs and vexes overwhelm you.
+task_kill_elder_guardian,wet_sponge,Sunken Sovereign,6,minecraft.killed:minecraft.elder_guardian,epic,Storm two ocean monuments and slay 6 Elder Guardians.
+task_kill_breeze_epic,wind_charge,Tempest Breaker,60,minecraft.killed:minecraft.breeze,epic,Master trial combat by defeating 60 breezes.
+task_kill_phantom_epic,phantom_membrane,Lord of the Night,80,minecraft.killed:minecraft.phantom,epic,Clear the night skies by slaying 80 phantoms.
+task_kill_creeper_epic,gunpowder,Blast Immunity,80,minecraft.killed:minecraft.creeper,epic,Eliminate 80 creepers without letting them ruin the landscape.
+task_kill_witch_epic,redstone,Swamp Inquisitor,50,minecraft.killed:minecraft.witch,epic,End the dark brews by defeating 50 witches.
+task_kill_guardian_epic,prismarine_shard,Deep Sea Exterminator,120,minecraft.killed:minecraft.guardian,epic,Clear the waters around monuments by slaying 120 guardians.
+task_kill_hoglin_epic,leather,Crimson Apex,80,minecraft.killed:minecraft.hoglin,epic,Dominate the crimson forests by hunting 80 hoglins.
+task_kill_magma_cube_epic,magma_cream,Basalt Cleanser,100,minecraft.killed:minecraft.magma_cube,epic,Destroy 100 magma cubes in the volcanic wastes.
+task_kill_warden_epic,sculk_catalyst,Deep Dark Challenger,2,minecraft.killed:minecraft.warden,epic,Face the terror of the Ancient Cities and defeat 2 Wardens.
+task_kill_wither_epic,nether_star,Wither Vanquisher,2,minecraft.killed:minecraft.wither,epic,Summon and destroy 2 Withers to claim their Nether Stars.
+task_kill_ender_dragon_epic,dragon_breath,Dragon Slayer,2,minecraft.killed:minecraft.ender_dragon,epic,Slay the Ender Dragon twice to prove your mastery of the End.
+task_mine_budding_amethyst_epic,amethyst_shard,Mastery: Budding Amethyst,1280,minecraft.mined:minecraft.budding_amethyst,epic,"Undertake an arduous subterranean expedition and mine 1,280 budding amethyst."
+task_mine_sculk_epic,sculk,Mastery: Sculk,1280,minecraft.mined:minecraft.sculk,epic,"Undertake an arduous subterranean expedition and mine 1,280 sculk."
+task_mine_coal_ore_epic,coal_ore,Mastery: Coal Ore,1280,minecraft.mined:minecraft.coal_ore,epic,"Undertake an arduous subterranean expedition and mine 1,280 coal ore."
+task_mine_sculk_sensor_epic,sculk_sensor,Mastery: Sculk Sensor,1280,minecraft.mined:minecraft.sculk_sensor,epic,"Undertake an arduous subterranean expedition and mine 1,280 sculk sensor."
+task_mine_copper_ore_epic,copper_ore,Mastery: Copper Ore,512,minecraft.mined:minecraft.copper_ore,epic,Undertake an arduous subterranean expedition and mine 512 copper ore.
+task_mine_deepslate_coal_ore_epic,deepslate_coal_ore,Mastery: Deepslate Coal Ore,512,minecraft.mined:minecraft.deepslate_coal_ore,epic,Undertake an arduous subterranean expedition and mine 512 deepslate coal ore.
+task_mine_deepslate_copper_ore_epic,deepslate_copper_ore,Mastery: Deepslate Copper Ore,512,minecraft.mined:minecraft.deepslate_copper_ore,epic,Undertake an arduous subterranean expedition and mine 512 deepslate copper ore.
+task_mine_nether_quartz_ore_epic,nether_quartz_ore,Mastery: Nether Quartz Ore,512,minecraft.mined:minecraft.nether_quartz_ore,epic,Undertake an arduous subterranean expedition and mine 512 nether quartz ore.
+task_mine_raw_copper_block_epic,raw_copper_block,Mastery: Raw Copper Block,512,minecraft.mined:minecraft.raw_copper_block,epic,Undertake an arduous subterranean expedition and mine 512 raw copper block.
+task_mine_iron_ore_epic,iron_ore,Mastery: Iron Ore,512,minecraft.mined:minecraft.iron_ore,epic,Undertake an arduous subterranean expedition and mine 512 iron ore.
+task_mine_deepslate_iron_ore_epic,deepslate_iron_ore,Mastery: Deepslate Iron Ore,256,minecraft.mined:minecraft.deepslate_iron_ore,epic,Undertake an arduous subterranean expedition and mine 256 deepslate iron ore.
+task_mine_raw_iron_block_epic,raw_iron_block,Mastery: Raw Iron Block,256,minecraft.mined:minecraft.raw_iron_block,epic,Undertake an arduous subterranean expedition and mine 256 raw iron block.
+task_mine_lapis_ore_epic,lapis_ore,Mastery: Lapis Ore,256,minecraft.mined:minecraft.lapis_ore,epic,Undertake an arduous subterranean expedition and mine 256 lapis ore.
+task_mine_nether_gold_ore_epic,nether_gold_ore,Mastery: Nether Gold Ore,256,minecraft.mined:minecraft.nether_gold_ore,epic,Undertake an arduous subterranean expedition and mine 256 nether gold ore.
+task_mine_redstone_ore_epic,redstone_ore,Mastery: Redstone Ore,256,minecraft.mined:minecraft.redstone_ore,epic,Undertake an arduous subterranean expedition and mine 256 redstone ore.
+task_mine_deepslate_lapis_ore_epic,deepslate_lapis_ore,Mastery: Deepslate Lapis Ore,256,minecraft.mined:minecraft.deepslate_lapis_ore,epic,Undertake an arduous subterranean expedition and mine 256 deepslate lapis ore.
+task_mine_deepslate_redstone_ore_epic,deepslate_redstone_ore,Mastery: Deepslate Redstone Ore,256,minecraft.mined:minecraft.deepslate_redstone_ore,epic,Undertake an arduous subterranean expedition and mine 256 deepslate redstone ore.
+task_mine_gold_ore_epic,gold_ore,Mastery: Gold Ore,256,minecraft.mined:minecraft.gold_ore,epic,Undertake an arduous subterranean expedition and mine 256 gold ore.
+task_mine_deepslate_gold_ore_epic,deepslate_gold_ore,Mastery: Deepslate Gold Ore,256,minecraft.mined:minecraft.deepslate_gold_ore,epic,Undertake an arduous subterranean expedition and mine 256 deepslate gold ore.
+task_mine_acacia_log_epic,acacia_log,Mastery: Acacia Log,1280,minecraft.mined:minecraft.acacia_log,epic,"Strip entire forests and fungal groves to gather 1,280 acacia log."
+task_mine_dark_oak_log_epic,dark_oak_log,Mastery: Dark Oak Log,1280,minecraft.mined:minecraft.dark_oak_log,epic,"Strip entire forests and fungal groves to gather 1,280 dark oak log."
+task_mine_jungle_log_epic,jungle_log,Mastery: Jungle Log,1280,minecraft.mined:minecraft.jungle_log,epic,"Strip entire forests and fungal groves to gather 1,280 jungle log."
+task_mine_cherry_log_epic,cherry_log,Mastery: Cherry Log,1280,minecraft.mined:minecraft.cherry_log,epic,"Strip entire forests and fungal groves to gather 1,280 cherry log."
+task_mine_mangrove_log_epic,mangrove_log,Mastery: Mangrove Log,1280,minecraft.mined:minecraft.mangrove_log,epic,"Strip entire forests and fungal groves to gather 1,280 mangrove log."
+task_mine_pale_oak_log_epic,pale_oak_log,Mastery: Pale Oak Log,512,minecraft.mined:minecraft.pale_oak_log,epic,Strip entire forests and fungal groves to gather 512 pale oak log.
+task_mine_crimson_stem_epic,crimson_stem,Mastery: Crimson Stem,256,minecraft.mined:minecraft.crimson_stem,epic,Strip entire forests and fungal groves to gather 256 crimson stem.
+task_mine_warped_stem_epic,warped_stem,Mastery: Warped Stem,256,minecraft.mined:minecraft.warped_stem,epic,Strip entire forests and fungal groves to gather 256 warped stem.
+task_mine_pitcher_crop_epic,pitcher_plant,Mastery: Harvest Pitcher Plant,1280,minecraft.mined:minecraft.pitcher_crop,epic,"Run an industrial-scale harvest to gather 1,280 harvest pitcher plant."
+task_mine_torchflower_crop_epic,torchflower,Mastery: Harvest Torchflower,1280,minecraft.mined:minecraft.torchflower_crop,epic,"Run an industrial-scale harvest to gather 1,280 harvest torchflower."
+task_mine_cocoa_epic,cocoa_beans,Mastery: Cocoa,1280,minecraft.mined:minecraft.cocoa,epic,"Run an industrial-scale harvest to gather 1,280 cocoa."
+task_mine_melon_epic,melon,Mastery: Melon,1280,minecraft.mined:minecraft.melon,epic,"Run an industrial-scale harvest to gather 1,280 melon."
+task_mine_pumpkin_epic,pumpkin,Mastery: Pumpkin,1280,minecraft.mined:minecraft.pumpkin,epic,"Run an industrial-scale harvest to gather 1,280 pumpkin."
+task_mine_sweet_berry_bush_epic,sweet_berries,Mastery: Sweet Berries,1280,minecraft.mined:minecraft.sweet_berry_bush,epic,"Run an industrial-scale harvest to gather 1,280 sweet berries."
+task_mine_chorus_plant_epic,chorus_fruit,Mastery: Chorus Fruit,512,minecraft.mined:minecraft.chorus_plant,epic,Run an industrial-scale harvest to gather 512 chorus fruit.
+task_mine_nether_wart_epic,nether_wart,Mastery: Nether Wart,512,minecraft.mined:minecraft.nether_wart,epic,Run an industrial-scale harvest to gather 512 nether wart.
+task_kill_dolphin_epic,dolphin_spawn_egg,Dolphin Extermination,180,minecraft.killed:minecraft.dolphin,epic,Prove your combat supremacy by slaying 180 dolphins across the realm.
+task_kill_frog_epic,ochre_froglight,Frog Extermination,180,minecraft.killed:minecraft.frog,epic,Prove your combat supremacy by slaying 180 frogs across the realm.
+task_kill_horse_epic,horse_spawn_egg,Horse Extermination,180,minecraft.killed:minecraft.horse,epic,Prove your combat supremacy by slaying 180 horses across the realm.
+task_kill_rabbit_epic,rabbit_hide,Rabbit Extermination,180,minecraft.killed:minecraft.rabbit,epic,Prove your combat supremacy by slaying 180 rabbits across the realm.
+task_kill_silverfish_epic,silverfish_spawn_egg,Silverfish Extermination,180,minecraft.killed:minecraft.silverfish,epic,Prove your combat supremacy by slaying 180 silverfishs across the realm.
+task_kill_skeleton_epic,skeleton_spawn_egg,Skeleton Extermination,180,minecraft.killed:minecraft.skeleton,epic,Prove your combat supremacy by slaying 180 skeletons across the realm.
+task_kill_spider_epic,string,Spider Extermination,180,minecraft.killed:minecraft.spider,epic,Prove your combat supremacy by slaying 180 spiders across the realm.
+task_kill_strider_epic,strider_spawn_egg,Strider Extermination,180,minecraft.killed:minecraft.strider,epic,Prove your combat supremacy by slaying 180 striders across the realm.
+task_kill_wandering_trader_epic,wandering_trader_spawn_egg,Wandering Trader Extermination,180,minecraft.killed:minecraft.wandering_trader,epic,Prove your combat supremacy by slaying 180 wandering traders across the realm.
+task_kill_zombie_epic,zombie_spawn_egg,Zombie Extermination,180,minecraft.killed:minecraft.zombie,epic,Prove your combat supremacy by slaying 180 zombies across the realm.
+task_kill_axolotl_epic,axolotl_bucket,Axolotl Extermination,180,minecraft.killed:minecraft.axolotl,epic,Prove your combat supremacy by slaying 180 axolotls across the realm.
+task_kill_bee_epic,honey_bottle,Bee Extermination,180,minecraft.killed:minecraft.bee,epic,Prove your combat supremacy by slaying 180 bees across the realm.
+task_kill_camel_epic,camel_spawn_egg,Camel Extermination,180,minecraft.killed:minecraft.camel,epic,Prove your combat supremacy by slaying 180 camels across the realm.
+task_kill_endermite_epic,endermite_spawn_egg,Endermite Extermination,180,minecraft.killed:minecraft.endermite,epic,Prove your combat supremacy by slaying 180 endermites across the realm.
+task_kill_fox_epic,fox_spawn_egg,Fox Extermination,180,minecraft.killed:minecraft.fox,epic,Prove your combat supremacy by slaying 180 foxs across the realm.
+task_kill_husk_epic,husk_spawn_egg,Husk Extermination,180,minecraft.killed:minecraft.husk,epic,Prove your combat supremacy by slaying 180 husks across the realm.
+task_kill_llama_epic,llama_spawn_egg,Llama Extermination,180,minecraft.killed:minecraft.llama,epic,Prove your combat supremacy by slaying 180 llamas across the realm.
+task_kill_ocelot_epic,ocelot_spawn_egg,Ocelot Extermination,180,minecraft.killed:minecraft.ocelot,epic,Prove your combat supremacy by slaying 180 ocelots across the realm.
+task_kill_slime_epic,slime_ball,Slime Extermination,180,minecraft.killed:minecraft.slime,epic,Prove your combat supremacy by slaying 180 slimes across the realm.
+task_kill_stray_epic,arrow,Stray Extermination,180,minecraft.killed:minecraft.stray,epic,Prove your combat supremacy by slaying 180 strays across the realm.
+task_kill_zombie_villager_epic,zombie_villager_spawn_egg,Zombie Villager Extermination,180,minecraft.killed:minecraft.zombie_villager,epic,Prove your combat supremacy by slaying 180 zombie villagers across the realm.
+task_kill_armadillo_epic,armadillo_scute,Armadillo Extermination,180,minecraft.killed:minecraft.armadillo,epic,Prove your combat supremacy by slaying 180 armadillos across the realm.
+task_kill_bogged_epic,bogged_spawn_egg,Bogged Extermination,180,minecraft.killed:minecraft.bogged,epic,Prove your combat supremacy by slaying 180 boggeds across the realm.
+task_kill_cave_spider_epic,spider_eye,Cave Spider Extermination,180,minecraft.killed:minecraft.cave_spider,epic,Prove your combat supremacy by slaying 180 cave spiders across the realm.
+task_kill_drowned_epic,trident,Drowned Extermination,180,minecraft.killed:minecraft.drowned,epic,Prove your combat supremacy by slaying 180 drowneds across the realm.
+task_kill_goat_epic,goat_horn,Goat Extermination,180,minecraft.killed:minecraft.goat,epic,Prove your combat supremacy by slaying 180 goats across the realm.
+task_kill_panda_epic,panda_spawn_egg,Panda Extermination,180,minecraft.killed:minecraft.panda,epic,Prove your combat supremacy by slaying 180 pandas across the realm.
+task_kill_piglin_epic,gold_ingot,Piglin Extermination,180,minecraft.killed:minecraft.piglin,epic,Prove your combat supremacy by slaying 180 piglins across the realm.
+task_kill_turtle_epic,turtle_scute,Turtle Extermination,180,minecraft.killed:minecraft.turtle,epic,Prove your combat supremacy by slaying 180 turtles across the realm.
+task_kill_wolf_epic,wolf_spawn_egg,Wolf Extermination,180,minecraft.killed:minecraft.wolf,epic,Prove your combat supremacy by slaying 180 wolfs across the realm.
+task_kill_zombified_piglin_epic,zombified_piglin_spawn_egg,Zombified Piglin Extermination,180,minecraft.killed:minecraft.zombified_piglin,epic,Prove your combat supremacy by slaying 180 zombified piglins across the realm.
+task_kill_creaking_epic,resin_clump,Creaking Extermination,120,minecraft.killed:minecraft.creaking,epic,Prove your combat supremacy by slaying 120 creakings across the realm.
+task_mine_ancient_debris,ancient_debris,Netherite Expedition,24,minecraft.mined:minecraft.ancient_debris,legendary,Forging supreme gear requires ancient metal. Recover 24 ancient debris from the Nether depths.
+task_kill_warden,sculk_catalyst,Abyssal Slayer,5,minecraft.killed:minecraft.warden,legendary,The Deep Dark stirs with unstoppable horrors. Slay 5 Wardens to silence the sculk.
+task_mine_ancient_debris_leg2,netherite_scrap,Netherite Vein Hunter,48,minecraft.mined:minecraft.ancient_debris,legendary,Scour the Nether depths to unearth 48 ancient debris.
+task_mine_diamond_leg,diamond_ore,Diamond Monopoly,200,minecraft.mined:minecraft.diamond_ore,legendary,Mine 200 diamond ore blocks from the Overworld.
+task_mine_deepslate_diamond_leg,diamond,Heart of the Deep,160,minecraft.mined:minecraft.deepslate_diamond_ore,legendary,Extract 160 deepslate diamond ore from the lowest levels.
+task_mine_emerald_leg,emerald_ore,Alpine Fortune,120,minecraft.mined:minecraft.emerald_ore,legendary,Mine 120 rare emerald ore blocks from high mountain peaks.
+task_mine_deepslate_emerald_leg,emerald,Mythic Mineral,32,minecraft.mined:minecraft.deepslate_emerald_ore,legendary,Find and mine 32 ultra-rare deepslate emerald ore blocks.
+task_mine_obsidian_leg,obsidian,Obsidian Pillar Harvester,1000,minecraft.mined:minecraft.obsidian,legendary,"Mine 1,000 blocks of obsidian by hand."
+task_mine_crying_obsidian_leg,crying_obsidian,Abyssal Tears,192,minecraft.mined:minecraft.crying_obsidian,legendary,Collect 192 blocks of crying obsidian.
+task_mine_sculk_catalyst_leg,sculk_catalyst,Sculk Eradicator,48,minecraft.mined:minecraft.sculk_catalyst,legendary,Uproot 48 sculk catalysts from the Deep Dark.
+task_mine_sculk_shrieker_leg,sculk_shrieker,Silent Abyss,64,minecraft.mined:minecraft.sculk_shrieker,legendary,Clear 64 sculk shriekers from Ancient Cities.
+task_mine_end_stone_leg,end_stone,Void Sculptor,10000,minecraft.mined:minecraft.end_stone,legendary,"Excavate 10,000 blocks of end stone."
+task_mine_netherrack_leg,netherrack,Hellscape Excavator,25000,minecraft.mined:minecraft.netherrack,legendary,"Mine 25,000 blocks of netherrack."
+task_mine_deepslate_leg,cobbled_deepslate,World Eater,15000,minecraft.mined:minecraft.deepslate,legendary,"Carve through 15,000 blocks of deepslate."
+task_mine_stone_leg,stone,Mountain Mover,25000,minecraft.mined:minecraft.stone,legendary,"Mine 25,000 blocks of smooth stone."
+task_mine_gilded_blackstone_leg,gilded_blackstone,Bastion Stripper,192,minecraft.mined:minecraft.gilded_blackstone,legendary,Mine 192 blocks of gilded blackstone.
+task_kill_warden_leg2,echo_shard,Scourge of the Deep Dark,12,minecraft.killed:minecraft.warden,legendary,Hunt and defeat 12 Wardens in the pitch-black depths.
+task_kill_wither_leg,nether_star,Wither Apocalypse,10,minecraft.killed:minecraft.wither,legendary,Summon and vanquish 10 Withers.
+task_kill_ender_dragon_leg,dragon_head,Eternal Dragon Slayer,10,minecraft.killed:minecraft.ender_dragon,legendary,Resummon and slay the Ender Dragon 10 times.
+task_kill_elder_guardian_leg,trident,Lord of the Abyss,20,minecraft.killed:minecraft.elder_guardian,legendary,Conquer ocean monuments to slay 20 Elder Guardians.
+task_kill_wither_skeleton_leg,wither_skeleton_skull,Fortress Reapers,400,minecraft.killed:minecraft.wither_skeleton,legendary,Slay 400 wither skeletons in the Nether fortresses.
+task_kill_enderman_leg,ender_pearl,Void Extinction,500,minecraft.killed:minecraft.enderman,legendary,Defeat 500 endermen.
+task_kill_shulker_leg,shulker_shell,End City Conqueror,250,minecraft.killed:minecraft.shulker,legendary,Destroy 250 shulkers across the outer End islands.
+task_kill_piglin_brute_leg,golden_axe,Bastion Overlord,120,minecraft.killed:minecraft.piglin_brute,legendary,Eliminate 120 deadly piglin brutes.
+task_kill_ravager_leg,saddle,Warbeast Slayer,40,minecraft.killed:minecraft.ravager,legendary,Bring down 40 charging ravagers.
+task_kill_evoker_leg,totem_of_undying,Grand Inquisitor,50,minecraft.killed:minecraft.evoker,legendary,Slay 50 evokers and seize their totems.
+task_kill_breeze_leg,breeze_rod,Lord of the Winds,200,minecraft.killed:minecraft.breeze,legendary,Defeat 200 breezes inside the trial chambers.
+task_kill_ghast_leg,ghast_tear,Nether Sky Emperor,150,minecraft.killed:minecraft.ghast,legendary,Shoot down 150 ghasts over the lava seas.
+task_kill_blaze_leg,blaze_rod,Inferno Monarch,350,minecraft.killed:minecraft.blaze,legendary,Extinguish 350 blazes.
+task_kill_creeper_leg,music_disc_13,Bomb Defusal Legend,250,minecraft.killed:minecraft.creeper,legendary,Slay 250 creepers.
+task_kill_witch_leg,potion,Witchfinder General,150,minecraft.killed:minecraft.witch,legendary,Defeat 150 witches.
+task_kill_phantom_leg,phantom_membrane,Nightmare Bane,250,minecraft.killed:minecraft.phantom,legendary,Slay 250 phantoms swooping from the dark.
+task_kill_guardian_leg,prismarine_crystals,Ocean Sovereign,400,minecraft.killed:minecraft.guardian,legendary,Destroy 400 guardians.
+task_kill_zombie_leg,zombie_head,Apocalypse Survivor,1000,minecraft.killed:minecraft.zombie,legendary,"Mow down 1,000 zombies."
+task_kill_skeleton_leg,skeleton_skull,Bone Crusher,750,minecraft.killed:minecraft.skeleton,legendary,Shatter 750 skeletons.
+task_kill_drowned_leg,nautilus_shell,Tide Turner,300,minecraft.killed:minecraft.drowned,legendary,Defeat 300 drowned raiders.
+task_mine_coal_ore_legendary,coal_ore,Grand Legacy: Coal Ore,4000,minecraft.mined:minecraft.coal_ore,legendary,"Carve your name into the bedrock by mining 4,000 coal ore."
+task_mine_sculk_sensor_legendary,sculk_sensor,Grand Legacy: Sculk Sensor,4000,minecraft.mined:minecraft.sculk_sensor,legendary,"Carve your name into the bedrock by mining 4,000 sculk sensor."
+task_mine_copper_ore_legendary,copper_ore,Grand Legacy: Copper Ore,4000,minecraft.mined:minecraft.copper_ore,legendary,"Carve your name into the bedrock by mining 4,000 copper ore."
+task_mine_deepslate_coal_ore_legendary,deepslate_coal_ore,Grand Legacy: Deepslate Coal Ore,4000,minecraft.mined:minecraft.deepslate_coal_ore,legendary,"Carve your name into the bedrock by mining 4,000 deepslate coal ore."
+task_mine_deepslate_copper_ore_legendary,deepslate_copper_ore,Grand Legacy: Deepslate Copper Ore,1500,minecraft.mined:minecraft.deepslate_copper_ore,legendary,"Carve your name into the bedrock by mining 1,500 deepslate copper ore."
+task_mine_nether_quartz_ore_legendary,nether_quartz_ore,Grand Legacy: Nether Quartz Ore,1500,minecraft.mined:minecraft.nether_quartz_ore,legendary,"Carve your name into the bedrock by mining 1,500 nether quartz ore."
+task_mine_raw_copper_block_legendary,raw_copper_block,Grand Legacy: Raw Copper Block,1500,minecraft.mined:minecraft.raw_copper_block,legendary,"Carve your name into the bedrock by mining 1,500 raw copper block."
+task_mine_iron_ore_legendary,iron_ore,Grand Legacy: Iron Ore,1500,minecraft.mined:minecraft.iron_ore,legendary,"Carve your name into the bedrock by mining 1,500 iron ore."
+task_mine_deepslate_iron_ore_legendary,deepslate_iron_ore,Grand Legacy: Deepslate Iron Ore,1500,minecraft.mined:minecraft.deepslate_iron_ore,legendary,"Carve your name into the bedrock by mining 1,500 deepslate iron ore."
+task_mine_raw_iron_block_legendary,raw_iron_block,Grand Legacy: Raw Iron Block,1500,minecraft.mined:minecraft.raw_iron_block,legendary,"Carve your name into the bedrock by mining 1,500 raw iron block."
+task_mine_amethyst_cluster_legendary,amethyst_cluster,Grand Legacy: Amethyst Cluster,1500,minecraft.mined:minecraft.amethyst_cluster,legendary,"Carve your name into the bedrock by mining 1,500 amethyst cluster."
+task_mine_lapis_ore_legendary,lapis_ore,Grand Legacy: Lapis Ore,1500,minecraft.mined:minecraft.lapis_ore,legendary,"Carve your name into the bedrock by mining 1,500 lapis ore."
+task_mine_nether_gold_ore_legendary,nether_gold_ore,Grand Legacy: Nether Gold Ore,1500,minecraft.mined:minecraft.nether_gold_ore,legendary,"Carve your name into the bedrock by mining 1,500 nether gold ore."
+task_mine_redstone_ore_legendary,redstone_ore,Grand Legacy: Redstone Ore,1500,minecraft.mined:minecraft.redstone_ore,legendary,"Carve your name into the bedrock by mining 1,500 redstone ore."
+task_mine_deepslate_lapis_ore_legendary,deepslate_lapis_ore,Grand Legacy: Deepslate Lapis Ore,768,minecraft.mined:minecraft.deepslate_lapis_ore,legendary,Carve your name into the bedrock by mining 768 deepslate lapis ore.
+task_mine_deepslate_redstone_ore_legendary,deepslate_redstone_ore,Grand Legacy: Deepslate Redstone Ore,768,minecraft.mined:minecraft.deepslate_redstone_ore,legendary,Carve your name into the bedrock by mining 768 deepslate redstone ore.
+task_mine_gold_ore_legendary,gold_ore,Grand Legacy: Gold Ore,768,minecraft.mined:minecraft.gold_ore,legendary,Carve your name into the bedrock by mining 768 gold ore.
+task_mine_deepslate_gold_ore_legendary,deepslate_gold_ore,Grand Legacy: Deepslate Gold Ore,768,minecraft.mined:minecraft.deepslate_gold_ore,legendary,Carve your name into the bedrock by mining 768 deepslate gold ore.
+task_mine_cherry_log_legendary,cherry_log,Grand Legacy: Cherry Log,4000,minecraft.mined:minecraft.cherry_log,legendary,"Amass a monumental botanical hoard of 4,000 cherry log."
+task_mine_mangrove_log_legendary,mangrove_log,Grand Legacy: Mangrove Log,4000,minecraft.mined:minecraft.mangrove_log,legendary,"Amass a monumental botanical hoard of 4,000 mangrove log."
+task_mine_pale_oak_log_legendary,pale_oak_log,Grand Legacy: Pale Oak Log,1500,minecraft.mined:minecraft.pale_oak_log,legendary,"Amass a monumental botanical hoard of 1,500 pale oak log."
+task_mine_crimson_stem_legendary,crimson_stem,Grand Legacy: Crimson Stem,1500,minecraft.mined:minecraft.crimson_stem,legendary,"Amass a monumental botanical hoard of 1,500 crimson stem."
+task_mine_warped_stem_legendary,warped_stem,Grand Legacy: Warped Stem,1500,minecraft.mined:minecraft.warped_stem,legendary,"Amass a monumental botanical hoard of 1,500 warped stem."
+task_mine_cocoa_legendary,cocoa_beans,Grand Legacy: Cocoa,4000,minecraft.mined:minecraft.cocoa,legendary,"Achieve agricultural perfection by harvesting 4,000 cocoa."
+task_mine_melon_legendary,melon,Grand Legacy: Melon,4000,minecraft.mined:minecraft.melon,legendary,"Achieve agricultural perfection by harvesting 4,000 melon."
+task_mine_pumpkin_legendary,pumpkin,Grand Legacy: Pumpkin,4000,minecraft.mined:minecraft.pumpkin,legendary,"Achieve agricultural perfection by harvesting 4,000 pumpkin."
+task_mine_sweet_berry_bush_legendary,sweet_berries,Grand Legacy: Sweet Berries,4000,minecraft.mined:minecraft.sweet_berry_bush,legendary,"Achieve agricultural perfection by harvesting 4,000 sweet berries."
+task_mine_chorus_plant_legendary,chorus_fruit,Grand Legacy: Chorus Fruit,4000,minecraft.mined:minecraft.chorus_plant,legendary,"Achieve agricultural perfection by harvesting 4,000 chorus fruit."
+task_mine_nether_wart_legendary,nether_wart,Grand Legacy: Nether Wart,1500,minecraft.mined:minecraft.nether_wart,legendary,"Achieve agricultural perfection by harvesting 1,500 nether wart."
+task_kill_axolotl_legendary,axolotl_bucket,Scourge of Axolotls,600,minecraft.killed:minecraft.axolotl,legendary,Become a living legend of the hunt by defeating 600 axolotls.
+task_kill_bee_legendary,honey_bottle,Scourge of Bees,600,minecraft.killed:minecraft.bee,legendary,Become a living legend of the hunt by defeating 600 bees.
+task_kill_camel_legendary,camel_spawn_egg,Scourge of Camels,600,minecraft.killed:minecraft.camel,legendary,Become a living legend of the hunt by defeating 600 camels.
+task_kill_endermite_legendary,endermite_spawn_egg,Scourge of Endermites,600,minecraft.killed:minecraft.endermite,legendary,Become a living legend of the hunt by defeating 600 endermites.
+task_kill_fox_legendary,fox_spawn_egg,Scourge of Foxs,600,minecraft.killed:minecraft.fox,legendary,Become a living legend of the hunt by defeating 600 foxs.
+task_kill_husk_legendary,husk_spawn_egg,Scourge of Husks,600,minecraft.killed:minecraft.husk,legendary,Become a living legend of the hunt by defeating 600 husks.
+task_kill_llama_legendary,llama_spawn_egg,Scourge of Llamas,600,minecraft.killed:minecraft.llama,legendary,Become a living legend of the hunt by defeating 600 llamas.
+task_kill_magma_cube_legendary,magma_cream,Scourge of Magma Cubes,600,minecraft.killed:minecraft.magma_cube,legendary,Become a living legend of the hunt by defeating 600 magma cubes.
+task_kill_ocelot_legendary,ocelot_spawn_egg,Scourge of Ocelots,600,minecraft.killed:minecraft.ocelot,legendary,Become a living legend of the hunt by defeating 600 ocelots.
+task_kill_slime_legendary,slime_ball,Scourge of Slimes,600,minecraft.killed:minecraft.slime,legendary,Become a living legend of the hunt by defeating 600 slimes.
+task_kill_stray_legendary,arrow,Scourge of Strays,600,minecraft.killed:minecraft.stray,legendary,Become a living legend of the hunt by defeating 600 strays.
+task_kill_zombie_villager_legendary,zombie_villager_spawn_egg,Scourge of Zombie Villagers,600,minecraft.killed:minecraft.zombie_villager,legendary,Become a living legend of the hunt by defeating 600 zombie villagers.
+task_kill_armadillo_legendary,armadillo_scute,Scourge of Armadillos,600,minecraft.killed:minecraft.armadillo,legendary,Become a living legend of the hunt by defeating 600 armadillos.
+task_kill_bogged_legendary,bogged_spawn_egg,Scourge of Boggeds,600,minecraft.killed:minecraft.bogged,legendary,Become a living legend of the hunt by defeating 600 boggeds.
+task_kill_cave_spider_legendary,spider_eye,Scourge of Cave Spiders,600,minecraft.killed:minecraft.cave_spider,legendary,Become a living legend of the hunt by defeating 600 cave spiders.
+task_kill_goat_legendary,goat_horn,Scourge of Goats,600,minecraft.killed:minecraft.goat,legendary,Become a living legend of the hunt by defeating 600 goats.
+task_kill_panda_legendary,panda_spawn_egg,Scourge of Pandas,600,minecraft.killed:minecraft.panda,legendary,Become a living legend of the hunt by defeating 600 pandas.
+task_kill_piglin_legendary,gold_ingot,Scourge of Piglins,600,minecraft.killed:minecraft.piglin,legendary,Become a living legend of the hunt by defeating 600 piglins.
+task_kill_turtle_legendary,turtle_scute,Scourge of Turtles,600,minecraft.killed:minecraft.turtle,legendary,Become a living legend of the hunt by defeating 600 turtles.
+task_kill_wolf_legendary,wolf_spawn_egg,Scourge of Wolfs,600,minecraft.killed:minecraft.wolf,legendary,Become a living legend of the hunt by defeating 600 wolfs.
+task_kill_zombified_piglin_legendary,zombified_piglin_spawn_egg,Scourge of Zombified Piglins,600,minecraft.killed:minecraft.zombified_piglin,legendary,Become a living legend of the hunt by defeating 600 zombified piglins.
+task_kill_creaking_legendary,resin_clump,Scourge of Creakings,400,minecraft.killed:minecraft.creaking,legendary,Become a living legend of the hunt by defeating 400 creakings.
+task_kill_iron_golem_legendary,iron_ingot,Scourge of Iron Golems,400,minecraft.killed:minecraft.iron_golem,legendary,Become a living legend of the hunt by defeating 400 iron golems.
+task_kill_pillager_legendary,crossbow,Scourge of Pillagers,400,minecraft.killed:minecraft.pillager,legendary,Become a living legend of the hunt by defeating 400 pillagers.
+task_kill_polar_bear_legendary,polar_bear_spawn_egg,Scourge of Polar Bears,400,minecraft.killed:minecraft.polar_bear,legendary,Become a living legend of the hunt by defeating 400 polar bears.
+task_kill_sniffer_legendary,sniffer_egg,Scourge of Sniffers,400,minecraft.killed:minecraft.sniffer,legendary,Become a living legend of the hunt by defeating 400 sniffers.
+task_kill_vex_legendary,iron_sword,Scourge of Vexs,400,minecraft.killed:minecraft.vex,legendary,Become a living legend of the hunt by defeating 400 vexs.
+task_kill_hoglin_legendary,hoglin_spawn_egg,Scourge of Hoglins,200,minecraft.killed:minecraft.hoglin,legendary,Become a living legend of the hunt by defeating 200 hoglins.
+task_kill_vindicator_legendary,vindicator_spawn_egg,Scourge of Vindicators,200,minecraft.killed:minecraft.vindicator,legendary,Become a living legend of the hunt by defeating 200 vindicators.
+task_kill_zoglin_legendary,zoglin_spawn_egg,Scourge of Zoglins,200,minecraft.killed:minecraft.zoglin,legendary,Become a living legend of the hunt by defeating 200 zoglins.
+task_mine_soul_sand_legendary,soul_sand,Grand Legacy: Soul Sand,4000,minecraft.mined:minecraft.soul_sand,legendary,"Move mountains of earth by excavating 4,000 soul sand."
+task_mine_soul_soil_legendary,soul_soil,Grand Legacy: Soul Soil,4000,minecraft.mined:minecraft.soul_soil,legendary,"Move mountains of earth by excavating 4,000 soul soil."
+task_mine_suspicious_gravel_legendary,angler_pottery_sherd,Grand Legacy: Suspicious Gravel,1500,minecraft.mined:minecraft.suspicious_gravel,legendary,"Move mountains of earth by excavating 1,500 suspicious gravel."
+task_mine_suspicious_sand_legendary,brush,Grand Legacy: Suspicious Sand,1500,minecraft.mined:minecraft.suspicious_sand,legendary,"Move mountains of earth by excavating 1,500 suspicious sand."
+task_mine_mangrove_wood_legendary,mangrove_wood,Grand Legacy: Mangrove Wood,4000,minecraft.mined:minecraft.mangrove_wood,legendary,"Amass a monumental botanical hoard of 4,000 mangrove wood."

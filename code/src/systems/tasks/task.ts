@@ -112,6 +112,7 @@ export class Task {
     Player.task(this.id, 'progress').remove();
     Reward.vaultOrGiveAll(this.rewards);
     Player.playsound('levelup', 2);
+    this.executed
     Lang.emit<L>(t => smartTellraw([
       Global.encapsuler + '\n',
       ` §e§l${t['gui.tasks.complete']}\n\n`,

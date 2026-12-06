@@ -89,12 +89,10 @@ export class Main {
     p.emit(new Button(
       'player_head',
       0,
-      $`§9${langField('gui.main.discord.title')} §8• ${langField('gui.crates.open')}`,
+      $`§9${langField('gui.main.discord.title')} §8• §e§l${langField('gui.crates.open')}`,
       undefined,
       () => Lang.emit<L>(t => tellraw('@p', {
-        text: '[Prodige Skills] §8• §r' + t['gui.main.discord.linkMessage'],
-        color: 'blue',
-        underlined: true,
+        text: '§9[Prodige Skills] §8• §9§n' + t['gui.main.discord.linkMessage'],
         click_event: { action: 'open_url', url: 'https://discord.gg/b2hkD4Fn43' },
       })), 1, ['profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJjYTI3Y2FiODc3MjI4OTZkYzY2OGM3YjliNzZlNmZjM2UyZGNlNzcwNTgzYWRmYmUxNjJhZGM5NGU5ZDgyZCJ9fX0="}]}']
     ));
@@ -104,12 +102,10 @@ export class Main {
     p.emit(new Button(
       'player_head',
       1,
-      $`§a${langField('gui.main.modrinth.title')} §8• ${langField('gui.crates.open')}`,
+      $`§a${langField('gui.main.modrinth.title')} §8• §e§l${langField('gui.crates.open')}`,
       undefined,
-      () => Lang.emit<L>(t => tellraw('@s', {
-        text: '[Prodige Skills] §8• §r' + t['gui.main.modrinth.linkMessage'],
-        color: 'green',
-        underlined: true,
+      () => Lang.emit<L>(t => tellraw('@p', {
+        text: '§a[Prodige Skills] §8• §a§n' + t['gui.main.modrinth.linkMessage'],
         click_event: { action: 'open_url', url: 'https://modrinth.com/user/ProdigeGasy' },
       })), 1, ['profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTE4YjdkYmRjZjRlZjliMzY1NzcwYzlmZDEwY2JiYTFiMGU4MWU1NjdmN2Q4ZTg3ODFiN2YyMTUwNzk4MTE4MyJ9fX0="}]}']
     ));
