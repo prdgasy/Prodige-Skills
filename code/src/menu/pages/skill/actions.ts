@@ -1,13 +1,12 @@
 import { Float } from "@prodigelib/floatVar";
 import { Gui, Page } from "@prodigelib/gui";
 import { Skill } from "@src/systems/skills";
-import { _, Data, DataPointClass, functionCmd, MCFunction, Objective, raw, Variable } from "sandstone";
+import { Global } from "@src/core/global";
+import { _, DataPointClass, functionCmd, MCFunction, Objective, raw, Variable } from "sandstone";
 import { Navigation } from "./navigation";
 import { Menu } from "@src/menu";
 import { Mask } from "../../mask";
 import { langField, syncLang } from "@src/lang/runtime";
-
-const actionsArgsStorage = `${Gui.ns}:actions_args`;
 
 const renderActionItem = MCFunction('menu/actions/render_item', () => {
   raw(`$item replace entity @s container.$(slot) with $(item)[custom_name={text:"§6$(name) §8| §3$(xp) Xp §8• §e$(pts) Pts",italic:false,color:"white"},lore=[{text:"§f§l$(status):",italic:false,color:"white"},{text:" §8• §7$(action): §b$(name)",italic:false,color:"white"},{text:" §8• §7$(executed): §a$(totalExecuted) §7$(times)",italic:false,color:"white"},{text:" §8• §7$(totalXp): §3$(xpGained) Xp",italic:false,color:"white"},{text:" §8• §7$(totalPoints): §e$(ptsGained) $(pointsUnit)",italic:false,color:"white"},{text:" §8• §7$(skillImpact): §d$(contribution)% §7$(allXp)",italic:false,color:"white"}],custom_data={${Gui.ns}:1b}] 1`);
@@ -23,7 +22,7 @@ export class Actions {
   public static init(g: Gui, p: Page, skill: Skill) {
     Mask.mainLayered(p);
 
-    const args = Data('storage', actionsArgsStorage, 'args');
+    const args = Global.root.select('actions_args.args');
 
     p.add(() => {
         syncLang();

@@ -4,7 +4,8 @@ import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
 import { Shop } from "@src/menu/shop";
 import { Reward } from "@src/systems/rewards/reward";
 import { Skill } from "@src/systems/skills";
-import { _, Data, DataVariable, functionCmd, MCFunction, raw, tellraw, Variable, Macro as S, comment } from "sandstone";
+import { Global } from "@src/core/global";
+import { _, DataPointClass, DataVariable, functionCmd, MCFunction, raw, tellraw, Variable, Macro as S, comment } from "sandstone";
 import { Progress } from "@src/menu/skill/progress";
 import { Preferences } from "@src/menu/preferences";
 import { Tasks } from "./tasks";
@@ -26,20 +27,19 @@ export class Main {
   public static init(g: Gui, p: Page) {
     Mask.mainLayered(p);
 
-    const argsStorage = `${Gui.ns}:main_skill_args`;
-    const rewardStorage = `${Gui.ns}:reward_display`;
+    const args = Global.root.select('main_skill_args.args');
     const component = (text: string) =>
       `{text:${JSON.stringify(text)},italic:false,color:"white"}`;
 
     const setSkillData = MCFunction('menu/main/systems/skills/set_data', () => {
       // Défaut obligatoire : en macro, un argument référencé mais absent fait échouer
       // toute la fonction appelante (render), même dans une branche non exécutée.
-      raw(`data modify storage ${argsStorage} args.roman set value ""`);
-      raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman run data modify storage ${argsStorage} args.roman set from storage ${rewardStorage} $(skill).$(level).roman`);
-      raw(`data modify storage ${argsStorage} args.nextRoman set value ""`);
-      raw(`data modify storage ${argsStorage} args.rewardLore set value ""`);
-      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.nextRoman set from storage ${rewardStorage} $(skill).$(nextLevel).roman`);
-      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(lang).$(skill).$(nextLevel).rewardLore`);
+      raw(`data modify storage ${Global.storageId} main_skill_args.args.roman set value ""`);
+      raw(`$execute if data storage ${Global.storageId} reward_display.$(skill).$(level).roman run data modify storage ${Global.storageId} main_skill_args.args.roman set from storage ${Global.storageId} reward_display.$(skill).$(level).roman`);
+      raw(`data modify storage ${Global.storageId} main_skill_args.args.nextRoman set value ""`);
+      raw(`data modify storage ${Global.storageId} main_skill_args.args.rewardLore set value ""`);
+      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${Global.storageId} main_skill_args.args.nextRoman set from storage ${Global.storageId} reward_display.$(skill).$(nextLevel).roman`);
+      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${Global.storageId} main_skill_args.args.rewardLore set from storage ${Global.storageId} reward_display.$(lang).$(skill).$(nextLevel).rewardLore`);
     }, { onConflict: 'ignore' });
 
     // Une macro-fonction par branche : les substitutions étant globales au fichier,
@@ -83,8 +83,8 @@ export class Main {
     }, { onConflict: 'ignore' });
 
     const renderSkill = MCFunction('menu/main/systems/skills/render', () => {
-      raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run function prodige_skills:menu/main/systems/skills/render/max with storage ${argsStorage} args`);
-      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run function prodige_skills:menu/main/systems/skills/render/progress with storage ${argsStorage} args`);
+      raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run function prodige_skills:menu/main/systems/skills/render/max with storage ${Global.storageId} main_skill_args.args`);
+      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run function prodige_skills:menu/main/systems/skills/render/progress with storage ${Global.storageId} main_skill_args.args`);
     }, { onConflict: 'ignore' });
     void renderMax;
     void renderProgress;
@@ -98,7 +98,7 @@ export class Main {
       this.discordFill(p);
       this.modrinthFill(p);
       this.languageFill(p);
-      this.skillBtsFill(g, p, argsStorage, setSkillData, renderSkill);
+      this.skillBtsFill(g, p, args, setSkillData, renderSkill);
     });
 
     return p;
@@ -297,12 +297,11 @@ export class Main {
   private static skillBtsFill(
     g: Gui,
     p: Page,
-    argsStorage: string,
+    args: DataPointClass<'storage'>,
     setSkillData: ReturnType<typeof MCFunction>,
     renderSkill: ReturnType<typeof MCFunction>,
   ) {
     let slot = 11;
-    const args = Data('storage', argsStorage, 'args');
 
     for (const skill of Object.values(Skill.skills)) {
       const s = slot++;

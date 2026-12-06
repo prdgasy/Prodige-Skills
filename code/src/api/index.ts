@@ -1,11 +1,11 @@
-import { defaultNamespace, Data, execute, MCFunction, Variable, _ } from "sandstone";
+import { Global } from "@src/core/global";
+import { Data, execute, MCFunction, Variable, _ } from "sandstone";
 import { Player } from "@src/core/player";
 import type { Skill } from "@src/systems/skills";
 import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
 
-const API_STORAGE = `${defaultNamespace.toString()}:api`;
-const amountData = Data("storage", API_STORAGE, "amount");
+const amountData = Data("storage", Global.storageId, "api.amount");
 
 export function registerApi(skills: Skill[]): void {
   MCFunction("api/v1/points/add", () => {
@@ -33,7 +33,7 @@ export function registerApi(skills: Skill[]): void {
 
   for (const skill of skills) {
     MCFunction(`api/v1/skills/${skill.id}/grant_xp`, () => {
-      const amount = Data("storage", API_STORAGE, "amount");
+      const amount = amountData;
       const scaled = Variable();
       execute.store.result(scaled).run.data.get(amount, 100);
       _.if(_.and(scaled[">"](0), scaled["%"](10)["=="](0)), () => {

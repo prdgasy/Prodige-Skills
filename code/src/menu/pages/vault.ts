@@ -3,7 +3,8 @@ import { Menu } from "@src/menu";
 import { Main } from "@src/menu/main";
 import { Reward } from "@src/systems/rewards/reward";
 import type { RewardKind } from "@src/systems/rewards/reward";
-import { _, Data, DataPointClass, DataVariable, functionCmd, MCFunction, Objective, raw, Score, Variable } from "sandstone";
+import { Global } from "@src/core/global";
+import { _, DataPointClass, DataVariable, functionCmd, MCFunction, Objective, raw, Score, Variable } from "sandstone";
 import { Mask } from "../mask";
 import { Player } from "@src/core/player";
 import { Item } from "@src/types";
@@ -53,8 +54,7 @@ export class Vault {
     const rewards = [...Reward.toVaultReg.values()];
     const claimAvailable = MCFunction('menu/rewards/claim', () => this.claimAvailable(rewards), { onConflict: 'ignore' });
 
-    const vaultArgsStorage = `${Gui.ns}:vault_args`;
-    const vaultArgs = Data('storage', vaultArgsStorage, 'args');
+    const vaultArgs = Global.root.select('vault_args.args');
     const renderReward = MCFunction('menu/rewards/render_item', () => {
       raw(`$item replace entity @s container.$(slot) with $(icon)[custom_name={text:"§6§l$(rewardName) §8× §e$(pending)",italic:false,color:"white"},lore=[{text:"§6§l┃ $(title)",italic:false,color:"white"},$(descLore),{text:"",italic:false,color:"white"},{text:"§8• §7$(available) §e$(pending)",italic:false,color:"white"},{text:"",italic:false,color:"white"},{text:"§a$(action)",italic:false,color:"white"}],custom_data={${Gui.ns}:1b}] 1`);
     }, { onConflict: 'ignore' });

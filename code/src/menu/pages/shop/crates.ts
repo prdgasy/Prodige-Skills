@@ -3,7 +3,7 @@ import { Crate } from "@src/systems/crates/crate";
 import { Menu } from "@src/menu";
 import { Player } from "@src/core/player";
 import { Item } from "@src/types";
-import { _, Data, execute, functionCmd, MCFunction, Objective, playsound, raw, rel, Selector, tellraw, Variable } from "sandstone";
+import { _, execute, functionCmd, MCFunction, Objective, playsound, raw, rel, Selector, tellraw, Variable } from "sandstone";
 import { Shop } from ".";
 import { Mask } from "../../mask";
 import { Global } from "@src/core/global";
@@ -47,7 +47,6 @@ const crateId = (crate: Crate) => {
 
 const crateColor = (crate: Crate) => crate.name.match(/^(§.)/)?.[1] ?? '';
 
-const crateArgsStorage = `${Gui.ns}:crate_args`;
 const alreadyOpeningMsg = MCFunction('__lib/crate/already_opening', () => {
   Lang.emit<L>(t => Player.send(t['gui.crates.alreadyOpening'], '§c'));
 }, { onConflict: 'ignore' });
@@ -204,7 +203,7 @@ export class Crates {
       raw(`execute if data entity @s Items[{Slot:${slot}b,components:{"minecraft:custom_data":{${g.name}:1b}}}] run ${item}`);
     };
 
-    const reelArgs = Data('storage', `${Gui.ns}:crate_reel_args`, 'args');
+    const reelArgs = Global.root.select('crate_reel_args.args');
     const placeReelReward = MCFunction(`${base}/place_reward`, () => {
       const cmd = `item replace entity @s container.$(slot) with $(icon)[custom_name={text:"$(name)",italic:false,color:"white"},lore=[{text:"§e$(chance)%",italic:false,color:"white"}],$(glint)custom_data={${g.name}:1b}] 1`;
       raw(`$execute unless data entity @s Items[{Slot:$(slot)b}] run ${cmd}`);
@@ -333,7 +332,7 @@ export class Crates {
 
   private static award(entries: [Crate['rewards'] extends Map<infer R, any> ? R : never, any][], winner: typeof Crates.winner) {
     syncLang();
-    const args = Data('storage', crateArgsStorage, 'args');
+    const args = Global.root.select('crate_args.args');
     entries.forEach(([reward], k) => {
       _.if(winner['=='](k), () => {
         args.select('reward').set(reward.displayName ?? reward.asRewardName);

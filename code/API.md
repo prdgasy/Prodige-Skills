@@ -5,7 +5,7 @@ Other datapacks can award points or skill XP by calling the public functions bel
 Before each call, set `amount` in the shared API storage:
 
 ```mcfunction
-data modify storage prodige_skills:api amount set value 250
+data modify storage prodige_skills:global api.amount set value 250
 execute as <player> at @s run function prodige_skills:api/v1/points/add
 ```
 
@@ -18,7 +18,7 @@ Available functions:
 Skill IDs are lowercase: `mining`, `foraging`, `farming`, `hunting`, and `excavating`. For example:
 
 ```mcfunction
-data modify storage prodige_skills:api amount set value 25.5d
+data modify storage prodige_skills:global api.amount set value 25.5d
 execute as <player> at @s run function prodige_skills:api/v1/skills/mining/grant_xp
 ```
 

@@ -1,6 +1,6 @@
 import { Player } from "@src/core/player";
 import { Item } from "@src/types";
-import { _, Data, defaultNamespace, functionCmd, MCFunction, raw, team } from "sandstone";
+import { _, functionCmd, MCFunction, raw, team } from "sandstone";
 import { EntityLabel } from "sandstone/variables";
 import type { Skill } from "./index";
 import { Reward } from "@src/systems/rewards/reward";
@@ -9,7 +9,7 @@ import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
 import { langDynamic, syncLang } from "@src/lang/runtime";
 
-const titleMsgArgs = Data('storage', `${defaultNamespace.toString()}:title_msg`, 'args');
+const titleMsgArgs = Global.root.select('title_msg.args');
 
 const titleAlreadyOwnedMsg = MCFunction('title/msg/already_owned', () => {
   Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§d[Prodige Skill] §8• §d${t['system.title.alreadyOwned']('$(title)', '$(points)' as unknown as number)}`)}`));

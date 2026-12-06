@@ -4,12 +4,12 @@ import { Player } from "@src/core/player";
 import type { Skill } from "@src/systems/skills";
 import type { Ability } from "@src/systems/skills/ability";
 import type { Item } from "@src/types";
-import { Data, DataPointClass, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, raw, Score } from "sandstone";
+import { Data, DataPointClass, functionCmd, Macro as $, _, execute, MCFunction, Objective, raw, Score } from "sandstone";
 import { Lang } from "@prodigelib/LangLib";
 import { LANGUAGES, Schema as L } from "@src/lang/schema";
 import { langDynamic, syncLang, TRANSLATIONS } from "@src/lang/runtime";
 
-const rewardMsgArgs = Data('storage', `${defaultNamespace.toString()}:reward_msg`, 'args');
+const rewardMsgArgs = Global.root.select('reward_msg.args');
 
 const inventorySpaceMessage = MCFunction('reward/inventory_space', () => {
   Lang.emit<L>(t => Player.throw(t['system.reward.inventorySpace']));
@@ -185,13 +185,13 @@ export class Reward {
 
   public static init(skills: Skill[]) {
     // registerDisplayData
-    const storageId = `${defaultNamespace.toString()}:reward_display`;
+    const storageId = Global.storageId;
 
     for (const skill of skills) {
       const langLoadFns = LANGUAGES.map(lang =>
         MCFunction(`menu/reward_display/load/${skill.id}/${lang}`, () => {
           const t = TRANSLATIONS[lang];
-          const langSkillData = Data('storage', storageId, `${lang}.${skill.id}`);
+          const langSkillData = Data('storage', storageId, `reward_display.${lang}.${skill.id}`);
           langSkillData.set({});
 
           for (const [level, rewards] of skill.rewards) {
@@ -204,7 +204,7 @@ export class Reward {
       );
 
       MCFunction(`menu/reward_display/load/${skill.id}`, () => {
-        const skillData = Data('storage', storageId, skill.id);
+        const skillData = Data('storage', storageId, `reward_display.${skill.id}`);
         skillData.set({});
 
         for (const [level] of skill.rewards) {

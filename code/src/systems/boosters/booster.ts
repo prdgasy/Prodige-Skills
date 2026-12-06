@@ -1,12 +1,13 @@
 import { Player } from "@src/core/player";
-import { _, clear, Data, defaultNamespace, execute, functionCmd, give, ItemPredicate, MCFunction, Objective, raw, Score, Variable } from "sandstone";
+import { Global } from "@src/core/global";
+import { _, clear, execute, functionCmd, give, ItemPredicate, MCFunction, Objective, raw, Score, Variable } from "sandstone";
 import { Item } from "@src/types";
 import { Reward } from "@src/systems/rewards/reward";
 import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
 import { langDynamic, langField, syncLang } from "@src/lang/runtime";
 
-const boosterMsgArgs = Data('storage', `${defaultNamespace.toString()}:booster_msg`, 'args');
+const boosterMsgArgs = Global.root.select('booster_msg.args');
 
 const boosterExpiredMsg = MCFunction('misc/booster/msg/expired', () => {
   Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§c[Prodige Skill] §8• §c${t['system.booster.expired']('$(typeName)')}`)}`));

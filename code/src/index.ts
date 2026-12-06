@@ -1,6 +1,6 @@
+import { Global } from '@src/core/global';
 import { Uninstaller } from '@prodigelib/uninstaller';
 import { Loader } from '@src/data/loader';
-import { Global } from '@src/core/global';
 import { Menu } from '@src/menu';
 import { Player } from '@src/core/player';
 import { Skill } from '@src/systems/skills';

@@ -1,5 +1,6 @@
 import { Gui, Page } from "@prodigelib/gui";
-import { _, Data, functionCmd, MCFunction, Objective, raw, Variable } from "sandstone";
+import { Global } from "@src/core/global";
+import { _, functionCmd, MCFunction, Objective, raw, Variable } from "sandstone";
 import { Skill } from "@src/systems/skills";
 import { Bar } from "@lib/bar";
 import { Navigation } from "./navigation";
@@ -8,9 +9,6 @@ import { Mask } from "../../mask";
 import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
 import { langDynamic, langField, syncLang } from "@src/lang/runtime";
-
-const argsStorage = `${Gui.ns}:progress_args`;
-const rewardStorage = `${Gui.ns}:reward_display`;
 
 const component = (text: string) =>
   `{text:${JSON.stringify(text)},italic:false,color:"white"}`;
@@ -67,12 +65,12 @@ export class Progress {
     levelScore['+='](1);
 
     raw(`$scoreboard players set #pg_level ${levelObjective} $(level)`);
-    raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman run data modify storage ${argsStorage} args.roman set from storage ${rewardStorage} $(skill).$(level).roman`);
-    raw(`$execute if data storage ${rewardStorage} $(lang).$(skill).$(level).rewardLore run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(lang).$(skill).$(level).rewardLore`);
-    raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman if score ${levelScore} < #pg_level ${levelObjective} run function ${Gui.ns}:menu/progress/render/locked with storage ${argsStorage} args`);
-    raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman if score ${levelScore} > #pg_level ${levelObjective} run function ${Gui.ns}:menu/progress/render/reached with storage ${argsStorage} args`);
-    raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman if score ${levelScore} = #pg_level ${levelObjective} unless score #pg_level ${levelObjective} matches 100 run function ${Gui.ns}:menu/progress/render/current with storage ${argsStorage} args`);
-    raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman if score ${levelScore} = #pg_level ${levelObjective} if score #pg_level ${levelObjective} matches 100 run function ${Gui.ns}:menu/progress/render/max with storage ${argsStorage} args`);
+    raw(`$execute if data storage ${Global.storageId} reward_display.$(skill).$(level).roman run data modify storage ${Global.storageId} progress_args.args.roman set from storage ${Global.storageId} reward_display.$(skill).$(level).roman`);
+    raw(`$execute if data storage ${Global.storageId} reward_display.$(lang).$(skill).$(level).rewardLore run data modify storage ${Global.storageId} progress_args.args.rewardLore set from storage ${Global.storageId} reward_display.$(lang).$(skill).$(level).rewardLore`);
+    raw(`$execute if data storage ${Global.storageId} reward_display.$(skill).$(level).roman if score ${levelScore} < #pg_level ${levelObjective} run function ${Gui.ns}:menu/progress/render/locked with storage ${Global.storageId} progress_args.args`);
+    raw(`$execute if data storage ${Global.storageId} reward_display.$(skill).$(level).roman if score ${levelScore} > #pg_level ${levelObjective} run function ${Gui.ns}:menu/progress/render/reached with storage ${Global.storageId} progress_args.args`);
+    raw(`$execute if data storage ${Global.storageId} reward_display.$(skill).$(level).roman if score ${levelScore} = #pg_level ${levelObjective} unless score #pg_level ${levelObjective} matches 100 run function ${Gui.ns}:menu/progress/render/current with storage ${Global.storageId} progress_args.args`);
+    raw(`$execute if data storage ${Global.storageId} reward_display.$(skill).$(level).roman if score ${levelScore} = #pg_level ${levelObjective} if score #pg_level ${levelObjective} matches 100 run function ${Gui.ns}:menu/progress/render/max with storage ${Global.storageId} progress_args.args`);
   }, { onConflict: 'ignore' });
 
   public static getName(skill: Skill) {
@@ -82,7 +80,7 @@ export class Progress {
   public static init(g: Gui, p: Page, skill: Skill) {
     Mask.mainLayered(p);
 
-    const args = Data('storage', argsStorage, 'args');
+    const args = Global.root.select('progress_args.args');
     const skillName = langDynamic(`skill.name.${skill.id}`, t => t['gui.skills.name'](skill.id));
 
     p.add(() => {

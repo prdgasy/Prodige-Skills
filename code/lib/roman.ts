@@ -2,7 +2,7 @@ import { Data, DataPointClass, MCFunction, Score, Macro as $, defaultNamespace }
 
 export class Roman {
 	private static ns = defaultNamespace.toString();
-	private static storage = Data('storage', `${this.ns}:prodigelib`, 'RomanNumbers');
+	private static storage = Data('storage', `${this.ns}:global`, 'prodigelib.RomanNumbers');
 	private static nextId = 0;
 	private static numbers = this.storage.select('numbers');
 

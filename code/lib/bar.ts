@@ -11,7 +11,7 @@ type BarOptions = {
 export class Bar {
   private static ns = defaultNamespace.toString();
   private static nextId = 0;
-  private static storage = Data('storage', `${this.ns}:prodigelib`, 'bar');
+  private static storage = Data('storage', `${this.ns}:global`, 'prodigelib.bar');
   private static barsByLength = Bar.storage.select('barsByLength');
 
   private static cache = new Set<number>();

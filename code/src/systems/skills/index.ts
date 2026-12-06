@@ -7,7 +7,7 @@ import { Achievement } from "@src/systems/skills/achievement";
 import { Action } from '@src/systems/skills/action';
 import { Title } from "@src/systems/skills/title";
 import { Item } from "@src/types";
-import { _, Data, DataPointClass, defaultNamespace, functionCmd, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
+import { _, DataPointClass, defaultNamespace, functionCmd, MCFunction, MCFunctionClass, Objective, playsound, raw, Score, tellraw, Variable } from "sandstone";
 import { Ability } from "./ability";
 import { Global } from "@src/core/global";
 import { Roman } from "@lib/roman";
@@ -18,8 +18,6 @@ import { langDynamic, langField, syncLang } from "@src/lang/runtime";
 import type { TitleOptions } from "./title";
 
 const ns = defaultNamespace.toString();
-const levelUpArgsStorage = `${ns}:level_up_args`;
-const skillBossbarStorage = `${ns}:skill_bossbar`;
 const textComponent = (text: string) => JSON.stringify({ text });
 
 // ════════════════════════════════════════════════════════════════════
@@ -43,7 +41,7 @@ const levelUpTitle = (t: L) => MCFunction(`skill/level_up/notification/start/${t
 
 
 const setLevelUpRewardNotice = MCFunction('skill/level_up/set_reward_notice', () => {
-  raw(`$execute if data storage ${ns}:reward_display $(lang).$(skill).$(level).rewardNotice run data modify storage ${levelUpArgsStorage} args.rewardNotice set from storage ${ns}:reward_display $(lang).$(skill).$(level).rewardNotice`);
+  raw(`$execute if data storage ${Global.storageId} reward_display.$(lang).$(skill).$(level).rewardNotice run data modify storage ${Global.storageId} level_up_args.args.rewardNotice set from storage ${Global.storageId} reward_display.$(lang).$(skill).$(level).rewardNotice`);
 }, { onConflict: 'ignore' });
 
 const levelUpNotificationRenderProgress = (t: L) => MCFunction('skill/level_up/notification/progress', () => {
@@ -74,7 +72,7 @@ const BAR_LIFETIME = 100; // ticks (5 s)
 
 const bossbarCounter = Objective.create('bossbar.id')('#counter');
 const bossbarTick = Objective.create('bossbar.tick')('#tick');
-const bossbarQueue = Data('storage', skillBossbarStorage, 'queue');
+const bossbarQueue = Global.root.select('skill_bossbar.queue');
 
 /** Supprime une barre. Macro attendue : { skill, barId } */
 const removeBar = MCFunction('skill/bossbar/remove', () => {
@@ -83,9 +81,9 @@ const removeBar = MCFunction('skill/bossbar/remove', () => {
 
 /** Supprime les barres expirées en tête de file (FIFO : durée de vie constante). */
 const purgeBars = MCFunction('skill/bossbar/purge', () => {
-  const head = Data('storage', skillBossbarStorage, 'queue[0]');
+  const head = Global.root.select('skill_bossbar.queue[0]');
   _.if(head, () => {
-    const expire = Variable(Data('storage', skillBossbarStorage, 'queue[0].expire'));
+    const expire = Variable(Global.root.select('skill_bossbar.queue[0].expire'));
     _.if(bossbarTick['>='](expire), () => {
       functionCmd(removeBar, 'with', head);
       head.remove();
@@ -103,7 +101,7 @@ MCFunction('skill/bossbar/tick', () => {
 const boostTagFns = Object.fromEntries(BOOSTER_TYPE.map(type => [
   type,
   MCFunction(`skill/bossbar/boost_tag/${type.toLowerCase()}`, () => {
-    raw(`$data modify storage ${skillBossbarStorage} args.boost${type} set value " §7(x$(mult))"`);
+    raw(`$data modify storage ${Global.storageId} skill_bossbar.args.boost${type} set value " §7(x$(mult))"`);
   }, { onConflict: 'ignore' }),
 ])) as Record<BoosterType, MCFunctionClass>;
 
@@ -243,7 +241,7 @@ export class Skill {
     const fn = MCFunction(`skill/${this.id}/level_up/notification`, () => {
       _.if(Skill.levelUpNotifState, () => {
         syncLang();
-        const args = Data('storage', levelUpArgsStorage, 'args');
+        const args = Global.root.select('level_up_args.args');
         args.set({});
         args.select('lang').set(langField('core.current'));
         args.select('skill').set(this.id);
@@ -288,7 +286,7 @@ export class Skill {
 
   /** Valeurs propres à l'évènement : XP/points boostés + tags de booster actifs. */
   private setEventArgs(xpGain: Float, ptsGain: Score) {
-    const args = Data('storage', skillBossbarStorage, 'args');
+    const args = Global.root.select('skill_bossbar.args');
     args.select('added').set(xpGain.show());
     args.select('points').set(ptsGain);
 
@@ -337,8 +335,8 @@ export class Skill {
       const lastShown = Objective.create('bossbar.last')(`#${this.id}`);
       _.if(lastShown['!='](bossbarTick), () => {
         lastShown.set(bossbarTick);
-        const args = Data('storage', skillBossbarStorage, 'args');
-        const entry = Data('storage', skillBossbarStorage, 'entry');
+        const args = Global.root.select('skill_bossbar.args');
+        const entry = Global.root.select('skill_bossbar.entry');
 
         bossbarCounter['++'];
         const barId = Variable(bossbarCounter);
