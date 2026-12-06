@@ -52,7 +52,6 @@ export class Global {
 
     for (const objective of sandstonePack.objectives) {
       if (objective.name.startsWith('__sandstone')) continue;
-      say('agg');
       scoreboard.objectives.remove(objective);
     }
   };

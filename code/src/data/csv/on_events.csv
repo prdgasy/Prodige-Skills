@@ -223,11 +223,7 @@ excavating_excavate_grass_grass_block,Excavating,Grass,grass_block,minecraft.min
 excavating_excavate_sand_sand,Excavating,Sand,sand,minecraft.mined:minecraft.sand,0.3,1
 excavating_excavate_snow_layer_snow,Excavating,Snow Layer,packed_ice,minecraft.mined:minecraft.snow,0.3,1
 excavating_muddy_mangrove_roots_muddy_mangrove_roots,Excavating,Muddy Mangrove Roots,muddy_mangrove_roots,minecraft.mined:minecraft.muddy_mangrove_roots,0.4,1
-excavating_chiseled_red_sandstone_chiseled_red_sandstone,Excavating,Chiseled Red Sandstone,chiseled_red_sandstone,minecraft.mined:minecraft.chiseled_red_sandstone,0.5,1
 excavating_chiseled_sandstone_chiseled_sandstone,Excavating,Chiseled Sandstone,chiseled_sandstone,minecraft.mined:minecraft.chiseled_sandstone,0.5,1
-excavating_cut_red_sandstone_cut_red_sandstone,Excavating,Red Sandstone,cut_red_sandstone,minecraft.mined:minecraft.cut_red_sandstone,0.5,1
-excavating_cut_sandstone_cut_sandstone,Excavating,Sandstone,cut_sandstone,minecraft.mined:minecraft.cut_sandstone,0.5,1
-excavating_smooth_red_sandstone_smooth_red_sandstone,Excavating,Smooth Red Sandstone,smooth_red_sandstone,minecraft.mined:minecraft.smooth_red_sandstone,0.5,1
 excavating_smooth_sandstone_smooth_sandstone,Excavating,Smooth Sandstone,smooth_sandstone,minecraft.mined:minecraft.smooth_sandstone,0.5,1
 excavating_excavate_coarse_dirt_coarse_dirt,Excavating,Coarse Dirt,coarse_dirt,minecraft.mined:minecraft.coarse_dirt,0.6,1
 excavating_excavate_gravel_gravel,Excavating,Gravel,gravel,minecraft.mined:minecraft.gravel,0.6,1

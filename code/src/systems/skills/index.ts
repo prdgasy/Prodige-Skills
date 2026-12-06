@@ -26,7 +26,7 @@ const textComponent = (text: string) => JSON.stringify({ text });
 //  Notifications de level up
 // ════════════════════════════════════════════════════════════════════
 
-const levelUpNotificationRenderStart = (t: L) => MCFunction(`skill/level_up/notification/start/${t["core.current"]}`, () => {
+const levelUpTitle = (t: L) => MCFunction(`skill/level_up/notification/start/${t["core.current"]}`, () => {
   raw(`title @s title {"text":${JSON.stringify(`§e${t['gui.progress.levelUp']}`)},"bold":true}`);
   raw(`$title @s subtitle {"text":"§d$(skillName) §7$(previousRoman)➜§d§l$(roman)"}`);
   _.if(Player.sound, () => playsound('entity.player.levelup', 'master', '@p', '~ ~ ~', 1, 0));
@@ -41,9 +41,6 @@ const levelUpNotificationRenderStart = (t: L) => MCFunction(`skill/level_up/noti
   raw(`$tellraw @p [${rewardsMessage}]`);
 }, { onConflict: 'ignore' });
 
-const titleUnlockedMsg = (t: L) => MCFunction(`skill/level_up/title_unlocked/${t["core.current"]}`, () => {
-  raw(`$tellraw @p ${JSON.stringify(`§a[Prodige Skill] §8• §a${t['system.title.unlocked']} $(unlockedTitle)\n`)}`);
-}, { onConflict: 'ignore' });
 
 const setLevelUpRewardNotice = MCFunction('skill/level_up/set_reward_notice', () => {
   raw(`$execute if data storage ${ns}:reward_display $(lang).$(skill).$(level).rewardNotice run data modify storage ${levelUpArgsStorage} args.rewardNotice set from storage ${ns}:reward_display $(lang).$(skill).$(level).rewardNotice`);
@@ -53,7 +50,7 @@ const levelUpNotificationRenderProgress = (t: L) => MCFunction('skill/level_up/n
 
   const maxProgressMessage = [
     textComponent(
-      ` §f§l${t['gui.common.progress']}:\n  §8• §a${t['gui.progress.maximumLevel']}\n  §8• §7${t['gui.progress.masteredSkill']}\n`
+      ` §f§l${t['gui.common.progress']}:\n  §8• §a§l${t['gui.progress.maximumLevel']}\n`
     )
   ].join(',');
   raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run tellraw @p [${maxProgressMessage}]`);
@@ -271,10 +268,12 @@ export class Skill {
         if (this.ability) {
           for (let tier = 1; tier <= 10; tier++) {
             _.if(this.level['=='](tier * 10), () => {
-              args.select('abilityNotice').set(JSON.stringify({
-                text: `\n ${this.ability!.levelUpNotice()}\n`,
-                italic: false,
-              }));
+              Lang.emit<L>(t => {
+                args.select('abilityNotice').set(JSON.stringify({
+                  text: `\n ${this.ability!.levelUpNotice(t, tier)}\n`,
+                  italic: false,
+                }));
+              });
             });
           }
         }
@@ -286,17 +285,7 @@ export class Skill {
         args.select('goal').set(this.goal);
 
         Lang.emit<L>(t => {
-          functionCmd(levelUpNotificationRenderStart(t), 'with', args);
-
-          for (const unlockedTitle of this.titles) {
-            if (unlockedTitle.obtain === 'level') {
-              _.if(this.level['=='](unlockedTitle.requires), () => {
-                args.select('unlockedTitle').set(unlockedTitle.displayName ?? unlockedTitle.asRewardName);
-                functionCmd(titleUnlockedMsg(t), 'with', args);
-              });
-            }
-          }
-
+          functionCmd(levelUpTitle(t), 'with', args);
           functionCmd(levelUpNotificationRenderProgress(t), 'with', args);
         });
       });

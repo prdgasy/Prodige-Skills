@@ -1,0 +1,8 @@
+{
+  "files.watchedExcludes": {
+    "**/.sandstone/**": true
+  },
+  "search.exclude": {
+    "**/.sandstone": true
+  }
+}

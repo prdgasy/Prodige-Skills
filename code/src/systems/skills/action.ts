@@ -70,7 +70,7 @@ export class Action {
       this.parent.onEventTriggered(Action.addedXp, Action.addedPts, this.watcher);
 
       this.watcher.reset();
-    }, { onConflict: 'ignore' });
+    }, { onConflict: 'throw' });
 
     return fn();
   }

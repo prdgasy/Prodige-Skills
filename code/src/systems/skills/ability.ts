@@ -8,6 +8,8 @@ import { _, MCFunction, Objective, playsound, Score, Variable } from "sandstone"
 import { EntityLabel } from "sandstone/variables";
 import { Skill } from ".";
 import { Global } from "@src/core/global";
+import { Lang } from "@prodigelib/LangLib";
+import type { Schema as L } from "@src/lang/schema";
 
 export class Ability {
   public skill: Skill;
@@ -41,11 +43,13 @@ export class Ability {
 
     Player.playsound('tick', 2);
 
-    _.if(this.state, () => {
-      Player.smartSend(E`§d${this.name} §eis now §aEnabled.`);
-    }).else(() => {
-      Player.smartSend(E`§d${this.name} §eis now §cDisabled.`);
-    });
+    Lang.emit<L>(t => {
+      _.if(this.state, () => {
+        Player.smartSend(E`§d${t['system.ability.enabled'](t['gui.skills.abilityName'](this.skill.id))}`);
+      }).else(() => {
+        Player.smartSend(E`§d${t['system.ability.disabled'](t['gui.skills.abilityName'](this.skill.id))}`);
+      });
+    })
   }
 
   /** Appelé automatiquement à chaque palier de 10 niveaux. */
@@ -54,12 +58,14 @@ export class Ability {
     this.buff.add(2.5);
   }
 
-  /** Texte intégré à la notification de level-up de la compétence. */
-  public levelUpNotice(): string {
-    const isFirst = this.tier['=='](1);
-    const title = 'ABILITY UPGRADED';
+  public levelUpNotice(t: L, tier: number): string {
+    const name = t['gui.skills.abilityName'](this.skill.id);
+    const roman = Roman.get(tier);
+    const buff = (tier * 2.5).toFixed(1);
 
-    return `§d§l${isFirst ? 'ABILITY UNLOCKED' : title}! §f${this.name} §8[§7${Roman.get(this.tier)}§8] §8• §e${this.buff.show()}%`;
+    return tier === 1
+      ? t['system.ability.unlocked'](name, roman, buff)
+      : t['system.ability.upgraded'](name, roman, buff);
   }
 
   public firstJoin() {

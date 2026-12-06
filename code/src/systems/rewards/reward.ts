@@ -235,7 +235,7 @@ export class Reward {
   public static noticeComponents(rewards: Reward[], t?: L): string {
     return Reward.join(rewards, t)
       .map(text => JSON.stringify({
-        text: `${text}\n`,
+        text: ` ${text}\n`,
         italic: false,
         color: 'white',
       }))
