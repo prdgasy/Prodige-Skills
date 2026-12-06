@@ -13,7 +13,7 @@ import { Task } from "@src/systems/tasks/task";
 import { Booster, BOOSTER_TYPE } from "@src/systems/boosters/booster";
 import { Lang } from "@prodigelib/LangLib";
 import { LANGUAGES, Schema as L } from "@src/lang/schema";
-import { langDynamic, langDynamicLore, langField, langLore, syncLang } from "@src/lang/runtime";
+import { langDynamic, langDynamicLore, langField, langLore, getLanguageName, syncLang } from "@src/lang/runtime";
 
 import { Mask } from "../mask";
 import { Vault } from "./vault";
@@ -138,11 +138,25 @@ export class Main {
   }
 
   private static languageFill(p: Page) {
+    const languageLore = LANGUAGES.map((lang, index) => {
+      const color = DataVariable('§7');
+      _.if(Lang.score['=='](index), () => color.set('§b'));
+      return $`§6┃ ${color}${getLanguageName(lang)}`;
+    });
+
     p.emit(new Button(
       'writable_book',
       2,
-      $`§d${langField('gui.main.language.name')}`,
-      [$(langLore('gui.main.language.description', '§d┃ '))],
+      $`§e${langField('gui.main.language.name')}`,
+      [
+        $`§6§l┃ ${langField('gui.main.language.name')}`,
+        ...languageLore,
+        '',
+        $(langLore('gui.main.language.description', '§e')),
+      ],
+      undefined,
+      1,
+      ['!attribute_modifiers'],
     ));
   }
 

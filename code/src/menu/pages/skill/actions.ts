@@ -1,6 +1,7 @@
+import { Float } from "@prodigelib/floatVar";
 import { Gui, Page } from "@prodigelib/gui";
 import { Skill } from "@src/systems/skills";
-import { _, Data, DataPointClass, functionCmd, MCFunction, Objective, raw } from "sandstone";
+import { _, Data, DataPointClass, functionCmd, MCFunction, Objective, raw, Variable } from "sandstone";
 import { Navigation } from "./navigation";
 import { Menu } from "@src/menu";
 import { Mask } from "../../mask";
@@ -60,7 +61,23 @@ export class Actions {
 
           const xpGained = event.totalXp;
           const ptsGained = event.totalPts;
-          const contribution = xpGained["*"](100)["/"](skill.totalXp);
+          const num = Variable(xpGained.score);
+          const den = Variable(skill.totalXp.score);
+          _.if(num['>='](200000), () => {
+            num['/='](100);
+            den['/='](100);
+          });
+          _.if(den['>='](200000), () => {
+            num['/='](100);
+            den['/='](100);
+          });
+          _.if(den['>'](0), () => {
+            num['*='](10000);
+            num['/='](den);
+          }).else(() => {
+            num.set(0);
+          });
+          const contribution = Float.variable(num, 2, true);
 
           args.select('slot').set(slot++);
           args.select('item').set(event.item);

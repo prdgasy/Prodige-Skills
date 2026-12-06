@@ -33,6 +33,10 @@ const TRANSLATIONS: Record<LangName, Schema> = {
   ja_jp,
 };
 
+export function getLanguageName(lang: LangName): string {
+  return TRANSLATIONS[lang]['gui.main.language.name'];
+}
+
 const LANG_STORAGE = `${defaultNamespace.toString()}:lang`;
 
 type DynamicSpec = {
