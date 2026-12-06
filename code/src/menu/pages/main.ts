@@ -87,31 +87,31 @@ export class Main {
 
   private static discordFill(p: Page) {
     p.emit(new Button(
-      'book',
+      'player_head',
       0,
-      $`§9${langField('gui.main.discord.title')}`,
-      [$(langLore('gui.main.discord.description', '§9┃ '))],
-      () => Lang.emit<L>(t => tellraw('@s', {
-        text: t['gui.main.discord.linkMessage'],
+      $`§9${langField('gui.main.discord.title')} §8• ${langField('gui.crates.open')}`,
+      undefined,
+      () => Lang.emit<L>(t => tellraw('@p', {
+        text: '[Prodige Skills] §8• §r' + t['gui.main.discord.linkMessage'],
         color: 'blue',
         underlined: true,
         click_event: { action: 'open_url', url: 'https://discord.gg/b2hkD4Fn43' },
-      })),
+      })), 1, ['profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJjYTI3Y2FiODc3MjI4OTZkYzY2OGM3YjliNzZlNmZjM2UyZGNlNzcwNTgzYWRmYmUxNjJhZGM5NGU5ZDgyZCJ9fX0="}]}']
     ));
   }
 
   private static modrinthFill(p: Page) {
     p.emit(new Button(
-      'grass_block',
+      'player_head',
       1,
-      $`§a${langField('gui.main.modrinth.title')}`,
-      [$(langLore('gui.main.modrinth.description', '§a┃ '))],
+      $`§a${langField('gui.main.modrinth.title')} §8• ${langField('gui.crates.open')}`,
+      undefined,
       () => Lang.emit<L>(t => tellraw('@s', {
-        text: t['gui.main.modrinth.linkMessage'],
+        text: '[Prodige Skills] §8• §r' + t['gui.main.modrinth.linkMessage'],
         color: 'green',
         underlined: true,
         click_event: { action: 'open_url', url: 'https://modrinth.com/user/ProdigeGasy' },
-      })),
+      })), 1, ['profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTE4YjdkYmRjZjRlZjliMzY1NzcwYzlmZDEwY2JiYTFiMGU4MWU1NjdmN2Q4ZTg3ODFiN2YyMTUwNzk4MTE4MyJ9fX0="}]}']
     ));
   }
 
@@ -123,7 +123,7 @@ export class Main {
     });
 
     p.emit(new Button(
-      'writable_book',
+      'player_head',
       2,
       $`§e${langField('gui.main.language.name')}`,
       [
@@ -138,7 +138,7 @@ export class Main {
         Player.playsound('tick');
       },
       1,
-      ['!attribute_modifiers'],
+      ['!attribute_modifiers', 'profile={properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjE1MWNmZmRhZjMwMzY3MzUzMWE3NjUxYjM2NjM3Y2FkOTEyYmE0ODU2NDMxNThlNTQ4ZDU5YjJlYWQ1MDExIn19fQ=="}]}'],
     ));
   }
 
