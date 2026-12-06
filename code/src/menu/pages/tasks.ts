@@ -36,7 +36,6 @@ export class Tasks {
     p.add(() => Mask.layered(p, "orange_stained_glass_pane", "brown_stained_glass_pane"));
 
     p.add(() => {
-      syncLang();
       _.if(_.not(Player.gotFirstTask), () => {
         const noTask = (slot: number) =>
           new Button('gunpowder', slot, $`§7§l${langField('gui.tasks.noTask.title')}`, [

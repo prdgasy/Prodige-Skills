@@ -16,7 +16,7 @@ import { Lang } from '@prodigelib/LangLib';
 import { LANGUAGES, Schema as L } from './lang/schema';
 import { LangRuntime } from './lang/runtime';
 
-await Lang.load(import.meta.url, 'lang', ['en_us', 'fr_fr']);
+await Lang.load(import.meta.url, 'lang', LANGUAGES);
 
 MCFunction('load', () => {
   Lang.emit<L>(t => {
@@ -49,4 +49,3 @@ LangRuntime.init();
 Global.generateCleanFn();
 
 Uninstaller.generate(Global);
-
