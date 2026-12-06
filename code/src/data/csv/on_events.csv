@@ -124,7 +124,7 @@ farming_farm_cactus_cactus,Farming,Cactus,cactus,minecraft.mined:minecraft.cactu
 farming_farm_carrots_carrots,Farming,Carrots,carrot,minecraft.mined:minecraft.carrots,0.5,1
 farming_farm_potatoes_potatoes,Farming,Potatoes,potato,minecraft.mined:minecraft.potatoes,0.5,1
 farming_farm_sugar_cane_sugar_cane,Farming,Sugar Cane,sugar_cane,minecraft.mined:minecraft.sugar_cane,0.5,1
-farming_farm_wheat_wheat,Farming,Wheat,wheat,minecraft.mined:minecraft.wheat_seeds,0.5,1
+farming_farm_wheat_wheat,Farming,Wheat,wheat,minecraft.mined:minecraft.wheat,0.5,1
 farming_harvest_pitcher_plant_pitcher_crop,Farming,Harvest Pitcher Plant,pitcher_plant,minecraft.mined:minecraft.pitcher_crop,0.8,2
 farming_harvest_torchflower_torchflower_crop,Farming,Harvest Torchflower,torchflower,minecraft.mined:minecraft.torchflower_crop,0.8,2
 farming_farm_cocoa_cocoa,Farming,Cocoa,cocoa_beans,minecraft.mined:minecraft.cocoa,1.0,2

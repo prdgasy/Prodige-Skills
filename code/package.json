@@ -9,7 +9,7 @@
     "dev:build": "sand build",
     "export": "bun export.ts",
     "setup": "bun i",
-    "clean": "rm -rf .sandstone/cache.json .build",
+    "clean": "rm -rf .sandstone/cache.json .sandstone",
     "validate": "bun scripts/validate.ts"
   },
   "keywords": [],
