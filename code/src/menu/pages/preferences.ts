@@ -67,60 +67,47 @@ export class Preferences {
       },
     ];
 
-    p.add({
-      fill: () => {
-        syncLang();
-        const onLabel = langField('gui.preferences.on');
-        const offLabel = langField('gui.preferences.off');
-        const statusLabel = langField('gui.common.status');
-        const toggleLabel = langField('gui.common.clickToToggle');
+    p.add(() => {
+      syncLang();
+      const onLabel = langField('gui.preferences.on');
+      const offLabel = langField('gui.preferences.off');
+      const statusLabel = langField('gui.common.status');
+      const toggleLabel = langField('gui.common.clickToToggle');
 
-        let slot = 11;
-        for (const preference of switches) {
-          const color = DataVariable('§a');
-          const statusColor = DataVariable('§a§l');
-          const status = DataVariable(onLabel);
-          _.if(_.not(preference.label), () => {
-            status.set(offLabel);
-            statusColor.set('§c§l');
-            color.set('§c');
-          });
+      let slot = 11;
+      for (const preference of switches) {
+        const color = DataVariable('§a');
+        const statusColor = DataVariable('§a§l');
+        const status = DataVariable(onLabel);
+        _.if(_.not(preference.label), () => {
+          status.set(offLabel);
+          statusColor.set('§c§l');
+          color.set('§c');
+        });
 
-          const descLore = langDynamicLore(
-            `pref.desc.${preference.descKey}`,
-            t => `§7${t[preference.descKey]}`,
-            '§7',
-          );
+        const descLore = langDynamicLore(
+          `pref.desc.${preference.descKey}`,
+          t => `§7${t[preference.descKey]}`,
+          '§7',
+        );
 
-          p.emit(new Button(
-            preference.item,
-            slot++,
-            $`${color}${langField(preference.nameKey)}`,
-            [
-              $(descLore),
-              '',
-              $`§f${statusLabel} §8• ${statusColor}[${status}]`,
-              '',
-              $`§e${toggleLabel}`
-            ],
-          ));
-        }
-      },
-      click: () => {
-        let slot = 11;
-        for (const preference of switches) {
-          p.emit(new Button(
-            preference.item,
-            slot++,
-            undefined,
-            undefined,
-            () => {
-              preference.label.toggle();
-              Player.playsound('tick', 2);
-            }
-          ));
-        }
-      },
+        p.emit(new Button(
+          preference.item,
+          slot++,
+          $`${color}${langField(preference.nameKey)}`,
+          [
+            $(descLore),
+            '',
+            $`§f${statusLabel} §8• ${statusColor}[${status}]`,
+            '',
+            $`§e${toggleLabel}`
+          ],
+          () => {
+            preference.label.toggle();
+            Player.playsound('tick', 2);
+          }
+        ));
+      }
     });
 
     p.add(Menu.back(g, p, Main));

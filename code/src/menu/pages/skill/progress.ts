@@ -85,8 +85,7 @@ export class Progress {
     const args = Data('storage', argsStorage, 'args');
     const skillName = langDynamic(`skill.name.${skill.id}`, t => t['gui.skills.name'](skill.id));
 
-    p.add({
-      fill: () => {
+    p.add(() => {
         syncLang();
 
         const progress = skill.xp["*"](100)["/"](skill.goal);
@@ -115,7 +114,6 @@ export class Progress {
             functionCmd(Progress.renderFn, 'with', args);
           });
         });
-      },
     });
 
     p.add(Navigation.render(g, p, skill));

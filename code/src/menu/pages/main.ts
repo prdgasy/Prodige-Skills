@@ -70,28 +70,16 @@ export class Main {
       raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${progressLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
     }, { onConflict: 'ignore' });
 
-    p.add({
-      fill: () => {
-        syncLang();
-        this.tasksFill(p);
-        this.rewardVaultFill(p);
-        this.shopFill(p);
-        this.preferencesFill(p);
-        this.discordFill(p);
-        this.modrinthFill(p);
-        this.languageFill(p);
-        this.skillBtsFill(p, argsStorage, setSkillData, renderSkill);
-      },
-      click: () => {
-        this.tasksClick(g, p);
-        this.rewardVaultClick(g, p);
-        this.shopClick(g, p);
-        this.preferencesClick(g, p);
-        this.discordClick(p);
-        this.modrinthClick(p);
-        this.languageClick(p);
-        this.skillBtsClick(g, p);
-      },
+    p.add(() => {
+      syncLang();
+      this.tasksFill(g, p);
+      this.rewardVaultFill(g, p);
+      this.shopFill(g, p);
+      this.preferencesFill(g, p);
+      this.discordFill(p);
+      this.modrinthFill(p);
+      this.languageFill(p);
+      this.skillBtsFill(g, p, argsStorage, setSkillData, renderSkill);
     });
 
     return p;
@@ -103,18 +91,13 @@ export class Main {
       0,
       $`§9${langField('gui.main.discord.title')}`,
       [$(langLore('gui.main.discord.description', '§9┃ '))],
-    ));
-  }
-
-  private static discordClick(p: Page) {
-    p.emit(new Button('book', 0, undefined, undefined, () => {
-      Lang.emit<L>(t => tellraw('@s', {
+      () => Lang.emit<L>(t => tellraw('@s', {
         text: t['gui.main.discord.linkMessage'],
         color: 'blue',
         underlined: true,
         click_event: { action: 'open_url', url: 'https://discord.gg/b2hkD4Fn43' },
-      }));
-    }));
+      })),
+    ));
   }
 
   private static modrinthFill(p: Page) {
@@ -123,18 +106,13 @@ export class Main {
       1,
       $`§a${langField('gui.main.modrinth.title')}`,
       [$(langLore('gui.main.modrinth.description', '§a┃ '))],
-    ));
-  }
-
-  private static modrinthClick(p: Page) {
-    p.emit(new Button('grass_block', 1, undefined, undefined, () => {
-      Lang.emit<L>(t => tellraw('@s', {
+      () => Lang.emit<L>(t => tellraw('@s', {
         text: t['gui.main.modrinth.linkMessage'],
         color: 'green',
         underlined: true,
         click_event: { action: 'open_url', url: 'https://modrinth.com/user/ProdigeGasy' },
-      }));
-    }));
+      })),
+    ));
   }
 
   private static languageFill(p: Page) {
@@ -154,21 +132,17 @@ export class Main {
         '',
         $(langLore('gui.main.language.description', '§e')),
       ],
-      undefined,
+      () => {
+        _.if(Lang.score['=='](LANGUAGES.length - 1), () => Lang.score.set(0))
+          .else(() => Lang.score.add(1));
+        Player.playsound('tick');
+      },
       1,
       ['!attribute_modifiers'],
     ));
   }
 
-  private static languageClick(p: Page) {
-    p.emit(new Button('writable_book', 2, undefined, undefined, () => {
-      _.if(Lang.score['=='](LANGUAGES.length - 1), () => Lang.score.set(0))
-        .else(() => Lang.score.add(1));
-      Player.playsound('tick');
-    }));
-  }
-
-  private static rewardVaultFill(p: Page) {
+  private static rewardVaultFill(g: Gui, p: Page) {
     const pending = Variable(0);
     for (const reward of Reward.toVaultReg.values()) {
       _.if(reward.pending!['>'](0), () => pending['+='](reward.pending!));
@@ -187,19 +161,16 @@ export class Main {
         '',
         $`§e${langField('gui.main.vault.action')}`
       ],
+      () => {
+        Player.playsound('block.chest.open');
+        Vault.resetFilter();
+        Vault.index.set(0);
+        g.switch(Vault.getName());
+      },
     ));
   }
 
-  private static rewardVaultClick(g: Gui, p: Page) {
-    p.emit(new Button('ender_chest', 22, undefined, undefined, () => {
-      Player.playsound('block.chest.open');
-      Vault.resetFilter();
-      Vault.index.set(0);
-      g.switch(Vault.getName());
-    }));
-  }
-
-  private static preferencesFill(p: Page) {
+  private static preferencesFill(g: Gui, p: Page) {
     p.emit(new Button(
       'amethyst_shard',
       4,
@@ -210,14 +181,11 @@ export class Main {
         '',
         $`§e${langField('gui.main.preferences.action')}`
       ],
+      () => g.switch(Preferences.getName()),
     ));
   }
 
-  private static preferencesClick(g: Gui, p: Page) {
-    p.emit(new Button('amethyst_shard', 4, undefined, undefined, () => g.switch(Preferences.getName())));
-  }
-
-  private static shopFill(p: Page) {
+  private static shopFill(g: Gui, p: Page) {
     const boosterStatuses: ReturnType<typeof DataVariable>[] = [];
     const boosterLabel = langField('gui.main.shop.boosterLabel');
     const noBooster = langField('gui.main.shop.noBooster');
@@ -256,18 +224,15 @@ export class Main {
         '',
         $`§e${langField('gui.main.shop.action')}`
       ],
+      () => {
+        g.switch(Shop.getName());
+        Player.playsound('block.amethyst_block.break');
+        Player.playsound('block.amethyst_block.chime');
+      },
     ));
   }
 
-  private static shopClick(g: Gui, p: Page) {
-    p.emit(new Button('emerald', 21, undefined, undefined, () => {
-      g.switch(Shop.getName());
-      Player.playsound('block.amethyst_block.break');
-      Player.playsound('block.amethyst_block.chime');
-    }));
-  }
-
-  private static tasksFill(p: Page) {
+  private static tasksFill(g: Gui, p: Page) {
     const done = Variable(0);
     for (const task of Task.tasks) {
       _.if(Player.task(task.id, 'done'), () => {
@@ -301,17 +266,15 @@ export class Main {
         '',
         $`§e${langField('gui.main.tasks.action')}`
       ],
+      () => {
+        Player.playsound('block.chest.open', 0);
+        g.switch(Tasks.getName());
+      },
     ));
   }
 
-  private static tasksClick(g: Gui, p: Page) {
-    p.emit(new Button("wheat", 23, undefined, undefined, () => {
-      Player.playsound('block.chest.open', 0);
-      g.switch(Tasks.getName());
-    }));
-  }
-
   private static skillBtsFill(
+    g: Gui,
     p: Page,
     argsStorage: string,
     setSkillData: ReturnType<typeof MCFunction>,
@@ -347,18 +310,11 @@ export class Main {
       args.select('goal').set(skill.goal);
 
       functionCmd(setSkillData, 'with', args);
-      functionCmd(renderSkill, 'with', args);
-    }
-  }
-
-  private static skillBtsClick(g: Gui, p: Page) {
-    let slot = 11;
-    for (const skill of Object.values(Skill.skills)) {
-      const s = slot++;
       p.emit(new Button(skill.item, s, undefined, undefined, () => {
         Progress.index.set(skill.level["/"](18));
         g.switch(Progress.getName(skill));
       }, 1, ["!attribute_modifiers"]));
+      functionCmd(renderSkill, 'with', args);
     }
   }
 }

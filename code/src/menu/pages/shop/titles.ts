@@ -35,78 +35,54 @@ export class Titles {
     Mask.mainLayered(p);
     const titles = Object.values(Skill.skills).flatMap(skill => skill.titles);
 
-    p.add({
-      fill: () => {
-        syncLang();
-        p.emit(this.titleFill());
+    p.add(() => {
+      syncLang();
+      p.emit(this.titleFill());
 
-        _.switch(this.filter, _
-          .case(0, this.setFilterFill(p, 0))
-          .case(1, this.setFilterFill(p, 1))
-          .case(2, this.setFilterFill(p, 2))
-        );
+      _.switch(this.filter, _
+        .case(0, this.setFilterFill(p, 0))
+        .case(1, this.setFilterFill(p, 1))
+        .case(2, this.setFilterFill(p, 2))
+      );
 
-        const matchCount = Variable(0);
-        const pageCount = Variable(0);
+      const matchCount = Variable(0);
+      const pageCount = Variable(0);
 
-        for (const title of titles) {
-          const matches = Variable(0);
-          _.if(this.filter['=='](0), () => matches.set(1));
-          _.if(_.and(this.filter['=='](1), title.owned), () => matches.set(1));
-          _.if(_.and(this.filter['=='](2), _.not(title.owned)), () => matches.set(1));
+      for (const title of titles) {
+        const matches = Variable(0);
+        _.if(this.filter['=='](0), () => matches.set(1));
+        _.if(_.and(this.filter['=='](1), title.owned), () => matches.set(1));
+        _.if(_.and(this.filter['=='](2), _.not(title.owned)), () => matches.set(1));
 
-          _.if(matches, () => {
-            _.if(this.index['=='](matchCount['/'](18)), () => {
-              this.renderTitleFill(p, title, matchCount['%'](18));
-              pageCount['++'];
-            });
-            matchCount['++'];
+        _.if(matches, () => {
+          _.if(this.index['=='](matchCount['/'](18)), () => {
+            this.renderTitleFill(p, title, matchCount['%'](18));
+            pageCount['++'];
           });
-        }
+          matchCount['++'];
+        });
+      }
 
-        _.if(matchCount['=='](0), () => {
+      _.if(matchCount['=='](0), () => {
+        p.emit(new Button('barrier', 13, $`§c${langField('gui.titles.noTitles')}`, [
+          '',
+          $`§7${langField('gui.titles.noMatches')}`,
+        ], () => {}));
+      }).else(() => {
+        _.if(pageCount['=='](0), () => {
           p.emit(new Button('barrier', 13, $`§c${langField('gui.titles.noTitles')}`, [
             '',
-            $`§7${langField('gui.titles.noMatches')}`,
-          ]));
-        }).else(() => {
-          _.if(pageCount['=='](0), () => {
-            p.emit(new Button('barrier', 13, $`§c${langField('gui.titles.noTitles')}`, [
-              '',
-              $`§7${langField('gui.titles.noPageTitles')}`,
-            ]));
-          });
+            $`§7${langField('gui.titles.noPageTitles')}`,
+          ], () => {}));
         });
+      });
 
-        this.maxPage.set(0);
-        _.if(matchCount['>'](0), () => {
-          this.maxPage.set(matchCount['-'](1)['/'](18));
-        });
+      this.maxPage.set(0);
+      _.if(matchCount['>'](0), () => {
+        this.maxPage.set(matchCount['-'](1)['/'](18));
+      });
 
-        Shop.balance(p);
-      },
-      click: () => {
-        p.emit(new Button('chest', 22, undefined, undefined, () => {
-          this.filter['++']['%='](3);
-          this.index.set(0);
-          Player.playsound('block.lever.click');
-        }));
-
-        const matchCount = Variable(0);
-        for (const title of titles) {
-          const matches = Variable(0);
-          _.if(this.filter['=='](0), () => matches.set(1));
-          _.if(_.and(this.filter['=='](1), title.owned), () => matches.set(1));
-          _.if(_.and(this.filter['=='](2), _.not(title.owned)), () => matches.set(1));
-
-          _.if(matches, () => {
-            _.if(this.index['=='](matchCount['/'](18)), () => {
-              p.emit(new Button(title.icon!, $(matchCount['%'](18)), undefined, undefined, () => title.buyOrToggle()));
-            });
-            matchCount['++'];
-          });
-        }
-      },
+      Shop.balance(p);
     });
 
     p.add(Menu.sliders(p, this.index, this.maxPage));
@@ -145,7 +121,11 @@ export class Titles {
           '',
           $`§e${langField('gui.titles.filter.action')}`,
         ],
-        undefined,
+        () => {
+          this.filter['++']['%='](3);
+          this.index.set(0);
+          Player.playsound('block.lever.click');
+        },
         1,
         ['!attribute_modifiers'],
       ));
@@ -203,9 +183,9 @@ export class Titles {
         '',
         $`${actionColor}${action}`,
       ],
-      undefined,
+      () => title.buyOrToggle(),
       1,
-      ['!attribute_modifiers']
+      ['!attribute_modifiers'],
     ));
   }
 }

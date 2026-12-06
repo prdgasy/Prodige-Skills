@@ -18,32 +18,15 @@ export class Abilities {
   public static init(g: Gui, p: Page, s: Skill) {
     Mask.mainLayered(p);
 
-    p.add({
-      fill: () => {
-        syncLang();
-        const a = s.ability;
-        if (a) {
-          _.if(a.tier['=='](0), () => this.lockedFill(p, s))
-            .else(() => this.unlockedFill(p, s, a));
-        } else {
-          this.comingSoonFill(p);
-        }
-      },
-      click: () => {
-        const a = s.ability;
-        if (a) {
-          p.emit(new Button('amethyst_cluster', 13, undefined, undefined, () => {
-            _.if(a.tier['=='](0), () => {
-              Lang.emit<L>(t => Player.throw(t['gui.abilities.reachLevel'](t['gui.skills.name'](s.id), 10)));
-            }).else(() => a.toggle());
-          }));
-        } else {
-          p.emit(new Button('anvil', 13, undefined, undefined, () => {
-            Player.playsound('error');
-            Lang.emit<L>(t => Player.throw(t['gui.abilities.comingSoonError'](t['gui.skills.name'](s.id))));
-          }));
-        }
-      },
+    p.add(() => {
+      syncLang();
+      const a = s.ability;
+      if (a) {
+        _.if(a.tier['=='](0), () => this.lockedFill(p, s))
+          .else(() => this.unlockedFill(p, s, a));
+      } else {
+        this.comingSoonFill(p, s);
+      }
     });
 
     p.add(Navigation.render(g, p, s));
@@ -87,9 +70,13 @@ export class Abilities {
         '',
         $`§e${langField('gui.common.clickToToggle')}`
       ],
-      undefined,
+      () => {
+        _.if(a.tier['=='](0), () => {
+          Lang.emit<L>(t => Player.throw(t['gui.abilities.reachLevel'](t['gui.skills.name'](s.id), 10)));
+        }).else(() => a.toggle());
+      },
       1,
-      ['enchantment_glint_override=1']
+      ['enchantment_glint_override=1'],
     ));
   }
 
@@ -119,10 +106,13 @@ export class Abilities {
         '',
         $`§8${langField('gui.abilities.unlockNotice')}`,
       ],
+      () => {
+        Lang.emit<L>(t => Player.throw(t['gui.abilities.reachLevel'](t['gui.skills.name'](s.id), 10)));
+      },
     ));
   }
 
-  private static comingSoonFill(p: Page) {
+  private static comingSoonFill(p: Page, s: Skill) {
     p.emit(new Button(
       'anvil',
       13,
@@ -138,6 +128,10 @@ export class Abilities {
         '',
         $`§8┃ §7${langField('gui.abilities.futureUpdates')}`
       ],
+      () => {
+        Player.playsound('error');
+        Lang.emit<L>(t => Player.throw(t['gui.abilities.comingSoonError'](t['gui.skills.name'](s.id))));
+      },
     ));
   }
 }

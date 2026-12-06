@@ -13,26 +13,15 @@ export class Boosters {
   public static init(g: Gui, p: Page) {
     Mask.mainLayered(p);
 
-    p.add({
-      fill: () => {
-        syncLang();
-        p.emit(this.boostersFill());
-        for (let i = 1; i <= 3; i++) {
-          const multiplier = i + 1;
-          p.emit(this.boosterButtonFill(BOOSTER_TYPE[0], multiplier, i + 9));
-          p.emit(this.boosterButtonFill(BOOSTER_TYPE[1], multiplier, i + 13));
-        }
-        Shop.balance(p);
-      },
-      click: () => {
-        for (let i = 1; i <= 3; i++) {
-          const multiplier = i + 1;
-          const xpBooster = Booster.get(BOOSTER_TYPE[0], multiplier);
-          const ptsBooster = Booster.get(BOOSTER_TYPE[1], multiplier);
-          p.emit(new Button(xpBooster.icon!, i + 9, undefined, undefined, () => xpBooster.buy()));
-          p.emit(new Button(ptsBooster.icon!, i + 13, undefined, undefined, () => ptsBooster.buy()));
-        }
-      },
+    p.add(() => {
+      syncLang();
+      p.emit(this.boostersFill());
+      for (let i = 1; i <= 3; i++) {
+        const multiplier = i + 1;
+        p.emit(this.boosterButtonFill(BOOSTER_TYPE[0], multiplier, i + 9));
+        p.emit(this.boosterButtonFill(BOOSTER_TYPE[1], multiplier, i + 13));
+      }
+      Shop.balance(p);
     });
 
     p.add(Menu.back(g, p, Shop));
@@ -91,6 +80,7 @@ export class Boosters {
         '',
         $`§e${langField('gui.boosters.clickToPurchase')}`
       ],
+      () => booster.buy(),
     );
   }
 }

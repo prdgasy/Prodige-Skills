@@ -84,28 +84,20 @@ export class Crates {
 
     Mask.mainLayered(p);
 
-    p.add({
-      fill: () => {
-        syncLang();
-        p.emit(Crates.cratesFill());
+    p.add(() => {
+      syncLang();
+      p.emit(Crates.cratesFill());
 
-        crates.forEach((crate, i) => {
-          p.emit(Crates.crateButtonFill(crate, 2 + i));
-          p.emit(Crates.keyButtonFill(crate, 11 + i));
-        });
+      crates.forEach((crate, i) => {
+        p.emit(Crates.crateButtonFill(crate, 2 + i, () => {
+          Player.playsound('ui.loom.take_result');
+          Crates.rewardPageIndex.set(0);
+          g.switch(Crates.pageName(crate, 'rewards'));
+        }));
+        p.emit(Crates.keyButtonFill(crate, 11 + i, () => crate.key.buy()));
+      });
 
-        Shop.balance(p);
-      },
-      click: () => {
-        crates.forEach((crate, i) => {
-          p.emit(new Button(crate.item, 2 + i, undefined, undefined, () => {
-            Player.playsound('ui.loom.take_result');
-            Crates.rewardPageIndex.set(0);
-            g.switch(Crates.pageName(crate, 'rewards'));
-          }));
-          p.emit(new Button('tripwire_hook', 11 + i, undefined, undefined, () => crate.key.buy()));
-        });
-      },
+      Shop.balance(p);
     });
 
     p.add(Menu.back(g, p, Shop));
@@ -138,35 +130,29 @@ export class Crates {
 
       Mask.mainLayered(p);
 
-      p.add({
-        fill: () => {
-          syncLang();
-          const rewardChance = langField('gui.crates.rewardChance');
-          for (const [i, [reward, values]] of [...crate.rewards].entries()) {
-            _.if(Crates.rewardPageIndex['=='](Math.floor(i / 18)), () => {
-              p.emit(new Button(
-                reward.icon ?? ('barrier' as Item),
-                i % 18,
-                reward.displayName ? $`${reward.displayName}` : reward.asRewardName,
-                [
-                  $`§e${rewardChance} §7${values.chance}%`,
-                ],
-                undefined,
-                1,
-                ['!attribute_modifiers']
-              ));
-            });
-          }
+      p.add(() => {
+        syncLang();
+        const rewardChance = langField('gui.crates.rewardChance');
+        for (const [i, [reward, values]] of [...crate.rewards].entries()) {
+          _.if(Crates.rewardPageIndex['=='](Math.floor(i / 18)), () => {
+            p.emit(new Button(
+              reward.icon ?? ('barrier' as Item),
+              i % 18,
+              reward.displayName ? $`${reward.displayName}` : reward.asRewardName,
+              [
+                $`§e${rewardChance} §7${values.chance}%`,
+              ],
+              () => {},
+              1,
+              ['!attribute_modifiers']
+            ));
+          });
+        }
 
-          Shop.balance(p);
-          p.emit(Crates.cratesFill());
-          p.emit(Crates.keyButtonFill(crate, 23));
-          p.emit(Crates.openButtonFill(crate, 22));
-        },
-        click: () => {
-          p.emit(new Button('tripwire_hook', 23, undefined, undefined, () => crate.key.buy()));
-          p.emit(new Button(crate.item, 22, undefined, undefined, play));
-        },
+        Shop.balance(p);
+        p.emit(Crates.cratesFill());
+        p.emit(Crates.keyButtonFill(crate, 23, () => crate.key.buy()));
+        p.emit(Crates.openButtonFill(crate, 22, play));
       });
 
       p.add(Menu.sliders(p, Crates.rewardPageIndex, maxRewardPage));
@@ -244,14 +230,12 @@ export class Crates {
     }, { onConflict: 'ignore' });
 
     // Initial draw.
-    page.add({
-      fill: () => {
-        syncLang();
-        renderInGui(() => {
-          glass(0);
-          reel();
-        });
-      },
+    page.add(() => {
+      syncLang();
+      renderInGui(() => {
+        glass(0);
+        reel();
+      });
     });
 
     g.registerPage(page);
@@ -361,7 +345,7 @@ export class Crates {
 
   // ───────────────────────── Buttons ─────────────────────────
 
-  private static crateButtonFill(crate: Crate, slot: number) {
+  private static crateButtonFill(crate: Crate, slot: number, onClick: () => void) {
     const id = crateId(crate);
     const color = crateColor(crate);
     const crateTitle = langDynamic(`crate.title.${id}`, t => `${color}${t['gui.crates.crateName'](t['gui.crates.name'](id))}`);
@@ -389,13 +373,13 @@ export class Crates {
         '',
         $`§e${langField('gui.crates.detailsAction')}`,
       ],
-      undefined,
+      onClick,
       1,
       ['enchantment_glint_override=true', '!bundle_contents'],
     );
   }
 
-  private static keyButtonFill(crate: Crate, slot: number) {
+  private static keyButtonFill(crate: Crate, slot: number, onClick: () => void) {
     const id = crateId(crate);
     const color = crateColor(crate);
     const keyTitle = langDynamic(`crate.key.title.${id}`, t => `${color}${t['gui.crates.keyName'](t['gui.crates.name'](id))}`);
@@ -412,10 +396,11 @@ export class Crates {
         '',
         $`§e${langField('gui.crates.openAction')}`,
       ],
+      onClick,
     );
   }
 
-  private static openButtonFill(crate: Crate, slot: number) {
+  private static openButtonFill(crate: Crate, slot: number, onClick: () => void) {
     const id = crateId(crate);
     const color = crateColor(crate);
     const crateTitle = langDynamic(`crate.title.${id}`, t => `${color}${t['gui.crates.crateName'](t['gui.crates.name'](id))}`);
@@ -424,7 +409,7 @@ export class Crates {
       slot,
       $`${crateTitle} §8• §e§l${langField('gui.crates.open')}`,
       undefined,
-      undefined,
+      onClick,
       1,
       ['enchantment_glint_override=true', '!bundle_contents']
     );

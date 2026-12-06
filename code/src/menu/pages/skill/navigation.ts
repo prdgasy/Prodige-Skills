@@ -13,7 +13,13 @@ export class Navigation {
   public static storage = Global.storage.select('navigation');
 
   public static render(g: Gui, p: Page, skill: Skill) {
-    const tabs: { item: Item; color: string; titleKey: 'gui.common.progress' | 'gui.navigation.ability' | 'gui.actions.action' | 'gui.navigation.achievements'; page: SubSkillPage; click?: () => void }[] = [
+    const tabs: {
+      item: Item;
+      color: string;
+      titleKey: 'gui.common.progress' | 'gui.navigation.ability' | 'gui.actions.action' | 'gui.navigation.achievements';
+      page: SubSkillPage;
+      action?: () => void;
+    }[] = [
       { item: 'experience_bottle', color: '§a', titleKey: 'gui.common.progress', page: Progress },
       { item: 'ender_eye', color: '§b', titleKey: 'gui.navigation.ability', page: Abilities },
       {
@@ -21,66 +27,51 @@ export class Navigation {
         color: '§6',
         titleKey: 'gui.actions.action',
         page: Actions,
-        click: () => Actions.index.set(0),
+        action: () => Actions.index.set(0),
       },
       {
         item: 'diamond',
         color: '§d',
         titleKey: 'gui.navigation.achievements',
         page: Achievements,
-        click: () => Achievements.index.set(0),
+        action: () => Achievements.index.set(0),
       },
     ];
 
     const skillName = langDynamic(`skill.name.${skill.id}`, t => t['gui.skills.name'](skill.id));
     const skillDescLore = langDynamicLore(`skill.desc.${skill.id}`, t => t['gui.skills.description'](skill.id));
 
-    return {
-      fill: () => {
-        let slot = 21;
-        for (const tab of tabs) {
-          p.emit(new Button(
-            tab.item,
-            slot++,
-            $`${tab.color}${langField(tab.titleKey)}`,
-            [$`§e${langField('gui.common.clickToView')}`],
-          ));
-        }
-
-        p.emit(new Button('arrow', 18, $`§c${langField('gui.common.back')}`, []));
+    return () => {
+      let slot = 21;
+      for (const tab of tabs) {
         p.emit(new Button(
-          skill.item,
-          20,
-          $`§d${skillName}`,
-          [$(skillDescLore)],
-          undefined,
-          1,
-          ['!attribute_modifiers']
+          tab.item,
+          slot++,
+          $`${tab.color}${langField(tab.titleKey)}`,
+          [$`§e${langField('gui.common.clickToView')}`],
+          () => {
+            tab.action?.();
+            g.switch(tab.page.getName(skill));
+          },
         ));
-      },
-      click: () => {
-        let slot = 21;
-        for (const tab of tabs) {
-          p.emit(new Button(
-            tab.item,
-            slot++,
-            undefined,
-            undefined,
-            () => {
-              tab.click?.();
-              g.switch(tab.page.getName(skill));
-            }
-          ));
-        }
+      }
 
-        p.emit(new Button(
-          'arrow',
-          18,
-          undefined,
-          undefined,
-          () => g.switch(Main.getName())
-        ));
-      },
+      p.emit(new Button(
+        'arrow',
+        18,
+        $`§c${langField('gui.common.back')}`,
+        [],
+        () => g.switch(Main.getName()),
+      ));
+      p.emit(new Button(
+        skill.item,
+        20,
+        $`§d${skillName}`,
+        [$(skillDescLore)],
+        undefined,
+        1,
+        ['!attribute_modifiers']
+      ));
     };
   }
 }

@@ -35,14 +35,9 @@ export class Achievements {
   public static init(g: Gui, p: Page, skill: Skill) {
     Mask.mainLayered(p);
 
-    p.add({
-      fill: () => {
-        syncLang();
-        this.renderFill(p, skill, this.index);
-      },
-      click: () => {
-        this.renderClick(p, skill, this.index);
-      },
+    p.add(() => {
+      syncLang();
+      this.renderFill(p, skill, this.index);
     });
 
     p.add(Navigation.render(g, p, skill));
@@ -81,7 +76,7 @@ export class Achievements {
             '',
             $`§e• ${inProgressLabel}`
           ],
-          undefined, 1, ['!attribute_modifiers', 'enchantment_glint_override=1']
+          () => inProgressClick(), 1, ['!attribute_modifiers', 'enchantment_glint_override=1']
         );
 
         const done = new Button(
@@ -97,7 +92,7 @@ export class Achievements {
             '',
             $`§a✔ ${completeLabel}`
           ],
-          undefined, 1, ['!attribute_modifiers']
+          () => alreadyCompletedClick(), 1, ['!attribute_modifiers']
         );
 
         const locked = new Button(
@@ -107,7 +102,8 @@ export class Achievements {
             $(lockedHintLore),
             '',
             $`§c🔒 ${lockedLabel}`
-          ]
+          ],
+          () => lockedClick(),
         );
 
         _.if(skill.achievementId['>'](i), () => p.emit(done))
@@ -117,18 +113,4 @@ export class Achievements {
     });
   }
 
-  private static renderClick(p: Page, skill: Skill, pageIndex: Score) {
-    skill.achievements.forEach((a, i) => {
-      _.if(pageIndex['=='](Math.floor(i / 18)), () => {
-        const slot = i % 18;
-        _.if(skill.achievementId['>'](i), () => {
-          p.emit(new Button(a.item, slot, undefined, undefined, () => alreadyCompletedClick()));
-        }).elseIf(skill.achievementId['=='](i), () => {
-          p.emit(new Button(a.item, slot, undefined, undefined, () => inProgressClick()));
-        }).else(() => {
-          p.emit(new Button('crying_obsidian', slot, undefined, undefined, () => lockedClick()));
-        });
-      });
-    });
-  }
 }

@@ -12,7 +12,7 @@ import { langField, langLore, syncLang } from "@src/lang/runtime";
 
 export class Shop {
   public static mask(p: Page) {
-    p.add({ fill: () => Mask.layered(p, "purple_stained_glass_pane", "magenta_stained_glass_pane") });
+    p.add(() => Mask.layered(p, "purple_stained_glass_pane", "magenta_stained_glass_pane"));
   }
 
   public static getName() {
@@ -22,77 +22,61 @@ export class Shop {
   public static init(g: Gui, p: Page) {
     Mask.mainLayered(p);
 
-    p.add({
-      fill: () => {
-        syncLang();
-        p.emit(this.boostersFill());
-        p.emit(this.cratesFill());
-        p.emit(this.titlesFill());
-        this.balance(p);
-      },
-      click: () => {
-        p.emit(new Button("experience_bottle", 11, undefined, undefined, () => {
+    p.add(() => {
+      syncLang();
+      p.emit(new Button(
+        "experience_bottle",
+        11,
+        $`§b${langField('gui.shop.boosters.title')}`,
+        [
+          $`§b§l┃ ${langField('gui.shop.boosters.heading')}`,
+          $(langLore('gui.shop.boosters.description', '§b┃ §7')),
+          '',
+          $`§e${langField('gui.shop.boosters.action')}`
+        ],
+        () => {
           Player.playsound('item.bottle.fill');
           g.switch(Boosters.getName());
-        }));
-        p.emit(new Button("ender_chest", 13, undefined, undefined, () => {
+        },
+      ));
+      p.emit(new Button(
+        "ender_chest",
+        13,
+        $`§5${langField('gui.shop.crates.title')}`,
+        [
+          $`§5§l┃ ${langField('gui.shop.crates.heading')}`,
+          $(langLore('gui.shop.crates.description', '§5┃ §7')),
+          '',
+          $`§e${langField('gui.shop.crates.action')}`
+        ],
+        () => {
           Player.playsound('block.ender_chest.open');
           g.switch(Crates.getName());
-        }));
-        p.emit(new Button("name_tag", 15, undefined, undefined, () => {
+        },
+      ));
+      p.emit(new Button(
+        "name_tag",
+        15,
+        $`§a${langField('gui.shop.titles.title')}`,
+        [
+          $`§a§l┃ ${langField('gui.shop.titles.heading')}`,
+          $(langLore('gui.shop.titles.description', '§a┃ §7')),
+          '',
+          $`§e${langField('gui.shop.titles.action')}`
+        ],
+        () => {
           Player.playsound('block.amethyst_cluster.break');
           Titles.resetFilter();
           Titles.index.set(0);
           g.switch(Titles.getName());
-        }));
-      },
+        },
+      ));
+      this.balance(p);
     });
 
     p.add(Menu.back(g, p, Main));
 
     return p;
-  }
-
-  private static boostersFill() {
-    return new Button(
-      "experience_bottle",
-      11,
-      $`§b${langField('gui.shop.boosters.title')}`,
-      [
-        $`§b§l┃ ${langField('gui.shop.boosters.heading')}`,
-        $(langLore('gui.shop.boosters.description', '§b┃ §7')),
-        '',
-        $`§e${langField('gui.shop.boosters.action')}`
-      ],
-    );
-  }
-
-  private static cratesFill() {
-    return new Button(
-      "ender_chest",
-      13,
-      $`§5${langField('gui.shop.crates.title')}`,
-      [
-        $`§5§l┃ ${langField('gui.shop.crates.heading')}`,
-        $(langLore('gui.shop.crates.description', '§5┃ §7')),
-        '',
-        $`§e${langField('gui.shop.crates.action')}`
-      ],
-    );
-  }
-
-  private static titlesFill() {
-    return new Button(
-      "name_tag",
-      15,
-      $`§a${langField('gui.shop.titles.title')}`,
-      [
-        $`§a§l┃ ${langField('gui.shop.titles.heading')}`,
-        $(langLore('gui.shop.titles.description', '§a┃ §7')),
-        '',
-        $`§e${langField('gui.shop.titles.action')}`
-      ],
-    );
   }
 
   public static balance(p: Page) {

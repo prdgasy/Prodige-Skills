@@ -61,8 +61,7 @@ export class Vault {
 
     Mask.mainLayered(p);
 
-    p.add({
-      fill: () => {
+    p.add(() => {
         syncLang();
 
         vaultArgs.set({});
@@ -72,7 +71,7 @@ export class Vault {
         vaultArgs.select('action').set(langField('gui.vault.reward.action'));
 
         const hasRewardOnPage = Variable(0);
-        const rewardCount = this.displayAllFill(rewards, hasRewardOnPage, vaultArgs, renderReward);
+        const rewardCount = this.displayAllFill(p, rewards, hasRewardOnPage, vaultArgs, renderReward);
         this.maxPage.set(0);
         _.if(rewardCount['>'](REWARDS_PER_PAGE), () => {
           this.maxPage.set(rewardCount['-'](1)['/'](REWARDS_PER_PAGE));
@@ -91,7 +90,7 @@ export class Vault {
               $`§c§l┃ ${langField('gui.vault.empty.heading')}`,
               $(langLore('gui.vault.empty.description', '§6┃ §7')),
             ],
-            undefined,
+            () => emptyError(),
             1,
             ['!attribute_modifiers']
           ));
@@ -101,32 +100,7 @@ export class Vault {
         for (const reward of rewards) {
           _.if(reward.pending!['>'](0), () => pending['+='](reward.pending!));
         }
-        this.controlsFill(p, pending);
-      },
-      click: () => {
-        const hasRewardOnPage = Variable(0);
-        const rewardIndex = Variable(0);
-
-        for (const reward of rewards) {
-          this.matchFilter(reward, () => {
-            _.if(reward.pending!['>'](0), () => {
-              const page = rewardIndex['/'](REWARDS_PER_PAGE);
-              const slot = rewardIndex['%'](REWARDS_PER_PAGE);
-              _.if(this.index['=='](page), () => {
-                p.emit(new Button('stone', $(slot), undefined, undefined, () => reward.claim()));
-                hasRewardOnPage.set(1);
-              });
-              rewardIndex['++'];
-            });
-          });
-        }
-
-        _.if(_.not(hasRewardOnPage), () => {
-          p.emit(new Button('barrier', 13, undefined, undefined, () => emptyError()));
-        });
-
-        this.controlsClick(p, () => claimAvailable());
-      },
+        this.controls(p, pending, () => claimAvailable());
     });
 
     p.add(Menu.sliders(p, this.index, this.maxPage));
@@ -136,6 +110,7 @@ export class Vault {
   }
 
   private static displayAllFill(
+    p: Page,
     rewards: Reward[],
     hasRewardOnPage: Score,
     vaultArgs: DataPointClass<'storage'>,
@@ -157,6 +132,7 @@ export class Vault {
             vaultArgs.select('icon').set(reward.icon!);
             vaultArgs.select('rewardName').set(reward.displayName ?? reward.asRewardName);
             vaultArgs.select('pending').set(reward.pending!);
+            p.emit(new Button(reward.icon!, $(slot), undefined, undefined, () => reward.claim()));
             functionCmd(renderReward, 'with', vaultArgs);
             hasRewardOnPage.set(1);
           });
@@ -168,7 +144,7 @@ export class Vault {
     return rewardIndex;
   }
 
-  private static controlsFill(p: Page, pending: Score) {
+  private static controls(p: Page, pending: Score, claim: () => void) {
     const filterKeys = [
       'gui.vault.filter.all',
       'gui.vault.filter.boosters',
@@ -214,7 +190,11 @@ export class Vault {
         '',
         $`§e${langField('gui.vault.filter.action')}`,
       ],
-      undefined,
+      () => {
+        this.filter['++']['%='](FILTERS.length);
+        this.index.set(0);
+        Player.playsound('block.lever.click');
+      },
       1,
       ['!attribute_modifiers'],
     ));
@@ -229,20 +209,10 @@ export class Vault {
         '',
         $`§e${langField('gui.vault.claim.action')}`,
       ],
-      undefined,
+      claim,
       1,
       ['!attribute_modifiers'],
     ));
-  }
-
-  private static controlsClick(p: Page, claim: () => void) {
-    p.emit(new Button('ender_chest', 22, undefined, undefined, () => {
-      this.filter['++']['%='](FILTERS.length);
-      this.index.set(0);
-      Player.playsound('block.lever.click');
-    }));
-
-    p.emit(new Button('hopper', 23, undefined, undefined, claim));
   }
 
   private static claimAvailable(rewards: Reward[]) {

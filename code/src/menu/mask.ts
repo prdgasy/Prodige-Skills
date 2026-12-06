@@ -2,7 +2,7 @@ import { Button, Page } from "@prodigelib/gui";
 import { Item } from "@src/types";
 
 export class Mask {
-  public static mainLayered = (p: Page) => p.add({ fill: () => this.layered(p, 'gray_stained_glass_pane', 'black_stained_glass_pane') });
+  public static mainLayered = (p: Page) => p.add(() => this.layered(p, 'gray_stained_glass_pane', 'black_stained_glass_pane'));
 
   public static layered(p: Page, filler1: Item, filler2: Item) {
 

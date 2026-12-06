@@ -25,8 +25,7 @@ export class Actions {
 
     const args = Data('storage', actionsArgsStorage, 'args');
 
-    p.add({
-      fill: () => {
+    p.add(() => {
         syncLang();
 
         args.set({});
@@ -41,7 +40,6 @@ export class Actions {
         args.select('pointsUnit').set(langField('gui.main.shop.pointsUnit'));
 
         this.renderActions(skill, args);
-      },
     });
 
     p.add(Navigation.render(g, p, skill));

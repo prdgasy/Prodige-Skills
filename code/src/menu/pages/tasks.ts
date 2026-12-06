@@ -33,62 +33,33 @@ export class Tasks {
   }
 
   public static init(g: Gui, p: Page) {
-    p.add({
-      fill: () => Mask.layered(p, "orange_stained_glass_pane", "brown_stained_glass_pane"),
-    });
+    p.add(() => Mask.layered(p, "orange_stained_glass_pane", "brown_stained_glass_pane"));
 
-    p.add({
-      fill: () => {
-        syncLang();
-        _.if(_.not(Player.gotFirstTask), () => {
-          const noTask = (slot: number) =>
-            new Button('gunpowder', slot, $`§7§l${langField('gui.tasks.noTask.title')}`, [
-              $`§7${langField('gui.tasks.noTask.lineOne')}`,
-              $`§7${langField('gui.tasks.noTask.lineTwo')}`,
-              '',
-              $`§8${langField('gui.tasks.noTask.hint')}`
-            ]);
-          p.emit(noTask(SLOTS[0]));
-          p.emit(noTask(SLOTS[1]));
-          p.emit(noTask(SLOTS[2]));
-        }).else(() => {
-          const s = Variable(SLOTS[0]);
-          for (const task of Task.tasks) {
-            const assigned = _.or(Player.task(task.id, 'progress'), Player.task(task.id, 'done'));
-            _.if(assigned, () => {
-              this.btnFill(p, task, s);
-              s['+='](2);
-            });
-          }
-        });
+    p.add(() => {
+      syncLang();
+      _.if(_.not(Player.gotFirstTask), () => {
+        const noTask = (slot: number) =>
+          new Button('gunpowder', slot, $`§7§l${langField('gui.tasks.noTask.title')}`, [
+            $`§7${langField('gui.tasks.noTask.lineOne')}`,
+            $`§7${langField('gui.tasks.noTask.lineTwo')}`,
+            '',
+            $`§8${langField('gui.tasks.noTask.hint')}`
+          ], () => noTaskError());
+        p.emit(noTask(SLOTS[0]));
+        p.emit(noTask(SLOTS[1]));
+        p.emit(noTask(SLOTS[2]));
+      }).else(() => {
+        const s = Variable(SLOTS[0]);
+        for (const task of Task.tasks) {
+          const assigned = _.or(Player.task(task.id, 'progress'), Player.task(task.id, 'done'));
+          _.if(assigned, () => {
+            this.btnFill(p, g, task, s);
+            s['+='](2);
+          });
+        }
+      });
 
-        this.getNewTasksFill(p);
-      },
-      click: () => {
-        _.if(_.not(Player.gotFirstTask), () => {
-          for (const slot of SLOTS) {
-            p.emit(new Button('gunpowder', slot, undefined, undefined, () => noTaskError()));
-          }
-        }).else(() => {
-          const s = Variable(SLOTS[0]);
-          for (const task of Task.tasks) {
-            const assigned = _.or(Player.task(task.id, 'progress'), Player.task(task.id, 'done'));
-            _.if(assigned, () => {
-              p.emit(new Button(
-                task.item,
-                $(s),
-                undefined,
-                undefined,
-                () => _.if(Player.task(task.id, "progress"), () => inProgressError())
-                  .else(() => g.switch(Vault.getName()))
-              ));
-              s['+='](2);
-            });
-          }
-        });
-
-        this.getNewTasksClick(p);
-      },
+      this.getNewTasksFill(p);
     });
 
     p.add(Menu.back(g, p, Main));
@@ -107,7 +78,9 @@ export class Tasks {
           $(langLore('gui.tasks.refresh.description', '§c┃ §7')),
           '',
           $`§8• §7${langField('gui.tasks.refresh.time')} §c${Task.timer}m`,
-        ]
+        ],
+        () => _.if(Task.timer['>'](0), () => refreshError())
+          .else(() => Task.roll()),
       ));
     }).else(() => {
       p.emit(new Button(
@@ -122,21 +95,16 @@ export class Tasks {
           $`§8• §7${langField('gui.tasks.getNew.frequency')}`,
           '',
           $`§e${langField('gui.tasks.getNew.action')}`
-        ]
+        ],
+        () => _.if(Task.timer['>'](0), () => refreshError())
+          .else(() => Task.roll()),
       ));
     });
   }
 
-  private static getNewTasksClick(p: Page) {
-    p.emit(new Button('compass', 4, undefined, undefined, () => {
-      _.if(Task.timer['>'](0), () => refreshError())
-        .else(() => Task.roll());
-    }));
-  }
-
-  private static btnFill(p: Page, task: Task, s: Score) {
+  private static btnFill(p: Page, g: Gui, task: Task, s: Score) {
     _.if(Player.task(task.id, "progress"), () => this.progressFill(p, task, s))
-      .else(() => this.doneFill(p, task, s));
+      .else(() => this.doneFill(p, g, task, s));
   }
 
   private static progressFill(p: Page, task: Task, s: Score) {
@@ -162,13 +130,13 @@ export class Tasks {
         '',
         $`§e• ${langField('gui.tasks.inProgress')}`,
       ],
-      undefined,
+      () => inProgressError(),
       1,
       ['!attribute_modifiers']
     ));
   }
 
-  private static doneFill(p: Page, task: Task, s: Score) {
+  private static doneFill(p: Page, g: Gui, task: Task, s: Score) {
     const taskName = langDynamic(`task.name.${task.stableId}`, t => t['gui.tasks.name'](task.stableId));
     const taskDescLore = langDynamicLore(`task.desc.${task.stableId}`, t => t['gui.tasks.descriptionById'](task.stableId));
 
@@ -190,7 +158,7 @@ export class Tasks {
         '',
         $`§e${langField('gui.tasks.vaultAction')}`
       ],
-      undefined,
+      () => g.switch(Vault.getName()),
       1,
       ['!attribute_modifiers', 'enchantment_glint_override=true']
     ));

@@ -54,66 +54,48 @@ export class Menu {
   }
 
   public static back(g: Gui, p: Page, target: { getName: () => string }, callback?: () => void) {
-    return {
-      fill: () => p.emit(new Button('arrow', 18, G`§c${langField('gui.common.back')}`, [])),
-      click: () => p.emit(new Button(
-        'arrow', 18, undefined, undefined,
+    return () => p.emit(new Button(
+        'arrow', 18, G`§c${langField('gui.common.back')}`, [],
         () => {
           g.switch(target.getName());
           callback?.();
         }
-      )),
-    };
+      ));
   }
 
   public static sliders(p: Page, slider: Score, max: number | Score) {
     const bottom = slider['=='](0);
     const top = slider['=='](max);
 
-    const renderButton = (
-      condition: ConditionClass,
-      slot: number,
-      labelKey: 'gui.common.previous' | 'gui.common.next',
-    ) => {
-      const icon = DataVariable('spectral_arrow');
-      const color = DataVariable('§e');
+    return () => {
+      const renderButton = (
+        condition: ConditionClass,
+        slot: number,
+        labelKey: 'gui.common.previous' | 'gui.common.next',
+        action: () => void,
+      ) => {
+        const icon = DataVariable('spectral_arrow');
+        const color = DataVariable('§e');
 
-      _.if(condition, () => {
-        icon.set('arrow');
-        color.set('§7');
-      });
+        _.if(condition, () => {
+          icon.set('arrow');
+          color.set('§7');
+        });
 
-      p.emit(new Button(
-        G(icon), slot, G`${color}${langField(labelKey)}`, []
-      ));
-    };
-
-    const clickButton = (
-      condition: ConditionClass,
-      slot: number,
-      action: () => void,
-    ) => {
-      p.emit(new Button(
-        'arrow', slot, undefined, undefined,
-        () => _.if(_.not(condition), () => {
-          action();
-          Player.playsound('item.book.page_turn');
-        })
-          .else(() => {
-            Player.playsound('block.stone.break');
+        p.emit(new Button(
+          G(icon), slot, G`${color}${langField(labelKey)}`, [],
+          () => _.if(_.not(condition), () => {
+            action();
+            Player.playsound('item.book.page_turn');
           })
-      ));
-    };
+            .else(() => {
+              Player.playsound('block.stone.break');
+            })
+        ));
+      };
 
-    return {
-      fill: () => {
-        renderButton(bottom, 25, 'gui.common.previous');
-        renderButton(top, 26, 'gui.common.next');
-      },
-      click: () => {
-        clickButton(bottom, 25, () => slider['--']);
-        clickButton(top, 26, () => slider['++']);
-      },
+      renderButton(bottom, 25, 'gui.common.previous', () => slider['--']);
+      renderButton(top, 26, 'gui.common.next', () => slider['++']);
     };
   }
 }
