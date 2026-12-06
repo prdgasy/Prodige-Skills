@@ -124,7 +124,7 @@ export class Main {
 
     p.emit(new Button(
       'player_head',
-      2,
+      8,
       $`§e${langField('gui.main.language.name')}`,
       [
         $`§6§l┃ ${langField('gui.main.language.name')}`,
