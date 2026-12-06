@@ -44,10 +44,10 @@ function loadEvents(dirPath: string): void {
     }
 
     const criteria = requiredField(row, 'criteria', filePath) as unknown as Criteria;
-    if (criteriaSeen.has(criteria)) {
+    if (criteriaSeen.has(criteria!)) {
       throw new Error(`${filePath}: duplicate event criteria "${criteria}".`);
     }
-    criteriaSeen.add(criteria);
+    criteriaSeen.add(criteria!);
 
     skill.onEvents.push(new Action(
       skill,

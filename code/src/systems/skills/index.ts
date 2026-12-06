@@ -190,6 +190,7 @@ export class Skill {
     this.totalXp.add(xpGain);
     this.ability?.roll(actionCount);
 
+
     _.if(this.canLevelUp(), () => this.levelUp());
 
     this.setEventArgs(xpGain, ptsGain);

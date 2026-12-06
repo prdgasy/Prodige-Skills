@@ -1,10 +1,9 @@
-
 import { Roman } from "@lib/roman";
 import { Text } from "@lib/text";
 import { macro as E } from "@prodigelib/easymacro";
 import { Float } from "@prodigelib/floatVar";
 import { Player } from "@src/core/player";
-import { _, MCFunction, Objective, playsound, Score, Variable } from "sandstone";
+import { _, MCFunction, Objective, playsound, say, Score, Variable } from "sandstone";
 import { EntityLabel } from "sandstone/variables";
 import { Skill } from ".";
 import { Global } from "@src/core/global";
@@ -64,28 +63,17 @@ export class Ability {
     this.enable();
   }
 
+
   public roll(actionCount: Score) {
-    const fn = MCFunction(`ability/roll/${this.skill.id}`, () => {
-      const remaining = Variable(actionCount);
-      const activated = Variable(0);
-
-      _.while(
-        _.and(this.state, activated['=='](0), remaining['>'](0)),
-        () => {
-          _.if(
-            _.and(
-              this.buff['>'](0),
-              Float.random(1, 0, 100)['<='](this.buff),
-            ),
-            () => activated.set(1),
-          );
-          remaining['--'];
-        },
-      );
-
-      _.if(activated['=='](1), () => this.trigger());
+    const f = MCFunction(`ability/roll/${this.skill.id}`, () => {
+      _.for([0, actionCount], 'iterate', i => {
+        _.if(this.buff['<'](Float.random(1, 0, 100)), () => {
+          this.trigger();
+          say('runned');
+        })
+      })
     }, { onConflict: 'ignore' });
 
-    return fn();
+    return _.if(this.state, () => f());
   }
 }
