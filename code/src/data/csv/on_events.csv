@@ -118,141 +118,141 @@ foraging_crimson_stem_crimson_stem,Foraging,Crimson Stem,crimson_stem,minecraft.
 foraging_warped_stem_warped_stem,Foraging,Warped Stem,warped_stem,minecraft.mined:minecraft.warped_stem,2.5,5
 farming_harvest_red_mushroom_red_mushroom,Farming,Harvest Red Mushroom,red_mushroom,minecraft.mined:minecraft.red_mushroom,0.2,1
 farming_harvest_brown_mushroom_brown_mushroom,Farming,Harvest Brown Mushroom,brown_mushroom,minecraft.mined:minecraft.brown_mushroom,0.2,1
-farming_farm_bamboo_bamboo,Farming,Farm Bamboo,bamboo,minecraft.mined:minecraft.bamboo,0.5,1
-farming_farm_beetroot_beetroots,Farming,Farm Beetroot,beetroot,minecraft.mined:minecraft.beetroots,0.5,1
-farming_farm_cactus_cactus,Farming,Farm Cactus,cactus,minecraft.mined:minecraft.cactus,0.5,1
-farming_farm_carrots_carrots,Farming,Farm Carrots,carrot,minecraft.mined:minecraft.carrots,0.5,1
-farming_farm_potatoes_potatoes,Farming,Farm Potatoes,potato,minecraft.mined:minecraft.potatoes,0.5,1
-farming_farm_sugar_cane_sugar_cane,Farming,Farm Sugar Cane,sugar_cane,minecraft.mined:minecraft.sugar_cane,0.5,1
-farming_farm_wheat_wheat,Farming,Farm Wheat,wheat,minecraft.mined:minecraft.wheat,0.5,1
+farming_farm_bamboo_bamboo,Farming,Bamboo,bamboo,minecraft.mined:minecraft.bamboo,0.5,1
+farming_farm_beetroot_beetroots,Farming,Beetroot,beetroot,minecraft.mined:minecraft.beetroots,0.5,1
+farming_farm_cactus_cactus,Farming,Cactus,cactus,minecraft.mined:minecraft.cactus,0.5,1
+farming_farm_carrots_carrots,Farming,Carrots,carrot,minecraft.mined:minecraft.carrots,0.5,1
+farming_farm_potatoes_potatoes,Farming,Potatoes,potato,minecraft.mined:minecraft.potatoes,0.5,1
+farming_farm_sugar_cane_sugar_cane,Farming,Sugar Cane,sugar_cane,minecraft.mined:minecraft.sugar_cane,0.5,1
+farming_farm_wheat_wheat,Farming,Wheat,wheat,minecraft.mined:minecraft.wheat_seeds,0.5,1
 farming_harvest_pitcher_plant_pitcher_crop,Farming,Harvest Pitcher Plant,pitcher_plant,minecraft.mined:minecraft.pitcher_crop,0.8,2
 farming_harvest_torchflower_torchflower_crop,Farming,Harvest Torchflower,torchflower,minecraft.mined:minecraft.torchflower_crop,0.8,2
-farming_farm_cocoa_cocoa,Farming,Farm Cocoa,cocoa_beans,minecraft.mined:minecraft.cocoa,1.0,2
-farming_farm_melon_melon,Farming,Farm Melon,melon,minecraft.mined:minecraft.melon,1.0,2
-farming_farm_pumpkin_pumpkin,Farming,Farm Pumpkin,pumpkin,minecraft.mined:minecraft.pumpkin,1.0,2
-farming_farm_sweet_berries_sweet_berry_bush,Farming,Farm Sweet Berries,sweet_berries,minecraft.mined:minecraft.sweet_berry_bush,1.0,2
-farming_farm_chorus_fruit_chorus_plant,Farming,Farm Chorus Fruit,chorus_fruit,minecraft.mined:minecraft.chorus_plant,1.2,2
-farming_farm_nether_wart_nether_wart,Farming,Farm Nether Wart,nether_wart,minecraft.mined:minecraft.nether_wart,1.5,3
-farming_plant_wheat_seeds,Farming,Plant Wheat Seeds,wheat_seeds,minecraft.used:minecraft.wheat_seeds,0.2,1
-farming_plant_beetroot_seeds,Farming,Plant Beetroot Seeds,beetroot_seeds,minecraft.used:minecraft.beetroot_seeds,0.2,1
-farming_plant_pumpkin_seeds,Farming,Plant Pumpkin Seeds,pumpkin_seeds,minecraft.used:minecraft.pumpkin_seeds,0.2,1
-farming_plant_melon_seeds,Farming,Plant Melon Seeds,melon_seeds,minecraft.used:minecraft.melon_seeds,0.2,1
-farming_plant_torchflower_seeds,Farming,Plant Torchflower Seeds,torchflower_seeds,minecraft.used:minecraft.torchflower_seeds,0.8,2
-farming_plant_pitcher_pod,Farming,Plant Pitcher Pod,pitcher_pod,minecraft.used:minecraft.pitcher_pod,0.8,2
-hunting_hunt_bat_bat,Hunting,Hunt Bat,bat_spawn_egg,minecraft.killed:minecraft.bat,0.3,1
-hunting_hunt_tadpole_tadpole,Hunting,Hunt Tadpole,tadpole_bucket,minecraft.killed:minecraft.tadpole,0.3,1
-hunting_hunt_chicken_chicken,Hunting,Hunt Chicken,chicken,minecraft.killed:minecraft.chicken,0.4,1
-hunting_hunt_cod_cod,Hunting,Hunt Cod,cod,minecraft.killed:minecraft.cod,0.4,1
-hunting_hunt_salmon_salmon,Hunting,Hunt Salmon,salmon,minecraft.killed:minecraft.salmon,0.4,1
-hunting_hunt_snow_golem_snow_golem,Hunting,Hunt Snow Golem,snowball,minecraft.killed:minecraft.snow_golem,0.4,1
-hunting_hunt_squid_squid,Hunting,Hunt Squid,ink_sac,minecraft.killed:minecraft.squid,0.4,1
-hunting_hunt_allay_allay,Hunting,Hunt Allay,allay_spawn_egg,minecraft.killed:minecraft.allay,0.5,1
-hunting_hunt_cat_cat,Hunting,Hunt Cat,cat_spawn_egg,minecraft.killed:minecraft.cat,0.5,1
-hunting_hunt_donkey_donkey,Hunting,Hunt Donkey,donkey_spawn_egg,minecraft.killed:minecraft.donkey,0.5,1
-hunting_hunt_mule_mule,Hunting,Hunt Mule,mule_spawn_egg,minecraft.killed:minecraft.mule,0.5,1
-hunting_hunt_parrot_parrot,Hunting,Hunt Parrot,feather,minecraft.killed:minecraft.parrot,0.5,1
-hunting_hunt_pufferfish_pufferfish,Hunting,Hunt Pufferfish,pufferfish,minecraft.killed:minecraft.pufferfish,0.5,1
-hunting_hunt_tropical_fish_tropical_fish,Hunting,Hunt Tropical Fish,tropical_fish,minecraft.killed:minecraft.tropical_fish,0.5,1
-hunting_hunt_villager_villager,Hunting,Hunt Villager,emerald,minecraft.killed:minecraft.villager,0.5,1
-hunting_hunt_cow_cow,Hunting,Hunt Cow,cooked_beef,minecraft.killed:minecraft.cow,0.6,1
-hunting_hunt_glow_squid_glow_squid,Hunting,Hunt Glow Squid,glow_ink_sac,minecraft.killed:minecraft.glow_squid,0.6,1
-hunting_hunt_mooshroom_mooshroom,Hunting,Hunt Mooshroom,mooshroom_spawn_egg,minecraft.killed:minecraft.mooshroom,0.6,1
-hunting_hunt_pig_pig,Hunting,Hunt Pig,cooked_porkchop,minecraft.killed:minecraft.pig,0.6,1
-hunting_hunt_sheep_sheep,Hunting,Hunt Sheep,mutton,minecraft.killed:minecraft.sheep,0.6,1
-hunting_hunt_dolphin_dolphin,Hunting,Hunt Dolphin,dolphin_spawn_egg,minecraft.killed:minecraft.dolphin,0.8,1
-hunting_hunt_frog_frog,Hunting,Hunt Frog,ochre_froglight,minecraft.killed:minecraft.frog,0.8,2
-hunting_hunt_horse_horse,Hunting,Hunt Horse,horse_spawn_egg,minecraft.killed:minecraft.horse,0.8,2
-hunting_hunt_rabbit_rabbit,Hunting,Hunt Rabbit,rabbit_hide,minecraft.killed:minecraft.rabbit,0.8,2
-hunting_hunt_silverfish_silverfish,Hunting,Hunt Silverfish,silverfish_spawn_egg,minecraft.killed:minecraft.silverfish,0.8,2
-hunting_hunt_skeleton_skeleton,Hunting,Hunt Skeleton,skeleton_spawn_egg,minecraft.killed:minecraft.skeleton,0.8,2
-hunting_hunt_spider_spider,Hunting,Hunt Spider,string,minecraft.killed:minecraft.spider,0.8,2
-hunting_hunt_strider_strider,Hunting,Hunt Strider,strider_spawn_egg,minecraft.killed:minecraft.strider,0.8,1
-hunting_hunt_wandering_trader_wandering_trader,Hunting,Hunt Wandering Trader,wandering_trader_spawn_egg,minecraft.killed:minecraft.wandering_trader,0.8,1
-hunting_hunt_zombie_zombie,Hunting,Hunt Zombie,zombie_spawn_egg,minecraft.killed:minecraft.zombie,0.8,2
-hunting_hunt_axolotl_axolotl,Hunting,Hunt Axolotl,axolotl_bucket,minecraft.killed:minecraft.axolotl,1.0,2
-hunting_hunt_bee_bee,Hunting,Hunt Bee,honey_bottle,minecraft.killed:minecraft.bee,1.0,2
-hunting_hunt_camel_camel,Hunting,Hunt Camel,camel_spawn_egg,minecraft.killed:minecraft.camel,1.0,2
-hunting_hunt_creeper_creeper,Hunting,Hunt Creeper,gunpowder,minecraft.killed:minecraft.creeper,1.0,2
-hunting_hunt_endermite_endermite,Hunting,Hunt Endermite,endermite_spawn_egg,minecraft.killed:minecraft.endermite,1.0,2
-hunting_hunt_fox_fox,Hunting,Hunt Fox,fox_spawn_egg,minecraft.killed:minecraft.fox,1.0,2
-hunting_hunt_husk_husk,Hunting,Hunt Husk,husk_spawn_egg,minecraft.killed:minecraft.husk,1.0,2
-hunting_hunt_llama_llama,Hunting,Hunt Llama,llama_spawn_egg,minecraft.killed:minecraft.llama,1.0,2
-hunting_hunt_magma_cube_magma_cube,Hunting,Hunt Magma Cube,magma_cream,minecraft.killed:minecraft.magma_cube,1.0,2
-hunting_hunt_ocelot_ocelot,Hunting,Hunt Ocelot,ocelot_spawn_egg,minecraft.killed:minecraft.ocelot,1.0,2
-hunting_hunt_slime_slime,Hunting,Hunt Slime,slime_ball,minecraft.killed:minecraft.slime,1.0,2
-hunting_hunt_stray_stray,Hunting,Hunt Stray,arrow,minecraft.killed:minecraft.stray,1.0,2
-hunting_hunt_zombie_villager_zombie_villager,Hunting,Hunt Zombie Villager,zombie_villager_spawn_egg,minecraft.killed:minecraft.zombie_villager,1.0,2
-hunting_hunt_armadillo_armadillo,Hunting,Hunt Armadillo,armadillo_scute,minecraft.killed:minecraft.armadillo,1.2,2
-hunting_hunt_bogged_bogged,Hunting,Hunt Bogged,bogged_spawn_egg,minecraft.killed:minecraft.bogged,1.2,2
-hunting_hunt_cave_spider_cave_spider,Hunting,Hunt Cave Spider,spider_eye,minecraft.killed:minecraft.cave_spider,1.2,2
-hunting_hunt_drowned_drowned,Hunting,Hunt Drowned,trident,minecraft.killed:minecraft.drowned,1.2,2
-hunting_hunt_goat_goat,Hunting,Hunt Goat,goat_horn,minecraft.killed:minecraft.goat,1.2,2
-hunting_hunt_panda_panda,Hunting,Hunt Panda,panda_spawn_egg,minecraft.killed:minecraft.panda,1.2,2
-hunting_hunt_piglin_piglin,Hunting,Hunt Piglin,gold_ingot,minecraft.killed:minecraft.piglin,1.2,2
-hunting_hunt_turtle_turtle,Hunting,Hunt Turtle,turtle_scute,minecraft.killed:minecraft.turtle,1.2,2
-hunting_hunt_wolf_wolf,Hunting,Hunt Wolf,wolf_spawn_egg,minecraft.killed:minecraft.wolf,1.2,2
-hunting_hunt_zombified_piglin_zombified_piglin,Hunting,Hunt Zombified Piglin,zombified_piglin_spawn_egg,minecraft.killed:minecraft.zombified_piglin,1.2,2
-hunting_hunt_creaking_creaking,Hunting,Hunt Creaking,resin_clump,minecraft.killed:minecraft.creaking,1.5,2
-hunting_hunt_iron_golem_iron_golem,Hunting,Hunt Iron Golem,iron_ingot,minecraft.killed:minecraft.iron_golem,1.5,2
-hunting_hunt_blaze_blaze,Hunting,Hunt Blaze,blaze_rod,minecraft.killed:minecraft.blaze,1.6,3
-hunting_hunt_enderman_enderman,Hunting,Hunt Enderman,enderman_spawn_egg,minecraft.killed:minecraft.enderman,1.6,3
-hunting_hunt_guardian_guardian,Hunting,Hunt Guardian,prismarine_shard,minecraft.killed:minecraft.guardian,1.6,3
-hunting_hunt_phantom_phantom,Hunting,Hunt Phantom,phantom_membrane,minecraft.killed:minecraft.phantom,1.6,3
-hunting_hunt_pillager_pillager,Hunting,Hunt Pillager,crossbow,minecraft.killed:minecraft.pillager,1.6,3
-hunting_hunt_polar_bear_polar_bear,Hunting,Hunt Polar Bear,polar_bear_spawn_egg,minecraft.killed:minecraft.polar_bear,1.6,3
-hunting_hunt_sniffer_sniffer,Hunting,Hunt Sniffer,sniffer_egg,minecraft.killed:minecraft.sniffer,1.6,3
-hunting_hunt_vex_vex,Hunting,Hunt Vex,iron_sword,minecraft.killed:minecraft.vex,1.6,3
-hunting_hunt_witch_witch,Hunting,Hunt Witch,glass_bottle,minecraft.killed:minecraft.witch,1.6,3
-hunting_hunt_breeze_breeze,Hunting,Hunt Breeze,breeze_rod,minecraft.killed:minecraft.breeze,2.0,3
-hunting_hunt_hoglin_hoglin,Hunting,Hunt Hoglin,hoglin_spawn_egg,minecraft.killed:minecraft.hoglin,2.0,4
-hunting_hunt_vindicator_vindicator,Hunting,Hunt Vindicator,vindicator_spawn_egg,minecraft.killed:minecraft.vindicator,2.0,4
-hunting_hunt_zoglin_zoglin,Hunting,Hunt Zoglin,zoglin_spawn_egg,minecraft.killed:minecraft.zoglin,2.0,3
-hunting_hunt_ghast_ghast,Hunting,Hunt Ghast,ghast_tear,minecraft.killed:minecraft.ghast,2.4,5
-hunting_hunt_piglin_brute_piglin_brute,Hunting,Hunt Piglin Brute,piglin_brute_spawn_egg,minecraft.killed:minecraft.piglin_brute,2.4,5
-hunting_hunt_shulker_shulker,Hunting,Hunt Shulker,shulker_shell,minecraft.killed:minecraft.shulker,2.4,5
-hunting_hunt_wither_skeleton_wither_skeleton,Hunting,Hunt Wither Skeleton,wither_skeleton_skull,minecraft.killed:minecraft.wither_skeleton,2.4,5
-hunting_hunt_evoker_evoker,Hunting,Hunt Evoker,totem_of_undying,minecraft.killed:minecraft.evoker,3.0,6
-hunting_hunt_ravager_ravager,Hunting,Hunt Ravager,saddle,minecraft.killed:minecraft.ravager,3.0,6
-hunting_hunt_elder_guardian_elder_guardian,Hunting,Hunt Elder Guardian,prismarine_crystals,minecraft.killed:minecraft.elder_guardian,4.0,8
-hunting_hunt_warden_warden,Hunting,Hunt Warden,warden_spawn_egg,minecraft.killed:minecraft.warden,6.0,12
-hunting_hunt_wither_wither,Hunting,Hunt Wither,nether_star,minecraft.killed:minecraft.wither,10.0,18
-hunting_hunt_ender_dragon_ender_dragon,Hunting,Hunt Ender Dragon,dragon_head,minecraft.killed:minecraft.ender_dragon,12.0,20
-excavating_excavate_dirt_dirt,Excavating,Excavate Dirt,dirt,minecraft.mined:minecraft.dirt,0.3,1
-excavating_excavate_dirt_path_dirt_path,Excavating,Excavate Dirt Path,moss_block,minecraft.mined:minecraft.dirt_path,0.3,1
-excavating_excavate_grass_grass_block,Excavating,Excavate Grass,grass_block,minecraft.mined:minecraft.grass_block,0.3,1
-excavating_excavate_sand_sand,Excavating,Excavate Sand,sand,minecraft.mined:minecraft.sand,0.3,1
-excavating_excavate_snow_layer_snow,Excavating,Excavate Snow Layer,packed_ice,minecraft.mined:minecraft.snow,0.3,1
+farming_farm_cocoa_cocoa,Farming,Cocoa,cocoa_beans,minecraft.mined:minecraft.cocoa,1.0,2
+farming_farm_melon_melon,Farming,Melon,melon,minecraft.mined:minecraft.melon,1.0,2
+farming_farm_pumpkin_pumpkin,Farming,Pumpkin,pumpkin,minecraft.mined:minecraft.pumpkin,1.0,2
+farming_farm_sweet_berries_sweet_berry_bush,Farming,Sweet Berries,sweet_berries,minecraft.mined:minecraft.sweet_berry_bush,1.0,2
+farming_farm_chorus_fruit_chorus_plant,Farming,Chorus Fruit,chorus_fruit,minecraft.mined:minecraft.chorus_plant,1.2,2
+farming_farm_nether_wart_nether_wart,Farming,Nether Wart,nether_wart,minecraft.mined:minecraft.nether_wart,1.5,3
+farming_plant_wheat_seeds,Farming,Wheat Seeds,wheat_seeds,minecraft.used:minecraft.wheat_seeds,0.2,1
+farming_plant_beetroot_seeds,Farming,Beetroot Seeds,beetroot_seeds,minecraft.used:minecraft.beetroot_seeds,0.2,1
+farming_plant_pumpkin_seeds,Farming,Pumpkin Seeds,pumpkin_seeds,minecraft.used:minecraft.pumpkin_seeds,0.2,1
+farming_plant_melon_seeds,Farming,Melon Seeds,melon_seeds,minecraft.used:minecraft.melon_seeds,0.2,1
+farming_plant_torchflower_seeds,Farming,Torchflower Seeds,torchflower_seeds,minecraft.used:minecraft.torchflower_seeds,0.8,2
+farming_plant_pitcher_pod,Farming,Pitcher Pod,pitcher_pod,minecraft.used:minecraft.pitcher_pod,0.8,2
+hunting_hunt_bat_bat,Hunting,Bat,bat_spawn_egg,minecraft.killed:minecraft.bat,0.3,1
+hunting_hunt_tadpole_tadpole,Hunting,Tadpole,tadpole_bucket,minecraft.killed:minecraft.tadpole,0.3,1
+hunting_hunt_chicken_chicken,Hunting,Chicken,chicken,minecraft.killed:minecraft.chicken,0.4,1
+hunting_hunt_cod_cod,Hunting,Cod,cod,minecraft.killed:minecraft.cod,0.4,1
+hunting_hunt_salmon_salmon,Hunting,Salmon,salmon,minecraft.killed:minecraft.salmon,0.4,1
+hunting_hunt_snow_golem_snow_golem,Hunting,Snow Golem,snowball,minecraft.killed:minecraft.snow_golem,0.4,1
+hunting_hunt_squid_squid,Hunting,Squid,ink_sac,minecraft.killed:minecraft.squid,0.4,1
+hunting_hunt_allay_allay,Hunting,Allay,allay_spawn_egg,minecraft.killed:minecraft.allay,0.5,1
+hunting_hunt_cat_cat,Hunting,Cat,cat_spawn_egg,minecraft.killed:minecraft.cat,0.5,1
+hunting_hunt_donkey_donkey,Hunting,Donkey,donkey_spawn_egg,minecraft.killed:minecraft.donkey,0.5,1
+hunting_hunt_mule_mule,Hunting,Mule,mule_spawn_egg,minecraft.killed:minecraft.mule,0.5,1
+hunting_hunt_parrot_parrot,Hunting,Parrot,feather,minecraft.killed:minecraft.parrot,0.5,1
+hunting_hunt_pufferfish_pufferfish,Hunting,Pufferfish,pufferfish,minecraft.killed:minecraft.pufferfish,0.5,1
+hunting_hunt_tropical_fish_tropical_fish,Hunting,Tropical Fish,tropical_fish,minecraft.killed:minecraft.tropical_fish,0.5,1
+hunting_hunt_villager_villager,Hunting,Villager,emerald,minecraft.killed:minecraft.villager,0.5,1
+hunting_hunt_cow_cow,Hunting,Cow,cooked_beef,minecraft.killed:minecraft.cow,0.6,1
+hunting_hunt_glow_squid_glow_squid,Hunting,Glow Squid,glow_ink_sac,minecraft.killed:minecraft.glow_squid,0.6,1
+hunting_hunt_mooshroom_mooshroom,Hunting,Mooshroom,mooshroom_spawn_egg,minecraft.killed:minecraft.mooshroom,0.6,1
+hunting_hunt_pig_pig,Hunting,Pig,cooked_porkchop,minecraft.killed:minecraft.pig,0.6,1
+hunting_hunt_sheep_sheep,Hunting,Sheep,mutton,minecraft.killed:minecraft.sheep,0.6,1
+hunting_hunt_dolphin_dolphin,Hunting,Dolphin,dolphin_spawn_egg,minecraft.killed:minecraft.dolphin,0.8,1
+hunting_hunt_frog_frog,Hunting,Frog,ochre_froglight,minecraft.killed:minecraft.frog,0.8,2
+hunting_hunt_horse_horse,Hunting,Horse,horse_spawn_egg,minecraft.killed:minecraft.horse,0.8,2
+hunting_hunt_rabbit_rabbit,Hunting,Rabbit,rabbit_hide,minecraft.killed:minecraft.rabbit,0.8,2
+hunting_hunt_silverfish_silverfish,Hunting,Silverfish,silverfish_spawn_egg,minecraft.killed:minecraft.silverfish,0.8,2
+hunting_hunt_skeleton_skeleton,Hunting,Skeleton,skeleton_spawn_egg,minecraft.killed:minecraft.skeleton,0.8,2
+hunting_hunt_spider_spider,Hunting,Spider,string,minecraft.killed:minecraft.spider,0.8,2
+hunting_hunt_strider_strider,Hunting,Strider,strider_spawn_egg,minecraft.killed:minecraft.strider,0.8,1
+hunting_hunt_wandering_trader_wandering_trader,Hunting,Wandering Trader,wandering_trader_spawn_egg,minecraft.killed:minecraft.wandering_trader,0.8,1
+hunting_hunt_zombie_zombie,Hunting,Zombie,zombie_spawn_egg,minecraft.killed:minecraft.zombie,0.8,2
+hunting_hunt_axolotl_axolotl,Hunting,Axolotl,axolotl_bucket,minecraft.killed:minecraft.axolotl,1.0,2
+hunting_hunt_bee_bee,Hunting,Bee,honey_bottle,minecraft.killed:minecraft.bee,1.0,2
+hunting_hunt_camel_camel,Hunting,Camel,camel_spawn_egg,minecraft.killed:minecraft.camel,1.0,2
+hunting_hunt_creeper_creeper,Hunting,Creeper,gunpowder,minecraft.killed:minecraft.creeper,1.0,2
+hunting_hunt_endermite_endermite,Hunting,Endermite,endermite_spawn_egg,minecraft.killed:minecraft.endermite,1.0,2
+hunting_hunt_fox_fox,Hunting,Fox,fox_spawn_egg,minecraft.killed:minecraft.fox,1.0,2
+hunting_hunt_husk_husk,Hunting,Husk,husk_spawn_egg,minecraft.killed:minecraft.husk,1.0,2
+hunting_hunt_llama_llama,Hunting,Llama,llama_spawn_egg,minecraft.killed:minecraft.llama,1.0,2
+hunting_hunt_magma_cube_magma_cube,Hunting,Magma Cube,magma_cream,minecraft.killed:minecraft.magma_cube,1.0,2
+hunting_hunt_ocelot_ocelot,Hunting,Ocelot,ocelot_spawn_egg,minecraft.killed:minecraft.ocelot,1.0,2
+hunting_hunt_slime_slime,Hunting,Slime,slime_ball,minecraft.killed:minecraft.slime,1.0,2
+hunting_hunt_stray_stray,Hunting,Stray,arrow,minecraft.killed:minecraft.stray,1.0,2
+hunting_hunt_zombie_villager_zombie_villager,Hunting,Zombie Villager,zombie_villager_spawn_egg,minecraft.killed:minecraft.zombie_villager,1.0,2
+hunting_hunt_armadillo_armadillo,Hunting,Armadillo,armadillo_scute,minecraft.killed:minecraft.armadillo,1.2,2
+hunting_hunt_bogged_bogged,Hunting,Bogged,bogged_spawn_egg,minecraft.killed:minecraft.bogged,1.2,2
+hunting_hunt_cave_spider_cave_spider,Hunting,Cave Spider,spider_eye,minecraft.killed:minecraft.cave_spider,1.2,2
+hunting_hunt_drowned_drowned,Hunting,Drowned,trident,minecraft.killed:minecraft.drowned,1.2,2
+hunting_hunt_goat_goat,Hunting,Goat,goat_horn,minecraft.killed:minecraft.goat,1.2,2
+hunting_hunt_panda_panda,Hunting,Panda,panda_spawn_egg,minecraft.killed:minecraft.panda,1.2,2
+hunting_hunt_piglin_piglin,Hunting,Piglin,gold_ingot,minecraft.killed:minecraft.piglin,1.2,2
+hunting_hunt_turtle_turtle,Hunting,Turtle,turtle_scute,minecraft.killed:minecraft.turtle,1.2,2
+hunting_hunt_wolf_wolf,Hunting,Wolf,wolf_spawn_egg,minecraft.killed:minecraft.wolf,1.2,2
+hunting_hunt_zombified_piglin_zombified_piglin,Hunting,Zombified Piglin,zombified_piglin_spawn_egg,minecraft.killed:minecraft.zombified_piglin,1.2,2
+hunting_hunt_creaking_creaking,Hunting,Creaking,resin_clump,minecraft.killed:minecraft.creaking,1.5,2
+hunting_hunt_iron_golem_iron_golem,Hunting,Iron Golem,iron_ingot,minecraft.killed:minecraft.iron_golem,1.5,2
+hunting_hunt_blaze_blaze,Hunting,Blaze,blaze_rod,minecraft.killed:minecraft.blaze,1.6,3
+hunting_hunt_enderman_enderman,Hunting,Enderman,enderman_spawn_egg,minecraft.killed:minecraft.enderman,1.6,3
+hunting_hunt_guardian_guardian,Hunting,Guardian,prismarine_shard,minecraft.killed:minecraft.guardian,1.6,3
+hunting_hunt_phantom_phantom,Hunting,Phantom,phantom_membrane,minecraft.killed:minecraft.phantom,1.6,3
+hunting_hunt_pillager_pillager,Hunting,Pillager,crossbow,minecraft.killed:minecraft.pillager,1.6,3
+hunting_hunt_polar_bear_polar_bear,Hunting,Polar Bear,polar_bear_spawn_egg,minecraft.killed:minecraft.polar_bear,1.6,3
+hunting_hunt_sniffer_sniffer,Hunting,Sniffer,sniffer_egg,minecraft.killed:minecraft.sniffer,1.6,3
+hunting_hunt_vex_vex,Hunting,Vex,iron_sword,minecraft.killed:minecraft.vex,1.6,3
+hunting_hunt_witch_witch,Hunting,Witch,glass_bottle,minecraft.killed:minecraft.witch,1.6,3
+hunting_hunt_breeze_breeze,Hunting,Breeze,breeze_rod,minecraft.killed:minecraft.breeze,2.0,3
+hunting_hunt_hoglin_hoglin,Hunting,Hoglin,hoglin_spawn_egg,minecraft.killed:minecraft.hoglin,2.0,4
+hunting_hunt_vindicator_vindicator,Hunting,Vindicator,vindicator_spawn_egg,minecraft.killed:minecraft.vindicator,2.0,4
+hunting_hunt_zoglin_zoglin,Hunting,Zoglin,zoglin_spawn_egg,minecraft.killed:minecraft.zoglin,2.0,3
+hunting_hunt_ghast_ghast,Hunting,Ghast,ghast_tear,minecraft.killed:minecraft.ghast,2.4,5
+hunting_hunt_piglin_brute_piglin_brute,Hunting,Piglin Brute,piglin_brute_spawn_egg,minecraft.killed:minecraft.piglin_brute,2.4,5
+hunting_hunt_shulker_shulker,Hunting,Shulker,shulker_shell,minecraft.killed:minecraft.shulker,2.4,5
+hunting_hunt_wither_skeleton_wither_skeleton,Hunting,Wither Skeleton,wither_skeleton_skull,minecraft.killed:minecraft.wither_skeleton,2.4,5
+hunting_hunt_evoker_evoker,Hunting,Evoker,totem_of_undying,minecraft.killed:minecraft.evoker,3.0,6
+hunting_hunt_ravager_ravager,Hunting,Ravager,saddle,minecraft.killed:minecraft.ravager,3.0,6
+hunting_hunt_elder_guardian_elder_guardian,Hunting,Elder Guardian,prismarine_crystals,minecraft.killed:minecraft.elder_guardian,4.0,8
+hunting_hunt_warden_warden,Hunting,Warden,warden_spawn_egg,minecraft.killed:minecraft.warden,6.0,12
+hunting_hunt_wither_wither,Hunting,Wither,nether_star,minecraft.killed:minecraft.wither,10.0,18
+hunting_hunt_ender_dragon_ender_dragon,Hunting,Ender Dragon,dragon_head,minecraft.killed:minecraft.ender_dragon,12.0,20
+excavating_excavate_dirt_dirt,Excavating,Dirt,dirt,minecraft.mined:minecraft.dirt,0.3,1
+excavating_excavate_dirt_path_dirt_path,Excavating,Dirt Path,moss_block,minecraft.mined:minecraft.dirt_path,0.3,1
+excavating_excavate_grass_grass_block,Excavating,Grass,grass_block,minecraft.mined:minecraft.grass_block,0.3,1
+excavating_excavate_sand_sand,Excavating,Sand,sand,minecraft.mined:minecraft.sand,0.3,1
+excavating_excavate_snow_layer_snow,Excavating,Snow Layer,packed_ice,minecraft.mined:minecraft.snow,0.3,1
 excavating_muddy_mangrove_roots_muddy_mangrove_roots,Excavating,Muddy Mangrove Roots,muddy_mangrove_roots,minecraft.mined:minecraft.muddy_mangrove_roots,0.4,1
 excavating_chiseled_red_sandstone_chiseled_red_sandstone,Excavating,Chiseled Red Sandstone,chiseled_red_sandstone,minecraft.mined:minecraft.chiseled_red_sandstone,0.5,1
 excavating_chiseled_sandstone_chiseled_sandstone,Excavating,Chiseled Sandstone,chiseled_sandstone,minecraft.mined:minecraft.chiseled_sandstone,0.5,1
-excavating_cut_red_sandstone_cut_red_sandstone,Excavating,Cut Red Sandstone,cut_red_sandstone,minecraft.mined:minecraft.cut_red_sandstone,0.5,1
-excavating_cut_sandstone_cut_sandstone,Excavating,Cut Sandstone,cut_sandstone,minecraft.mined:minecraft.cut_sandstone,0.5,1
+excavating_cut_red_sandstone_cut_red_sandstone,Excavating,Red Sandstone,cut_red_sandstone,minecraft.mined:minecraft.cut_red_sandstone,0.5,1
+excavating_cut_sandstone_cut_sandstone,Excavating,Sandstone,cut_sandstone,minecraft.mined:minecraft.cut_sandstone,0.5,1
 excavating_smooth_red_sandstone_smooth_red_sandstone,Excavating,Smooth Red Sandstone,smooth_red_sandstone,minecraft.mined:minecraft.smooth_red_sandstone,0.5,1
 excavating_smooth_sandstone_smooth_sandstone,Excavating,Smooth Sandstone,smooth_sandstone,minecraft.mined:minecraft.smooth_sandstone,0.5,1
-excavating_excavate_coarse_dirt_coarse_dirt,Excavating,Excavate Coarse Dirt,coarse_dirt,minecraft.mined:minecraft.coarse_dirt,0.6,1
-excavating_excavate_gravel_gravel,Excavating,Excavate Gravel,gravel,minecraft.mined:minecraft.gravel,0.6,1
-excavating_excavate_light_gray_terracotta_light_gray_terracotta,Excavating,Excavate Light Gray Terracotta,light_gray_terracotta,minecraft.mined:minecraft.light_gray_terracotta,0.6,1
-excavating_excavate_mud_mud,Excavating,Excavate Mud,mud,minecraft.mined:minecraft.mud,0.6,1
-excavating_excavate_mycelium_mycelium,Excavating,Excavate Mycelium,mycelium,minecraft.mined:minecraft.mycelium,0.6,1
-excavating_excavate_podzol_podzol,Excavating,Excavate Podzol,podzol,minecraft.mined:minecraft.podzol,0.6,1
-excavating_excavate_powder_snow_powder_snow,Excavating,Excavate Powder Snow,powder_snow_bucket,minecraft.mined:minecraft.powder_snow,0.6,1
-excavating_excavate_red_sand_red_sand,Excavating,Excavate Red Sand,red_sand,minecraft.mined:minecraft.red_sand,0.6,1
-excavating_excavate_red_sandstone_red_sandstone,Excavating,Excavate Red Sandstone,red_sandstone,minecraft.mined:minecraft.red_sandstone,0.6,1
-excavating_excavate_rooted_dirt_rooted_dirt,Excavating,Excavate Rooted Dirt,rooted_dirt,minecraft.mined:minecraft.rooted_dirt,0.6,1
-excavating_excavate_sandstone_sandstone,Excavating,Excavate Sandstone,sandstone,minecraft.mined:minecraft.sandstone,0.6,1
-excavating_excavate_snow_snow_block,Excavating,Excavate Snow,snow_block,minecraft.mined:minecraft.snow_block,0.6,1
-excavating_excavate_brown_terracotta_brown_terracotta,Excavating,Excavate Brown Terracotta,brown_terracotta,minecraft.mined:minecraft.brown_terracotta,0.9,2
-excavating_excavate_clay_clay,Excavating,Excavate Clay,clay,minecraft.mined:minecraft.clay,0.9,2
-excavating_excavate_orange_terracotta_orange_terracotta,Excavating,Excavate Orange Terracotta,orange_terracotta,minecraft.mined:minecraft.orange_terracotta,0.9,2
-excavating_excavate_packed_mud_packed_mud,Excavating,Excavate Packed Mud,packed_mud,minecraft.mined:minecraft.packed_mud,0.9,2
-excavating_excavate_red_terracotta_red_terracotta,Excavating,Excavate Red Terracotta,red_terracotta,minecraft.mined:minecraft.red_terracotta,0.9,2
-excavating_excavate_terracotta_terracotta,Excavating,Excavate Terracotta,terracotta,minecraft.mined:minecraft.terracotta,0.9,2
-excavating_excavate_white_terracotta_white_terracotta,Excavating,Excavate White Terracotta,white_terracotta,minecraft.mined:minecraft.white_terracotta,0.9,2
-excavating_excavate_yellow_terracotta_yellow_terracotta,Excavating,Excavate Yellow Terracotta,yellow_terracotta,minecraft.mined:minecraft.yellow_terracotta,0.9,2
-excavating_excavate_soul_sand_soul_sand,Excavating,Excavate Soul Sand,soul_sand,minecraft.mined:minecraft.soul_sand,1.2,2
-excavating_excavate_soul_soil_soul_soil,Excavating,Excavate Soul Soil,soul_soil,minecraft.mined:minecraft.soul_soil,1.2,2
-excavating_excavate_suspicious_gravel_suspicious_gravel,Excavating,Excavate Suspicious Gravel,angler_pottery_sherd,minecraft.mined:minecraft.suspicious_gravel,1.5,3
-excavating_excavate_suspicious_sand_suspicious_sand,Excavating,Excavate Suspicious Sand,brush,minecraft.mined:minecraft.suspicious_sand,1.5,3
+excavating_excavate_coarse_dirt_coarse_dirt,Excavating,Coarse Dirt,coarse_dirt,minecraft.mined:minecraft.coarse_dirt,0.6,1
+excavating_excavate_gravel_gravel,Excavating,Gravel,gravel,minecraft.mined:minecraft.gravel,0.6,1
+excavating_excavate_light_gray_terracotta_light_gray_terracotta,Excavating,Light Gray Terracotta,light_gray_terracotta,minecraft.mined:minecraft.light_gray_terracotta,0.6,1
+excavating_excavate_mud_mud,Excavating,Mud,mud,minecraft.mined:minecraft.mud,0.6,1
+excavating_excavate_mycelium_mycelium,Excavating,Mycelium,mycelium,minecraft.mined:minecraft.mycelium,0.6,1
+excavating_excavate_podzol_podzol,Excavating,Podzol,podzol,minecraft.mined:minecraft.podzol,0.6,1
+excavating_excavate_powder_snow_powder_snow,Excavating,Powder Snow,powder_snow_bucket,minecraft.mined:minecraft.powder_snow,0.6,1
+excavating_excavate_red_sand_red_sand,Excavating,Red Sand,red_sand,minecraft.mined:minecraft.red_sand,0.6,1
+excavating_excavate_red_sandstone_red_sandstone,Excavating,Red Sandstone,red_sandstone,minecraft.mined:minecraft.red_sandstone,0.6,1
+excavating_excavate_rooted_dirt_rooted_dirt,Excavating,Rooted Dirt,rooted_dirt,minecraft.mined:minecraft.rooted_dirt,0.6,1
+excavating_excavate_sandstone_sandstone,Excavating,Sandstone,sandstone,minecraft.mined:minecraft.sandstone,0.6,1
+excavating_excavate_snow_snow_block,Excavating,Snow,snow_block,minecraft.mined:minecraft.snow_block,0.6,1
+excavating_excavate_brown_terracotta_brown_terracotta,Excavating,Brown Terracotta,brown_terracotta,minecraft.mined:minecraft.brown_terracotta,0.9,2
+excavating_excavate_clay_clay,Excavating,Clay,clay,minecraft.mined:minecraft.clay,0.9,2
+excavating_excavate_orange_terracotta_orange_terracotta,Excavating,Orange Terracotta,orange_terracotta,minecraft.mined:minecraft.orange_terracotta,0.9,2
+excavating_excavate_packed_mud_packed_mud,Excavating,Packed Mud,packed_mud,minecraft.mined:minecraft.packed_mud,0.9,2
+excavating_excavate_red_terracotta_red_terracotta,Excavating,Red Terracotta,red_terracotta,minecraft.mined:minecraft.red_terracotta,0.9,2
+excavating_excavate_terracotta_terracotta,Excavating,Terracotta,terracotta,minecraft.mined:minecraft.terracotta,0.9,2
+excavating_excavate_white_terracotta_white_terracotta,Excavating,White Terracotta,white_terracotta,minecraft.mined:minecraft.white_terracotta,0.9,2
+excavating_excavate_yellow_terracotta_yellow_terracotta,Excavating,Yellow Terracotta,yellow_terracotta,minecraft.mined:minecraft.yellow_terracotta,0.9,2
+excavating_excavate_soul_sand_soul_sand,Excavating,Soul Sand,soul_sand,minecraft.mined:minecraft.soul_sand,1.2,2
+excavating_excavate_soul_soil_soul_soil,Excavating,Soul Soil,soul_soil,minecraft.mined:minecraft.soul_soil,1.2,2
+excavating_excavate_suspicious_gravel_suspicious_gravel,Excavating,Suspicious Gravel,angler_pottery_sherd,minecraft.mined:minecraft.suspicious_gravel,1.5,3
+excavating_excavate_suspicious_sand_suspicious_sand,Excavating,Suspicious Sand,brush,minecraft.mined:minecraft.suspicious_sand,1.5,3
 foraging_oak_wood_oak_wood,Foraging,Oak Wood,oak_wood,minecraft.mined:minecraft.oak_wood,0.6,2
 foraging_spruce_wood_spruce_wood,Foraging,Spruce Wood,spruce_wood,minecraft.mined:minecraft.spruce_wood,0.5,2
 foraging_birch_wood_birch_wood,Foraging,Birch Wood,birch_wood,minecraft.mined:minecraft.birch_wood,0.5,2

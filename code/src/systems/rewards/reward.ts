@@ -4,7 +4,7 @@ import { Player } from "@src/core/player";
 import type { Skill } from "@src/systems/skills";
 import type { Ability } from "@src/systems/skills/ability";
 import type { Item } from "@src/types";
-import { Data, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, raw, Score } from "sandstone";
+import { Data, DataPointClass, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, raw, Score } from "sandstone";
 import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
 
@@ -37,6 +37,8 @@ export class Reward {
 
   public asRewardName: string;
   public rawName?: string;
+  public displayName?: DataPointClass;
+  public localizedName?: (t: L) => string;
   public description?: string;
   public id: string;
   public give: () => void;
@@ -55,11 +57,13 @@ export class Reward {
     name: string,
     rawName?: string,
     give: () => void = () => { },
-    opt: { icon?: Item; category?: 'vault' | 'unique', kind?: RewardKind, price?: number, description?: string } = {}
+    opt: { icon?: Item; category?: 'vault' | 'unique', kind?: RewardKind, price?: number, description?: string, displayName?: DataPointClass, localizedName?: (t: L) => string } = {}
 
   ) {
     this.asRewardName = name;
     this.rawName = rawName;
+    this.displayName = opt.displayName;
+    this.localizedName = opt.localizedName;
     this.description = opt.description;
     this.id = Global.toResource(this.asRewardName);
     this.give = give;
@@ -146,7 +150,7 @@ export class Reward {
       Player.pts['-='](this.price!);
       this.give();
       Player.playsound('entity.arrow.hit_player', 2);
-      rewardMsgArgs.select('reward').set(this.asRewardName);
+      rewardMsgArgs.select('reward').set(this.displayName ?? this.asRewardName);
       rewardMsgArgs.select('price').set(this.price!);
       functionCmd(boughtMessage, 'with', rewardMsgArgs);
     };
@@ -161,7 +165,7 @@ export class Reward {
           purchase();
         }
       }).else(() => {
-        rewardMsgArgs.select('reward').set(this.asRewardName);
+        rewardMsgArgs.select('reward').set(this.displayName ?? this.asRewardName);
         functionCmd(notEnoughPointsMessage, 'with', rewardMsgArgs);
       });
     });

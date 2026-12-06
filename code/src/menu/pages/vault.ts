@@ -155,7 +155,7 @@ export class Vault {
           _.if(this.index['=='](page), () => {
             vaultArgs.select('slot').set(slot);
             vaultArgs.select('icon').set(reward.icon!);
-            vaultArgs.select('rewardName').set(reward.asRewardName);
+            vaultArgs.select('rewardName').set(reward.displayName ?? reward.asRewardName);
             vaultArgs.select('pending').set(reward.pending!);
             functionCmd(renderReward, 'with', vaultArgs);
             hasRewardOnPage.set(1);

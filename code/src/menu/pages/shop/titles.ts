@@ -1,4 +1,3 @@
-import { Text } from "@lib/text";
 import { Button, Gui, GuiMacro as $, Page } from "@prodigelib/gui";
 import { Menu } from "@src/menu";
 import { Skill } from "@src/systems/skills";
@@ -7,9 +6,10 @@ import { _, DataVariable, Objective, Score, Variable } from "sandstone";
 import { Shop } from ".";
 import { Item } from "@src/types";
 import { Player } from "@src/core/player";
+import { Global } from "@src/core/global";
 import { Mask } from "../../mask";
 import { Roman } from "@lib/roman";
-import { langDynamic, langField, langLore, syncLang } from "@src/lang/runtime";
+import { langDynamic, langDynamicLore, langField, langLore, syncLang } from "@src/lang/runtime";
 
 const FILTER_ICONS: Item[] = ['chest', 'ender_chest', 'barrel'];
 const FILTER_KEYS = [
@@ -167,6 +167,11 @@ export class Titles {
       displayStatus.set(langField('gui.titles.displayed'));
     });
 
+    const titleDescLore = langDynamicLore(
+      `title_desc_${title.id}`,
+      t => t['gui.titles.descriptionById'](Global.toResource(title.rawName!)),
+      '§d┃ §7',
+    );
     const requirement = langDynamic(`title_req_${title.id}`, t => title.obtain === 'level'
       ? `§d${t['gui.titles.unlockAt'](t['gui.skills.name'](title.skill.id), Roman.get(title.requires), title.requires)}`
       : `§6${t['gui.titles.price'](title.price!)}`
@@ -192,7 +197,7 @@ export class Titles {
         $`§8• ${langField('gui.titles.display')}: ${displayColor}${displayStatus}`,
         '',
         $`§d§l┃ ${langField('gui.titles.section')}`,
-        ...Text.wrap(title.description!, '§d┃ §7'),
+        $(titleDescLore),
         '§d┃',
         $`§d┃ §8• §7${requirement}`,
         '',

@@ -250,7 +250,9 @@ export const schema = {
   'gui.skills.name': LangLiteral<[id: string], string>(),
   'gui.skills.description': LangLiteral<[id: string], string>(),
   'gui.skills.abilityName': LangLiteral<[id: string], string>(),
-  'gui.skills.abilityDescription': LangLiteral<[id: string], string>()
+  'gui.skills.abilityDescription': LangLiteral<[id: string], string>(),
+  'gui.resources.name': LangLiteral<[id: string], string>(),
+  'gui.titles.descriptionById': LangLiteral<[id: string], string>()
 } as const satisfies Source;
 
 export type Schema = typeof schema;

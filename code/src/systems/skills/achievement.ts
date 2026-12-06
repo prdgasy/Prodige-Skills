@@ -93,7 +93,7 @@ export class Achievement {
         ...Text.wrap('§8• ' + achievement.description, '  §7'),
         '\n\n',
         ` §f§l${t['gui.common.rewards']}: §8(${t['gui.main.vault.title']})\n`,
-        ...achievement.rewards.map(reward => `  §8• ${reward.asRewardName}\n`),
+        ...achievement.rewards.map(reward => `  §8• ${reward.localizedName ? reward.localizedName(t) : reward.asRewardName}\n`),
         `${Global.encapsuler}`,
       ], '@s'));
     });

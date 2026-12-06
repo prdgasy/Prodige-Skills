@@ -158,7 +158,7 @@ export class Tasks {
         $` §8> ${bar} §e${task.executed}§6/§e${task.goal}`,
         '',
         $`§f§l${langField('gui.common.rewards')}:`,
-        ...task.rewards.map(r => ` §8• ${r.asRewardName}`),
+        ...task.rewards.map(r => $` §8• ${r.displayName ?? r.asRewardName}`),
         '',
         $`§e• ${langField('gui.tasks.inProgress')}`,
       ],
@@ -186,7 +186,7 @@ export class Tasks {
         $`§7${langField('gui.tasks.vaultNotice')}`,
         '',
         $`§f§l${langField('gui.common.rewards')}:`,
-        ...task.rewards.map(r => ` §8• ${r.asRewardName}`),
+        ...task.rewards.map(r => $` §8• ${r.displayName ?? r.asRewardName}`),
         '',
         $`§e${langField('gui.tasks.vaultAction')}`
       ],

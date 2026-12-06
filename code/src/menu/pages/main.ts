@@ -13,7 +13,7 @@ import { Task } from "@src/systems/tasks/task";
 import { Booster, BOOSTER_TYPE } from "@src/systems/boosters/booster";
 import { Lang } from "@prodigelib/LangLib";
 import { LANGUAGES, Schema as L } from "@src/lang/schema";
-import { langDynamic, langDynamicLore, langField, syncLang } from "@src/lang/runtime";
+import { langDynamic, langDynamicLore, langField, langLore, syncLang } from "@src/lang/runtime";
 
 import { Mask } from "../mask";
 import { Vault } from "./vault";
@@ -40,36 +40,34 @@ export class Main {
     }, { onConflict: 'ignore' });
 
     const renderSkill = MCFunction('menu/main/systems/skills/render', () => {
-      Lang.emit<L>(t => {
-        const baseLore = [
-          component(`§9$(skillName) $(level)`),
-          component(''),
-          '$(skillDescLore)',
-          component(''),
-        ];
-        const maxLore = [
-          ...baseLore,
-          component(`§f§l${t['gui.common.progress']}:`),
-          component(` §8• §a${t['gui.progress.maximumLevel']}`),
-          component(''),
-          component(`§e${t['gui.common.clickToView']}`),
-        ].join(',');
-        const progressLore = [
-          ...baseLore,
-          component(`§f§l${t['gui.common.progress']}:`),
-          component(` §8• §7${t['gui.tasks.target']} §d$(skillName) $(nextRoman)`),
-          component(` §8• §7${t['gui.common.progress']}: §e$(progress)%`),
-          component(' §8> $(bar) §e$(xp)§6/§e$(goal)'),
-          component(''),
-          component(`§f§l$(skillName) $(nextRoman) ${t['gui.common.rewards']}:`),
-          '$(rewardLore)',
-          component(''),
-          component(`§e${t['gui.common.clickToView']}`),
-        ].join(',');
+      const baseLore = [
+        component(`§9$(skillName) $(level)`),
+        component(''),
+        '$(skillDescLore)',
+        component(''),
+      ];
+      const maxLore = [
+        ...baseLore,
+        component(`§f§l$(progressLabel):`),
+        component(` §8• §a$(maxLevelLabel)`),
+        component(''),
+        component(`§e$(clickToViewLabel)`),
+      ].join(',');
+      const progressLore = [
+        ...baseLore,
+        component(`§f§l$(progressLabel):`),
+        component(` §8• §7$(targetLabel) §d$(skillName) $(nextRoman)`),
+        component(` §8• §7$(progressLabel): §e$(progress)%`),
+        component(' §8> $(bar) §e$(xp)§6/§e$(goal)'),
+        component(''),
+        component(`§f§l$(skillName) $(nextRoman) $(rewardsLabel):`),
+        '$(rewardLore)',
+        component(''),
+        component(`§e$(clickToViewLabel)`),
+      ].join(',');
 
-        raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${maxLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
-        raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${progressLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
-      });
+      raw(`$execute if score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${maxLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
+      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run item replace entity @s container.$(slot) with $(item)[custom_name=${component(`§d$(skillName) $(roman)`)},lore=[${progressLore}],!attribute_modifiers,custom_data={${Gui.ns}:1b}] 1`);
     }, { onConflict: 'ignore' });
 
     p.add({
@@ -104,7 +102,7 @@ export class Main {
       'book',
       0,
       $`§9${langField('gui.main.discord.title')}`,
-      [$`§9┃ ${langField('gui.main.discord.description')}`],
+      [$(langLore('gui.main.discord.description', '§9┃ '))],
     ));
   }
 
@@ -124,7 +122,7 @@ export class Main {
       'grass_block',
       1,
       $`§a${langField('gui.main.modrinth.title')}`,
-      [$`§a┃ ${langField('gui.main.modrinth.description')}`],
+      [$(langLore('gui.main.modrinth.description', '§a┃ '))],
     ));
   }
 
@@ -144,7 +142,7 @@ export class Main {
       'writable_book',
       2,
       $`§d${langField('gui.main.language.name')}`,
-      [$`§d┃ ${langField('gui.main.language.description')}`],
+      [$(langLore('gui.main.language.description', '§d┃ '))],
     ));
   }
 
@@ -168,8 +166,8 @@ export class Main {
       $`§d${langField('gui.main.vault.title')} §8• §e${pending}`,
       [
         $`§d§l┃ ${langField('gui.main.vault.heading')}`,
-        $`§d┃ §7${langField('gui.main.vault.lineOne')}`,
-        $`§d┃ §7${langField('gui.main.vault.lineTwo')}`,
+        $(langLore('gui.main.vault.lineOne', '§d┃ §7')),
+        $(langLore('gui.main.vault.lineTwo', '§d┃ §7')),
         '',
         $`§8• §7${langField('gui.main.vault.waiting')} §e${pending}`,
         '',
@@ -194,7 +192,7 @@ export class Main {
       $`§b${langField('gui.main.preferences.title')}`,
       [
         $`§b§l┃ ${langField('gui.main.preferences.heading')}`,
-        $`§b┃ §7${langField('gui.main.preferences.description')}`,
+        $(langLore('gui.main.preferences.description', '§b┃ §7')),
         '',
         $`§e${langField('gui.main.preferences.action')}`
       ],
@@ -234,8 +232,8 @@ export class Main {
       $`§a${langField('gui.main.shop.title')} §8• §e${Player.pts} ${langField('gui.main.shop.pointsUnit')}`,
       [
         $`§a§l┃ ${langField('gui.main.shop.heading')}`,
-        $`§a┃ §7${langField('gui.main.shop.lineOne')}`,
-        $`§a┃ §7${langField('gui.main.shop.lineTwo')}`,
+        $(langLore('gui.main.shop.lineOne', '§a┃ §7')),
+        $(langLore('gui.main.shop.lineTwo', '§a┃ §7')),
         '',
         $`§f§l${langField('gui.main.shop.activeBoosters')}`,
         ...boosterStatuses.map(status => $` §8• ${status}`),
@@ -281,8 +279,8 @@ export class Main {
       $`§6${langField('gui.main.tasks.title')} §8• §e${done}§6/§e3`,
       [
         $`§l§6┃ §l${langField('gui.main.tasks.heading')}`,
-        $`§6┃ §7${langField('gui.main.tasks.lineOne')}`,
-        $`§6┃ §7${langField('gui.main.tasks.lineTwo')}`,
+        $(langLore('gui.main.tasks.lineOne', '§6┃ §7')),
+        $(langLore('gui.main.tasks.lineTwo', '§6┃ §7')),
         '',
         $`§8• §7${langField('gui.main.tasks.completed')} §e${done}§6/§e3`,
         $`§8• §7${langField('gui.main.tasks.nextRefresh')} ${refresh}`,
@@ -319,6 +317,11 @@ export class Main {
       args.select('slot').set(s);
       args.select('skillName').set(skillName);
       args.select('skillDescLore').set(skillDescLore);
+      args.select('progressLabel').set(langField('gui.common.progress'));
+      args.select('maxLevelLabel').set(langField('gui.progress.maximumLevel'));
+      args.select('clickToViewLabel').set(langField('gui.common.clickToView'));
+      args.select('targetLabel').set(langField('gui.tasks.target'));
+      args.select('rewardsLabel').set(langField('gui.common.rewards'));
       args.select('level').set(skill.level);
       args.select('nextLevel').set(skill.level['+'](1));
 

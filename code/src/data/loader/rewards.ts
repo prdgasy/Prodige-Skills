@@ -7,6 +7,7 @@ import { Global } from '@src/core/global';
 import { Skill } from '@src/systems/skills';
 import { rewardTierForLevel, rewardTiers, skillMilestones } from '@src/data/reward-config';
 import type { Item } from '@src/types';
+import { langDynamic } from '@src/lang/runtime';
 import { give } from 'sandstone';
 import { readCSV, requiredField } from './csv';
 
@@ -51,6 +52,8 @@ function createResourceReward(name: string, item: Item, count: number): Reward {
       category: 'vault',
       kind: 'resource',
       description: `§7${displayName}`,
+      displayName: langDynamic(`resource_${item}_${count}`, t => `§d${count} ${t['gui.resources.name'](item)}`),
+      localizedName: t => `§d${count} ${t['gui.resources.name'](item)}`,
     }
   );
 }

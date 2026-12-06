@@ -145,7 +145,7 @@ export class Crates {
               p.emit(new Button(
                 reward.icon ?? ('barrier' as Item),
                 i % 18,
-                reward.asRewardName,
+                reward.displayName ? $`${reward.displayName}` : reward.asRewardName,
                 [
                   $`§e${rewardChance} §7${values.chance}%`,
                 ],
@@ -226,7 +226,7 @@ export class Crates {
             safePlaceItem(new Button(
               reward.icon!,
               9 + j,
-              reward.asRewardName,
+              reward.displayName ? $`${reward.displayName}` : reward.asRewardName,
               [`§e${values.chance}%`],
               undefined,
               1,
@@ -342,7 +342,7 @@ export class Crates {
     const args = Data('storage', crateArgsStorage, 'args');
     entries.forEach(([reward], k) => {
       _.if(winner['=='](k), () => {
-        args.select('reward').set(reward.asRewardName);
+        args.select('reward').set(reward.displayName ?? reward.asRewardName);
         Reward.vaultOrGive(reward);
       });
     });
@@ -356,7 +356,7 @@ export class Crates {
     const name = langDynamic(`crate_name_${id}`, t => t['gui.crates.name'](id));
     const descLore = langDynamicLore(`crate_desc_${id}`, t => t['gui.crates.descriptionById'](id), '§7');
     const lines = [...crate.rewards].map(([r, v]) =>
-      `§e┃ §8• §7${r.asRewardName} §8• §e${v.chance}%`
+      $`§e┃ §8• §7${r.displayName ?? r.asRewardName} §8• §e${v.chance}%`
     );
 
     const rewards = lines.length > 8

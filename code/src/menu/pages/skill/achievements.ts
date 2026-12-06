@@ -77,7 +77,7 @@ export class Achievements {
             $`§8 > ${bar} §e${a.progress}§6/§e${a.goal}`,
             '',
             $`§f§l${rewardsLabel}:`,
-            ...Reward.join(a.rewards),
+            ...a.rewards.map(r => $` §8• ${r.displayName ?? r.asRewardName}`),
             '',
             $`§e• ${inProgressLabel}`
           ],
@@ -93,7 +93,7 @@ export class Achievements {
             $` §8• §7${targetLabel} §a${a.goal} §8(${readyLabel})`,
             '',
             $`§f§l${rewardsLabel}:`,
-            ...Reward.join(a.rewards),
+            ...a.rewards.map(r => $` §8• ${r.displayName ?? r.asRewardName}`),
             '',
             $`§a✔ ${completeLabel}`
           ],

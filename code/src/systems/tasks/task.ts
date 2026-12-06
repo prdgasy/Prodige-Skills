@@ -118,7 +118,7 @@ export class Task {
       ` §f§l${t['gui.tasks.status']}:\n`,
       `  §8• §9${t['gui.tasks.name'](this.stableId)}§7: §e${this.goal}§6/§e${this.goal}\n\n`,
       ` §f§l${t['gui.common.rewards']}: §7${t['gui.tasks.vaultNotice']}\n`,
-      ...this.rewards.map(r => `  §8• ${r.asRewardName}\n`),
+      ...this.rewards.map(r => `  §8• ${r.localizedName ? r.localizedName(t) : r.asRewardName}\n`),
       Global.encapsuler
     ], '@p'));
   }
