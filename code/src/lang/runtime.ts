@@ -1,6 +1,6 @@
 import { Lang } from "@prodigelib/LangLib";
 import { Text } from "@lib/text";
-import { Data, DataPointClass, defaultNamespace, execute, MCFunction } from "sandstone";
+import { Data, DataPointClass, defaultNamespace, execute, MCFunction, sandstonePack } from "sandstone";
 import { LANGUAGES, schema, Schema } from "./schema";
 import de_de from "./de_de";
 import en_us from "./en_us";
@@ -19,7 +19,7 @@ type StringKey = {
   [K in keyof Schema]: Schema[K] extends string ? K : never;
 }[keyof Schema];
 
-const TRANSLATIONS: Record<LangName, Schema> = {
+export const TRANSLATIONS: Record<LangName, Schema> = {
   en_us,
   fr_fr,
   ru_ru,
@@ -40,11 +40,18 @@ export function getLanguageName(lang: LangName): string {
 const LANG_STORAGE = `${defaultNamespace.toString()}:lang`;
 
 type DynamicSpec = {
-  field: string;
+  path: string;
   resolve: (t: Schema) => string;
 };
 
-const safeKey = (key: string) => key.replace(/[^a-zA-Z0-9_]/g, '_');
+const sanitizeSegment = (segment: string) => segment.replace(/[^a-zA-Z0-9_+-]/g, '_');
+
+const toPath = (...parts: string[]): string =>
+  parts
+    .flatMap(part => part.split('.'))
+    .map(sanitizeSegment)
+    .filter(Boolean)
+    .join('.');
 
 const hexTag = (value: string) => {
   let hash = 2166136261;
@@ -60,7 +67,68 @@ const toComponentList = (lines: string[]) =>
     .map(line => JSON.stringify({ text: line, italic: false, color: 'white' }))
     .join(',');
 
+const staticKeys = (Object.keys(schema) as (keyof Schema)[]).filter(
+  key => typeof en_us[key] === 'string'
+) as StringKey[];
+
+// Avoid NBT path collisions when a key is both a string and a prefix of child keys (e.g. gui.tasks.inProgress vs gui.tasks.inProgress.error).
+const collidingStaticKeys = new Set<StringKey>(
+  staticKeys.filter(key => staticKeys.some(other => other !== key && other.startsWith(`${key}.`)))
+);
+
+const staticPath = (key: StringKey): string =>
+  collidingStaticKeys.has(key) ? `${toPath(key)}.value` : toPath(key);
+
 const dynamicSpecs = new Map<string, DynamicSpec>();
+let initialized = false;
+
+const registerDynamic = (path: string, resolve: (t: Schema) => string): DataPointClass => {
+  if (!dynamicSpecs.has(path)) {
+    if (initialized) {
+      throw new Error(`Lang key "${path}" was registered after LangRuntime.init().`);
+    }
+    dynamicSpecs.set(path, { path, resolve });
+  }
+  return Data('storage', LANG_STORAGE, `current.${path}`);
+};
+
+const setNested = (root: Record<string, any>, dottedPath: string, value: string): void => {
+  const parts = dottedPath.split('.');
+  let node = root;
+  for (let i = 0; i < parts.length - 1; i++) {
+    const part = parts[i];
+    const existing = node[part];
+    if (existing !== undefined && (typeof existing !== 'object' || existing === null)) {
+      throw new Error(`Lang storage path collision at "${parts.slice(0, i + 1).join('.')}" while setting "${dottedPath}".`);
+    }
+    if (existing === undefined) {
+      node[part] = {};
+    }
+    node = node[part];
+  }
+  const leaf = parts[parts.length - 1];
+  if (node[leaf] !== undefined && typeof node[leaf] === 'object') {
+    throw new Error(`Lang storage path collision at "${dottedPath}" (already a compound).`);
+  }
+  node[leaf] = value;
+};
+
+const emitStorageTree = (basePath: string, node: Record<string, any>): void => {
+  for (const [key, value] of Object.entries(node)) {
+    const childPath = `${basePath}.${key}`;
+    if (typeof value === 'object' && value !== null) {
+      // Split by top-level and second-level branches so each command stays compact and valid.
+      const isSecondLevel = basePath.split('.').length >= 3;
+      if (isSecondLevel) {
+        Data('storage', LANG_STORAGE, childPath).set(value);
+      } else {
+        emitStorageTree(childPath, value);
+      }
+    } else {
+      Data('storage', LANG_STORAGE, childPath).set(value);
+    }
+  }
+};
 
 const syncFn = MCFunction('lang/sync', () => {
   Data('storage', LANG_STORAGE, 'current').set(Data('storage', LANG_STORAGE, 'dict.en_us'));
@@ -77,26 +145,17 @@ export function syncLang(): void {
 }
 
 export function langField(key: StringKey): DataPointClass {
-  return Data('storage', LANG_STORAGE, `current.${safeKey(key)}`);
+  return Data('storage', LANG_STORAGE, `current.${staticPath(key)}`);
 }
 
 export function langDynamic(id: string, resolve: (t: Schema) => string): DataPointClass {
-  const field = `dyn_${safeKey(id)}`;
-  if (!dynamicSpecs.has(field)) {
-    dynamicSpecs.set(field, { field, resolve });
-  }
-  return Data('storage', LANG_STORAGE, `current.${field}`);
+  const path = toPath('dyn', id);
+  return registerDynamic(path, resolve);
 }
 
 export function langLore(key: StringKey, debut = '§7', maxChars = 40): DataPointClass {
-  const field = `lore_${safeKey(key)}_${hexTag(debut)}_${maxChars}`;
-  if (!dynamicSpecs.has(field)) {
-    dynamicSpecs.set(field, {
-      field,
-      resolve: t => toComponentList(Text.wrap(t[key], debut, maxChars)),
-    });
-  }
-  return Data('storage', LANG_STORAGE, `current.${field}`);
+  const path = toPath('lore', key, `c${hexTag(debut)}`, `w${maxChars}`);
+  return registerDynamic(path, t => toComponentList(Text.wrap(t[key], debut, maxChars)));
 }
 
 export function langDynamicLore(
@@ -105,40 +164,44 @@ export function langDynamicLore(
   debut = '§7',
   maxChars = 40,
 ): DataPointClass {
-  const field = `dlore_${safeKey(id)}_${hexTag(debut)}_${maxChars}`;
-  if (!dynamicSpecs.has(field)) {
-    dynamicSpecs.set(field, {
-      field,
-      resolve: t => toComponentList(Text.wrap(resolve(t), debut, maxChars)),
-    });
-  }
-  return Data('storage', LANG_STORAGE, `current.${field}`);
+  const path = toPath('dlore', id, `c${hexTag(debut)}`, `w${maxChars}`);
+  return registerDynamic(path, t => toComponentList(Text.wrap(resolve(t), debut, maxChars)));
 }
 
 export class LangRuntime {
   public static storageId = LANG_STORAGE;
 
   public static init(): void {
-    const staticKeys = (Object.keys(schema) as (keyof Schema)[]).filter(
-      key => typeof en_us[key] === 'string'
-    ) as StringKey[];
+    const langInitFn = MCFunction('lang/init', () => {
+      initialized = true;
+      Data('storage', LANG_STORAGE, 'dict').set({});
 
-    MCFunction('lang/init', () => {
       for (const lang of LANGUAGES) {
         const t = TRANSLATIONS[lang];
-        const dict: Record<string, string> = {};
+        const dict: Record<string, any> = {};
 
         for (const key of staticKeys) {
-          dict[safeKey(key)] = t[key];
+          setNested(dict, staticPath(key), t[key]);
         }
         for (const spec of dynamicSpecs.values()) {
-          dict[spec.field] = spec.resolve(t);
+          setNested(dict, spec.path, spec.resolve(t));
         }
 
-        Data('storage', LANG_STORAGE, `dict.${lang}`).set(dict);
+        emitStorageTree(`dict.${lang}`, dict);
       }
 
       Data('storage', LANG_STORAGE, 'current').set(Data('storage', LANG_STORAGE, 'dict.en_us'));
     }, { runOnLoad: true, onConflict: 'ignore' });
+
+    const originalGenerate = langInitFn.generate;
+    let generating = false;
+    langInitFn.generate = () => {
+      if (generating) return;
+      generating = true;
+      for (const { resource } of sandstonePack.core.resourceNodes) {
+        resource.generate();
+      }
+      originalGenerate();
+    };
   }
 }

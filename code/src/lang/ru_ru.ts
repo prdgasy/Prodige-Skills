@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': 'ОТКРЫТЬ!',
   'gui.crates.openAction': 'Нажмите, чтобы купить!',
   'gui.crates.name': (id: string) => ({ common: 'Обычный', rare: 'Редкий', epic: 'Эпический', legendary: 'Легендарный', mythic: 'Мифический' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `${name} кейс`,
+  'gui.crates.keyName': (name: string) => `Ключ от кейса «${name}»`,
+  'gui.crates.more': (count: number) => `... и ещё ${count}`,
   'gui.crates.descriptionById': (id: string) => ({
     common: 'Стартовый набор с очками, усилителями, ключами и полезными ресурсами.',
     rare: 'Хорошо укомплектованный набор с большим количеством очков, усилителями и ключами.',

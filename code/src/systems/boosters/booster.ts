@@ -4,7 +4,7 @@ import { Item } from "@src/types";
 import { Reward } from "@src/systems/rewards/reward";
 import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
-import { langField, syncLang } from "@src/lang/runtime";
+import { langDynamic, langField, syncLang } from "@src/lang/runtime";
 
 const boosterMsgArgs = Data('storage', `${defaultNamespace.toString()}:booster_msg`, 'args');
 
@@ -51,8 +51,17 @@ export class Booster extends Reward {
     const name = `§${type === 'Xp' ? 'b' : '6'}${multiplier}x ${type} Booster §8(${duration}m)`;
     const icon: Item = type === 'Xp' ? 'experience_bottle' : 'gold_ingot';
 
+    const color = Booster.getColor(type);
+    const boostKey = type === 'Xp' ? 'gui.boosters.xpBoost' : 'gui.boosters.pointsBoost';
+    const formatName = (t: L) => `${color}${multiplier}x ${t[boostKey]} §8(${duration}${t['gui.main.tasks.minutes']})`;
+
     super(name, undefined, () => Booster.giveBooster(type, icon, duration, multiplier), {
-      icon, category: 'vault', kind: 'booster', price: PRICES[multiplier]
+      icon,
+      category: 'vault',
+      kind: 'booster',
+      price: PRICES[multiplier],
+      displayName: langDynamic(`reward.booster.${type.toLowerCase()}.${multiplier}.${duration}`, formatName),
+      localizedName: formatName,
     });
 
     const customData = { prodige_skills: { booster: `${type.toLowerCase()}_${multiplier}_${duration}` } };

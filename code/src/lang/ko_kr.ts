@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': '열기!',
   'gui.crates.openAction': '클릭하여 구매하세요!',
   'gui.crates.name': (id: string) => ({ common: '일반', rare: '희귀', epic: '영웅', legendary: '전설', mythic: '신화' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `${name} 상자`,
+  'gui.crates.keyName': (name: string) => `${name} 상자 열쇠`,
+  'gui.crates.more': (count: number) => `... 외 ${count}개`,
   'gui.crates.descriptionById': (id: string) => ({
     common: '포인트, 부스터, 열쇠, 유용한 자원이 들어 있는 초보자 상자입니다.',
     rare: '더 많은 포인트와 강력한 부스터, 열쇠가 들어 있는 상자입니다.',

@@ -32,8 +32,8 @@ export class Navigation {
       },
     ];
 
-    const skillName = langDynamic(`skill_name_${skill.id}`, t => t['gui.skills.name'](skill.id));
-    const skillDescLore = langDynamicLore(`skill_desc_${skill.id}`, t => t['gui.skills.description'](skill.id));
+    const skillName = langDynamic(`skill.name.${skill.id}`, t => t['gui.skills.name'](skill.id));
+    const skillDescLore = langDynamicLore(`skill.desc.${skill.id}`, t => t['gui.skills.description'](skill.id));
 
     return {
       fill: () => {

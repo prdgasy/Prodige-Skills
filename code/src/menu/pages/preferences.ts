@@ -87,7 +87,7 @@ export class Preferences {
           });
 
           const descLore = langDynamicLore(
-            `pref_desc_${preference.descKey}`,
+            `pref.desc.${preference.descKey}`,
             t => `§7${t[preference.descKey]}`,
             '§7',
           );

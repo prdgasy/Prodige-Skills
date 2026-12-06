@@ -14,7 +14,7 @@ import { Roman } from "@lib/roman";
 import { Float } from "@prodigelib/floatVar";
 import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
-import { langDynamic, syncLang } from "@src/lang/runtime";
+import { langDynamic, langField, syncLang } from "@src/lang/runtime";
 import type { TitleOptions } from "./title";
 
 const ns = defaultNamespace.toString();
@@ -45,6 +45,10 @@ const levelUpNotificationRenderStart = MCFunction('skill/level_up/notification/s
 
 const titleUnlockedMsg = MCFunction('skill/level_up/title_unlocked', () => {
   Lang.emit<L>(t => raw(`$tellraw @p ${JSON.stringify(`§a[Prodige Skill] §8• §a${t['system.title.unlocked']} $(unlockedTitle)\n`)}`));
+}, { onConflict: 'ignore' });
+
+const setLevelUpRewardNotice = MCFunction('skill/level_up/set_reward_notice', () => {
+  raw(`$execute if data storage ${ns}:reward_display $(lang).$(skill).$(level).rewardNotice run data modify storage ${levelUpArgsStorage} args.rewardNotice set from storage ${ns}:reward_display $(lang).$(skill).$(level).rewardNotice`);
 }, { onConflict: 'ignore' });
 
 const levelUpNotificationRenderProgress = MCFunction('skill/level_up/notification/progress', () => {
@@ -245,9 +249,10 @@ export class Skill {
         syncLang();
         const args = Data('storage', levelUpArgsStorage, 'args');
         args.set({});
+        args.select('lang').set(langField('core.current'));
         args.select('skill').set(this.id);
-        args.select('skillName').set(langDynamic(`skill_name_${this.id}`, t => t['gui.skills.name'](this.id)));
-        args.select('skillUpper').set(langDynamic(`skill_upper_${this.id}`, t => t['gui.skills.name'](this.id).toUpperCase()));
+        args.select('skillName').set(langDynamic(`skill.name.${this.id}`, t => t['gui.skills.name'](this.id)));
+        args.select('skillUpper').set(langDynamic(`skill.upper.${this.id}`, t => t['gui.skills.name'](this.id).toUpperCase()));
         args.select('level').set(this.level);
         args.select('previousLevel').set(this.level['-'](1));
         args.select('nextLevel').set(this.level['+'](1));
@@ -263,12 +268,7 @@ export class Skill {
         args.select('rewardNotice').set('{"text":""}');
         args.select('abilityNotice').set('{"text":""}');
 
-        for (const [requiredLevel, rewards] of this.rewards) {
-          if (!rewards.length) continue;
-          _.if(this.level['=='](requiredLevel), () => {
-            args.select('rewardNotice').set(Reward.noticeComponents(rewards));
-          });
-        }
+        functionCmd(setLevelUpRewardNotice, 'with', args);
 
         if (this.ability) {
           for (let tier = 1; tier <= 10; tier++) {
@@ -293,7 +293,7 @@ export class Skill {
         for (const unlockedTitle of this.titles) {
           if (unlockedTitle.obtain === 'level') {
             _.if(this.level['=='](unlockedTitle.requires), () => {
-              args.select('unlockedTitle').set(unlockedTitle.asRewardName);
+              args.select('unlockedTitle').set(unlockedTitle.displayName ?? unlockedTitle.asRewardName);
               functionCmd(titleUnlockedMsg, 'with', args);
             });
           }

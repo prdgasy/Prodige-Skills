@@ -52,9 +52,9 @@ export class Abilities {
   }
 
   private static unlockedFill(p: Page, s: Skill, a: Ability) {
-    const abilityName = langDynamic(`skill_ability_name_${s.id}`, t => t['gui.skills.abilityName'](s.id));
+    const abilityName = langDynamic(`skill.ability.name.${s.id}`, t => t['gui.skills.abilityName'](s.id));
     const abilityDescLore = langDynamicLore(
-      `skill_ability_desc_${s.id}`,
+      `skill.ability.desc.${s.id}`,
       t => t['gui.skills.abilityDescription'](s.id),
       '§4┃ §7',
     );
@@ -95,11 +95,11 @@ export class Abilities {
 
   private static lockedFill(p: Page, s: Skill) {
     const reachLevel = langDynamic(
-      `abilities_reach_10_${s.id}`,
+      `abilities.reach.10.${s.id}`,
       t => t['gui.abilities.reachLevel'](t['gui.skills.name'](s.id), 10),
     );
     const abilityDescLore = langDynamicLore(
-      `skill_ability_desc_${s.id}`,
+      `skill.ability.desc.${s.id}`,
       t => t['gui.skills.abilityDescription'](s.id),
       '§5┃ §7',
     );

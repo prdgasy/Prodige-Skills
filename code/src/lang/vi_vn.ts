@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': 'MỞ!',
   'gui.crates.openAction': 'Nhấn để mua!',
   'gui.crates.name': (id: string) => ({ common: 'Thường', rare: 'Hiếm', epic: 'Sử thi', legendary: 'Huyền thoại', mythic: 'Thần thoại' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `Rương ${name}`,
+  'gui.crates.keyName': (name: string) => `Chìa khóa rương ${name}`,
+  'gui.crates.more': (count: number) => `... và ${count} nữa`,
   'gui.crates.descriptionById': (id: string) => ({
     common: 'Rương khởi đầu chứa điểm, tăng lực, chìa khóa và tài nguyên hữu ích.',
     rare: 'Rương đầy ắp với nhiều điểm hơn, tăng lực mạnh hơn và chìa khóa.',

@@ -53,8 +53,16 @@ export class Title extends Reward {
     const requires = opt.level ?? opt.price;
     const owned = Global.label(`title.owned.${Global.toResource(opt.name)}`)('@p');
 
+    const titleId = Global.toResource(opt.name);
+    const formatTitleName = (t: L) => `§a${t['gui.titles.section']} §8- ${opt.name}`;
+
     super(`§aTitle §8- ${opt.name}`, opt.name, () => Title.unlock(obtain, owned, opt.name, opt.price), {
-      icon: opt.icon, category: 'unique', description: opt.description, price: opt.price
+      icon: opt.icon,
+      category: 'unique',
+      description: opt.description,
+      price: opt.price,
+      displayName: langDynamic(`reward.title.${titleId}`, formatTitleName),
+      localizedName: formatTitleName,
     });
 
     const iconOwner = Title.iconOwners.get(opt.icon);
@@ -100,7 +108,7 @@ export class Title extends Reward {
       _.if(_.not(this.owned), () => {
         if (this.obtain === 'level') {
           syncLang();
-          titleMsgArgs.select('skillName').set(langDynamic(`skill_name_${this.skill.id}`, t => t['gui.skills.name'](this.skill.id)));
+          titleMsgArgs.select('skillName').set(langDynamic(`skill.name.${this.skill.id}`, t => t['gui.skills.name'](this.skill.id)));
           titleMsgArgs.select('level').set(this.requires);
           functionCmd(titleReachLevelMsg, 'with', titleMsgArgs);
         } else {

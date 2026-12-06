@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': '開ける！',
   'gui.crates.openAction': 'クリックして購入！',
   'gui.crates.name': (id: string) => ({ common: 'コモン', rare: 'レア', epic: 'エピック', legendary: 'レジェンダリー', mythic: 'ミシック' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `${name}クレート`,
+  'gui.crates.keyName': (name: string) => `${name}クレートの鍵`,
+  'gui.crates.more': (count: number) => `... 他 ${count} 件`,
   'gui.crates.descriptionById': (id: string) => ({
     common: 'ポイント、ブースター、鍵、便利な資源が入った初心者向けクレート。',
     rare: 'より多くのポイントと強力なブースター、鍵が入ったクレート。',

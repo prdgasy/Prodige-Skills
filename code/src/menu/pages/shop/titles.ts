@@ -168,11 +168,11 @@ export class Titles {
     });
 
     const titleDescLore = langDynamicLore(
-      `title_desc_${title.id}`,
+      `title.desc.${title.id}`,
       t => t['gui.titles.descriptionById'](Global.toResource(title.rawName!)),
       '§d┃ §7',
     );
-    const requirement = langDynamic(`title_req_${title.id}`, t => title.obtain === 'level'
+    const requirement = langDynamic(`title.req.${title.id}`, t => title.obtain === 'level'
       ? `§d${t['gui.titles.unlockAt'](t['gui.skills.name'](title.skill.id), Roman.get(title.requires), title.requires)}`
       : `§6${t['gui.titles.price'](title.price!)}`
     );

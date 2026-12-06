@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': 'OUVRIR !',
   'gui.crates.openAction': 'Cliquer pour acheter !',
   'gui.crates.name': (id: string) => ({ common: 'Commune', rare: 'Rare', epic: 'Épique', legendary: 'Légendaire', mythic: 'Mythique' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `Caisse ${name}`,
+  'gui.crates.keyName': (name: string) => `Clé de caisse ${name}`,
+  'gui.crates.more': (count: number) => `... et ${count} de plus`,
   'gui.crates.descriptionById': (id: string) => ({
     common: 'Une caisse de départ avec des points, des boosts, des clés et des ressources utiles.',
     rare: 'Une caisse bien remplie avec davantage de points, des boosts plus puissants et des clés.',

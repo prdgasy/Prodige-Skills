@@ -36,7 +36,7 @@ export class Main {
       raw(`data modify storage ${argsStorage} args.nextRoman set value ""`);
       raw(`data modify storage ${argsStorage} args.rewardLore set value ""`);
       raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.nextRoman set from storage ${rewardStorage} $(skill).$(nextLevel).roman`);
-      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(skill).$(nextLevel).rewardLore`);
+      raw(`$execute unless score @p prodige_skills.$(skill).level matches 100 run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(lang).$(skill).$(nextLevel).rewardLore`);
     }, { onConflict: 'ignore' });
 
     const renderSkill = MCFunction('menu/main/systems/skills/render', () => {
@@ -322,10 +322,11 @@ export class Main {
 
     for (const skill of Object.values(Skill.skills)) {
       const s = slot++;
-      const skillName = langDynamic(`skill_name_${skill.id}`, t => t['gui.skills.name'](skill.id));
-      const skillDescLore = langDynamicLore(`skill_desc_${skill.id}`, t => t['gui.skills.description'](skill.id));
+      const skillName = langDynamic(`skill.name.${skill.id}`, t => t['gui.skills.name'](skill.id));
+      const skillDescLore = langDynamicLore(`skill.desc.${skill.id}`, t => t['gui.skills.description'](skill.id));
 
       args.set({});
+      args.select('lang').set(langField('core.current'));
       args.select('skill').set(skill.id);
       args.select('item').set(skill.item);
       args.select('slot').set(s);

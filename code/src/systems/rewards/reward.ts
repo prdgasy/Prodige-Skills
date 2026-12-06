@@ -6,7 +6,8 @@ import type { Ability } from "@src/systems/skills/ability";
 import type { Item } from "@src/types";
 import { Data, DataPointClass, defaultNamespace, functionCmd, Macro as $, _, execute, MCFunction, Objective, raw, Score } from "sandstone";
 import { Lang } from "@prodigelib/LangLib";
-import { Schema as L } from "@src/lang/schema";
+import { LANGUAGES, Schema as L } from "@src/lang/schema";
+import { langDynamic, syncLang, TRANSLATIONS } from "@src/lang/runtime";
 
 const rewardMsgArgs = Data('storage', `${defaultNamespace.toString()}:reward_msg`, 'args');
 
@@ -98,8 +99,8 @@ export class Reward {
   }
 
   /** Assemble multiple rewards into a string[] */
-  public static join(rewards: Reward[]): string[] {
-    return rewards.map(r => ` §8• ${r.asRewardName}`);
+  public static join(rewards: Reward[], t?: L): string[] {
+    return rewards.map(r => ` §8• ${t && r.localizedName ? r.localizedName(t) : r.asRewardName}`);
   }
 
   public static vaultOrGive(reward: Reward) {
@@ -134,19 +135,29 @@ export class Reward {
   }
 
   public static ability(ability: Ability, tier: number): Reward {
-    return new Reward(
-      `§4§l${ability.name} §8[§4§l${Roman.get(tier)}§8] • ${(tier - 1) * 2.5}%»§4${tier * 2.5}%`
-    );
+    const skillId = ability.skill.id;
+    const formatName = (name: string) =>
+      `§4§l${name} §8[§4§l${Roman.get(tier)}§8] • ${(tier - 1) * 2.5}%»§4${tier * 2.5}%`;
+
+    return new Reward(formatName(ability.name), undefined, () => { }, {
+      displayName: langDynamic(`reward.ability.${skillId}.${tier}`, t => formatName(t['gui.skills.abilityName'](skillId))),
+      localizedName: t => formatName(t['gui.skills.abilityName'](skillId)),
+    });
   }
 
   public static point(p: number): Reward {
-    return new Reward(`§e${p} Pts`, undefined, () => Player.pts.add(p), { icon: 'gold_nugget' });
+    return new Reward(`§e${p} Pts`, undefined, () => Player.pts.add(p), {
+      icon: 'gold_nugget',
+      displayName: langDynamic(`reward.point.${p}`, t => `§e${p} ${t['gui.main.shop.pointsUnit']}`),
+      localizedName: t => `§e${p} ${t['gui.main.shop.pointsUnit']}`,
+    });
   }
 
   public buy() {
     if (this.price === undefined) throw new Error(`Missing the parameter *price* when using the buy function on ${this.asRewardName}`);
 
     const purchase = () => {
+      syncLang();
       Player.pts['-='](this.price!);
       this.give();
       Player.playsound('entity.arrow.hit_player', 2);
@@ -165,6 +176,7 @@ export class Reward {
           purchase();
         }
       }).else(() => {
+        syncLang();
         rewardMsgArgs.select('reward').set(this.displayName ?? this.asRewardName);
         functionCmd(notEnoughPointsMessage, 'with', rewardMsgArgs);
       });
@@ -176,25 +188,42 @@ export class Reward {
     const storageId = `${defaultNamespace.toString()}:reward_display`;
 
     for (const skill of skills) {
+      const langLoadFns = LANGUAGES.map(lang =>
+        MCFunction(`menu/reward_display/load/${skill.id}/${lang}`, () => {
+          const t = TRANSLATIONS[lang];
+          const langSkillData = Data('storage', storageId, `${lang}.${skill.id}`);
+          langSkillData.set({});
+
+          for (const [level, rewards] of skill.rewards) {
+            langSkillData.select(String(level)).set({
+              rewardLore: Reward.loreComponents(rewards, t),
+              rewardNotice: Reward.noticeComponents(rewards, t),
+            });
+          }
+        }, { onConflict: 'ignore' })
+      );
+
       MCFunction(`menu/reward_display/load/${skill.id}`, () => {
         const skillData = Data('storage', storageId, skill.id);
         skillData.set({});
 
-        for (const [level, rewards] of skill.rewards) {
+        for (const [level] of skill.rewards) {
           skillData.select(String(level)).set({
             roman: Roman.get(level),
-            rewardLore: Reward.loreComponents(rewards),
-            rewardNotice: Reward.noticeComponents(rewards),
           });
+        }
+
+        for (const fn of langLoadFns) {
+          fn();
         }
       }, { runOnLoad: true });
     }
   }
 
-  public static loreComponents(rewards: Reward[]): string {
+  public static loreComponents(rewards: Reward[], t?: L): string {
     const bullet = ' §8• ';
 
-    return Reward.join(rewards)
+    return Reward.join(rewards, t)
       .map(text => JSON.stringify({
         text: `${bullet}${text.slice(bullet.length)}`,
         italic: false,
@@ -203,8 +232,8 @@ export class Reward {
       .join(',');
   }
 
-  public static noticeComponents(rewards: Reward[]): string {
-    return Reward.join(rewards)
+  public static noticeComponents(rewards: Reward[], t?: L): string {
+    return Reward.join(rewards, t)
       .map(text => JSON.stringify({
         text: `${text}\n`,
         italic: false,

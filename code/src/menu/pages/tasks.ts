@@ -142,8 +142,8 @@ export class Tasks {
   private static progressFill(p: Page, task: Task, s: Score) {
     const progress = Float.variable(task.executed)['*='](100)['/='](task.goal);
     const bar = new Bar(progress.toScore()).toData();
-    const taskName = langDynamic(`task_name_${task.stableId}`, t => t['gui.tasks.name'](task.stableId));
-    const taskDescLore = langDynamicLore(`task_desc_${task.stableId}`, t => t['gui.tasks.descriptionById'](task.stableId));
+    const taskName = langDynamic(`task.name.${task.stableId}`, t => t['gui.tasks.name'](task.stableId));
+    const taskDescLore = langDynamicLore(`task.desc.${task.stableId}`, t => t['gui.tasks.descriptionById'](task.stableId));
 
     return p.emit(new Button(
       task.item,
@@ -169,8 +169,8 @@ export class Tasks {
   }
 
   private static doneFill(p: Page, task: Task, s: Score) {
-    const taskName = langDynamic(`task_name_${task.stableId}`, t => t['gui.tasks.name'](task.stableId));
-    const taskDescLore = langDynamicLore(`task_desc_${task.stableId}`, t => t['gui.tasks.descriptionById'](task.stableId));
+    const taskName = langDynamic(`task.name.${task.stableId}`, t => t['gui.tasks.name'](task.stableId));
+    const taskDescLore = langDynamicLore(`task.desc.${task.stableId}`, t => t['gui.tasks.descriptionById'](task.stableId));
 
     return p.emit(new Button(
       task.item,

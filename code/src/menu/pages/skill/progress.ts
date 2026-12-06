@@ -7,7 +7,7 @@ import { Menu } from "@src/menu";
 import { Mask } from "../../mask";
 import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
-import { langDynamic, syncLang } from "@src/lang/runtime";
+import { langDynamic, langField, syncLang } from "@src/lang/runtime";
 
 const argsStorage = `${Gui.ns}:progress_args`;
 const rewardStorage = `${Gui.ns}:reward_display`;
@@ -68,7 +68,7 @@ export class Progress {
 
     raw(`$scoreboard players set #pg_level ${levelObjective} $(level)`);
     raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman run data modify storage ${argsStorage} args.roman set from storage ${rewardStorage} $(skill).$(level).roman`);
-    raw(`$execute if data storage ${rewardStorage} $(skill).$(level).rewardLore run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(skill).$(level).rewardLore`);
+    raw(`$execute if data storage ${rewardStorage} $(lang).$(skill).$(level).rewardLore run data modify storage ${argsStorage} args.rewardLore set from storage ${rewardStorage} $(lang).$(skill).$(level).rewardLore`);
     raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman if score ${levelScore} < #pg_level ${levelObjective} run function ${Gui.ns}:menu/progress/render/locked with storage ${argsStorage} args`);
     raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman if score ${levelScore} > #pg_level ${levelObjective} run function ${Gui.ns}:menu/progress/render/reached with storage ${argsStorage} args`);
     raw(`$execute if data storage ${rewardStorage} $(skill).$(level).roman if score ${levelScore} = #pg_level ${levelObjective} unless score #pg_level ${levelObjective} matches 100 run function ${Gui.ns}:menu/progress/render/current with storage ${argsStorage} args`);
@@ -83,7 +83,7 @@ export class Progress {
     Mask.mainLayered(p);
 
     const args = Data('storage', argsStorage, 'args');
-    const skillName = langDynamic(`skill_name_${skill.id}`, t => t['gui.skills.name'](skill.id));
+    const skillName = langDynamic(`skill.name.${skill.id}`, t => t['gui.skills.name'](skill.id));
 
     p.add({
       fill: () => {
@@ -95,6 +95,7 @@ export class Progress {
         const xpText = skill.xp.show();
 
         args.set({});
+        args.select('lang').set(langField('core.current'));
         args.select('skill').set(skill.id);
         args.select('skillName').set(skillName);
         args.select('progress').set(progressText);

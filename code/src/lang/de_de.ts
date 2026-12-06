@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': 'ÖFFNEN!',
   'gui.crates.openAction': 'Zum Kaufen klicken!',
   'gui.crates.name': (id: string) => ({ common: 'Gewöhnlich', rare: 'Selten', epic: 'Episch', legendary: 'Legendär', mythic: 'Mythisch' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `${name}-Kiste`,
+  'gui.crates.keyName': (name: string) => `${name}-Kistenschlüssel`,
+  'gui.crates.more': (count: number) => `... und ${count} weitere`,
   'gui.crates.descriptionById': (id: string) => ({
     common: 'Eine Einstiegskiste mit Punkten, Boostern, Schlüsseln und nützlichen Ressourcen.',
     rare: 'Eine gut gefüllte Kiste mit mehr Punkten, stärkeren Boostern und Schlüsseln.',

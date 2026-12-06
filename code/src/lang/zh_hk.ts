@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': '開啟！',
   'gui.crates.openAction': '按一下購買！',
   'gui.crates.name': (id: string) => ({ common: '普通', rare: '稀有', epic: '史詩', legendary: '傳奇', mythic: '神話' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `${name}箱子`,
+  'gui.crates.keyName': (name: string) => `${name}箱子鑰匙`,
+  'gui.crates.more': (count: number) => `... 還有 ${count} 項`,
   'gui.crates.descriptionById': (id: string) => ({
     common: '入門箱子，內含點數、增益、鑰匙和實用資源。',
     rare: '內容豐富的箱子，包含更多點數、更強的增益和鑰匙。',

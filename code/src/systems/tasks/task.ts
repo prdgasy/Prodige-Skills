@@ -67,7 +67,7 @@ export class Task {
 
       syncLang();
       const tasksTitle = langField('gui.main.tasks.title');
-      const taskName = langDynamic(`task_name_${this.stableId}`, t => t['gui.tasks.name'](this.stableId));
+      const taskName = langDynamic(`task.name.${this.stableId}`, t => t['gui.tasks.name'](this.stableId));
 
       _.with([key, progress, this.executed, tasksTitle, taskName], () => {
         const id = S`prodige_skills.task.${this.resource}.${key}`;

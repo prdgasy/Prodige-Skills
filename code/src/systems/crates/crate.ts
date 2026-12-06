@@ -7,6 +7,7 @@ import type { CrateName } from "@src/data/definitions";
 import { Text } from "@lib/text";
 import { Lang } from "@prodigelib/LangLib";
 import { Schema as L } from "@src/lang/schema";
+import { langDynamic } from "@src/lang/runtime";
 
 export type CrateOption = {
   name: string;
@@ -33,27 +34,37 @@ export class Crate {
     this.description = opt.description;
     this.item = opt.item;
     const keyId = Global.toResource(this.name);
+    const color = this.name.match(/^(§.)/)?.[1] ?? '';
     const keyData = { prodige_skills: { crate_key: keyId } };
     this.keyPredicate = ItemPredicate('minecraft:carrot_on_a_stick')
       .match('minecraft:custom_data', keyData);
-    const giveFn = () => give('@p', 'carrot_on_a_stick', {
+    const giveFn = () => Lang.emit<L>(t => give('@p', 'carrot_on_a_stick', {
       'minecraft:item_model': 'minecraft:tripwire_hook',
-      'minecraft:custom_name': `${this.name} Crate Key`,
+      'minecraft:custom_name': `${color}${t['gui.crates.keyName'](t['gui.crates.name'](keyId))}`,
       'minecraft:lore': [
         '§9Prodige Skills',
-        ...Text.wrap(this.description, '§7'),
+        ...Text.wrap(t['gui.crates.descriptionById'](keyId), '§7'),
       ],
       'minecraft:custom_data': keyData,
       'minecraft:max_stack_size': 64,
       '!max_damage': {},
       'enchantment_glint_override': true
-    });
+    }));
 
+    const formatKeyName = (t: L) => `${color}${t['gui.crates.keyName'](t['gui.crates.name'](keyId))}`;
     this.key = new Reward(
       `${this.name} Crate Key`,
       undefined,
       giveFn,
-      { category: 'vault', kind: 'key', icon: 'tripwire_hook', price: opt.keyPrice, description: this.description }
+      {
+        category: 'vault',
+        kind: 'key',
+        icon: 'tripwire_hook',
+        price: opt.keyPrice,
+        description: this.description,
+        displayName: langDynamic(`crate.key.title.${keyId}`, formatKeyName),
+        localizedName: formatKeyName,
+      }
     );
   }
 

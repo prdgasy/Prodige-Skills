@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': 'OPEN!',
   'gui.crates.openAction': 'Click to buy!',
   'gui.crates.name': (id: string) => ({ common: 'Common', rare: 'Rare', epic: 'Epic', legendary: 'Legendary', mythic: 'Mythic' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `${name} Crate`,
+  'gui.crates.keyName': (name: string) => `${name} Crate Key`,
+  'gui.crates.more': (count: number) => `... and ${count} more`,
   'gui.crates.descriptionById': (id: string) => ({
     common: 'A starter cache with points, boosters, keys, and useful resources.',
     rare: 'A well-stocked cache with more points, stronger boosters, and keys.',

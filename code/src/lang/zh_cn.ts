@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': '开启！',
   'gui.crates.openAction': '点击购买！',
   'gui.crates.name': (id: string) => ({ common: '普通', rare: '稀有', epic: '史诗', legendary: '传奇', mythic: '神话' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `${name}箱子`,
+  'gui.crates.keyName': (name: string) => `${name}箱子钥匙`,
+  'gui.crates.more': (count: number) => `... 还有 ${count} 项`,
   'gui.crates.descriptionById': (id: string) => ({
     common: '入门宝箱，包含点数、增益、钥匙和实用资源。',
     rare: '储备充足的宝箱，包含更多点数、更强增益和钥匙。',

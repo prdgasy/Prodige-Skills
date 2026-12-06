@@ -45,6 +45,8 @@ const crateId = (crate: Crate) => {
   return id;
 };
 
+const crateColor = (crate: Crate) => crate.name.match(/^(§.)/)?.[1] ?? '';
+
 const crateArgsStorage = `${Gui.ns}:crate_args`;
 const alreadyOpeningMsg = MCFunction('__lib/crate/already_opening', () => {
   Lang.emit<L>(t => Player.send(t['gui.crates.alreadyOpening'], '§c'));
@@ -216,6 +218,13 @@ export class Crates {
       raw(`execute if data entity @s Items[{Slot:${slot}b,components:{"minecraft:custom_data":{${g.name}:1b}}}] run ${item}`);
     };
 
+    const reelArgs = Data('storage', `${Gui.ns}:crate_reel_args`, 'args');
+    const placeReelReward = MCFunction(`${base}/place_reward`, () => {
+      const cmd = `item replace entity @s container.$(slot) with $(icon)[custom_name={text:"$(name)",italic:false,color:"white"},lore=[{text:"§e$(chance)%",italic:false,color:"white"}],$(glint)custom_data={${g.name}:1b}] 1`;
+      raw(`$execute unless data entity @s Items[{Slot:$(slot)b}] run ${cmd}`);
+      raw(`$execute if data entity @s Items[{Slot:$(slot)b,components:{"minecraft:custom_data":{${g.name}:1b}}}] run ${cmd}`);
+    }, { onConflict: 'ignore' });
+
     // Middle row, depends on the center score.
     const reel = MCFunction(`${base}/reel`, () => {
       for (let k = 0; k < n; k++) {
@@ -223,15 +232,12 @@ export class Crates {
           for (let j = 0; j < 9; j++) {
             const [reward, values] = entries[(((k + j - 4) % n) + n) % n];
 
-            safePlaceItem(new Button(
-              reward.icon!,
-              9 + j,
-              reward.displayName ? $`${reward.displayName}` : reward.asRewardName,
-              [`§e${values.chance}%`],
-              undefined,
-              1,
-              j === 4 ? ['enchantment_glint_override=true'] : [],
-            ), 9 + j);
+            reelArgs.select('slot').set(9 + j);
+            reelArgs.select('icon').set(reward.icon!);
+            reelArgs.select('name').set(reward.displayName ?? reward.asRewardName);
+            reelArgs.select('chance').set(String(values.chance));
+            reelArgs.select('glint').set(j === 4 ? 'enchantment_glint_override=true,' : '');
+            functionCmd(placeReelReward, 'with', reelArgs);
           }
         });
       }
@@ -240,6 +246,7 @@ export class Crates {
     // Initial draw.
     page.add({
       fill: () => {
+        syncLang();
         renderInGui(() => {
           glass(0);
           reel();
@@ -301,7 +308,9 @@ export class Crates {
 
             startOpening.set(1);
           }).else(() => {
-            Lang.emit<L>(t => Player.throw(`§8[${t['gui.crates.name'](crateId(crate))} ${t['gui.crates.key']}§8] §c${t['gui.crates.needKey'](t['gui.crates.name'](crateId(crate)))}`));
+            const id = crateId(crate);
+            const color = crateColor(crate);
+            Lang.emit<L>(t => Player.throw(`§8[${color}${t['gui.crates.keyName'](t['gui.crates.name'](id))}§8] §c${t['gui.crates.needKey'](t['gui.crates.name'](id))}`));
           });
         });
       });
@@ -339,6 +348,7 @@ export class Crates {
   }
 
   private static award(entries: [Crate['rewards'] extends Map<infer R, any> ? R : never, any][], winner: typeof Crates.winner) {
+    syncLang();
     const args = Data('storage', crateArgsStorage, 'args');
     entries.forEach(([reward], k) => {
       _.if(winner['=='](k), () => {
@@ -353,20 +363,24 @@ export class Crates {
 
   private static crateButtonFill(crate: Crate, slot: number) {
     const id = crateId(crate);
-    const name = langDynamic(`crate_name_${id}`, t => t['gui.crates.name'](id));
-    const descLore = langDynamicLore(`crate_desc_${id}`, t => t['gui.crates.descriptionById'](id), '§7');
+    const color = crateColor(crate);
+    const crateTitle = langDynamic(`crate.title.${id}`, t => `${color}${t['gui.crates.crateName'](t['gui.crates.name'](id))}`);
+    const descLore = langDynamicLore(`crate.desc.${id}`, t => t['gui.crates.descriptionById'](id), '§7');
     const lines = [...crate.rewards].map(([r, v]) =>
       $`§e┃ §8• §7${r.displayName ?? r.asRewardName} §8• §e${v.chance}%`
     );
 
     const rewards = lines.length > 8
-      ? [...lines.slice(0, 8), `§e┃ §8• §7... and ${lines.length - 8} more`]
+      ? [
+          ...lines.slice(0, 8),
+          $`§e┃ §8• §7${langDynamic(`crate.more.${lines.length - 8}`, t => t['gui.crates.more'](lines.length - 8))}`,
+        ]
       : lines;
 
     return new Button(
       crate.item,
       slot,
-      $`${name} ${langField('gui.crates.title')}`,
+      $`${crateTitle}`,
       [
         $(descLore),
         '',
@@ -383,14 +397,15 @@ export class Crates {
 
   private static keyButtonFill(crate: Crate, slot: number) {
     const id = crateId(crate);
-    const name = langDynamic(`crate_name_${id}`, t => t['gui.crates.name'](id));
-    const keyOpens = langDynamic(`crate_key_opens_${id}`, t => t['gui.crates.keyOpens'](t['gui.crates.name'](id)));
+    const color = crateColor(crate);
+    const keyTitle = langDynamic(`crate.key.title.${id}`, t => `${color}${t['gui.crates.keyName'](t['gui.crates.name'](id))}`);
+    const keyOpens = langDynamic(`crate.key.opens.${id}`, t => t['gui.crates.keyOpens'](t['gui.crates.name'](id)));
     const pointsUnit = langField('gui.main.shop.pointsUnit');
 
     return new Button(
       'tripwire_hook',
       slot,
-      $`${name} ${langField('gui.crates.key')} §8• §e${crate.key.price} ${pointsUnit}`,
+      $`${keyTitle} §8• §e${crate.key.price} ${pointsUnit}`,
       [
         $`§8• §7${keyOpens}`,
         $`§8• §7${langField('gui.crates.price')} §e${crate.key.price} ${pointsUnit}`,
@@ -402,11 +417,12 @@ export class Crates {
 
   private static openButtonFill(crate: Crate, slot: number) {
     const id = crateId(crate);
-    const name = langDynamic(`crate_name_${id}`, t => t['gui.crates.name'](id));
+    const color = crateColor(crate);
+    const crateTitle = langDynamic(`crate.title.${id}`, t => `${color}${t['gui.crates.crateName'](t['gui.crates.name'](id))}`);
     return new Button(
       crate.item,
       slot,
-      $`${name} ${langField('gui.crates.title')} §8• §e§l${langField('gui.crates.open')}`,
+      $`${crateTitle} §8• §e§l${langField('gui.crates.open')}`,
       undefined,
       undefined,
       1,

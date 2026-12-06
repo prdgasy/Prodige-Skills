@@ -149,6 +149,9 @@ export default defineTranslation<Schema>()({
   'gui.crates.open': '¡ABRIR!',
   'gui.crates.openAction': '¡Haz clic para comprar!',
   'gui.crates.name': (id: string) => ({ common: 'Común', rare: 'Raro', epic: 'Épico', legendary: 'Legendario', mythic: 'Mítico' }[id] ?? id),
+  'gui.crates.crateName': (name: string) => `Cofre ${name}`,
+  'gui.crates.keyName': (name: string) => `Llave del cofre ${name}`,
+  'gui.crates.more': (count: number) => `... y ${count} más`,
   'gui.crates.descriptionById': (id: string) => ({
     common: 'Un cofre inicial con puntos, potenciadores, llaves y recursos útiles.',
     rare: 'Un cofre bien equipado con más puntos, potenciadores más fuertes y llaves.',

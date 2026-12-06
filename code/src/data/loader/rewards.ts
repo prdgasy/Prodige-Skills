@@ -52,7 +52,7 @@ function createResourceReward(name: string, item: Item, count: number): Reward {
       category: 'vault',
       kind: 'resource',
       description: `§7${displayName}`,
-      displayName: langDynamic(`resource_${item}_${count}`, t => `§d${count} ${t['gui.resources.name'](item)}`),
+      displayName: langDynamic(`resource.${item}.${count}`, t => `§d${count} ${t['gui.resources.name'](item)}`),
       localizedName: t => `§d${count} ${t['gui.resources.name'](item)}`,
     }
   );

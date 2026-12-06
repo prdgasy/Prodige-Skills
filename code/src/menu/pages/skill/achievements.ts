@@ -66,7 +66,7 @@ export class Achievements {
         const slot = i % 18;
         const progress = Float.variable(a.progress)['*='](100)['/='](a.goal);
         const bar = new Bar(progress.toScore()).toData();
-        const lockedTitle = langDynamic(`achievements_locked_title_${i + 1}`, t => t['gui.achievements.lockedTitle'](i + 1));
+        const lockedTitle = langDynamic(`achievements.locked.title.${i + 1}`, t => t['gui.achievements.lockedTitle'](i + 1));
 
         const current = new Button(
           a.item, slot, $`§e${a.name} §8• §e${a.progress}§6/§e${a.goal}`,

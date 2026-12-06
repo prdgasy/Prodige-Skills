@@ -60,20 +60,20 @@ export class Boosters {
     const id = `${type.toLowerCase()}_${multiplier}_${booster.duration}`;
 
     const earnLore = langDynamicLore(
-      `booster_earn_${id}`,
+      `booster.earn.${id}`,
       t => (type === 'Xp' ? t['gui.boosters.earnXp'](multiplier) : t['gui.boosters.earnPoints'](multiplier)),
       `${color}┃ §7`,
     );
     const effect = langDynamic(
-      `booster_effect_${id}`,
+      `booster.effect.${id}`,
       t => t['gui.boosters.effect'](multiplier, `${color}${t[typeKey]}`),
     );
     const duration = langDynamic(
-      `booster_duration_${id}`,
+      `booster.duration.${id}`,
       t => t['gui.boosters.duration'](booster.duration),
     );
     const price = langDynamic(
-      `booster_price_${id}`,
+      `booster.price.${id}`,
       t => t['gui.boosters.price'](booster.price!),
     );
 
