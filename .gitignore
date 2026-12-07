@@ -1,4 +1,5 @@
 code/node_modules
 code/.vscode
 code/resources/cache
-code/.sandstone/cache.json
+code/.sandstone/
+coed/.exports
