@@ -5,9 +5,7 @@
     },
     "title": "Installed Datapacks",
     "description": "",
-    "background": "minecraft:textures/block/gray_concrete.png",
-    "show_toast": false,
-    "announce_to_chat": false
+    "background": "minecraft:block/gray_concrete"
   },
   "criteria": {
     "trigger": {
