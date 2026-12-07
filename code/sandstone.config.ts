@@ -4,13 +4,10 @@ export default {
   name: 'prodige_skills',
   packs: {
     datapack: {
-      description: [ 'A ', { text: 'Sandstone', color: 'gold' }, ' datapack.' ],
-      packFormat: 121,
+      description: '§7A pack by §6§l@ProdigeGasy',
+      minFormat: 94,
+      maxFormat: 125,
     },
-    resourcepack: {
-      description: [ 'A ', { text: 'Sandstone', color: 'gold' }, ' resource pack.' ],
-      packFormat: 97,
-    }
   },
   onConflict: {
     default: 'ignore',

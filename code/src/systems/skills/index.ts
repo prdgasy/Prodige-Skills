@@ -192,7 +192,7 @@ export class Skill {
     _.if(this.canLevelUp(), () => this.levelUp());
 
     this.setEventArgs(xpGain, ptsGain);
-    this.getShowFn()();
+    _.if(Player.onEventNotif, () => this.getShowFn()());
   }
 
   public grantRewardXp(amount: number | Score | DataPointClass) {
@@ -229,7 +229,7 @@ export class Skill {
         _.if(this.level['=='](title.requires), () => title.owned.add());
       }
 
-      this.levelUpNotif();
+      _.if(Skill.levelUpNotifState, () => this.levelUpNotif());
       _.if(this.canLevelUp(), () => fn()); // plusieurs niveaux d'un coup si l'XP le permet
     }, { onConflict: 'ignore' });
 

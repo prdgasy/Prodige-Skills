@@ -799,11 +799,11 @@ export default defineTranslation<Schema>()({
     hunting: 'Instinct du prédateur', excavating: 'Explorateur des profondeurs',
   }[id] ?? id),
   'gui.skills.abilityDescription': (id: string) => ({
-    mining: 'Mine un bloc valide pour obtenir Hâte II pendant 2 minutes.',
-    foraging: 'Coupe un arbre valide pour obtenir Vitesse II pendant 2 minutes.',
-    farming: 'Récolte une culture valide pour obtenir Régénération I pendant 2 minutes.',
-    hunting: 'Élimine une cible valide pour obtenir Force I pendant 2 minutes.',
-    excavating: 'Creuse un terrain valide pour obtenir Vision nocturne pendant 2 minutes.',
+    mining: 'En minant, vous avez une chance d’obtenir Hâte III.',
+    foraging: 'Vous pouvez obtenir Vitesse II en coupant du bois.',
+    farming: 'Récolter vos cultures peut vous donner Régénération III.',
+    hunting: 'Vaincre une créature peut vous accorder Force III.',
+    excavating: 'En creusant, vous pouvez gagner Vision nocturne I.',
   }[id] ?? id),
   'gui.resources.name': (id: string) => ({
     cooked_beef: 'Bœuf cuit',

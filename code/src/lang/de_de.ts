@@ -799,11 +799,11 @@ export default defineTranslation<Schema>()({
     hunting: 'Raubtierinstinkt', excavating: 'Tiefenforscher',
   }[id] ?? id),
   'gui.skills.abilityDescription': (id: string) => ({
-    mining: 'Baue einen gültigen Block ab, um 2 Minuten Eile II zu erhalten.',
-    foraging: 'Fälle einen gültigen Baum, um 2 Minuten Schnelligkeit II zu erhalten.',
-    farming: 'Ernte eine gültige Feldfrucht, um 2 Minuten Regeneration I zu erhalten.',
-    hunting: 'Besiege ein gültiges Ziel, um 2 Minuten Stärke I zu erhalten.',
-    excavating: 'Grabe gültiges Gelände ab, um 2 Minuten Nachtsicht zu erhalten.',
+    mining: 'Beim Abbauen könnt ihr Eile III erhalten.',
+    foraging: 'Holzhacken kann euch Schnelligkeit II bescheren.',
+    farming: 'Bei der Ernte könnt ihr Regeneration III gewinnen.',
+    hunting: 'Ein Sieg über Kreaturen kann euch Stärke III verleihen.',
+    excavating: 'Beim Graben erhaltet ihr vielleicht Nachtsicht I.',
   }[id] ?? id),
   'gui.resources.name': (id: string) => ({
     cooked_beef: 'Gebratenes Rindfleisch',

@@ -799,11 +799,11 @@ export default defineTranslation<Schema>()({
     hunting: 'Predator Instinct', excavating: 'Deep Explorer',
   }[id] ?? id),
   'gui.skills.abilityDescription': (id: string) => ({
-    mining: 'Mine a valid block to gain Haste II for 2 minutes.',
-    foraging: 'Break a valid tree to gain Speed II for 2 minutes.',
-    farming: 'Harvest a valid crop to gain Regeneration I for 2 minutes.',
-    hunting: 'Kill a valid target to gain Strength I for 2 minutes.',
-    excavating: 'Excavate valid terrain to gain Night Vision for 2 minutes.',
+    mining: 'Chance to gain Haste III while mining.',
+    foraging: 'Chopping wood may grant you Speed II.',
+    farming: 'Harvesting crops can grant Regeneration III.',
+    hunting: 'Slaying creatures may grant Strength III.',
+    excavating: 'Digging can grant Night Vision I.',
   }[id] ?? id),
   'gui.resources.name': (id: string) => ({
     cooked_beef: 'Cooked Beef',

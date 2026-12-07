@@ -799,11 +799,11 @@ export default defineTranslation<Schema>()({
     hunting: 'Bản năng săn mồi', excavating: 'Nhà thám hiểm sâu',
   }[id] ?? id),
   'gui.skills.abilityDescription': (id: string) => ({
-    mining: 'Khai thác khối hợp lệ để nhận Haste II trong 2 phút.',
-    foraging: 'Chặt cây hợp lệ để nhận Speed II trong 2 phút.',
-    farming: 'Thu hoạch cây trồng hợp lệ để nhận Regeneration I trong 2 phút.',
-    hunting: 'Hạ mục tiêu hợp lệ để nhận Strength I trong 2 phút.',
-    excavating: 'Đào địa hình hợp lệ để nhận Night Vision trong 2 phút.',
+    mining: 'Khi khai thác, bạn có cơ hội nhận Haste III.',
+    foraging: 'Đốn gỗ có thể mang lại Speed II cho bạn.',
+    farming: 'Thu hoạch có thể giúp bạn nhận Regeneration III.',
+    hunting: 'Đánh bại sinh vật có thể cho bạn Strength III.',
+    excavating: 'Khi đào đất, bạn có thể nhận Night Vision I.',
   }[id] ?? id),
   'gui.resources.name': (id: string) => ({
     cooked_beef: 'Thịt bò chín',

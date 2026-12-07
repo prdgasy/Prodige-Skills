@@ -67,9 +67,8 @@ export class Ability {
   public roll(actionCount: Score) {
     const f = MCFunction(`ability/roll/${this.skill.id}`, () => {
       _.for([0, actionCount], 'iterate', i => {
-        _.if(this.buff['<'](Float.random(1, 0, 100)), () => {
+        _.if(this.buff['>'](Float.random(1, 0, 100)), () => {
           this.trigger();
-          say('runned');
         })
       })
     }, { onConflict: 'ignore' });

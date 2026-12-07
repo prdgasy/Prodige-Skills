@@ -22,7 +22,7 @@ export default {
   ],
   ability: {
     name: "Harvest Vitality",
-    description: "When you harvest a §bvalid farming crop§7 and the ability’s §echance§7 succeeds, automatically gain §cRegeneration I§7 for §d2 minutes§7.",
-    trigger: () => effect.give("@s", "minecraft:regeneration", 120, 0, true),
+    description: "Harvesting crops can grant §cRegeneration III§7.",
+    trigger: () => effect.give("@s", "minecraft:regeneration", 120, 3, false),
   },
 } satisfies SkillDefinition;

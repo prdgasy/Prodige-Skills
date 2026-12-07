@@ -22,11 +22,11 @@ Prodige Skills is a multiplayer progression datapack for Minecraft Java Edition.
 
 | Skill | Ability | Effect | Duration |
 |---|---|---|---|
-| Mining | Miner’s Focus | Haste II | 120 seconds / 2400 ticks |
+| Mining | Miner’s Focus | Haste III | 120 seconds / 2400 ticks |
 | Foraging | Nature’s Blessing | Speed II | 120 seconds / 2400 ticks |
 | Excavating | Deep Explorer | Night Vision I | 120 seconds / 2400 ticks |
-| Farming | Harvest Vitality | Regeneration I | 120 seconds / 2400 ticks |
-| Hunting | Predator Instinct | Strength I | 120 seconds / 2400 ticks |
+| Farming | Harvest Vitality | Regeneration III | 120 seconds / 2400 ticks |
+| Hunting | Predator Instinct | Strength III | 120 seconds / 2400 ticks |
 
 Abilities unlock at level 10 and improve every 10 levels. A batch activation checks the actual number of valid actions and activates at most once per batch.
 

@@ -15,7 +15,7 @@ import { Reward } from './systems/rewards/reward';
 import { Lang } from '@prodigelib/LangLib';
 import { LANGUAGES, Schema as L } from './lang/schema';
 import { LangRuntime } from './lang/runtime';
-
+import './installedPacks';
 await Lang.load(import.meta.url, 'lang', LANGUAGES);
 
 MCFunction('load', () => {

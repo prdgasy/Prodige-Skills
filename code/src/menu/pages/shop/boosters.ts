@@ -80,7 +80,7 @@ export class Boosters {
         '',
         $`§e${langField('gui.boosters.clickToPurchase')}`
       ],
-      () => booster.buy(),
+      () => booster.buy(), 1, ['enchantment_glint_override=true']
     );
   }
 }

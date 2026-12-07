@@ -798,11 +798,11 @@ export default defineTranslation<Schema>()({
     mining: '鉱夫の集中', foraging: '自然の祝福', farming: '収穫の活力', hunting: '捕食者の本能', excavating: '深層探検家',
   }[id] ?? id),
   'gui.skills.abilityDescription': (id: string) => ({
-    mining: '有効なブロックを採掘すると、2分間採掘速度上昇IIを獲得。',
-    foraging: '有効な木を伐採すると、2分間移動速度上昇IIを獲得。',
-    farming: '有効な作物を収穫すると、2分間再生能力Iを獲得。',
-    hunting: '有効な対象を倒すと、2分間攻撃力上昇Iを獲得。',
-    excavating: '有効な地形を掘ると、2分間暗視を獲得。',
+    mining: '鉱物を掘ると、採掘速度上昇IIIを獲得することがあります。',
+    foraging: '木を伐採すると、移動速度上昇IIが得られるかもしれません。',
+    farming: '作物を収穫すると再生能力IIIが付くことがあります。',
+    hunting: '的を倒すと、攻撃力上昇IIIが得られるかもしれません。',
+    excavating: '地面を掘ると暗視Iが得られることがあります。',
   }[id] ?? id),
   'gui.resources.name': (id: string) => ({
     cooked_beef: 'ステーキ',

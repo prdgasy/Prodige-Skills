@@ -799,11 +799,11 @@ export default defineTranslation<Schema>()({
     hunting: 'Instinto depredador', excavating: 'Explorador profundo',
   }[id] ?? id),
   'gui.skills.abilityDescription': (id: string) => ({
-    mining: 'Extrae un bloque válido para obtener Prisa II durante 2 minutos.',
-    foraging: 'Tala un árbol válido para obtener Velocidad II durante 2 minutos.',
-    farming: 'Cosecha un cultivo válido para obtener Regeneración I durante 2 minutos.',
-    hunting: 'Derrota a un objetivo válido para obtener Fuerza I durante 2 minutos.',
-    excavating: 'Excava terreno válido para obtener Visión nocturna durante 2 minutos.',
+    mining: 'Al minar, tienes una oportunidad de obtener Prisa III.',
+    foraging: 'Talar madera puede darte Velocidad II.',
+    farming: 'Cosechar tus cultivos puede concederte Regeneración III.',
+    hunting: 'Derrotar criaturas puede otorgarte Fuerza III.',
+    excavating: 'Excavar puede darte Visión nocturna I.',
   }[id] ?? id),
   'gui.resources.name': (id: string) => ({
     cooked_beef: 'Filete cocinado',

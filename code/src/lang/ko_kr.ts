@@ -798,11 +798,11 @@ export default defineTranslation<Schema>()({
     mining: '광부의 집중', foraging: '자연의 축복', farming: '수확의 활력', hunting: '포식자의 본능', excavating: '심층 탐험가',
   }[id] ?? id),
   'gui.skills.abilityDescription': (id: string) => ({
-    mining: '유효한 블록을 채굴하면 2분 동안 성급함 II를 얻습니다.',
-    foraging: '유효한 나무를 베면 2분 동안 신속함 II를 얻습니다.',
-    farming: '유효한 작물을 수확하면 2분 동안 재생 I을 얻습니다.',
-    hunting: '유효한 대상을 처치하면 2분 동안 힘 I을 얻습니다.',
-    excavating: '유효한 지형을 발굴하면 2분 동안 야간 투시를 얻습니다.',
+    mining: '채굴할 때 성급함 III를 얻을 수 있습니다.',
+    foraging: '나무를 벨 때 신속함 II를 얻을 기회가 있습니다.',
+    farming: '작물을 수확하면 재생 III를 받을 수 있습니다.',
+    hunting: '생물을 처치하면 힘 III를 얻을 수도 있습니다.',
+    excavating: '땅을 팔 때 야간 투시 I 효과를 얻을 수 있습니다.',
   }[id] ?? id),
   'gui.resources.name': (id: string) => ({
     cooked_beef: '익힌 소고기',

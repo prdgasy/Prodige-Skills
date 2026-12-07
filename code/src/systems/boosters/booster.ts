@@ -93,13 +93,13 @@ export class Booster extends Reward {
         '§9Prodige Skills',
         `§8• §7${t['gui.boosters.effect'](multiplier, `${type === 'Pts' ? t['gui.boosters.points'] : t['gui.boosters.xp']}`, c)}`,
         `§8• §7${t['gui.boosters.duration'](duration)}`,
-        '',
-        `§e${t['gui.boosters.clickToPurchase']}`
+
       ],
       'minecraft:item_model': icon,
       'minecraft:custom_data': customData,
       '!max_damage': {},
-      'max_stack_size': 64
+      'max_stack_size': 64,
+      'enchantment_glint_override': true
     }));
   }
 

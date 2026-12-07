@@ -798,11 +798,11 @@ export default defineTranslation<Schema>()({
     mining: '礦工專注', foraging: '自然祝福', farming: '豐收活力', hunting: '掠食者本能', excavating: '深層探索者',
   }[id] ?? id),
   'gui.skills.abilityDescription': (id: string) => ({
-    mining: '挖掘有效方塊後獲得 2 分鐘急迫 II。',
-    foraging: '砍伐有效樹木後獲得 2 分鐘速度 II。',
-    farming: '收穫有效作物後獲得 2 分鐘生命回復 I。',
-    hunting: '擊敗有效目標後獲得 2 分鐘力量 I。',
-    excavating: '挖掘有效地形後獲得 2 分鐘夜視。',
+    mining: '挖礦時有機會獲得急迫 III。',
+    foraging: '砍樹時可能獲得速度 II。',
+    farming: '收穫作物可獲得生命回復 III。',
+    hunting: '擊敗生物有機會獲得力量 III。',
+    excavating: '挖掘時可能獲得夜視 I。',
   }[id] ?? id),
   'gui.resources.name': (id: string) => ({
     cooked_beef: '烤牛肉',
