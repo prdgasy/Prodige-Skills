@@ -5,11 +5,11 @@
   "type": "module",
   "module": "src/index.ts",
   "scripts": {
-    "dev:watch": "sand watch",
-    "dev:build": "sand build",
+    "sand:watch": "sand watch",
+    "sand:build": "sand build && bun scripts/copy-pack-png.ts",
     "export": "bun export.ts",
     "setup": "bun i",
-    "clean": "rm -rf .sandstone/cache.json .sandstone",
+    "clean": "rm -rf .sandstone",
     "validate": "bun scripts/validate.ts"
   },
   "keywords": [],
