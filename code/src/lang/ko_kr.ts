@@ -239,6 +239,7 @@ export default defineTranslation<Schema>()({
   'system.api.positivePoints': '포인트는 양의 정수여야 합니다(NaN 또는 무한대 불가).',
   'system.api.insufficientPoints': '포인트가 부족합니다.',
   'system.api.positiveXp': '경험치는 양수여야 하며 소수점은 한 자리까지만 허용됩니다.',
+  'system.unlocking': '잠금 해제 중:',
   'gui.preferences.on': '켜짐',
   'gui.preferences.off': '꺼짐',
   'gui.progress.maximumLevel': '최대 레벨에 도달했습니다!',

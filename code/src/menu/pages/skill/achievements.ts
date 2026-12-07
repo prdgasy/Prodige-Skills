@@ -80,7 +80,7 @@ export class Achievements {
         );
 
         const done = new Button(
-          a.item, slot, $`§a${a.name} §8• §a${a.progress}§2/§a${a.goal}`,
+          a.item, slot, $`§a${a.name} §8• §a${a.goal}§2/§a${a.goal}`,
           [
             ...Text.wrap(a.description),
             '',

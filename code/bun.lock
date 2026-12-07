@@ -91,7 +91,7 @@
 
     "@prodigelib/floatVar": ["@prodigelib/floatVar@git+ssh://github.com:prdgasy/floatVar#b1d02fb5ff28ddb0eb9027449733ef45fd088f5f", { "dependencies": { "sandstone": "~1.2.36" } }, "b1d02fb5ff28ddb0eb9027449733ef45fd088f5f"],
 
-    "@prodigelib/gui": ["@prodigelib/gui@git+ssh://github.com:prdgasy/prodigelib-gui#b2413430ddc8ef47bd692673d1010b71b61c1427", { "dependencies": { "@prodigelib/cjmap": "github:prdgasy/cjmap", "@prodigelib/uninstaller": "github:prdgasy/uninstaller", "sandstone": "~1.2.36" } }, "b2413430ddc8ef47bd692673d1010b71b61c1427"],
+    "@prodigelib/gui": ["@prodigelib/gui@git+ssh://github.com:prdgasy/prodigelib-gui#fc5a70d90cbdddfe44e7b575cc67ce5fb015f717", { "dependencies": { "sandstone": "~1.2.36" } }, "fc5a70d90cbdddfe44e7b575cc67ce5fb015f717"],
 
     "@prodigelib/uninstaller": ["@prodigelib/uninstaller@git+ssh://github.com:prdgasy/uninstaller#8d16bef767cefb32f005147e93961189273f48f8", { "dependencies": { "picocolors": "^1.1.1", "sandstone": "~1.2.36" } }, "8d16bef767cefb32f005147e93961189273f48f8"],
 
@@ -300,8 +300,6 @@
     "yoga-layout": ["yoga-layout@3.2.1", "", {}, "sha512-0LPOt3AxKqMdFBZA3HBAt/t/8vIKq7VaQYbuA8WxCgung+p9TVyKRYdpvCb80HcdTN2NkbIKbhNwKUfm3tQywQ=="],
 
     "@inquirer/core/signal-exit": ["signal-exit@4.1.0", "", {}, "sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw=="],
-
-    "@prodigelib/gui/@prodigelib/uninstaller": ["@prodigelib/uninstaller@github:prdgasy/uninstaller#8d16bef", { "dependencies": { "picocolors": "^1.1.1", "sandstone": "~1.2.36" } }, "prdgasy-uninstaller-8d16bef", "sha512-VwKZeOuymCan8F8kTgQqgXXRqn3z0yB5M2nRIkr9m5zonvETk/+0ghsiQJHgTPgli+QWNdLVgzg3gSvNPn7LsQ=="],
 
     "figlet/commander": ["commander@14.0.3", "", {}, "sha512-H+y0Jo/T1RZ9qPP4Eh1pkcQcLRglraJaSLoyOtHxu6AapkjWVCy2Sit1QQ4x3Dng8qDlSsZEet7g5Pq06MvTgw=="],
 

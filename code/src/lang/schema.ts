@@ -246,6 +246,7 @@ export const schema = {
   'system.api.positivePoints': LangString,
   'system.api.insufficientPoints': LangString,
   'system.api.positiveXp': LangString,
+  'system.unlocking': LangString,
   'gui.preferences.on': LangString,
   'gui.preferences.off': LangString,
   'gui.progress.maximumLevel': LangString,

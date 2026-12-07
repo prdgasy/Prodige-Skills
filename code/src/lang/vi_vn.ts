@@ -239,6 +239,7 @@ export default defineTranslation<Schema>()({
   'system.api.positivePoints': 'Điểm phải là số nguyên dương (không phải NaN hoặc vô cực).',
   'system.api.insufficientPoints': 'Bạn không đủ điểm.',
   'system.api.positiveXp': 'XP phải là số dương và có tối đa một chữ số thập phân.',
+  'system.unlocking': 'Đang mở khóa',
   'gui.preferences.on': 'BẬT',
   'gui.preferences.off': 'TẮT',
   'gui.progress.maximumLevel': 'Đã đạt cấp tối đa!',

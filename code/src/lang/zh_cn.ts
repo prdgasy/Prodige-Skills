@@ -239,6 +239,7 @@ export default defineTranslation<Schema>()({
   'system.api.positivePoints': '点数必须为正整数（不能是 NaN 或无穷大）。',
   'system.api.insufficientPoints': '点数不足。',
   'system.api.positiveXp': '经验值必须为正数，且最多保留一位小数。',
+  'system.unlocking': '正在解锁',
   'gui.preferences.on': '开启',
   'gui.preferences.off': '关闭',
   'gui.progress.maximumLevel': '已达到最高等级！',

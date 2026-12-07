@@ -239,6 +239,7 @@ export default defineTranslation<Schema>()({
   'system.api.positivePoints': 'Les points doivent être un nombre entier positif (ni NaN ni infini).',
   'system.api.insufficientPoints': 'Vous n’avez pas assez de points.',
   'system.api.positiveXp': 'L’XP doit être positive et comporter au maximum une décimale.',
+  'system.unlocking': 'Déblocage de',
   'gui.preferences.on': 'ACTIVÉ',
   'gui.preferences.off': 'DÉSACTIVÉ',
   'gui.progress.maximumLevel': 'Niveau maximal atteint !',

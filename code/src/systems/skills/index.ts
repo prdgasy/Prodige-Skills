@@ -44,7 +44,7 @@ const setLevelUpRewardNotice = MCFunction('skill/level_up/set_reward_notice', ()
   raw(`$execute if data storage ${Global.storageId} reward_display.$(lang).$(skill).$(level).rewardNotice run data modify storage ${Global.storageId} level_up_args.args.rewardNotice set from storage ${Global.storageId} reward_display.$(lang).$(skill).$(level).rewardNotice`);
 }, { onConflict: 'ignore' });
 
-const levelUpNotificationRenderProgress = (t: L) => MCFunction('skill/level_up/notification/progress', () => {
+const levelUpNotificationRenderProgress = (t: L) => MCFunction(`skill/level_up/notification/progress/${t["core.current"]}`, () => {
 
   const maxProgressMessage = [
     textComponent(
@@ -319,7 +319,7 @@ export class Skill {
     }, { onConflict: 'ignore' });
 
     const nameUnlock = MCFunction(`skill/${this.id}/bossbar/name_unlock`, () => {
-      Lang.emit<L>(t => raw(`$bossbar set ${ref} name "§d${t['gui.common.progress']}: ${t['gui.skills.name'](this.id)}"`));
+      Lang.emit<L>(t => raw(`$bossbar set ${ref} name "§d${t['system.unlocking']} ${t['gui.skills.name'](this.id)}..."`));
     }, { onConflict: 'ignore' });
 
     const style = MCFunction(`skill/${this.id}/bossbar/style`, () => {

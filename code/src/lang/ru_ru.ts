@@ -239,6 +239,7 @@ export default defineTranslation<Schema>()({
   'system.api.positivePoints': 'Количество очков должно быть положительным целым числом (не NaN и не бесконечность).',
   'system.api.insufficientPoints': 'Недостаточно очков.',
   'system.api.positiveXp': 'Опыт должен быть положительным и содержать не более одного знака после запятой.',
+  'system.unlocking': 'Разблокировка навыка:',
   'gui.preferences.on': 'ВКЛ.',
   'gui.preferences.off': 'ВЫКЛ.',
   'gui.progress.maximumLevel': 'Достигнут максимальный уровень!',

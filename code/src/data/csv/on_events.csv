@@ -249,16 +249,14 @@ excavating_excavate_soul_sand_soul_sand,Excavating,Soul Sand,soul_sand,minecraft
 excavating_excavate_soul_soil_soul_soil,Excavating,Soul Soil,soul_soil,minecraft.mined:minecraft.soul_soil,1.2,2
 excavating_excavate_suspicious_gravel_suspicious_gravel,Excavating,Suspicious Gravel,angler_pottery_sherd,minecraft.mined:minecraft.suspicious_gravel,1.5,3
 excavating_excavate_suspicious_sand_suspicious_sand,Excavating,Suspicious Sand,brush,minecraft.mined:minecraft.suspicious_sand,1.5,3
-foraging_oak_wood_oak_wood,Foraging,Oak Wood,oak_wood,minecraft.mined:minecraft.oak_wood,0.6,2
-foraging_spruce_wood_spruce_wood,Foraging,Spruce Wood,spruce_wood,minecraft.mined:minecraft.spruce_wood,0.5,2
-foraging_birch_wood_birch_wood,Foraging,Birch Wood,birch_wood,minecraft.mined:minecraft.birch_wood,0.5,2
-foraging_jungle_wood_jungle_wood,Foraging,Jungle Wood,jungle_wood,minecraft.mined:minecraft.jungle_wood,0.8,2
-foraging_acacia_wood_acacia_wood,Foraging,Acacia Wood,acacia_wood,minecraft.mined:minecraft.acacia_wood,0.8,2
-foraging_dark_oak_wood_dark_oak_wood,Foraging,Dark Oak Wood,dark_oak_wood,minecraft.mined:minecraft.dark_oak_wood,0.8,2
-foraging_mangrove_wood_mangrove_wood,Foraging,Mangrove Wood,mangrove_wood,minecraft.mined:minecraft.mangrove_wood,1.0,3
-foraging_cherry_wood_cherry_wood,Foraging,Cherry Wood,cherry_wood,minecraft.mined:minecraft.cherry_wood,1.0,3
-foraging_pale_oak_wood_pale_oak_wood,Foraging,Pale Oak Wood,pale_oak_wood,minecraft.mined:minecraft.pale_oak_wood,1.3,4
-foraging_crimson_hyphae_crimson_hyphae,Foraging,Crimson Hyphae,crimson_hyphae,minecraft.mined:minecraft.crimson_hyphae,2.5,5
-foraging_warped_hyphae_warped_hyphae,Foraging,Warped Hyphae,warped_hyphae,minecraft.mined:minecraft.warped_hyphae,2.5,5
-foraging_stripped_oak_log_stripped_oak_log,Foraging,Stripped Oak Log,stripped_oak_log,minecraft.mined:minecraft.stripped_oak_log,0.7,2
-foraging_bamboo_block_bamboo_block,Foraging,Bamboo Block,bamboo_block,minecraft.mined:minecraft.bamboo_block,0.5,1
+foraging_oak_wood_oak_wood,Foraging,Oak Wood,oak_wood,minecraft.mined:minecraft.oak_wood,1.6,2
+foraging_spruce_wood_spruce_wood,Foraging,Spruce Wood,spruce_wood,minecraft.mined:minecraft.spruce_wood,1.5,2
+foraging_birch_wood_birch_wood,Foraging,Birch Wood,birch_wood,minecraft.mined:minecraft.birch_wood,1.5,2
+foraging_jungle_wood_jungle_wood,Foraging,Jungle Wood,jungle_wood,minecraft.mined:minecraft.jungle_wood,1.8,2
+foraging_acacia_wood_acacia_wood,Foraging,Acacia Wood,acacia_wood,minecraft.mined:minecraft.acacia_wood,1.8,2
+foraging_dark_oak_wood_dark_oak_wood,Foraging,Dark Oak Wood,dark_oak_wood,minecraft.mined:minecraft.dark_oak_wood,1.8,2
+foraging_mangrove_wood_mangrove_wood,Foraging,Mangrove Wood,mangrove_wood,minecraft.mined:minecraft.mangrove_wood,2.0,3
+foraging_cherry_wood_cherry_wood,Foraging,Cherry Wood,cherry_wood,minecraft.mined:minecraft.cherry_wood,2.0,3
+foraging_pale_oak_wood_pale_oak_wood,Foraging,Pale Oak Wood,pale_oak_wood,minecraft.mined:minecraft.pale_oak_wood,2.3,4
+foraging_crimson_hyphae_crimson_hyphae,Foraging,Crimson Hyphae,crimson_hyphae,minecraft.mined:minecraft.crimson_hyphae,3.5,5
+foraging_warped_hyphae_warped_hyphae,Foraging,Warped Hyphae,warped_hyphae,minecraft.mined:minecraft.warped_hyphae,3.5,5

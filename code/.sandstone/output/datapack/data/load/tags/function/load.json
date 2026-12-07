@@ -6,7 +6,6 @@
     "__sandstone:ticked/start/cnol-r-9",
     "prodige_skills:__lib/lang/load",
     "prodige_skills:load",
-    "prodige_skills:__lib/cjmap/prodige_skills/load",
     "prodige_skills:__lib/gui/prodige_skills/load",
     "prodige_skills:title/setup_teams",
     "prodige_skills:menu/reward_display/load/mining",
